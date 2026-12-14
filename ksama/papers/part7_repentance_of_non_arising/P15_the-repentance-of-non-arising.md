@@ -184,7 +184,7 @@ The sun of wisdom shines once, and the frost and dew are gone of themselves. It 
 ---
 
 *Paper:* KSAMA-P15 · *The Repentance of Non-Arising* · **KṢAMĀ · Part VII · The Repentance of Non-Arising as Emptiness · #1 · the repentance of non-arising, seeing that transgression has no own-being · opening Part VII**
-*Author:* 釋慧鏡 (Shi Huijing) · *Project:* 指月 / Pointing-at-the-Moon · *Series:* The Six Practice Gates (六行門) · KṢAMĀ · Part VII · #1 · opening Part VII
+*Author:* 釋慧鏡 (Shi Huijing) · *Project:* Waken · *Series:* The Six Practice Gates (六行門) · KṢAMĀ · Part VII · #1 · opening Part VII
 *License:* CC BY-NC-SA 4.0
 *CBETA collation:* Citations from the *Shi chan boluomi cidi famen* (No. 1916), the *Sūtra on the Contemplation of the Bodhisattva Samantabhadra* (No. 277), the *Vimalakīrti-nirdeśa Sūtra* (No. 475), and the *Heart Sūtra* (No. 251) verified against the CBETA Electronic Tripiṭaka edition.
 *Repository:* https://github.com/pointing-at-the-moon/six-practice-gates

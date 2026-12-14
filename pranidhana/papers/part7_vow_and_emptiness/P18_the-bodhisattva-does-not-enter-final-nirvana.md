@@ -223,7 +223,7 @@ This is the third paper of Part VII (Vow and Emptiness) and seals the part's thr
 ---
 
 *Paper:* PRANIDHANA-P18 · The Bodhisattva Does Not Enter Final Nirvāṇa · **PRAṆIDHĀNA · Part VII · Vow and Emptiness**
-*Author:* 釋慧鏡 (Shi Huijing) · *Project:* 指月 / Pointing-at-the-Moon · *Series:* The Six Practice Gates （六行門）
+*Author:* 釋慧鏡 (Shi Huijing) · *Project:* Waken · *Series:* The Six Practice Gates （六行門）
 *License:* CC BY-NC-SA 4.0
 *CBETA collation:* Citations verified against the CBETA edition (Cheng weishi lun T1585, fasc. 10, p. 0055b; Mahāprajñāpāramitā-śāstra T1509, p. 0175a; Vimalakīrti-nirdeśa T0475, Bodhisattva-Conduct chapter, p. 0554b; Mahāyāna-saṃgraha T1594, systematic name).
 *Repository:* https://github.com/pointing-at-the-moon/six-practice-gates

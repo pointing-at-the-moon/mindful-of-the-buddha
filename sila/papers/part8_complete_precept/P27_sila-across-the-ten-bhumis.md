@@ -249,9 +249,9 @@ Following this study's custom, this section marks several misreadings to be guar
 
 *正法眼藏，不立文字——The value of the Dharma lies in the Dharma itself, not in the identity of the one who expounds it.*
 
-**Pointing at the Moon** ｜ Six Practice Gates · SĪLA 戒 ｜ CC BY-NC-SA 4.0
+**Waken** ｜ Six Practice Gates · SĪLA 戒 ｜ CC BY-NC-SA 4.0
 Scriptural citations collated against the CBETA Electronic Tripiṭaka ｜ github.com/pointing-at-the-moon/six-practice-gates
 
 *CBETA collation: all T-number citations in this paper — the Avataṃsaka-sūtra in 80 fascicles (T0279) and 60 fascicles (T0278), the *Daśabhūmika-sūtra* (T0286), Vasubandhu's *Daśabhūmika-vyākhyā* (T1522), and the Samantabhadra chapter of the 40-fascicle Avataṃsaka (T0293) — were collated against the CBETA Electronic Tripiṭaka (2024 revision).*
 
-*Pointing at the Moon · The Six Practice Gates · Volume IV SĪLA · Paper 27 · Part VIII #4 · June 2026*
+*Waken · The Six Practice Gates · Volume IV SĪLA · Paper 27 · Part VIII #4 · June 2026*

@@ -241,7 +241,7 @@ This section marks four readings into which it is easy to slip (❌ for distorti
 ---
 
 *Paper:* PRANIDHANA-P06 · Praṇidhāna as the Eighth Perfection · **PRAṆIDHĀNA · Part III · Vow as a Perfection**
-*Author:* 釋慧鏡 (Shi Huijing) · *Project:* 指月 / Pointing-at-the-Moon · *Series:* The Six Practice Gates （六行門）
+*Author:* 釋慧鏡 (Shi Huijing) · *Project:* Waken · *Series:* The Six Practice Gates （六行門）
 *License:* CC BY-NC-SA 4.0
 *CBETA collation:* All citations verified against the CBETA edition (Yogācārabhūmi T1579; Avataṃsaka-sūtra [80-fascicle] T0279; Cheng weishi lun T1585; Mahāyāna-saṃgraha T1594). Theravāda adhiṭṭhāna-pāramī cited at PTS reference-level only; the modern Chinese 決定波羅蜜 is acknowledged but not reproduced (source policy).
 *Repository:* https://github.com/pointing-at-the-moon/six-practice-gates

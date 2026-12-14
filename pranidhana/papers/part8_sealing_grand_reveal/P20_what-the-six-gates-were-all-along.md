@@ -214,7 +214,7 @@ This is the closing study of the whole Six Practice Gates series. It recovers th
 ---
 
 *Paper:* PRANIDHANA-P20 · What the Six Gates Were All Along · **PRAṆIDHĀNA · Part VIII · The Sealing: Attainment of Bodhi & the Grand Reveal — the series closer**
-*Author:* 釋慧鏡 (Shi Huijing) · *Project:* 指月 / Pointing-at-the-Moon · *Series:* The Six Practice Gates （六行門）
+*Author:* 釋慧鏡 (Shi Huijing) · *Project:* Waken · *Series:* The Six Practice Gates （六行門）
 *License:* CC BY-NC-SA 4.0
 *CBETA collation:* All citations verified against the CBETA edition (Heart Sūtra T0251; Mahāprajñāpāramitā-sūtra, Second Division CBETA T07n0220c; Mahāprajñāpāramitā-śāstra T1509; Sūtra on Contemplating Samantabhadra T0277; Brahmā's-Net Sūtra T1484).
 *Repository:* https://github.com/pointing-at-the-moon/six-practice-gates

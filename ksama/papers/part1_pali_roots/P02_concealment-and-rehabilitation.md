@@ -314,7 +314,7 @@ This paper treats the restoration procedure rather than enumerating the offences
 ---
 
 *Paper:* KSAMA-P02 · *Concealment and Rehabilitation* · **KṢAMĀ · Part I · Pāli Roots · #2 · the phenomenal-repentance (事懺) floor**
-*Author:* 釋慧鏡 (Shi Huijing) · *Project:* 指月 / Pointing-at-the-Moon · *Series:* The Six Practice Gates (六行門) · KṢAMĀ · Part I · #2
+*Author:* 釋慧鏡 (Shi Huijing) · *Project:* Waken · *Series:* The Six Practice Gates (六行門) · KṢAMĀ · Part I · #2
 *License:* CC BY-NC-SA 4.0
 *CBETA collation:* Citations from the *Dharmaguptaka Vinaya* (T1428 fasc. 44 quorum / fasc. 45 the whole machinery / fasc. 46 Concealment *khandhaka* discipline of probation), the *Dharmaguptaka Bhikṣu Prātimokṣa* (T1429 fasc. 1), the *Mahīśāsaka Vinaya* (T1421 fasc. 23), the *Mahāsāṃghika Vinaya* (T1425 fasc. 26), and the *Sarvāstivāda Vinaya* (T1435) verified against the CBETA Electronic Tripiṭaka 2024 edition. Pāli follows the Mahāsaṅgīti Tipiṭaka edition (CC0) + Bhikkhu Brahmali (CC0): *Cullavagga Pārivāsika-kkhandhaka* (Kd 12) + *Samuccaya-kkhandhaka* (Kd 13).
 *Repository:* https://github.com/pointing-at-the-moon/six-practice-gates

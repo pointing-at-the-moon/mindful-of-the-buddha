@@ -231,7 +231,7 @@ With this, Part II of the volume—the aspiration and wholesome desire of the Ā
 ---
 
 *Paper:* PRANIDHANA-P05 · The Directed and the Undirected · **PRAṆIDHĀNA · Part II · The Āgama View**
-*Author:* 釋慧鏡 (Shi Huijing) · *Project:* 指月 / Pointing-at-the-Moon · *Series:* The Six Practice Gates （六行門）
+*Author:* 釋慧鏡 (Shi Huijing) · *Project:* Waken · *Series:* The Six Practice Gates （六行門）
 *License:* CC BY-NC-SA 4.0
 *CBETA collation:* All citations verified against the CBETA edition (Madhyamāgama T0026; Saṃyuktāgama T0099; Ekottarāgama T0125; Mahāprajñāpāramitā-śāstra T1509). Pāli parallels (MN 6 Ākaṅkheyya; MN 120 Saṅkhārupapatti; the appaṇihita-samādhi loci) cited at PTS reference-level only; no Pāli text reproduced (source policy).
 *Repository:* https://github.com/pointing-at-the-moon/six-practice-gates

@@ -213,7 +213,7 @@ But to see how this cart actually moves, one must first unscrew one of its wheel
 ---
 
 *Paper:* SAMADHI-P03 · *Samatha and Vipassanā: Two Tracks, One Vehicle* · **SAMĀDHI · Part I · Pāli Roots**
-*Author:* 釋慧鏡 (Shi Huijing) · *Project:* 指月 / Pointing-at-the-Moon · *Series:* The Six Practice Gates (六行門)
+*Author:* 釋慧鏡 (Shi Huijing) · *Project:* Waken · *Series:* The Six Practice Gates (六行門)
 *License:* CC BY-NC-SA 4.0
 *CBETA collation:* Citations from the *Saṃyukta Āgama* (T0099, fascicles 3 / 14 / 17 / 21), the *Madhyama Āgama* (T0026, fascicle 51), the *Ekottarika Āgama* (T0125, fascicle 7), and the *Abhidharmakośa* (T1558, fascicle 25) verified against the CBETA Electronic Tripiṭaka. Pāli references follow PTS numbering (AN 4.170; AN 2.31 / AN 2.30; AN 10.2; SN 12.23); the AN 4.170 and AN 2.31 passages are blockquote-safe under Bhikkhu Sujato's CC0 SuttaCentral edition.
 *Repository:* https://github.com/pointing-at-the-moon/six-practice-gates

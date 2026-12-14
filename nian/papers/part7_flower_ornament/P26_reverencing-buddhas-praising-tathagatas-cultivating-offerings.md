@@ -498,7 +498,7 @@ Sharf, Robert H. "Ritual." In *Critical Terms for the Study of Buddhism*, edited
 
 ---
 
-> **Pointing at the Moon Research · Six Practice Gates, Volume One: *Mindful of the Buddha* · Part VII The Flower Ornament Vision · 7.2**
+> **Waken Research · Six Practice Gates, Volume One: *Mindful of the Buddha* · Part VII The Flower Ornament Vision · 7.2**
 > Shi Huijing (釋慧鏡)
 > This work is licensed under CC BY-NC-SA 4.0
 

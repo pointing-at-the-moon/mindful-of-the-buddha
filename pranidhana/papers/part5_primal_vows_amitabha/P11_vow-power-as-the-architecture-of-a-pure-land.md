@@ -193,7 +193,7 @@ This paper carries forward from the prior paper *The Unfinishable Vow* (P10, whi
 ---
 
 *Paper:* PRANIDHANA-P11 · Vow-Power as the Architecture of a Pure Land · **PRAṆIDHĀNA · Part V · The Primal Vows of Amitābha**
-*Author:* 釋慧鏡 (Shi Huijing) · *Project:* 指月 / Pointing-at-the-Moon · *Series:* The Six Practice Gates （六行門）
+*Author:* 釋慧鏡 (Shi Huijing) · *Project:* Waken · *Series:* The Six Practice Gates （六行門）
 *License:* CC BY-NC-SA 4.0
 *CBETA collation:* All citations verified against the CBETA edition (Larger Sukhāvatīvyūha T0360; Treatise on Rebirth / Wangsheng lun T1524; Tanluan's Commentary T1819).
 *Repository:* https://github.com/pointing-at-the-moon/six-practice-gates

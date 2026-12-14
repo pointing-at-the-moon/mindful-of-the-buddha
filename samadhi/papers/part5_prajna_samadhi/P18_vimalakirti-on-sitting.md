@@ -214,7 +214,7 @@ To show neither body nor mind: that is sitting in meditation.
 ---
 
 *Paper:* SAMADHI-P18 · *Vimalakīrti on Sitting: The One-Practice Samādhi* · **SAMĀDHI · Part V · Prajñā and Concentration**
-*Author:* 釋慧鏡 (Shi Huijing) · *Project:* 指月 / Pointing-at-the-Moon · *Series:* The Six Practice Gates (六行門)
+*Author:* 釋慧鏡 (Shi Huijing) · *Project:* Waken · *Series:* The Six Practice Gates (六行門)
 *License:* CC BY-NC-SA 4.0
 *CBETA collation:* Citations from the *Vimalakīrti-nirdeśa* (T0475, Kumārajīva), the *Commentary on the Vimalakīrti* (T1775, collected by Sengzhao, with the notes of Kumārajīva, Sengzhao, and Daosheng), the *Mañjuśrī Prajñāpāramitā* (T0232, Mandrasena), and the *Mahāprajñāpāramitā-śāstra* (T1509) are verified against the CBETA Electronic Tripiṭaka. Vimalakīrti's redefinition of "sitting in meditation" (宴坐) does not abolish meditative sitting but strips it of the mark of posture; "entering nirvāṇa without cutting off the afflictions" expresses the dharma-body's non-grasping and is not a license to indulge. "Fixing the mind on a single Buddha" is named here only as an entry-method into the markless, not as Pure-Land recitation. Wittgenstein (*Tractatus* 7) and Pseudo-Dionysius are cited by paraphrase only, for cross-traditional contrast, not doctrinal equation.
 *Repository:* https://github.com/pointing-at-the-moon/six-practice-gates

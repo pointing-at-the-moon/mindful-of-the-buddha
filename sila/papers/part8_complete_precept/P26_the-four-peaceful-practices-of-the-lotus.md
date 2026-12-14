@@ -219,7 +219,7 @@ As to the open question: the practice-precept disclosed by the "Chapter on Peace
 
 *正法眼藏，不立文字——The value of the Dharma lies in the Dharma itself, not in the identity of the one who expounds it.*
 
-**Pointing at the Moon** ｜ Six Practice Gates · SĪLA 戒 ｜ CC BY-NC-SA 4.0
+**Waken** ｜ Six Practice Gates · SĪLA 戒 ｜ CC BY-NC-SA 4.0
 Scriptural citations collated against the CBETA Electronic Tripiṭaka ｜ github.com/pointing-at-the-moon/six-practice-gates
 
-*Pointing at the Moon · The Six Practice Gates · Volume IV SĪLA · Paper 26 · Part VIII #3 · June 2026*
+*Waken · The Six Practice Gates · Volume IV SĪLA · Paper 26 · Part VIII #3 · June 2026*

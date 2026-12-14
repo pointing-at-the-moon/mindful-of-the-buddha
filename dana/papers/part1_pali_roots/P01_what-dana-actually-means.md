@@ -110,7 +110,7 @@ A bilingual observation: the three-term distinction is comparatively clean in P�
 
 - **Yogācārabhūmi-śāstra, Śrāvakabhūmi** corresponding sections on *dāna* as a mental factor[^13]: noted here as a forward reference for chapter 14 (*Bodhisattvabhūmi* on giving) and not unpacked in this chapter.
 
-**Note on commentarial structure**: this chapter operates as a *two-voice exposition* — Buddhaghosa as primary, Yogācāra *Śrāvakabhūmi* as supplementary cross-reference — rather than the *three-family dialogue* that is the methodological signature of the Pointing-at-the-Moon project. The reason is documentary: the early Pāli material has only one systematically developed commentarial tradition (Theravāda); the full three-family dialogue (Nāgārjuna / Asaṅga–Vasubandhu / Buddhaghosa) becomes available in Part IV when the early Mahāyāna treatises on giving enter the picture. Honest disclosure of this methodological constraint is itself a commitment of the project: not every paper in this volume can mechanically apply three-family dialogue; each application must follow the actual density of the commentarial tradition at hand. All three papers of Part I share this two-voice structure as a coherent local discipline.
+**Note on commentarial structure**: this chapter operates as a *two-voice exposition* — Buddhaghosa as primary, Yogācāra *Śrāvakabhūmi* as supplementary cross-reference — rather than the *three-family dialogue* that is the methodological signature of the Waken project. The reason is documentary: the early Pāli material has only one systematically developed commentarial tradition (Theravāda); the full three-family dialogue (Nāgārjuna / Asaṅga–Vasubandhu / Buddhaghosa) becomes available in Part IV when the early Mahāyāna treatises on giving enter the picture. Honest disclosure of this methodological constraint is itself a commitment of the project: not every paper in this volume can mechanically apply three-family dialogue; each application must follow the actual density of the commentarial tradition at hand. All three papers of Part I share this two-voice structure as a coherent local discipline.
 
 ---
 ## III. Core Argument
@@ -375,7 +375,7 @@ This is the opening paper of *DĀNA*, establishing the three-term vocabulary use
 ---
 
 *Paper:* DANA-P01 · *What Dāna Actually Means* · **DĀNA · Part I · Pāli Roots**
-*Author:* 釋慧鏡 (Shi Huijing) · *Project:* 指月 / Pointing-at-the-Moon · *Series:* The Six Practice Gates (六行門)
+*Author:* 釋慧鏡 (Shi Huijing) · *Project:* Waken · *Series:* The Six Practice Gates (六行門)
 *License:* CC BY-NC-SA 4.0
 *CBETA collation:* Citations from the *Ekottarikāgama*, *Saṃyuktāgama*, and *Yogācārabhūmi-śāstra* verified against CBETA Electronic Tripiṭaka 2024 edition. Pāli references follow SuttaCentral Mahāsaṅgīti Tipiṭaka Buddhavasse 2500 with PTS numbering.
 *Repository:* https://github.com/pointing-at-the-moon/six-practice-gates

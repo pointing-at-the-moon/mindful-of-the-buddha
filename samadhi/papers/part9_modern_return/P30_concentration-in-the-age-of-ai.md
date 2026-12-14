@@ -149,7 +149,7 @@ And that one phrase defining concentration as concentration—set in whatever ag
 ---
 
 *Paper:* SAMĀDHI-P30 · *Concentration in the Age of AI* · **SAMĀDHI · Part IX · Modern Diagnosis and the Return to Prajñā**
-*Author:* 釋慧鏡 (Shi Huijing) · *Project:* 指月 / Pointing-at-the-Moon · *Series:* The Six Practice Gates (六行門)
+*Author:* 釋慧鏡 (Shi Huijing) · *Project:* Waken · *Series:* The Six Practice Gates (六行門)
 *License:* CC BY-NC-SA 4.0
 *CBETA collation:* Citations are verified against the CBETA Electronic Tripiṭaka — the *Cheng weishi lun* (*Treatise on the Establishment of Consciousness-Only*, composed by Dharmapāla et al., trans. Xuanzang of the Tang, T1585: the gloss on "concentration" among the object-specific mental factors, "its nature is to focus the mind undistractedly; its function is to be the support of wisdom," fascicle 5, p. 0028b; the gloss on the direct condition, "directly accomplishes its own fruit," fascicle 7, p. 0040a; the gloss on the dominant condition, "having potent force, able with respect to other dharmas either to favour or to oppose," fascicle 7, p. 0041a). The full doctrine of the four conditions is carried by reference to DĀNA P30 / S4 (a separate sister series, origin-note only). Hershock and Wu are cited by paraphrase only. "The attention economy" and "the erosion of one-pointedness" are analytical terms coined for diagnostic convenience, not canonical ones. Volume and page follow the Taishō.
 *Repository:* https://github.com/pointing-at-the-moon/six-practice-gates

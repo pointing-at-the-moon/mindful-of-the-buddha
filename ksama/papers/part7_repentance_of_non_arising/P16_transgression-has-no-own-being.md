@@ -203,7 +203,7 @@ The three mirrors together point to one thing: the singularity of Vimalakīrti's
 ---
 
 *Paper:* KSAMA-P16 · *Transgression Has No Own-Being* · **KṢAMĀ · Part VII · #2 · Vimalakīrti rebukes Upāli · the deep-dive of the locus classicus**
-*Author:* 釋慧鏡 (Shi Huijing) · *Project:* 指月 / Pointing-at-the-Moon · *Series:* The Six Practice Gates (六行門) · KṢAMĀ · Part VII · #2
+*Author:* 釋慧鏡 (Shi Huijing) · *Project:* Waken · *Series:* The Six Practice Gates (六行門) · KṢAMĀ · Part VII · #2
 *License:* CC BY-NC-SA 4.0
 *CBETA collation:* Citations from the *Vimalakīrti-nirdeśa Sūtra* (No. 475) and its *Commentary* (No. 1775) verified against the CBETA Electronic Tripiṭaka edition.
 *Repository:* https://github.com/pointing-at-the-moon/six-practice-gates

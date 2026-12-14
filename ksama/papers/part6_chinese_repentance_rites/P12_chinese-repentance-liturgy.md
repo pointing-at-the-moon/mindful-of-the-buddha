@@ -211,7 +211,7 @@ With this, the shape of the genre may be counted as set. The chapters that follo
 ---
 
 *Paper:* KSAMA-P12 · *The Architecture of Chinese Repentance Liturgy* · **KṢAMĀ · Part VI · Chinese Repentance Liturgy · #1 · structure-first**
-*Author:* 釋慧鏡 (Shi Huijing) · *Project:* 指月 / Pointing-at-the-Moon · *Series:* The Six Practice Gates (六行門) · KṢAMĀ · Part VI · #1
+*Author:* 釋慧鏡 (Shi Huijing) · *Project:* Waken · *Series:* The Six Practice Gates (六行門) · KṢAMĀ · Part VI · #1
 *License:* CC BY-NC-SA 4.0
 *CBETA collation:* Citations from the *Lotus Samādhi Repentance Rite* (T1941), the *Mohe zhiguan* (T1911), the *Guoqing bailu* (T1934), the *Sūtra of Golden Light* (T0663), Zhili's *Rite of the Great Compassion Dhāraṇī* (T1950), and the *Repentance Rite of the Sanctuary of Compassion* (Liang Emperor's Repentance, T1909) verified against the CBETA Electronic Tripiṭaka 2024 edition.
 *Repository:* https://github.com/pointing-at-the-moon/six-practice-gates

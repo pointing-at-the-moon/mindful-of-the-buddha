@@ -236,7 +236,7 @@ The map, phrase by phrase, is now laid down. A *Heart Sūtra* of barely two hund
 ---
 
 *Paper:* KSAMA-P18 · *The Heart Sūtra, Phrase by Phrase* · **KṢAMĀ · Part VII · #4 · phrase-by-phrase convergence · where repentance and prajñā meet · the volume's doctrinal summit**
-*Author:* 釋慧鏡 (Shi Huijing) · *Project:* 指月 / Pointing-at-the-Moon · *Series:* The Six Practice Gates (六行門) · KṢAMĀ · Part VII · #4
+*Author:* 釋慧鏡 (Shi Huijing) · *Project:* Waken · *Series:* The Six Practice Gates (六行門) · KṢAMĀ · Part VII · #4
 *License:* CC BY-NC-SA 4.0
 *CBETA collation:* Citations from the *Heart Sūtra* (No. 251), the *Samantabhadra Contemplation Sūtra* (No. 277), and the *Stages of the Perfection of Dhyāna* (No. 1916), verified against the CBETA Electronic Tripiṭaka edition.
 *Repository:* https://github.com/pointing-at-the-moon/six-practice-gates

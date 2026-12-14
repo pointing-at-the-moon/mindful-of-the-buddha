@@ -250,7 +250,7 @@ What this paper cuts away is the **coarse** clinging to concentration — cravin
 ---
 
 *Paper:* SAMADHI-P16 · *Prajñā's Critique of Clinging to Dhyāna-States* · **SAMĀDHI · Part V · Prajñā and Concentration**
-*Author:* 釋慧鏡 (Shi Huijing) · *Project:* 指月 / Pointing-at-the-Moon · *Series:* The Six Practice Gates (六行門)
+*Author:* 釋慧鏡 (Shi Huijing) · *Project:* Waken · *Series:* The Six Practice Gates (六行門)
 *License:* CC BY-NC-SA 4.0
 *CBETA collation:* Citations from the Larger *Prajñāpāramitā* (T0223), the *Mahāprajñāpāramitā-śāstra* (T1509), the *Saṃyukta-Āgama* (T0099), the Smaller *Prajñāpāramitā* (T0227), and the *Vajracchedikā* (T0235) are verified against the CBETA Electronic Tripiṭaka. "Reality-limit" renders *bhūtakoṭi* (the limit of cessation), not "ultimate truth"; the gratification–danger–escape triad renders *assāda / ādīnava / nissaraṇa*; the Pāli (SN 36, SN 22.26–28) is given by paraphrase only. Sharf (1995), Griffiths (1986), and Shankman/Brasington (2008/2015) are cited by paraphrase only.
 *Repository:* https://github.com/pointing-at-the-moon/six-practice-gates

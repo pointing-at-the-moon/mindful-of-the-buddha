@@ -167,9 +167,9 @@ What this paper can do ends here: to point out for others the joint that has bee
 
 *正法眼藏，不立文字——The value of the Dharma lies in the Dharma itself, not in the identity of the one who expounds it.*
 
-**Pointing at the Moon** ｜ Six Practice Gates · SĪLA 戒 ｜ CC BY-NC-SA 4.0
+**Waken** ｜ Six Practice Gates · SĪLA 戒 ｜ CC BY-NC-SA 4.0
 Scriptural citations collated against the CBETA Electronic Tripiṭaka ｜ github.com/pointing-at-the-moon/six-practice-gates
 
 *CBETA collation: the Chinese canonical citations in this paper — the *Mahāprajñāpāramitā-śāstra* (*Dazhidu lun*, T1509, the four conditions of false speech), the *Abhidharmakośa* (T1558, vocal intimation and the four natural offenses) with Paramārtha's *Kośa* commentary (T1559), the *Yogācārabhūmi* (T1579, the bodhisattva exception), the *Daśakuśalakarmapatha-sūtra* (T0600, the fruit of abstaining from false speech), the *Dharmaguptaka Vinaya* (T1428) and the *Mūlasarvāstivāda Vinaya* (T1442, the great-lie precept) — were collated against the CBETA Electronic Tripiṭaka (2024 revision).*
 
-*Pointing at the Moon · The Six Practice Gates · Volume IV SĪLA · Paper 29 · Part IX #2 · June 2026*
+*Waken · The Six Practice Gates · Volume IV SĪLA · Paper 29 · Part IX #2 · June 2026*

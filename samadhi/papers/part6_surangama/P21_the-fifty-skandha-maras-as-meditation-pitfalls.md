@@ -254,7 +254,7 @@ To construe it as sagehood is, in that very instant, to take the by-path.
 ---
 
 *Paper:* SAMADHI-P21 · *The Fifty Skandha-Māras as Meditation-Pitfalls* · **SAMĀDHI · Part VI · The Śūraṅgama**
-*Author:* 釋慧鏡 (Shi Huijing) · *Project:* 指月 / Pointing-at-the-Moon · *Series:* The Six Practice Gates （六行門）
+*Author:* 釋慧鏡 (Shi Huijing) · *Project:* Waken · *Series:* The Six Practice Gates （六行門）
 *License:* CC BY-NC-SA 4.0
 *CBETA collation:* Citations from the *Śūraṅgama-sūtra* (T0945, Pāramiti, fascicles 9–10) and the commentaries of Zixuan (*Commentary on the Meaning of the Śūraṅgama*, T1799) and Jiaoguang Zhenjian (*Commentary on the Straight Path of the Śūraṅgama*, X0275) are verified against the CBETA Electronic Tripiṭaka; collation of the commentarial fascicle, page, and line loci is complete. The fifty skandha-māras are presented here as a doctrinal map of concentration's by-paths — what each wrong turn is, and how the canon adjudicates it — and not as a clinical account of meditative danger; the author holds no clinical credentials and this is not a practice-safety manual. Each meditative state is in itself "a good state"; it becomes a māra only when *construed as sagehood* (作聖解). The demon "is but a guest": the rupture is caused by the deluded host of the five skandhas, not by an external pathology. Where CBETA reads "dissolution begins from form" (滅從色除), the graph is left as in the base text. Lindahl–Britton, McMahan, Sharf, and Palmer are cited by paraphrase only, for contrast, not doctrinal equation.
 *Repository:* https://github.com/pointing-at-the-moon/six-practice-gates

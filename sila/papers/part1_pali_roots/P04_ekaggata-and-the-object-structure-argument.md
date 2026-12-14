@@ -406,7 +406,7 @@ The present paper does not advance any Octalogy-side argument; the Octalogy is s
 ---
 
 *Paper:* SILA-P04 · *Ekaggatā*: Single-Pointedness and the Object-Structure Argument · **SĪLA · Part I · Pāli Roots**
-*Author:* 釋慧鏡 (Shi Huijing) · *Project:* 指月 / Pointing-at-the-Moon · *Series:* The Six Practice Gates （六行門）
+*Author:* 釋慧鏡 (Shi Huijing) · *Project:* Waken · *Series:* The Six Practice Gates （六行門）
 *License:* CC BY-NC-SA 4.0
 *CBETA collation:* Citations from the *Saṃyukta Āgama* (T0099), the *Madhyama Āgama* (T0026), the *Mahāprajñāpāramitā-śāstra* (T1509, fascicle 13), the *Yogācārabhūmi-śāstra* (T1579, fascicle 11), the *Prakaraṇāryavācā-śāstra* (T1602, fascicle 19), the *Abhidharma-samuccaya* (T1605, fascicle 5), the *Abhidharma-samuccaya-vyākhyā* (T1606, fascicle 9), and the *Vimuttimagga* (T1648, fascicle 2) have been collated against the CBETA Electronic Tripiṭaka 2024 edition. Pāli citations follow the SuttaCentral Mahāsaṅgīti Tipiṭaka Buddhavasse 2500 edition (DN 22, MN 10, AN 6.10, AN 11.1), with PTS pagination dual-tracked. *Visuddhimagga* Chapters III, IV, and VII are cited at chapter-section level only, without uncollated paragraph numbers.
 *Repository:* https://github.com/pointing-at-the-moon/six-practice-gates

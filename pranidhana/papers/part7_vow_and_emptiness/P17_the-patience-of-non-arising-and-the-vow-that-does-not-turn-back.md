@@ -210,7 +210,7 @@ This paper follows the preceding paper, *Vowing without a Vower* (P16), turning 
 ---
 
 *Paper:* PRANIDHANA-P17 · The Patience of Non-Arising and the Vow That Does Not Turn Back · **PRAṆIDHĀNA · Part VII · Vow and Emptiness**
-*Author:* 釋慧鏡 (Shi Huijing) · *Project:* 指月 / Pointing-at-the-Moon · *Series:* The Six Practice Gates （六行門）
+*Author:* 釋慧鏡 (Shi Huijing) · *Project:* Waken · *Series:* The Six Practice Gates （六行門）
 *License:* CC BY-NC-SA 4.0
 *CBETA collation:* Citations verified against the CBETA edition (Mahāprajñāpāramitā-śāstra T1509, fasc. 39, p. 343b; Avataṃsaka, 80-fasc., T0279, fasc. 38, pp. 199a / 200c, Eighth Ground; Daśabhūmika-vibhāṣā T1521, Easy-Practice chapter). Sanskrit terms follow standard transcription and are given for reference only.
 *Repository:* https://github.com/pointing-at-the-moon/six-practice-gates

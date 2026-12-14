@@ -193,7 +193,7 @@ This paper opens Part VII (Vow and Emptiness) of this volume, taking up the clos
 ---
 
 *Paper:* PRANIDHANA-P16 · Vowing without a Vower · **PRAṆIDHĀNA · Part VII · Vow and Emptiness**
-*Author:* 釋慧鏡 (Shi Huijing) · *Project:* 指月 / Pointing-at-the-Moon · *Series:* The Six Practice Gates （六行門）
+*Author:* 釋慧鏡 (Shi Huijing) · *Project:* Waken · *Series:* The Six Practice Gates （六行門）
 *License:* CC BY-NC-SA 4.0
 *CBETA collation:* Citations verified against the CBETA edition (Vajracchedikā T0235, pp. 751a / 749c; Mahāprajñāpāramitā-śāstra T1509, fasc. 87, p. 668c; Mahāprajñāpāramitā-sūtra T07n0220c, fasc. 498, p. 0533a01–04). The threefold emptiness of the vow (vower / vowed-for / vow) is a structural projection from the giving-triad, not a verbatim scriptural formula, as stated in §3.1 and §5.
 *Repository:* https://github.com/pointing-at-the-moon/six-practice-gates

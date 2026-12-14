@@ -213,7 +213,7 @@ To gather it up, the findings of this chapter divide into three layers. Its esse
 ---
 
 *Paper:* SAMADHI-P06 · *Right Concentration as a Path-Factor* · **SAMĀDHI · Part II · The Āgama View**
-*Author:* 釋慧鏡 (Shi Huijing) · *Project:* 指月 / Pointing-at-the-Moon · *Series:* The Six Practice Gates (六行門)
+*Author:* 釋慧鏡 (Shi Huijing) · *Project:* Waken · *Series:* The Six Practice Gates (六行門)
 *License:* CC BY-NC-SA 4.0
 *CBETA collation:* Citations from the *Madhyama Āgama* (T0026, fascicles 49 / 56 / 58), the *Saṃyukta Āgama* (T0099, fascicles 28 / 29), the *Abhidharmakośa-bhāṣya* (T1558, fascicle 25), the *Mahāvibhāṣā* (T1545, fascicles 97–98), and the older *Vibhāṣā* (T1546, fascicle 50) verified against the CBETA Electronic Tripiṭaka. Pāli references follow the standard numbering (DN 22 = SN 45.8) under Bhikkhu Sujato's CC0 SuttaCentral edition.
 *Repository:* https://github.com/pointing-at-the-moon/six-practice-gates

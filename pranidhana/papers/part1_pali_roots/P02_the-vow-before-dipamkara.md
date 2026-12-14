@@ -229,7 +229,7 @@ On the relation to Volume Two, *Giving*: the self-emptying of Sumedha's spreadin
 ---
 
 *Paper:* PRANIDHANA-P02 · The Vow before Dīpaṃkara · **PRAṆIDHĀNA · Part I · Pāli Roots**
-*Author:* 釋慧鏡 (Shi Huijing) · *Project:* 指月 / Pointing-at-the-Moon · *Series:* The Six Practice Gates （六行門）
+*Author:* 釋慧鏡 (Shi Huijing) · *Project:* Waken · *Series:* The Six Practice Gates （六行門）
 *License:* CC BY-NC-SA 4.0
 *CBETA collation:* All citations verified against the CBETA edition (Sūtra on Past and Present Causes and Effects T0189; Mahāprajñāpāramitā-śāstra T1509; Ekottarāgama T0125; Ṣaṭpāramitā-saṃgraha T0152; Vajracchedikā T0235). Pāli Bv cited at PTS reference level.
 *Repository:* https://github.com/pointing-at-the-moon/six-practice-gates

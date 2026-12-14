@@ -283,7 +283,7 @@ Back to that bird. It flies through space, not falling to the ground, not restin
 ---
 
 *Paper:* SAMADHI-P14 · *The Bodhisattva's Non-Abiding Concentration* · **SAMĀDHI · Part IV · The Mahāyāna Turn**
-*Author:* 釋慧鏡 (Shi Huijing) · *Project:* 指月 / Pointing-at-the-Moon · *Series:* The Six Practice Gates (六行門)
+*Author:* 釋慧鏡 (Shi Huijing) · *Project:* Waken · *Series:* The Six Practice Gates (六行門)
 *License:* CC BY-NC-SA 4.0
 *CBETA collation:* Citations from the *Vimalakīrti-nirdeśa* (T0475), the *Mahāprajñāpāramitā-śāstra* (T1509), the *Yogācārabhūmi* (T1579), and the *Mahāyānasaṃgraha* (T1594) — with the *Pañcaviṃśatisāhasrikā* (T0223) — are verified against the CBETA Electronic Tripiṭaka. The phrase "not realizing the reality-limit" is a Prajñā-corpus idiom, restated by the Yogācāra as "non-abiding nirvāṇa"; it is not a term of the *Yogācārabhūmi*. The Pāli references (MN 44 / AN 9.41) follow the PTS / Mahāsaṅgīti CC0 edition and are given by paraphrase only; the Visuddhimagga is embedded nowhere verbatim. Nagao (1991), Thurman (1976), and McRae (2004) are cited by paraphrase only.
 *Repository:* https://github.com/pointing-at-the-moon/six-practice-gates

@@ -187,7 +187,7 @@ To put it in a word: what Bodhidharma brought to "concentration" was not one mor
 ---
 
 *Paper:* SAMADHI-P22 · *Bodhidharma's Wall-Gazing and the Birth of Chan* · **SAMĀDHI · Part VII · Chan**
-*Author:* 釋慧鏡 (Shi Huijing) · *Project:* 指月 / Pointing-at-the-Moon · *Series:* The Six Practice Gates (六行門)
+*Author:* 釋慧鏡 (Shi Huijing) · *Project:* Waken · *Series:* The Six Practice Gates (六行門)
 *License:* CC BY-NC-SA 4.0
 *CBETA collation:* Citations from Daoxuan's *Continued Biographies of Eminent Monks* (T2060), Daoyuan's *Jingde Record of the Transmission of the Lamp* (T2076), Zongmi's *Prolegomenon to the Collection of Chan Sources* (T2015), and Jingjue's *Record of the Masters and Disciples of the Laṅkā[vatāra]* (T2837) are verified against the CBETA Electronic Tripiṭaka; the body text of the Two Entrances follows the Tanlin-preface recension. "Wall-gazing" (壁觀) names a pacifying of the mind (安心), not a posture: what abides "like a wall" is the mind, outwardly stopping all conditions. The legend of Bodhidharma is treated as historical accretion, not adjudicated; the Huike "pacifying the mind" dialogue is a developed form of the 1004 Lamp, cited as the tradition's self-interpretation, not as a sixth-century record. Broughton, McRae, Faure, and Dumoulin are cited by paraphrase only, for contrast, not doctrinal equation. The *Six Gates of Shaoshi* (T2009) is of disputed authorship and is cited only in support. Variant graphs (辟 for 壁, 疑 for 凝, 怨 for 冤) are left as the base text reads.
 *Repository:* https://github.com/pointing-at-the-moon/six-practice-gates

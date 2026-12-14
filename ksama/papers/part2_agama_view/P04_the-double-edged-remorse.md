@@ -216,7 +216,7 @@ This is taken only as one instance of "able to feel remorse, therefore benefits 
 ---
 
 *Paper:* KSAMA-P04 · *The Double-Edged Remorse* · **KṢAMĀ · Part II · The Āgama View · #1 · the psychological layer of phenomenal repentance (事懺心理層)**
-*Author:* 釋慧鏡 (Shi Huijing) · *Project:* 指月 / Pointing-at-the-Moon · *Series:* The Six Practice Gates (六行門) · KṢAMĀ · Part II · #1
+*Author:* 釋慧鏡 (Shi Huijing) · *Project:* Waken · *Series:* The Six Practice Gates (六行門) · KṢAMĀ · Part II · #1
 *License:* CC BY-NC-SA 4.0
 *CBETA collation:* Citations from the *Madhyama-āgama* (T0026 fasc. 3 *Rāhulovāda*, fasc. 4 *Gāmaṇi* / the fetters passage), the *Saṃyukta-āgama* (T0099 fasc. 27 SĀ 713–715, fasc. 30 Kāśyapa, fasc. 41 the two disputants), the alternate *Saṃyukta-āgama* (T0100 fasc. 8), and the *Dīrgha-āgama Sāmaññaphala-sutta* (T0001 fasc. 17) verified against the CBETA Electronic Tripiṭaka 2024 edition. Pāli follows the Mahāsaṅgīti Tipiṭaka (CC0) + Bhikkhu Brahmali / Bhikkhu Sujato (CC0): *Majjhima* 61 (*Ambalaṭṭhikā-rāhulovāda*), *Cullavagga* VII, *Dīgha* 2, SN 46.51 / 46.55.
 *Repository:* https://github.com/pointing-at-the-moon/six-practice-gates

@@ -350,7 +350,7 @@ This perfect-teaching positioning of *niànfó*, in the late sixth century, is t
 
 ---
 
-> **Pointing at the Moon Research · Six Practice Gates, Volume One: *Mindful of the Buddha* · Part VI Two Streams · 6.3**
+> **Waken Research · Six Practice Gates, Volume One: *Mindful of the Buddha* · Part VI Two Streams · 6.3**
 > Shi Huijing (釋慧鏡)
 > This work is licensed under CC BY-NC-SA 4.0
 

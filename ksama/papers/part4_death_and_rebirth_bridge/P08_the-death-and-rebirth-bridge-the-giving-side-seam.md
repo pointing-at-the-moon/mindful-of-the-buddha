@@ -209,6 +209,6 @@ This section gathers the boundaries scattered through the foregoing into several
 
 *License: CC BY-NC-SA 4.0 — Attribution · Non-Commercial · Share-Alike*
 *Textual Verification: CBETA Electronic Tripiṭaka Collection (Chinese translations)*
-*Project: Point-to-the-moon · six-practice-gates (KṢAMĀ vol. · Part IV, The Death-and-Rebirth Bridge: Giving → Repentance → Precept, #1 · entry-bridge · giving-side seam)*
+*Project: Waken · six-practice-gates (KṢAMĀ vol. · Part IV, The Death-and-Rebirth Bridge: Giving → Repentance → Precept, #1 · entry-bridge · giving-side seam)*
 *Repository: https://github.com/pointing-at-the-moon/six-practice-gates*
 *Author: Shi Huijing — the treasury of the true dharma eye, not established on words*

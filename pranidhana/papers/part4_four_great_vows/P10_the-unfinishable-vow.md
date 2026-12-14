@@ -220,7 +220,7 @@ This paper carries forward the prior paper's thesis (*The Active Voice of the Fo
 ---
 
 *Paper:* PRANIDHANA-P10 · The Unfinishable Vow: Vast Number as a Structure, Not a Target · **PRAṆIDHĀNA · Part IV · The Four Great Vows**
-*Author:* 釋慧鏡 (Shi Huijing) · *Project:* 指月 / Pointing-at-the-Moon · *Series:* The Six Practice Gates （六行門）
+*Author:* 釋慧鏡 (Shi Huijing) · *Project:* Waken · *Series:* The Six Practice Gates （六行門）
 *License:* CC BY-NC-SA 4.0
 *CBETA collation:* All citations verified against the CBETA edition (Mohe Zhiguan T1911, fascicle 5; Tiantai Sijiao Yi T1931).
 *Repository:* https://github.com/pointing-at-the-moon/six-practice-gates

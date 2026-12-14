@@ -347,7 +347,7 @@ The present paper does not advance an Octalogy-side argument; the Octalogy is se
 ---
 
 *Paper:* SILA-P05 · The Eightfold Path's Three Ethical Limbs: Right Speech, Right Action, Right Livelihood as Constitutive Path-Elements · **SĪLA · Part II · The Āgama View**
-*Author:* 釋慧鏡 (Shi Huijing) · *Project:* 指月 / Pointing-at-the-Moon · *Series:* The Six Practice Gates （六行門）
+*Author:* 釋慧鏡 (Shi Huijing) · *Project:* Waken · *Series:* The Six Practice Gates （六行門）
 *License:* CC BY-NC-SA 4.0
 *CBETA collation:* *Saṃyukta Āgama* (T0099 卷28 sūtras 784 + 785), *Madhyama Āgama* (T0026 卷7 sūtra 31 *Vibhaṅga-sutta* + 卷49 sūtra 189 *Magga-sutta*), *Ekottara Āgama* (T0125 卷38), *Dīrgha Āgama* (T0001 卷8 *Saṅgīti-sūtra* DA 9 + 卷10 *Daśottara-sūtra* DA 10), *Yogācārabhūmi-śāstra* (T1579 卷29 Śrāvakabhūmi), *Abhidharma-samuccaya* (T1605 卷5), *Abhidharma-samuccaya-vyākhyā* (T1606 卷10), *Mahāprajñāpāramitā-śāstra* (T1509 卷19), *Mohe-zhiguan* (T1911 卷3 上 + 卷7), and *Chanyuan Zhuquanji Duxu* (T2015 卷上) citations collated against CBETA Electronic Tripiṭaka 2024. Pāli citations from SuttaCentral Mahāsaṅgīti Tipiṭaka Buddhavasse 2500 edition (DN 22 · AN 8.39 · DN 31 · AN 5.178), dual-tracked with PTS numbering. *Visuddhimagga* Chapter I is paraphrased only at chapter-section level from the Ñāṇamoli BPS edition; no paragraph-level claim or embedded GRETIL text is made.
 *Repository:* https://github.com/pointing-at-the-moon/six-practice-gates

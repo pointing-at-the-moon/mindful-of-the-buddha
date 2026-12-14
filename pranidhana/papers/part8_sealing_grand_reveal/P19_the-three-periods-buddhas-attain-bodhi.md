@@ -216,7 +216,7 @@ This is the first paper of Part VIII (The Sealing: Attainment of Bodhi & the Gra
 ---
 
 *Paper:* PRANIDHANA-P19 · The Three Periods' Buddhas Attain Bodhi · **PRAṆIDHĀNA · Part VIII · The Sealing: Attainment of Bodhi & the Grand Reveal**
-*Author:* 釋慧鏡 (Shi Huijing) · *Project:* 指月 / Pointing-at-the-Moon · *Series:* The Six Practice Gates （六行門）
+*Author:* 釋慧鏡 (Shi Huijing) · *Project:* Waken · *Series:* The Six Practice Gates （六行門）
 *License:* CC BY-NC-SA 4.0
 *CBETA collation:* All citations verified against the CBETA edition (Heart Sūtra T0251; Fazang's Brief Commentary on the Heart Sūtra T1712; Mahāprajñāpāramitā-śāstra T1509; Avataṃsaka, Manifestation of the Tathāgata chapter T0279).
 *Repository:* https://github.com/pointing-at-the-moon/six-practice-gates

@@ -179,7 +179,7 @@ This is the opening paper of Part VI (Samantabhadra's Vows of Conduct). It takes
 ---
 
 *Paper:* PRANIDHANA-P13 · Vow and Conduct Are Not Two · **PRAṆIDHĀNA · Part VI · Samantabhadra's Vows of Conduct**
-*Author:* 釋慧鏡 (Shi Huijing) · *Project:* 指月 / Pointing-at-the-Moon · *Series:* The Six Practice Gates （六行門）
+*Author:* 釋慧鏡 (Shi Huijing) · *Project:* Waken · *Series:* The Six Practice Gates （六行門）
 *License:* CC BY-NC-SA 4.0
 *CBETA collation:* All citations verified against the CBETA edition (Avataṃsaka, Samantabhadra Conduct-Vow chapter T0293; Chengguan's Commentary on the Conduct-Vow Chapter X0227; Chengguan-Zongmi Sub-commentary X0229).
 *Repository:* https://github.com/pointing-at-the-moon/six-practice-gates

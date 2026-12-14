@@ -429,6 +429,6 @@ The socially perceivable effect of *sīla-gandha* holds a distinctive position w
 *CBETA collation:* Pāli anchors (AN 3.79 *Gandha-sutta* · AN 5.32 *Cundīsutta* · AN 11.1 *Kimatthiyasutta*) are cited by PTS reference; AN 11.1 + AN 5.32 follow the *Mahāsaṅgīti Tipiṭaka Buddhavasse 2500* (CC0) edition with Sujato CC0 English translations cited inline where verbatim. AN 3.79 + AN 3.80 + *Dhammapada* 54–56 *Puppha-vagga* + DN 1 / DN 2 / DN 33 / DN 34 + MN 27 / MN 38 / MN 51 / MN 107 + *Itivuttaka* 51 + *Visuddhimagga* Chapter 1 and other targets are cited by PTS reference only and are never blockquoted. *Saṃyukta-āgama* (T0099 fascicle 38 sūtra 1073 *Sīla-gandha-sūtra* 戒香經 — primary Chinese anchor at T02n0099_p0278c), *Bieyi-za-ahanjing* (T0100 fascicle 1 sūtra 12 *Gandha-sūtra* 香經), *Ekottara-āgama* (T0125 fascicle 13 *Gandha-varga* 香品), *Madhyama-āgama* (T0026 fascicle 10 sūtra 42 *Kimatthiya-sūtra* 何義經), *Dīrgha-āgama* (T0001 fascicle 8 *Saṅgīti-sūtra* + fascicle 9 *Dasuttara-sūtra* + fascicle 17 *Sāmaññaphala-sūtra*), *Upāsaka-śīla-sūtra* (T1488 fascicles 6 + 7
 
 **Author:** 釋慧鏡 (Shi Huijing)
-**Project:** 指月 Point-to-the-moon · 六行門 Six Practice Gates
+**Project:** Waken · 六行門 Six Practice Gates
 **License:** CC BY-NC-SA 4.0
 **Repository:** github.com/pointing-at-the-moon/six-practice-gates

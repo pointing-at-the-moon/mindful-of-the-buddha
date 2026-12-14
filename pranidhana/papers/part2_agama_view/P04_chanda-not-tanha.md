@@ -202,7 +202,7 @@ Relation to the *Eightfold Suite of Pointing at the Moon*: this paper's claim "t
 ---
 
 *Paper:* PRANIDHANA-P04 · Chanda, Not Taṇhā · **PRAṆIDHĀNA · Part II · The Āgama View**
-*Author:* 釋慧鏡 (Shi Huijing) · *Project:* 指月 / Pointing-at-the-Moon · *Series:* The Six Practice Gates （六行門）
+*Author:* 釋慧鏡 (Shi Huijing) · *Project:* Waken · *Series:* The Six Practice Gates （六行門）
 *License:* CC BY-NC-SA 4.0
 *CBETA collation:* All citations verified against the CBETA edition (Saṃyuktāgama T0099; Madhyamāgama T0026; Dīrghāgama T0001; Yogācārabhūmi T1579; Mahāprajñāpāramitā-śāstra T1509; Cheng Weishi Lun T1585). Pāli parallels (SN 51.15; AN 8.83 / 10.58) cited at PTS reference-level only; no Pāli text reproduced (source policy).
 *Repository:* https://github.com/pointing-at-the-moon/six-practice-gates

@@ -327,7 +327,7 @@ Both axes together serve the *cāgānussati* established in P03 — a *dāna* ev
 ---
 
 *Paper:* DANA-P04 · *Eight Bases of Giving* · **DĀNA · Part II · Āgama View**
-*Author:* 釋慧鏡 (Shi Huijing) · *Project:* 指月 / Pointing-at-the-Moon · *Series:* The Six Practice Gates （六行門）
+*Author:* 釋慧鏡 (Shi Huijing) · *Project:* Waken · *Series:* The Six Practice Gates （六行門）
 *License:* CC BY-NC-SA 4.0
 *CBETA collation:* Citations from *Ekottara Āgama juan* 37 and *Saṃyukta Āgama juan* 33 verified against CBETA Electronic Tripiṭaka 2024 edition. Pāli citations follow SuttaCentral Mahāsaṅgīti Tipiṭaka Buddhavasse 2500 with PTS numbering.
 *Repository:* https://github.com/pointing-at-the-moon/six-practice-gates

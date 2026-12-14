@@ -214,7 +214,7 @@ This section flags three readings into which it is easiest to slip (marking doct
 ---
 
 *Paper:* PRANIDHANA-P08 · Nāgārjuna and the Bodhisattva's Vow-Power · **PRAṆIDHĀNA · Part III · Vow as a Perfection**
-*Author:* 釋慧鏡 (Shi Huijing) · *Project:* 指月 / Pointing-at-the-Moon · *Series:* The Six Practice Gates （六行門）
+*Author:* 釋慧鏡 (Shi Huijing) · *Project:* Waken · *Series:* The Six Practice Gates （六行門）
 *License:* CC BY-NC-SA 4.0
 *CBETA collation:* All citations verified against the CBETA edition (Mahāprajñāpāramitā-śāstra T1509, fascicles 7, 16, 42).
 *Repository:* https://github.com/pointing-at-the-moon/six-practice-gates

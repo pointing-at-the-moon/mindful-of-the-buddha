@@ -384,7 +384,7 @@ And the scalpel will be whetted once more. Part IV turns to the Mahāyāna: when
 ---
 
 *Paper:* SAMADHI-P11 · *Two Schools on the Nature of Absorption* · **SAMĀDHI · Part III · Abhidharma and the Path of Purification**
-*Author:* 釋慧鏡 (Shi Huijing) · *Project:* 指月 / Pointing-at-the-Moon · *Series:* The Six Practice Gates (六行門)
+*Author:* 釋慧鏡 (Shi Huijing) · *Project:* Waken · *Series:* The Six Practice Gates (六行門)
 *License:* CC BY-NC-SA 4.0
 *CBETA collation:* Citations from the *Saṃyukta Āgama* (T0099), *Madhyama Āgama* (T0026), *Abhidharmakośa-bhāṣya* (T1558), *Nyāyānusāra* (T1562), *Mahāvibhāṣā* (T1545), *Dharmaskandha* (T1537), *Prakaraṇapāda* (T1542), and *Satyasiddhi-śāstra* (T1646) verified against the CBETA Electronic Tripiṭaka. Pāli references (DN 22, AN 11.1) follow the Mahāsaṅgīti CC0 edition / Bhikkhu Sujato's CC0 SuttaCentral translation. The Visuddhimagga and Theravāda Abhidhamma are cited by paraphrase only and embedded nowhere verbatim.
 *Repository:* https://github.com/pointing-at-the-moon/six-practice-gates

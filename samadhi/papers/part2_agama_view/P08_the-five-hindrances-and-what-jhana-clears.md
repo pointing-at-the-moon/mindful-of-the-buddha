@@ -280,7 +280,7 @@ What remains is left to the next part. If concentration is "the stilling of the 
 ---
 
 *Paper:* SAMADHI-P08 · *The Five Hindrances and What Jhāna Clears* · **SAMĀDHI · Part II · The Āgama View**
-*Author:* 釋慧鏡 (Shi Huijing) · *Project:* 指月 / Pointing-at-the-Moon · *Series:* The Six Practice Gates (六行門)
+*Author:* 釋慧鏡 (Shi Huijing) · *Project:* Waken · *Series:* The Six Practice Gates (六行門)
 *License:* CC BY-NC-SA 4.0
 *CBETA collation:* Citations from the *Dīrgha Āgama* (T0001, fascicle 17), the *Madhyama Āgama* (T0026, fascicles 48–49), the *Saṃyukta Āgama* (T0099, fascicles 26–27), the *Vimuttimagga* (T1648, fascicles 1 and 4), the *Abhidharmakośa-bhāṣya* (T1558, fascicles 21 / 24), the *Mahāvibhāṣā* (T1545, fascicle 38), and the *Saṅgītiparyāya* (T1536, fascicle 12) verified against the CBETA Electronic Tripiṭaka. Pāli references (DN 22 / MN 10 *nīvaraṇapabba* CC0; DN 9, MN 39, SN 46.55 named as parallels) follow Bhikkhu Sujato's CC0 SuttaCentral edition.
 *Repository:* https://github.com/pointing-at-the-moon/six-practice-gates

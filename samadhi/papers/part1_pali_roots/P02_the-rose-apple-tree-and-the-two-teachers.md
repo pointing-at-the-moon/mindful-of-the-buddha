@@ -185,7 +185,7 @@ To close in three turns. **In essence:** the Buddha's concentration is the conce
 ---
 
 *Paper:* SAMADHI-P02 · *The Rose-Apple Tree and the Two Teachers* · **SAMĀDHI · Part I · Pāli Roots**
-*Author:* 釋慧鏡 (Shi Huijing) · *Project:* 指月 / Pointing-at-the-Moon · *Series:* The Six Practice Gates (六行門)
+*Author:* 釋慧鏡 (Shi Huijing) · *Project:* Waken · *Series:* The Six Practice Gates (六行門)
 *License:* CC BY-NC-SA 4.0
 *CBETA collation:* Citations from the *Madhyama Āgama* (T0026, fascicles 42 / 49 / 56), the *Saṃyukta Āgama* (T0099, fascicles 14 / 17 / 28), the *Sūtra on the Practice of Former Acts* (T0184), the *Sūtra of Past and Present Cause and Effect* (T0189), and the *Abhidharmakośa* (T1558) verified against the CBETA Electronic Tripiṭaka. Pāli references follow PTS numbering (MN 26; MN 36; MN 117); the MN 26 and MN 36 passages are blockquote-safe under Bhikkhu Sujato's CC0 SuttaCentral edition.
 *Repository:* https://github.com/pointing-at-the-moon/six-practice-gates

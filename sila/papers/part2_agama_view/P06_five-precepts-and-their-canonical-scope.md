@@ -314,7 +314,7 @@ Part II of the present volume opened at P05 with the categorical thesis of the t
 ---
 
 **Author:** Shi Huijing (釋慧鏡)
-**Project:** 指月 Point-to-the-moon · 六行門 Six Practice Gates
+**Project:** Waken · 六行門 Six Practice Gates
 **License:** CC BY-NC-SA 4.0
 **Repository:** github.com/pointing-at-the-moon/six-practice-gates
 

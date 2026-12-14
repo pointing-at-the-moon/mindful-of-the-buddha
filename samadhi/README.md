@@ -82,4 +82,4 @@ Nine parts, an arc from the Pāli jhāna inward to the limit, then back out to w
 
 ---
 
-*指月 Pointing at the Moon · The Six Practice Gates · SAMĀDHI (定) · 釋慧鏡 (Shi Huijing) · CC BY-NC-SA 4.0*
+*Waken · The Six Practice Gates · SAMĀDHI (定) · 釋慧鏡 (Shi Huijing) · CC BY-NC-SA 4.0*

@@ -290,7 +290,7 @@ That is exactly the question the main stage of Part V, on Mañjuśrī and prajñ
 ---
 
 *Paper:* SAMADHI-P15 · *Samādhi as Mahāyāna Expansion* · **SAMĀDHI · Part IV · The Mahāyāna Turn**
-*Author:* 釋慧鏡 (Shi Huijing) · *Project:* 指月 / Pointing-at-the-Moon · *Series:* The Six Practice Gates (六行門)
+*Author:* 釋慧鏡 (Shi Huijing) · *Project:* Waken · *Series:* The Six Practice Gates (六行門)
 *License:* CC BY-NC-SA 4.0
 *CBETA collation:* Citations from the *Mahāprajñāpāramitā-śāstra* (T1509), the *Śūraṅgama-samādhi-sūtra* (T0642), the *Pañcaviṃśatisāhasrikā Prajñāpāramitā* (T0223), the *Avataṃsaka-sūtra* (T0279), and the *Saṃyukta-Āgama* (T0099) are verified against the CBETA Electronic Tripiṭaka. "Hundred-and-eight" is a round number signifying a complete multitude, not an exact count; the etymological glosses of "Heroic-March" derive from the *Mahāprajñāpāramitā-śāstra*, not from the *Śūraṅgama-samādhi-sūtra* (which is distinct from the *Śūraṅgama-sūtra*, T0945). The Pāli term *appaṇihita* is given by paraphrase only; the Visuddhimagga is embedded nowhere verbatim. Lamotte (1998/2003), Harrison (1990), and Gómez (1987) are cited by paraphrase only.
 *Repository:* https://github.com/pointing-at-the-moon/six-practice-gates

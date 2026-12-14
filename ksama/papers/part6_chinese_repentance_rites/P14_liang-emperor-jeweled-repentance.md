@@ -165,7 +165,7 @@ Part VI closes here.
 ---
 
 *Paper:* KSAMA-P14 · *The Liang Emperor's Jeweled Repentance* · **KṢAMĀ · Part VI · Chinese Repentance Liturgy · #3 · the ceremonial rite and the far edge of delivering the dead · closing Part VI**
-*Author:* 釋慧鏡 (Shi Huijing) · *Project:* 指月 / Pointing-at-the-Moon · *Series:* The Six Practice Gates (六行門) · KṢAMĀ · Part VI · #3 · closing Part VI
+*Author:* 釋慧鏡 (Shi Huijing) · *Project:* Waken · *Series:* The Six Practice Gates (六行門) · KṢAMĀ · Part VI · #3 · closing Part VI
 *License:* CC BY-NC-SA 4.0
 *CBETA collation:* Citations from the *Repentance Rite of the Compassionate Ritual Arena* (No. 1909, Liang; present ten-fascicle version expanded by later hands) verified against the CBETA Electronic Tripiṭaka edition.
 *Repository:* https://github.com/pointing-at-the-moon/six-practice-gates

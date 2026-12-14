@@ -229,7 +229,7 @@ The twenty-five means of perfect penetration are not twenty-five forks in the ro
 ---
 
 *Paper:* SAMADHI-P20 · *The Twenty-Five Gateways from the Samādhi Angle* · **SAMĀDHI · Part VI · The Śūraṅgama**
-*Author:* 釋慧鏡 (Shi Huijing) · *Project:* 指月 / Pointing-at-the-Moon · *Series:* The Six Practice Gates (六行門)
+*Author:* 釋慧鏡 (Shi Huijing) · *Project:* Waken · *Series:* The Six Practice Gates (六行門)
 *License:* CC BY-NC-SA 4.0
 *CBETA collation:* Citations from the *Śūraṅgama-sūtra* (T0945, Pāramiti) and the commentaries of Zixuan (*Śūraṅgama* commentary, T1799) and Jiaoguang Zhenjian (*Straight Path Commentary*, X0275) are verified against the CBETA Electronic Tripiṭaka. "Turning the hearing back" (反聞) and "entering the stream, the object lost" (入流亡所) name an inward-gathering, not a shutting-off of the senses: what is reversed is the outward flow toward sound, not hearing itself. The same twenty-five-gateways passage is read from the side of giving in the volume on dāna (DĀNA-P19), and the fifty skandha-māras — the by-paths along this road — are the doctrinal subject of the next paper, not a clinical guide. Yü, Benn, Sharf, and Wilson are cited by paraphrase only, for contrast, not doctrinal equation. Where CBETA reads 皷, the graph is left unaltered.
 *Repository:* https://github.com/pointing-at-the-moon/six-practice-gates

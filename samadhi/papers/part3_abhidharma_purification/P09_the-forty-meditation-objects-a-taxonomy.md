@@ -237,7 +237,7 @@ Return to the inversion of the opening. Modern personalized practice takes self-
 ---
 
 *Paper:* SAMADHI-P09 · *The Forty Meditation-Objects: A Taxonomy* · **SAMĀDHI · Part III · Abhidharma and the Path of Purification**
-*Author:* 釋慧鏡 (Shi Huijing) · *Project:* 指月 / Pointing-at-the-Moon · *Series:* The Six Practice Gates (六行門)
+*Author:* 釋慧鏡 (Shi Huijing) · *Project:* Waken · *Series:* The Six Practice Gates (六行門)
 *License:* CC BY-NC-SA 4.0
 *CBETA collation:* Citations from the *Vimuttimagga* (T1648, fascicle 3), the *Abhidharmakośa-bhāṣya* (T1558, fascicle 22), the *Mahāvibhāṣā* (T1545, fascicles 74 / 79 / 127), the *Tattvasiddhi-śāstra* (T1646), and the *Saṃyukta Āgama* (T0099, fascicle 29, discourses 807 / 809 / 815) verified against the CBETA Electronic Tripiṭaka. Pāli references (Vin 3.68–71 tr. Brahmali CC0; MN 10 thirty-two-parts CC0) follow Bhikkhu Sujato's / Brahmali's CC0 SuttaCentral edition. The *Visuddhimagga* is cited by paraphrase only and embedded nowhere verbatim.
 *Repository:* https://github.com/pointing-at-the-moon/six-practice-gates

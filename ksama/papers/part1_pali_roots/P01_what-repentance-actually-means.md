@@ -273,7 +273,7 @@ To end, a line of the Vinaya for the paper's signboard: **to disclose is ease; t
 ---
 
 *Paper:* KSAMA-P01 · *What Repentance Actually Means* · **KṢAMĀ · Part I · Pāli Roots · opener**
-*Author:* 釋慧鏡 (Shi Huijing) · *Project:* 指月 / Pointing-at-the-Moon · *Series:* The Six Practice Gates (六行門) · KṢAMĀ · Part I · opener
+*Author:* 釋慧鏡 (Shi Huijing) · *Project:* Waken · *Series:* The Six Practice Gates (六行門) · KṢAMĀ · Part I · opener
 *License:* CC BY-NC-SA 4.0
 *CBETA collation:* Citations from the *Madhyama Āgama* (T0026 fasc. 4 *Pāṭaliya-sūtra* / fasc. 5 Śāriputra-correspondence chapter), the *Saṃyukta Āgama* (T0099 fasc. 21 · 30 · 41 / fasc. 47 the law of burning / fasc. 26 the *uddhacca-kukkucca* hindrance), the *Dharmaguptaka Vinaya* (T1428 fasc. 35 · 36 · 37 · 38 · 45), the *Dharmaguptaka Bhikṣu Prātimokṣa* (T1429 fasc. 1), the *Dīrgha Āgama, Sāmaññaphala* (T0001 fasc. 17), the *Ekottarika Āgama* (T0125 fasc. 5), and the *Samantabhadra Contemplation Sūtra* (T0277 fasc. 1) verified against the CBETA Electronic Tripiṭaka 2024 edition. Pāli references follow the SuttaCentral Mahāsaṅgīti Tipiṭaka edition (*Cūḷavagga* VII = Vin ii 180 / *Cūḷavagga* XI = Vin ii 288; MN 10 / DN 22), with dual PTS numbering.
 *Repository:* https://github.com/pointing-at-the-moon/six-practice-gates

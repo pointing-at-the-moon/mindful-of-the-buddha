@@ -217,7 +217,7 @@ To gather the mind is the precept; and that is where concentration begins.
 ---
 
 *Paper:* SAMADHI-P19 · *The Four Pure Precepts as the Gateway to Samādhi* · **SAMĀDHI · Part VI · The Śūraṅgama**
-*Author:* 釋慧鏡 (Shi Huijing) · *Project:* 指月 / Pointing-at-the-Moon · *Series:* The Six Practice Gates (六行門)
+*Author:* 釋慧鏡 (Shi Huijing) · *Project:* Waken · *Series:* The Six Practice Gates (六行門)
 *License:* CC BY-NC-SA 4.0
 *CBETA collation:* Citations from the *Śūraṅgama-sūtra* (T0945, Pāramiti), the *Śūraṅgama-samādhi-sūtra* (T0642, Kumārajīva — a distinct text, see §I), and the *Madhyama-āgama* *Kimatthiya* discourse (T0026, Gautama Saṃghadeva) are verified against the CBETA Electronic Tripiṭaka. The Śūraṅgama defines the precept as "the gathering of the mind" (攝心): the precept is not an external preparation for concentration but its first inward movement. The simile of "steaming sand" marks a ground-level impossibility, not a moral exhortation; the word "māra-deeds" is touched only lightly here and is not a clinical account of meditative pitfalls. Sharf, Wilson, Epstein, and Mochizuki are cited by paraphrase only, for contrast, not doctrinal equation.
 *Repository:* https://github.com/pointing-at-the-moon/six-practice-gates

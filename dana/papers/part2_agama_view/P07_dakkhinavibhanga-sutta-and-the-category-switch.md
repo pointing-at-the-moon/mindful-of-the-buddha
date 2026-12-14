@@ -286,7 +286,7 @@ To read T0026's temporal re-framing ("in ages to come") against T0084's "遊方�
 ---
 
 *Paper:* DANA-P07 · *The Dakkhiṇāvibhaṅga Sutta* · **DĀNA · Part II · The Āgama View**
-*Author:* 釋慧鏡 (Shi Huijing) · *Project:* 指月 / Pointing-at-the-Moon · *Series:* The Six Practice Gates （六行門）
+*Author:* 釋慧鏡 (Shi Huijing) · *Project:* Waken · *Series:* The Six Practice Gates （六行門）
 *License:* CC BY-NC-SA 4.0
 *CBETA collation:* Citations from *Madhyamāgama juan* 47 sūtra 180 verified against CBETA Electronic Tripiṭaka 2024 edition. Pāli citations (MN 142, It 98) follow SuttaCentral Mahāsaṅgīti Tipiṭaka Buddhavasse 2500 with PTS numbering.
 *Repository:* https://github.com/pointing-at-the-moon/six-practice-gates

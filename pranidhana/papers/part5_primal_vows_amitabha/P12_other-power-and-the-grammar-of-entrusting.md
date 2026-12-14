@@ -238,7 +238,7 @@ This paper continues the previous paper, *Vow-Power as the Architecture of a Pur
 ---
 
 *Paper:* PRANIDHANA-P12 · Other-Power and the Grammar of Entrusting · **PRAṆIDHĀNA · Part V · The Primal Vows of Amitābha**
-*Author:* 釋慧鏡 (Shi Huijing) · *Project:* 指月 / Pointing-at-the-Moon · *Series:* The Six Practice Gates （六行門）
+*Author:* 釋慧鏡 (Shi Huijing) · *Project:* Waken · *Series:* The Six Practice Gates （六行門）
 *License:* CC BY-NC-SA 4.0
 *CBETA collation:* All citations verified against the CBETA edition (Tanluan's Commentary on the Treatise on Rebirth T1819; Treatise on Rebirth / Wangsheng lun T1524; Larger Sukhāvatīvyūha T0360).
 *Repository:* https://github.com/pointing-at-the-moon/six-practice-gates

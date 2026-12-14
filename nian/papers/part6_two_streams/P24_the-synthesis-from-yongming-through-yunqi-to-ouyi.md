@@ -328,7 +328,7 @@ The open question of the present paper, in single-line form: *Yongming gave the 
 
 ---
 
-> **Pointing at the Moon Research · Six Practice Gates, Volume One: *Mindful of the Buddha* · Part VI Two Streams · 6.5**
+> **Waken Research · Six Practice Gates, Volume One: *Mindful of the Buddha* · Part VI Two Streams · 6.5**
 > Shi Huijing (釋慧鏡)
 > This work is licensed under CC BY-NC-SA 4.0
 

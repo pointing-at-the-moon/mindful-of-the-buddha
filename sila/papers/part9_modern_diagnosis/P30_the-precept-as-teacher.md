@@ -202,9 +202,9 @@ Here the sealing closes. The doctrine of the precept is exhausted; what remains 
 
 *正法眼藏，不立文字——The value of the Dharma lies in the Dharma itself, not in the identity of the one who expounds it.*
 
-**Pointing at the Moon** ｜ Six Practice Gates · SĪLA 戒 ｜ CC BY-NC-SA 4.0
+**Waken** ｜ Six Practice Gates · SĪLA 戒 ｜ CC BY-NC-SA 4.0
 Scriptural citations collated against the CBETA Electronic Tripiṭaka ｜ github.com/pointing-at-the-moon/six-practice-gates
 
 *CBETA collation: the Chinese canonical citation in this paper — the *Sūtra of the Buddha's Bequeathed Teaching* (*Fo yijiao jing* / 佛垂般涅槃略說教誡經, T0389: the precept as teacher, the arising of concentration grounded in the precept, and restraining the mind to one point) — was collated against the CBETA Electronic Tripiṭaka (2024 revision).*
 
-*Pointing at the Moon · The Six Practice Gates · Volume IV SĪLA · Paper 30 · Part IX #3 · June 2026*
+*Waken · The Six Practice Gates · Volume IV SĪLA · Paper 30 · Part IX #3 · June 2026*

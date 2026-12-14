@@ -443,7 +443,7 @@ Gregory, Peter N. *Tsung-mi and the Sinification of Buddhism*. Princeton: Prince
 
 ---
 
-> **Pointing at the Moon Research · Six Practice Gates, Volume One: *Mindful of the Buddha* · Part VII The Flower Ornament Vision · 7.1**
+> **Waken Research · Six Practice Gates, Volume One: *Mindful of the Buddha* · Part VII The Flower Ornament Vision · 7.1**
 > Shi Huijing (釋慧鏡)
 > This work is licensed under CC BY-NC-SA 4.0
 

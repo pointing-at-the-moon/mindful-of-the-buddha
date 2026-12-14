@@ -203,7 +203,7 @@ Pāli parallels (PTS reference-level only, not entered in the main text): *Cariy
 ---
 
 *Paper:* PRANIDHANA-P03 · Adhiṭṭhāna and the Resolve of the Bodhisatta · **PRAṆIDHĀNA · Part I · Pāli Roots**
-*Author:* 釋慧鏡 (Shi Huijing) · *Project:* 指月 / Pointing-at-the-Moon · *Series:* The Six Practice Gates （六行門）
+*Author:* 釋慧鏡 (Shi Huijing) · *Project:* Waken · *Series:* The Six Practice Gates （六行門）
 *License:* CC BY-NC-SA 4.0
 *CBETA collation:* All citations verified against the CBETA edition (Mahāprajñāpāramitā-śāstra T1509; Daśabhūmika-vibhāṣā T1521; Madhyamāgama T0026; Yogācārabhūmi T1579). Theravāda adhiṭṭhāna-pāramī cited at PTS reference-level only; the modern Chinese 決定波羅蜜 (N31/N44) is acknowledged but not reproduced (source policy).
 *Repository:* https://github.com/pointing-at-the-moon/six-practice-gates

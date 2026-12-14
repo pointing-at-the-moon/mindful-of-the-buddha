@@ -186,7 +186,7 @@ And all of this is still only the *gate* of phenomenal repentance, not its summi
 ---
 
 *Paper:* KSAMA-P03 · *Invitation and Recitation* · **KṢAMĀ · Part I · Pāli Roots · #3 · the phenomenal-repentance (事懺) floor**
-*Author:* 釋慧鏡 (Shi Huijing) · *Project:* 指月 / Pointing-at-the-Moon · *Series:* The Six Practice Gates （六行門） · KṢAMĀ · Part I · #3
+*Author:* 釋慧鏡 (Shi Huijing) · *Project:* Waken · *Series:* The Six Practice Gates （六行門） · KṢAMĀ · Part I · #3
 *License:* CC BY-NC-SA 4.0
 *CBETA collation:* Citations from the *Dharmaguptaka Vinaya* (T1428 fasc. 35–36 recitation khandhaka / fasc. 37–38 pavāraṇā khandhaka / fasc. 58 Vinaya-uttara), the *Mahīśāsaka Vinaya* (T1421 fasc. 19), the *Mahāsāṃghika Vinaya* (T1425 fasc. 27), the *Sarvāstivāda Vinaya* (T1435 fasc. 23, 35), the *Saṃyukta-āgama* (T0099 fasc. 45, SĀ 1212), the *Sūtra on the Fast* (T0087), and the *Madhyama-āgama* Fasting Sūtra (T0026 fasc. 55) verified against the CBETA Electronic Tripiṭaka 2024 edition. Pāli follows the Mahāsaṅgīti Tipiṭaka (CC0) + Bhikkhu Brahmali / Bhikkhu Sujato (CC0): *Mahāvagga* Pavāraṇā-khandhaka (Mv IV, Kd 4) + Uposatha-khandhaka (Mv II, Kd 2), SN 8.7, AN 8.20.
 *Repository:* https://github.com/pointing-at-the-moon/six-practice-gates

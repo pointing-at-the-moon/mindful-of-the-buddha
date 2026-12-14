@@ -223,7 +223,7 @@ Third, a question left for a later chapter. This chapter has told how concentrat
 ---
 
 *Paper:* SAMADHI-P07 · *The Concentration Factor among the Seven Awakening-Factors* · **SAMĀDHI · Part II · The Āgama View**
-*Author:* 釋慧鏡 (Shi Huijing) · *Project:* 指月 / Pointing-at-the-Moon · *Series:* The Six Practice Gates (六行門)
+*Author:* 釋慧鏡 (Shi Huijing) · *Project:* Waken · *Series:* The Six Practice Gates (六行門)
 *License:* CC BY-NC-SA 4.0
 *CBETA collation:* Citations from the *Saṃyukta Āgama* (T0099, fascicles 27 / 29), the *Madhyama Āgama* (T0026, fascicle 10), the *Abhidharmakośa-bhāṣya* (T1558, fascicle 25), and the *Mahāvibhāṣā* (T1545, fascicle 95) verified against the CBETA Electronic Tripiṭaka. Pāli references (AN 11.1, AN 4.14, AN 6.10; SN 46 named as parallel) follow Bhikkhu Sujato's CC0 SuttaCentral edition.
 *Repository:* https://github.com/pointing-at-the-moon/six-practice-gates

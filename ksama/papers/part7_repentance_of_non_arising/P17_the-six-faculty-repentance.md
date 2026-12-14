@@ -173,7 +173,7 @@ The three mirrors set side by side make the particularity of the six-faculty rep
 ---
 
 *Paper:* KSAMA-P17 · *The Repentance of the Six Sense Faculties, Faculty by Faculty* · **KṢAMĀ · Part VII · #3 · the six-faculty repentance · faculty by faculty · six sense-gates and a single sun of wisdom**
-*Author:* 釋慧鏡 (Shi Huijing) · *Project:* 指月 / Pointing-at-the-Moon · *Series:* The Six Practice Gates (六行門) · KṢAMĀ · Part VII · #3
+*Author:* 釋慧鏡 (Shi Huijing) · *Project:* Waken · *Series:* The Six Practice Gates (六行門) · KṢAMĀ · Part VII · #3
 *License:* CC BY-NC-SA 4.0
 *CBETA collation:* Citations from the *Sūtra on the Contemplation of the Practice of Samantabhadra* (No. 277), with cross-references to the *Vimalakīrti-nirdeśa* (No. 475), its *Commentary* (No. 1775), and the *Heart Sūtra* (No. 251), verified against the CBETA Electronic Tripiṭaka edition.
 *Repository:* https://github.com/pointing-at-the-moon/six-practice-gates

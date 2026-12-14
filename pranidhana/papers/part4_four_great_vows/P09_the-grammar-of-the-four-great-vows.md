@@ -228,7 +228,7 @@ This paper opens Part IV (the Four Great Vows). Following the abstract groundwor
 ---
 
 *Paper:* PRANIDHANA-P09 · The Four Great Vows: The Grammar of Universal Aspiration · **PRAṆIDHĀNA · Part IV · The Four Great Vows**
-*Author:* 釋慧鏡 (Shi Huijing) · *Project:* 指月 / Pointing-at-the-Moon · *Series:* The Six Practice Gates （六行門）
+*Author:* 釋慧鏡 (Shi Huijing) · *Project:* Waken · *Series:* The Six Practice Gates （六行門）
 *License:* CC BY-NC-SA 4.0
 *CBETA collation:* All citations verified against the CBETA edition (Commentary on the Diamond Sūtra T1698; Mohe Zhiguan T1911; Tiantai Sijiao Yi T1931; Platform Sūtra T2008).
 *Repository:* https://github.com/pointing-at-the-moon/six-practice-gates

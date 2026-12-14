@@ -333,7 +333,7 @@ If the vinaya's answer to the temporal problem of material giving is the suspens
 ## Footer
 
 *Paper:* DANA-P09 · *The Saṅgha as a Field of Merit* · **DĀNA · Part III · Vinaya and Early Schools**
-*Author:* 釋慧鏡 (Shi Huijing) · *Project:* 指月 / Pointing-at-the-Moon · *Series:* The Six Practice Gates （六行門）
+*Author:* 釋慧鏡 (Shi Huijing) · *Project:* Waken · *Series:* The Six Practice Gates （六行門）
 *License:* CC BY-NC-SA 4.0
 *CBETA collation:* All Pāli citations verified against Bhikkhu Brahmali's CC0 Vinaya translation at SuttaCentral (https://suttacentral.net). All Chinese citations verified against transcriptions derived from CBETA XML for the corresponding Taishō fascicles; the electronic base text is CBETA (Chinese Buddhist Electronic Text Association, https://www.cbeta.org).
 *Repository:* https://github.com/pointing-at-the-moon/six-practice-gates

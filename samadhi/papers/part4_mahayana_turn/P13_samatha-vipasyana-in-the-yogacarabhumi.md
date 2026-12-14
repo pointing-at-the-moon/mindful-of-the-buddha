@@ -256,7 +256,7 @@ One mountain, two rulers — one measures the object, the other the mind. The gr
 ---
 
 *Paper:* SAMADHI-P13 · *Śamatha-Vipaśyanā in the Yogācārabhūmi* · **SAMĀDHI · Part IV · The Mahāyāna Turn**
-*Author:* 釋慧鏡 (Shi Huijing) · *Project:* 指月 / Pointing-at-the-Moon · *Series:* The Six Practice Gates (六行門)
+*Author:* 釋慧鏡 (Shi Huijing) · *Project:* Waken · *Series:* The Six Practice Gates (六行門)
 *License:* CC BY-NC-SA 4.0
 *CBETA collation:* Citations from the *Yogācārabhūmi* (T1579, fascicles 1 / 13 / 30 / 31 / 43 / 77 / 100), incorporating the *Saṃdhinirmocana-sūtra* (T0676, quoted within the Viniścayasaṃgrahaṇī), verified against the CBETA Electronic Tripiṭaka (Taishō vol. 30). The base text is Xuanzang's translation (Chang'an, Hongfu Monastery, 648 CE); the traditional ascription to Maitreya-as-transmitted-by-Asaṅga is recorded but not adjudicated, the treatise being a stratified composition. The Pāli reference (DN 22) follows the Mahāsaṅgīti CC0 edition and is given by paraphrase only; the Visuddhimagga is referred to by paraphrase and embedded nowhere verbatim. Deleanu (2006), Schmithausen (1987), and Sponberg (1986) are cited by paraphrase only.
 *Repository:* https://github.com/pointing-at-the-moon/six-practice-gates

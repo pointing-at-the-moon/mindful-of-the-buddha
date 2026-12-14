@@ -223,7 +223,7 @@ As for where this vertical axis ends — even when one has climbed to neither-pe
 ---
 
 *Paper:* SAMADHI-P04 · *The Four Jhānas and the Formless Attainments* · **SAMĀDHI · Part I · Pāli Roots**
-*Author:* 釋慧鏡 (Shi Huijing) · *Project:* 指月 / Pointing-at-the-Moon · *Series:* The Six Practice Gates (六行門)
+*Author:* 釋慧鏡 (Shi Huijing) · *Project:* Waken · *Series:* The Six Practice Gates (六行門)
 *License:* CC BY-NC-SA 4.0
 *CBETA collation:* Citations from the *Madhyama Āgama* (T0026, fascicles 3 / 24 / 42), the *Saṃyukta Āgama* (T0099, fascicle 17, discourse 474), the *Abhidharmakośa* (T1558, fascicle 28), and the *Dharmaskandha* (T1537, fascicle 7) verified against the CBETA Electronic Tripiṭaka. Pāli references follow the standard numbering (DN 22; SN 36.11; Vinaya *Pārājika*, the *Verañjā* preamble) under Bhikkhu Sujato's CC0 SuttaCentral edition.
 *Repository:* https://github.com/pointing-at-the-moon/six-practice-gates

@@ -2,7 +2,7 @@
 title: "AI 時代之定"
 title_en: "Concentration in the Age of AI"
 author: "釋慧鏡 (Shi Huijing)"
-series: "指月 Point-to-the-moon"
+series: "Waken"
 series_short: "SAMĀDHI"
 paper_id: "SAMADHI-P30"
 volume: 5
@@ -147,7 +147,7 @@ license: "CC BY-NC-SA 4.0"
 
 ---
 
-*Author:* 釋慧鏡 (Shi Huijing) · *Project:* 指月 / Pointing-at-the-Moon · *Series:* The Six Practice Gates （六行門）
+*Author:* 釋慧鏡 (Shi Huijing) · *Project:* Waken · *Series:* The Six Practice Gates （六行門）
 *License:* CC BY-NC-SA 4.0
 *CBETA 校對：* 全文引用均依 CBETA 電子佛典核校（《成唯識論》護法等造 唐玄奘譯 T1585〔別境心所「定」段「云何為定？於所觀境，令心專注不散為性，智依為業」卷五頁0028b、四緣釋「因緣」段「謂有為法親辦自果」卷七頁0040a、釋「增上緣」段「謂若有法有勝勢用，能於餘法或順、或違」卷七頁0041a〕）。卷·頁依《大正藏》標示。「注意力經濟」「心一境性侵蝕」係本篇為診斷之便所立之分析語，非經論成詞。
 *Repository:* https://github.com/pointing-at-the-moon/six-practice-gates

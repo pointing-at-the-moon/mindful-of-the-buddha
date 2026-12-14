@@ -279,7 +279,7 @@ Gathered into a single sentence: Ajātaśatru is the limit-specimen of phenomena
 ---
 
 *Paper:* KSAMA-P05 · *The Deepest Remorse* · **KṢAMĀ · Part II · The Āgama View · #2 · the psychological layer of phenomenal repentance (事懺心理層)**
-*Author:* 釋慧鏡 (Shi Huijing) · *Project:* 指月 / Pointing-at-the-Moon · *Series:* The Six Practice Gates (六行門) · KṢAMĀ · Part II · #2
+*Author:* 釋慧鏡 (Shi Huijing) · *Project:* Waken · *Series:* The Six Practice Gates (六行門) · KṢAMĀ · Part II · #2
 *License:* CC BY-NC-SA 4.0
 *Textual verification:* CBETA Electronic Tripiṭaka (Chinese): *Dīrgha-āgama* No. 1 · *Jìzhìguǒ-jīng* No. 22 · *Madhyama-āgama* No. 26 (*Salt-Simile* / *Intention*) · *Ekottarika-āgama* No. 125 · *Saṃyukta-āgama* No. 99 · *Sarvāstivāda Vinaya* No. 1435 · Mahīśāsaka *Vinaya* No. 1421 · *Mahāparinirvāṇa-sūtra* No. 374. Pāli: PTS *Dīgha* i. (range only; no independent publication-safe digital check); *Cullavagga* VII verify-only (not embedded); *Sumaṅgalavilāsinī* (aṭṭhakathā).
 *Cross-reference:* P04 *The Double-Edged Remorse* (Part II opener) established the good edge — the self-terminating engine of phenomenal repentance; P05 drives that same blade to its breaking point on the gravest karma. The signpost planted at the floor's end points to → Part VII (principle-repentance, 理懺), where the ultimate purification of the root of the deed is treated separately; this paper does not step onto it.

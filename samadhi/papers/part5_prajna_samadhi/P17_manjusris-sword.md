@@ -260,7 +260,7 @@ Cut until there is no sword to grasp; where dharma-attachment is severed, the ma
 ---
 
 *Paper:* SAMADHI-P17 · *Mañjuśrī's Sword: Cutting Subtle Dharma-Clinging in Samādhi* · **SAMĀDHI · Part V · Prajñā and Concentration**
-*Author:* 釋慧鏡 (Shi Huijing) · *Project:* 指月 / Pointing-at-the-Moon · *Series:* The Six Practice Gates (六行門)
+*Author:* 釋慧鏡 (Shi Huijing) · *Project:* Waken · *Series:* The Six Practice Gates (六行門)
 *License:* CC BY-NC-SA 4.0
 *CBETA collation:* Citations from the *Sarvadharma-apravṛtti-nirdeśa* (T0650), the two *Mañjuśrī Prajñāpāramitā* recensions (T0232, T0233), the *Māyopama-samādhi-sūtra* (T0342), the *Mahāprajñāpāramitā-śāstra* (T1509), and the *Saṃyukta-Āgama* (T0099) are verified against the CBETA Electronic Tripiṭaka. "Kill skillfully" (善害) is not literal killing — the Buddha turns the sword into the wisdom-knife that cuts dharma-clinging; "the very nature of craving is the nature of the Buddha-dharma" dissolves the grasping of the pure/defiled dualism only and is not a license to indulge. Dharma-attachment renders *dharma-rāga*; clinging to rules-and-observances renders *sīlabbata-parāmāsa*. Trungpa (1973) and Garfield (1995) are cited by paraphrase only.
 *Repository:* https://github.com/pointing-at-the-moon/six-practice-gates

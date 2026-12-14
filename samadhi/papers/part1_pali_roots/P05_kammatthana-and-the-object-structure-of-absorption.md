@@ -218,7 +218,7 @@ One question is left, at the last, pointing toward the volume's close. Each of t
 ---
 
 *Paper:* SAMADHI-P05 · *Kammaṭṭhāna and the Object-Structure of Absorption* · **SAMĀDHI · Part I · Pāli Roots**
-*Author:* 釋慧鏡 (Shi Huijing) · *Project:* 指月 / Pointing-at-the-Moon · *Series:* The Six Practice Gates (六行門)
+*Author:* 釋慧鏡 (Shi Huijing) · *Project:* Waken · *Series:* The Six Practice Gates (六行門)
 *License:* CC BY-NC-SA 4.0
 *CBETA collation:* Citations from the *Vimuttimagga* (T1648, fascicles 3 and 4 — the thirty-eight fields-of-practice, the "by jhāna" distribution, the two signs, and access / absorption with change-of-lineage), the *Saṃyukta Āgama* (T0099, fascicles 15 / 27 / 30 / 33 / 47), and the *Madhyama Āgama* (T0026, fascicle 24) verified against the CBETA Electronic Tripiṭaka. Pāli references follow the standard numbering (AN 6.10; AN 4.14) under Bhikkhu Sujato's CC0 SuttaCentral edition.
 *Repository:* https://github.com/pointing-at-the-moon/six-practice-gates

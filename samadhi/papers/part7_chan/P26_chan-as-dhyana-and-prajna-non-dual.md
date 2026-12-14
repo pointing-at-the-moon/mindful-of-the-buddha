@@ -169,7 +169,7 @@ This series embeds its primary-source locators in the footnotes and the CBETA-co
 ---
 
 *Paper:* SAMADHI-P26 · *Concentration and Wisdom, Not Two* · **SAMĀDHI · Part VII · Chan**
-*Author:* 釋慧鏡 (Shi Huijing) · *Project:* 指月 / Pointing-at-the-Moon · *Series:* The Six Practice Gates (六行門)
+*Author:* 釋慧鏡 (Shi Huijing) · *Project:* Waken · *Series:* The Six Practice Gates (六行門)
 *License:* CC BY-NC-SA 4.0
 *CBETA collation:* Citations from the *Platform Sūtra of the Sixth Patriarch* (Zongbao recension, T2008 — the "Sitting in Meditation," "Concentration and Wisdom," and "Conditions and Occasions" chapters), the *Song of Realizing the Way* attributed to Yongjia Xuanjue (T2014), the *Chan Collection of Yongjia* (T2013 — the *upekṣā* verse), and Dazhu Huihai's *Essential Gate of Entering the Way through Sudden Awakening* (X1223 — the sunlight simile) are verified against the CBETA Electronic Tripiṭaka; volume and page follow the Taishō and the Zokuzōkyō. The *Song of Realizing the Way* is referred to throughout as "attributed to" Yongjia Xuanjue, scholarship having reached no settled view on its single authorship. The *Essential Gate of Sudden Awakening* is X1223 (Zokuzōkyō) alone, not to be confused with the Taishō T1223, a tantric text of the same number in a different canon. The four reconstructions are presented side by side and are not ranked; the Silent Illumination–*huatou* dispute is cited by reference to P24 and P25 only. McRae, Faure, and Bielefeldt are cited by paraphrase only, for dialogue and contrast, not doctrinal equation.
 *Repository:* https://github.com/pointing-at-the-moon/six-practice-gates

@@ -374,7 +374,7 @@ As for the face of principle-repentance — the fault as empty by nature, the re
 ---
 
 *Paper:* KSAMA-P06 · *The Confession Limb of the Sevenfold Worship* · **KṢAMĀ · Part III · The Seven Limbs & Samantabhadra's Repentance of Karmic Obstacles · #1**
-*Author:* 釋慧鏡 (Shi Huijing) · *Project:* 指月 / Pointing-at-the-Moon · *Series:* The Six Practice Gates (六行門) · KṢAMĀ · Part III · #1
+*Author:* 釋慧鏡 (Shi Huijing) · *Project:* Waken · *Series:* The Six Practice Gates (六行門) · KṢAMĀ · Part III · #1
 *License:* CC BY-NC-SA 4.0 — Attribution · NonCommercial · ShareAlike
 *Textual verification:* CBETA Electronic Tripiṭaka (Chinese): *Caryā-praṇidhāna-rāja* No. 297 · forty-fascicle *Avataṃsaka* No. 293 · *Mahāprajñāpāramitā-śāstra* No. 1509 · *Daśabhāṇavāra* prātimokṣa No. 1436 · Dharmaguptaka prātimokṣa No. 1430 · *Kṣudraka-vastu* No. 1451 · *Śikṣāsamuccaya* No. 1636 · *Bodhicaryāvatāra* No. 1662 · *Vinaya-viniścaya-upāliparipṛcchā* No. 325 · *Mahāratnakūṭa* "Upāli Assembly" No. 310. Sanskrit *Śikṣāsamuccaya* / *Bodhicaryāvatāra* = verify-only, not embedded.
 *Cross-reference:* Part II probed the *floor* of phenomenal repentance (the gravest karma — it can lessen but not wholly cleanse); P06 sees its *summit* (the sevenfold worship's confession limb) — the same phenomenal repentance, one tested at its limit, one ascended to its peak, both pointing to → Part VII (principle-repentance, 理懺), to which this paper plants a single signpost without stepping past it.

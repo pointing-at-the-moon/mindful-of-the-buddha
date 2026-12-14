@@ -68,4 +68,4 @@ Eight parts, an ascent from phenomenal disclosure to the repentance of non-arisi
 
 ---
 
-*指月 Pointing at the Moon · The Six Practice Gates · KṢAMĀ (懺) · 釋慧鏡 (Shi Huijing) · CC BY-NC-SA 4.0*
+*Waken · The Six Practice Gates · KṢAMĀ (懺) · 釋慧鏡 (Shi Huijing) · CC BY-NC-SA 4.0*

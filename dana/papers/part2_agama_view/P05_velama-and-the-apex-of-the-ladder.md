@@ -352,7 +352,7 @@ MBSR-style short meditation is a therapeutic practice whose purpose is emotional
 ---
 
 *Paper:* DANA-P05 · *The Velāma Case and the Apex of the Recipient Ladder* · **DĀNA · Part II · Āgama View**
-*Author:* 釋慧鏡 (Shi Huijing) · *Project:* 指月 / Pointing-at-the-Moon · *Series:* The Six Practice Gates （六行門）
+*Author:* 釋慧鏡 (Shi Huijing) · *Project:* Waken · *Series:* The Six Practice Gates （六行門）
 *License:* CC BY-NC-SA 4.0
 *CBETA collation:* Citations from *Fo shuo Xuda jing* T0073, *Madhyama Āgama juan* 39 sūtra 155, and *Ekottara Āgama juan* 19 sūtra 3 verified against CBETA Electronic Tripiṭaka 2024 edition. Pāli citations (AN 9.20, SN 55.31–33, SN 55.40, AN 5.148, AN 10.60, It 98, Vin Cv VI.4) follow SuttaCentral Mahāsaṅgīti Tipiṭaka Buddhavasse 2500 with PTS numbering.
 *Repository:* https://github.com/pointing-at-the-moon/six-practice-gates

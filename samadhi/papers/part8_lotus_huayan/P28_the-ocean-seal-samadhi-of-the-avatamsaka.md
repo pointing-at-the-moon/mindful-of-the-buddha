@@ -195,7 +195,7 @@ Concentration may be as small as a single thought's clarifying, or as vast as th
 ---
 
 *Paper:* SAMĀDHI-P28 · *The Ocean-Seal Samādhi of the Avataṃsaka* · **SAMĀDHI · Part VIII · Lotus and Huayan**
-*Author:* 釋慧鏡 (Shi Huijing) · *Project:* 指月 / Pointing-at-the-Moon · *Series:* The Six Practice Gates (六行門)
+*Author:* 釋慧鏡 (Shi Huijing) · *Project:* Waken · *Series:* The Six Practice Gates (六行門)
 *License:* CC BY-NC-SA 4.0
 *CBETA collation:* Citations are verified against the CBETA Electronic Tripiṭaka — the *Avataṃsaka Sūtra* in eighty fascicles (trans. Śikṣānanda of the Tang, T0279: the "Samantabhadra's Samādhi" chapter on the samādhi "the Tathāgatagarbha-body of all Buddhas Vairocana"; the "Sage's Crown" chapter on "the Ocean-Seal samādhi's spiritual power"; the "Entry into the Dharma-Realm" chapter's "Lion's-Stretch samādhi"); the *Cultivation of the Profound Meaning of the Avataṃsaka: Discernment of the Return to the Source* (Fazang of the Tang, T1876); the *Treatise on the Divisions of the Doctrine of the One Vehicle of Huayan* (Fazang, T1866); the *Record of Probing the Profundities of the Avataṃsaka* (Fazang, T1733 — "this samādhi-sea alone is the essential body of the teaching"); and the *Commentary on the Avataṃsaka Sūtra* (Chengguan of the Tang, T1735). Volume and page follow the Taishō. The eighty-fascicle *Avataṃsaka*'s lion-samādhi reads "Lion's-Stretch" (師子頻申), distinct from the "Lion's-Roused-Vigour samādhi" (師子奮迅) of the Larger Prajñā line treated in P14 and P15. Cook, Gimello, and Hamar (with Kimura) are cited by paraphrase only, for dialogue and contrast, not doctrinal equation.
 *Repository:* https://github.com/pointing-at-the-moon/six-practice-gates

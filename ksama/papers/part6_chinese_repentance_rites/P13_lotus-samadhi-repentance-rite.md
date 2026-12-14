@@ -145,7 +145,7 @@ Walking out of the first arena, there are several more waiting behind it: the Go
 ---
 
 *Paper:* KSAMA-P13 · *The Lotus Samādhi Repentance Rite* · **KṢAMĀ · Part VI · Chinese Repentance Liturgy · #2 · the model contemplative rite**
-*Author:* 釋慧鏡 (Shi Huijing) · *Project:* 指月 / Pointing-at-the-Moon · *Series:* The Six Practice Gates (六行門) · KṢAMĀ · Part VI · #2 · the model contemplative rite
+*Author:* 釋慧鏡 (Shi Huijing) · *Project:* Waken · *Series:* The Six Practice Gates (六行門) · KṢAMĀ · Part VI · #2 · the model contemplative rite
 *License:* CC BY-NC-SA 4.0
 *CBETA collation:* Citations from the *Lotus Samādhi Repentance Rite* (T1941, Sui · Zhiyi; collated original text by Song · Zunshi) verified against the CBETA Electronic Tripiṭaka 2024 edition.
 *Repository:* https://github.com/pointing-at-the-moon/six-practice-gates

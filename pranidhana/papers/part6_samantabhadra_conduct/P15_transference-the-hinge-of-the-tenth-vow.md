@@ -183,7 +183,7 @@ This is the third paper of Part VI (Samantabhadra's Vows of Conduct) and seals t
 ---
 
 *Paper:* PRANIDHANA-P15 · Transference: The Hinge of the Tenth Vow · **PRAṆIDHĀNA · Part VI · Samantabhadra's Vows of Conduct**
-*Author:* 釋慧鏡 (Shi Huijing) · *Project:* 指月 / Pointing-at-the-Moon · *Series:* The Six Practice Gates （六行門）
+*Author:* 釋慧鏡 (Shi Huijing) · *Project:* Waken · *Series:* The Six Practice Gates （六行門）
 *License:* CC BY-NC-SA 4.0
 *CBETA collation:* All citations verified against the CBETA edition (Avataṃsaka, Samantabhadra Conduct-Vow chapter T0293; the Ten Dedications chapter T0279; Mahāprajñāpāramitā-śāstra T1509; Samantabhadra's Vow-Verses T0297; Chengguan-Zongmi Sub-commentary X0229).
 *Repository:* https://github.com/pointing-at-the-moon/six-practice-gates

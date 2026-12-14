@@ -84,4 +84,4 @@ Volume One of *The Six Practice Gates* — the gate of continuous awareness — 
 
 ### Citation
 
-Please cite as: Shi Huijing, *Mindful of the Buddha*, The Six Practice Gates (pointing-at-the-moon, 2026).
+Please cite as: Shi Huijing, *Mindful of the Buddha*, The Six Practice Gates (Waken, 2026).

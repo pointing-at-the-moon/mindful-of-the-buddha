@@ -185,9 +185,9 @@ Two open directions are left at the last. First, the therapeutic dissolution of 
 
 *正法眼藏，不立文字——The value of the Dharma lies in the Dharma itself, not in the identity of the one who expounds it.*
 
-**Pointing at the Moon** ｜ Six Practice Gates · SĪLA 戒 ｜ CC BY-NC-SA 4.0
+**Waken** ｜ Six Practice Gates · SĪLA 戒 ｜ CC BY-NC-SA 4.0
 Scriptural citations collated against the CBETA Electronic Tripiṭaka ｜ github.com/pointing-at-the-moon/six-practice-gates
 
 *CBETA collation: the Chinese canonical citations in this paper — the *Mahīśāsaka Vinaya* (*Wufen lü*, T1421, the regional-adaptation passage) and the *Madhyama-āgama* *Ariṣṭa-sūtra* (T0026, the raft simile) — were collated against the CBETA Electronic Tripiṭaka (2024 revision).*
 
-*Pointing at the Moon · The Six Practice Gates · Volume IV SĪLA · Paper 28 · Part IX #1 · June 2026*
+*Waken · The Six Practice Gates · Volume IV SĪLA · Paper 28 · Part IX #1 · June 2026*

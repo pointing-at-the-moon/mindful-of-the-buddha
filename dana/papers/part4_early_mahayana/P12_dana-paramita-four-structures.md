@@ -445,7 +445,7 @@ Lamotte, Étienne. *Le Traité de la Grande Vertu de Sagesse de Nāgārjuna (Mah
 ---
 
 *Paper:* DANA-P12 · *From Dāna to Dāna-Pāramitā — The Dà zhìdù lùn's Treatise on the Perfection of Giving I* · **DĀNA · Part IV · The Early Mahāyāna Turn to Dāna-Pāramitā**
-*Author:* 釋慧鏡 (Shi Huijing) · *Project:* 指月 / Pointing-at-the-Moon · *Series:* The Six Practice Gates （六行門）
+*Author:* 釋慧鏡 (Shi Huijing) · *Project:* Waken · *Series:* The Six Practice Gates （六行門）
 *License:* CC BY-NC-SA 4.0
 *CBETA collation:* All T-number citations verified against the CBETA Electronic Tripiṭaka 2024 edition.
 *Repository:* https://github.com/pointing-at-the-moon/six-practice-gates

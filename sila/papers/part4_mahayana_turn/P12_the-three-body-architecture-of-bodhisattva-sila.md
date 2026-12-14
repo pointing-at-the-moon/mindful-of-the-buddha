@@ -409,8 +409,8 @@ P11 closed Part III of this volume by reading the *śrāvaka*-internal historica
 *CBETA collation:* all *Taishō* T-number citations above verified against CBETA Electronic Tripiṭaka 2024; Pāli citations via SuttaCentral with Bhikkhu Sujato's translation under CC0.
 
 **Author:** 釋慧鏡 Shi Huijing
-**Project:** Point-to-the-moon · Six Practice Gates
+**Project:** Waken · Six Practice Gates
 **License:** CC BY-NC-SA 4.0
 **Repository:** github.com/pointing-at-the-moon/six-practice-gates
 
-*Pointing at the Moon · Six Practice Gates · Volume IV SĪLA · Paper Twelve · May 2026*
+*Waken · Six Practice Gates · Volume IV SĪLA · Paper Twelve · May 2026*

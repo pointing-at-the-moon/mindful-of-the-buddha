@@ -280,7 +280,7 @@ That same sūtra names its own practice "the repentance that is without the mark
 
 *正法眼藏，不立文字——The value of the Dharma lies in the Dharma itself, not in the identity of the one who expounds it.*
 
-**Pointing at the Moon** ｜ Six Practice Gates · SĪLA 戒 ｜ CC BY-NC-SA 4.0
+**Waken** ｜ Six Practice Gates · SĪLA 戒 ｜ CC BY-NC-SA 4.0
 Scriptural citations collated against the CBETA Electronic Tripiṭaka ｜ github.com/pointing-at-the-moon/six-practice-gates
 
-*Pointing at the Moon · The Six Practice Gates · Volume IV SĪLA · Paper 22 · Part VII #2 · May 2026*
+*Waken · The Six Practice Gates · Volume IV SĪLA · Paper 22 · Part VII #2 · May 2026*

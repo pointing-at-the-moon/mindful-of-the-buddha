@@ -258,7 +258,7 @@ Ride dhyāna without dwelling in dhyāna.
 ---
 
 *Paper:* SAMADHI-P12 · *Dhyāna-Pāramitā in the Mahāprajñāpāramitā-śāstra* · **SAMĀDHI · Part IV · The Mahāyāna Turn**
-*Author:* 釋慧鏡 (Shi Huijing) · *Project:* 指月 / Pointing-at-the-Moon · *Series:* The Six Practice Gates (六行門)
+*Author:* 釋慧鏡 (Shi Huijing) · *Project:* Waken · *Series:* The Six Practice Gates (六行門)
 *License:* CC BY-NC-SA 4.0
 *CBETA collation:* Citations from the *Mahāprajñāpāramitā-śāstra* (T1509, fascicles 17 / 27 / 29), the *Sūtra of the Collection of the Six Perfections* (T0152, fascicles 1 / 7), the *Ekottarika-āgama* (T0125, fascicles 1 / 19), the *Larger Prajñāpāramitā* (T0223), and the *Vimalakīrti-nirdeśa* (T0475, self-cited within T1509) verified against the CBETA Electronic Tripiṭaka. The Pāli reference (AN 11.1) follows the PTS edition and is given by paraphrase only. The base text is Kumārajīva's early-5c Chinese (T1509, c. 405–406); the traditional ascription to Nāgārjuna is recorded but not adjudicated. Lamotte's *Traité* is cited by paraphrase only and embedded nowhere verbatim.
 *Repository:* https://github.com/pointing-at-the-moon/six-practice-gates

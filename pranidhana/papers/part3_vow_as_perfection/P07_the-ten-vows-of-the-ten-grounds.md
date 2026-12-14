@@ -229,7 +229,7 @@ That is, the "exhaustion" spoken of in the sūtra means "continuing unbroken to 
 ---
 
 *Paper:* PRANIDHANA-P07 · The Ten Vows of the Ten Grounds · **PRAṆIDHĀNA · Part III · Vow as a Perfection**
-*Author:* 釋慧鏡 (Shi Huijing) · *Project:* 指月 / Pointing-at-the-Moon · *Series:* The Six Practice Gates （六行門）
+*Author:* 釋慧鏡 (Shi Huijing) · *Project:* Waken · *Series:* The Six Practice Gates （六行門）
 *License:* CC BY-NC-SA 4.0
 *CBETA collation:* All citations verified against the CBETA edition (Avataṃsaka-sūtra [80-fascicle] T0279, Ten Grounds chapter; Daśabhūmika-sūtra-śāstra T1522, Vasubandhu; Commentary on the Avataṃsaka T1735, Chengguan; Avataṃsaka [60-fascicle] T0278, variant).
 *Repository:* https://github.com/pointing-at-the-moon/six-practice-gates

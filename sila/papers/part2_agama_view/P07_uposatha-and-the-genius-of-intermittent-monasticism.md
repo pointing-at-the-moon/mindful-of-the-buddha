@@ -341,6 +341,6 @@ The open question of the present paper is this: **if the periodic-renunciation m
 *CBETA collation:* The Pāli anchors (AN 3.70 *Uposathasutta* · AN 5.213 *Sīlasutta* · AN 4.245 *Sikkhānisaṃsasutta* · AN 11.1 *Kimatthiyasutta* · AN 8.41–43 *Uposathavagga* cluster) follow the *Mahāsaṅgīti Tipiṭaka Buddhavasse 2500* (CC0) edition, dual-cited with PTS volume references; the Sujato (CC0) English translations are cited inline where verbatim. *Saṃyukta-āgama* (T0099 fascicle 40 + fascicle 50 sūtra 1325) · *Madhyama-āgama* (T0026 fascicle 55 sūtra 202 *Pratigraha-sūtra*) · *Dīrgha-āgama* (T0001 fascicle 20 *Lokaprajñapti-sūtra*) · *Ekottara-āgama* (T0125 fascicle 16 三齋品) · *Zhāi-jīng* (T0087, Zhi Qian, Wu 3rd c. — attribution corrected from An Shigao 2nd c. per CBETA byline) · *Upāsika-uposatha-sūtra* (T0088, anonymous, 2nd–3rd c. per Nattier 2008) · *Aṣṭāṅga-uposatha-sūtra* (T0089, Juqu Jingsheng, Liu Song 5th c.) · *Upāsaka-śīla-sūtra* (T1488 fascicles 6 and 7
 
 **Author:** Shi Huijing (釋慧鏡)
-**Project:** 指月 Point-to-the-moon · 六行門 Six Practice Gates
+**Project:** Waken · 六行門 Six Practice Gates
 **License:** CC BY-NC-SA 4.0
 **Repository:** github.com/pointing-at-the-moon/six-practice-gates

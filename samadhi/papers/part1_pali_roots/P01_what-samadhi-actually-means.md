@@ -269,7 +269,7 @@ But that is later. This chapter has done its work by loosening three words that 
 ---
 
 *Paper:* SAMADHI-P01 · *What Samādhi Actually Means* · **SAMĀDHI · Part I · Pāli Roots**
-*Author:* 釋慧鏡 (Shi Huijing) · *Project:* 指月 / Pointing-at-the-Moon · *Series:* The Six Practice Gates (六行門)
+*Author:* 釋慧鏡 (Shi Huijing) · *Project:* Waken · *Series:* The Six Practice Gates (六行門)
 *License:* CC BY-NC-SA 4.0
 *CBETA collation:* Citations from the *Saṃyukta Āgama* (T0099 fascicles 3 / 17), the *Madhyama Āgama* (T0026), the *Abhidharmakośa* (T1558), the *Prakaraṇapāda* (T1542), the *Cheng weishi lun* (T1585), the *Abhidharmasamuccaya* (T1605), the *Yogācārabhūmi* (T1579), the *Fānyì míngyì jí* (T2131), the *Platform Sūtra* (T2007 / T2008), the *Record of the Masters and Disciples of the Laṅkāvatāra* (T2837), and the *Records of the Transmission of the Lamp* (T2076) verified against the CBETA Electronic Tripiṭaka. Pāli references follow PTS numbering (MN 44 = M i 301; AN 2.31 = A i 100; DN 22 = D ii 290; MN 10 = M i 55); the four-*jhāna* pericope (DN 22 / MN 10) is blockquote-safe under Bhikkhu Sujato's CC0 SuttaCentral edition.
 *Repository:* https://github.com/pointing-at-the-moon/six-practice-gates

@@ -221,7 +221,7 @@ On the relation to the *Pointing-at-the-Moon Octalogy*: this paper's proposition
 ---
 
 *Paper:* PRANIDHANA-P01 · What Praṇidhāna Actually Means · **PRAṆIDHĀNA · Part I · Pāli Roots**
-*Author:* 釋慧鏡 (Shi Huijing) · *Project:* 指月 / Pointing-at-the-Moon · *Series:* The Six Practice Gates (六行門)
+*Author:* 釋慧鏡 (Shi Huijing) · *Project:* Waken · *Series:* The Six Practice Gates (六行門)
 *License:* CC BY-NC-SA 4.0
 *CBETA collation:* All citations verified against the CBETA edition (Ekottarāgama T0125; Mahāprajñāpāramitā-śāstra T1509; Upāsaka-śīla-sūtra T1488; Saṃyuktāgama T0099; Avataṃsaka-sūtra [80-fasc.] T0279; Larger Sukhāvatīvyūha T0360).
 *Repository:* https://github.com/pointing-at-the-moon/six-practice-gates

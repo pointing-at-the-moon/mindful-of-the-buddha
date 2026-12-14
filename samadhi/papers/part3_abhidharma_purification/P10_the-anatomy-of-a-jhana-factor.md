@@ -347,7 +347,7 @@ To close, the whole chapter can be gathered into a single line. The four jhānas
 ---
 
 *Paper:* SAMADHI-P10 · *The Anatomy of a Jhāna-Factor* · **SAMĀDHI · Part III · Abhidharma and the Path of Purification**
-*Author:* 釋慧鏡 (Shi Huijing) · *Project:* 指月 / Pointing-at-the-Moon · *Series:* The Six Practice Gates (六行門)
+*Author:* 釋慧鏡 (Shi Huijing) · *Project:* Waken · *Series:* The Six Practice Gates (六行門)
 *License:* CC BY-NC-SA 4.0
 *CBETA collation:* Citations from the *Madhyama Āgama* (T0026, fascicles 17 / 18 / 43), the *Saṃyukta Āgama* (T0099, fascicles 14 / 18), the *Abhidharmakośa-bhāṣya* (T1558, fascicles 2 / 28), the *Mahāvibhāṣā* (T1545, fascicles 42 / 80 / 152 / 171), and the *Prakaraṇapāda* (T1542, fascicles 1 / 3) verified against the CBETA Electronic Tripiṭaka. Pāli references (DN 22, DN 1) follow the Mahāsaṅgīti CC0 edition / Bhikkhu Sujato's CC0 SuttaCentral translation. The *Visuddhimagga* is cited by paraphrase only and embedded nowhere verbatim; the bell- and bird-similes are carried verbatim from the *Mahāvibhāṣā* (T1545).
 *Repository:* https://github.com/pointing-at-the-moon/six-practice-gates
