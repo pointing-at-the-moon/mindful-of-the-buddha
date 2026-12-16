@@ -361,11 +361,11 @@ This is the opening paper of *DĀNA*, establishing the three-term vocabulary use
 - **Chapter 2, *Cāga as a Faculty of Stream-Entry***: depends on §2.1's citation of the SN 55.31/55.32 *cāga ↔ sīla* swap, arguing for *cāga*'s fruition standing.
 - **Chapter 3, *The Six Recollections and Cāgānussati***: depends on §3.2's analysis of the five *cāga* marker-words.
 - **Chapter 4, *The Eight Grounds for Giving***: depends on §3.6's noting of the Pāli–Chinese editorial divergence; unfolds the three "eights" in full.
-- **Chapters 11–14, The Mahāyāna Turn**: depend on §3.5's anticipation of "*the dāna of dāna-pāramitā* as *cāga washed by emptiness analysis*."
+- **Chapters 11–14, The Mahāyāna Turn**: depend on §3.5's sketch of "*the dāna of dāna-pāramitā* as *cāga washed by emptiness analysis*."
 - **Chapter 15, *The Diamond Sūtra on Giving***: depends on the present chapter's preliminary positioning of "*the threefold purity = the radicalization of cāga*."
 - **Chapter 22, on Bhaiṣajyarāja's body-burning offering in the *Lotus Sūtra***: depends on §5's third correction (*yāga* ≠ atonement-sacrifice); body-burning offering must confront the strongest form of the atonement misreading.
 - **Chapters 24–25, Samantabhadra's Universal Worship**: depend on §3.3's positioning of *yāga* as the source of *pūjā*'s dharma-realm expansion.
-- **Chapter 28, Online Offering**: depends on §3.5's anticipation of "*does the cāga mechanism establish itself in digital interfaces?*" as the contemporary test.
+- **Chapter 28, Online Offering**: depends on §3.5's sketch of "*does the cāga mechanism establish itself in digital interfaces?*" as the contemporary test.
 
 **Relation to volume one (*NIAN*)**: §2.2's citation of the *Visuddhimagga*'s ruling that *cāga* recollection reaches only access concentration is consistent with the *anussati* boundary established in *NIAN* chapter 1 — *cāgānussati* is the application of the *anussati* mechanism to a *cāga* object; the two volumes share the same methodological foundation at this point.
 
