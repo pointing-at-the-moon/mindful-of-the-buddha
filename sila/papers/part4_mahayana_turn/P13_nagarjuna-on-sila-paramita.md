@@ -320,7 +320,7 @@ T1509 fascicles 13–14 are the master architectural treatment of *śīla-pāram
 - **SILA-P11** *Two Sangha Crises and the Mechanism of Boundary-Renegotiation* — the case-by-case attribution discipline (interpretive application vs. textual self-gloss) that the present paper applies is part of the same discipline-thread codified at P11.
 - **SILA-P12** *The Three-Body Architecture of Bodhisattva Sīla* — direct predecessor; the present paper's opening recapitulates P12's three-cluster framework and asks the question of how the bodhisattva precepts become a *pāramitā*. The attribution-mode continuity (Zhiyi-explicit in P12; T1509-self-glossing in P13) is identified as belonging to the same attribution-class.
 
-### Within Volume IV SĪLA, forthcoming
+### Within Volume IV SĪLA, subsequent
 
 - **SILA-P14** *The Bodhisattvabhūmi Chapter on Sīla* — direct successor; the *Yogācārabhūmi*'s nine-fold *śīla* taxonomy (T1579 fascicles 40–42) supplies the functional differentiation that complements the present paper's dual-anchor architectural treatment.
 - **SILA-P15** *The Yingluo Sūtra and the East Asian Receiving-Architecture* — three-cluster precepts in their Chinese reception and ordination-architecture; not engaged in the present paper.
@@ -337,7 +337,7 @@ T1509 fascicles 13–14 are the master architectural treatment of *śīla-pāram
 
 - **NIAN-P03** *Mindfulness as Salutation* — the *anupalabdhi* axis of the present paper shares a non-objectifying register with the no-object dimension of mindfulness-as-salutation, though the textual corpora are entirely distinct.
 - **DĀNA-P15** *The Non-Abiding Gift* — the *Vajracchedikā*'s "should generate the mind without abiding on anything" shares the prajñā-apophatic axis with the present paper's *anupalabdhi*; the full cross-reading is reserved for SILA-P21.
-- **SAMĀDHI volume (forthcoming)** — the *anupalabdhi* layer of *śīla* established here is foundational for the *samādhi* and *paññā* axes of the next volume; the *Śūraṅgama*'s "Four Pure Instructions" (the SAMĀDHI volume's *śīla*–*samādhi* hinge) will systematically connect the present paper's *anupalabdhi*-foundation to *samādhi*-preparation.
+- **SAMĀDHI volume** — the *anupalabdhi* layer of *śīla* established here is foundational for the *samādhi* and *paññā* axes of the next volume; the *Śūraṅgama*'s "Four Pure Instructions" (the SAMĀDHI volume's *śīla*–*samādhi* hinge) will systematically connect the present paper's *anupalabdhi*-foundation to *samādhi*-preparation.
 
 ---
 

@@ -256,7 +256,7 @@ But that is later. This chapter has done its work by loosening three words that 
 
 [^14]: Fǎyún, *Fānyì míngyì jí* (《翻譯名義集》), T2131, fascicle 10: 三昧 at T54.1114c09–16; 禪那 at T54.1116a25–26; 奢摩他 at T54.1118b14–19; 三摩提／三摩鉢底 and the gloss 等持 at T54.1118c25–28. In fascicle 11, the later 馱那演那 gloss "靜，即定也；慮，即慧" is at T54.1126c18–19. All loci were checked against the current CBETA XML.
 
-[^15]: *Platform Sūtra of the Sixth Patriarch* (《六祖大師法寶壇經》), the "Concentration and Wisdom" section, "concentration and wisdom are one substance, not two," Taishō vol. 48, T2008. Cited here as a forward reference only; the principal treatment of the Chan doctrine that concentration and wisdom are not two belongs to Volume VII (Part VII) of this series.
+[^15]: *Platform Sūtra of the Sixth Patriarch* (《六祖大師法寶壇經》), the "Concentration and Wisdom" section, "concentration and wisdom are one substance, not two," Taishō vol. 48, T2008. Cited here only in passing; the principal treatment of the Chan doctrine that concentration and wisdom are not two belongs to Volume VII (Part VII) of this series.
 
 [^16]: Richard Shankman, *The Experience of Samādhi: An In-Depth Exploration of Buddhist Meditation* (Shambhala, 2008). Engaged at book level; no verbatim wording is quoted.
 

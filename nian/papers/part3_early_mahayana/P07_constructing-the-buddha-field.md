@@ -328,9 +328,9 @@ A structural completion of buddha-field ontology has taken place. In Luoyang in 
 - *Ā-chù fó guó jīng* 阿閦佛國經 (*Akṣobhyavyūha-sūtra*), translated by Lokakṣema in the Later Han. *Taishō* vol. 11, no. 313, two fascicles. **Primary source of this chapter (Akṣobhya line).**
 - *Fó shuō wúliàng qīngjìng píngděng jué jīng* 佛說無量清淨平等覺經, translated by Lokakṣema in the Later Han (attribution contested; see note [^6]). *Taishō* vol. 12, no. 361, four fascicles. **Primary source of this chapter (early Amitābha line).**
 - *Fó shuō Āmítuó sānyé sānfó sàlóu fó tán guòdù réndào jīng* 佛說阿彌陀三耶三佛薩樓佛檀過度人道經, translated by Zhi Qian in the Wu kingdom. *Taishō* vol. 12, no. 362, two fascicles. Recension witness for T0361.
-- *Wúliàng shòu jīng* 無量壽經 (the *Larger Sukhāvatīvyūha*), traditionally ascribed to Saṅghavarman of the Cao-Wei (attribution contested). *Taishō* vol. 12, no. 360. Cited here as a Part IV preview.
-- *Guān wúliàng shòu jīng* 觀無量壽經 (*Contemplation Sūtra*), translated by Kālayaśas in the Liu-Song. *Taishō* vol. 12, no. 365. Part IV preview.
-- *Āmítuó jīng* 阿彌陀經 (the *Shorter Sukhāvatīvyūha*), translated by Kumārajīva in the Later Qin. *Taishō* vol. 12, no. 366. Part IV preview.
+- *Wúliàng shòu jīng* 無量壽經 (the *Larger Sukhāvatīvyūha*), traditionally ascribed to Saṅghavarman of the Cao-Wei (attribution contested). *Taishō* vol. 12, no. 360. Cross-referenced here to Part IV.
+- *Guān wúliàng shòu jīng* 觀無量壽經 (*Contemplation Sūtra*), translated by Kālayaśas in the Liu-Song. *Taishō* vol. 12, no. 365. See Part IV.
+- *Āmítuó jīng* 阿彌陀經 (the *Shorter Sukhāvatīvyūha*), translated by Kumārajīva in the Later Qin. *Taishō* vol. 12, no. 366. See Part IV.
 - *Sìshí'èr zhāng jīng* 四十二章經, *Taishō* vol. 17, no. 784. P05 primary source; cited here as the register-inheritance background.
 
 **Pāli canonical sources (inherited baseline from Part I)**
@@ -357,9 +357,9 @@ A structural completion of buddha-field ontology has taken place. In Luoyang in 
 | T0313 | *Ā-chù fó guó jīng* (*Akṣobhyavyūha*) | *Taishō* T11 No. 313 | Lokakṣema (Later Han) | **Primary source (Akṣobhya line)** |
 | T0361 | *Fó shuō wúliàng qīngjìng píngděng jué jīng* | *Taishō* T12 No. 361 | Lokakṣema (Later Han; attribution contested) | **Primary source (early Amitābha line)** |
 | T0362 | *Fó shuō Āmítuó sānyé sānfó sàlóu fó tán guòdù réndào jīng* | *Taishō* T12 No. 362 | Zhi Qian (Wu) | §2.4 recension witness |
-| T0360 | *Wúliàng shòu jīng* | *Taishō* T12 No. 360 | Trad. Saṅghavarman (Cao-Wei) | Part IV preview |
-| T0365 | *Guān wúliàng shòu jīng* | *Taishō* T12 No. 365 | Kālayaśas (Liu-Song) | Part IV preview |
-| T0366 | *Āmítuó jīng* | *Taishō* T12 No. 366 | Kumārajīva (Later Qin) | Part IV preview |
+| T0360 | *Wúliàng shòu jīng* | *Taishō* T12 No. 360 | Trad. Saṅghavarman (Cao-Wei) | See Part IV |
+| T0365 | *Guān wúliàng shòu jīng* | *Taishō* T12 No. 365 | Kālayaśas (Liu-Song) | See Part IV |
+| T0366 | *Āmítuó jīng* | *Taishō* T12 No. 366 | Kumārajīva (Later Qin) | See Part IV |
 | T0784 | *Sìshí'èr zhāng jīng* | *Taishō* T17 No. 784 | Kāśyapa Mātaṅga / Zhu Falan | P05 register background |
 
 ---

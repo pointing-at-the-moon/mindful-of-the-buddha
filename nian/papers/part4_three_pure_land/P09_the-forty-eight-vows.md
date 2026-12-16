@@ -494,8 +494,8 @@ This caution follows the same methodological pattern as P06's Thompson-dialogue,
 - *Upadeśa on the Sūtra of Immeasurable Life* (*Wúliàngshòu jīng yōu-pó-tí-shè*, also titled *Jìngtǔ lùn* / *Wǎngshēng lùn*), composed by Vasubandhu, translated by Bodhiruci of the Northern Wei. Taishō vol. 26, no. 1524. **Primary source** of this paper (the five contemplation-gates; twenty-nine adornments).
 - *Abridged Treatise on the Meaning of the Land of Peace and Bliss* (*Lüè lùn ānlè jìngtǔ yì*), composed by Tanluan of the Northern Wei. Taishō vol. 47, no. 1957. **Primary source** of this paper (the two purities, 17 + 12).
 - *Collection on the Land of Peace and Bliss* (*Ānlè jí*), composed by Daochuo of the Tang. Taishō vol. 47, no. 1958. **Primary source** of this paper (twelve great gates; five great benefits).
-- *Sūtra on the Contemplation of Amitāyus* (*Guān wúliàng shòu fó jīng*), translated by Kālayaśas of the Liu-Song. Taishō vol. 12, no. 365. Primary source of P10; previewed in §VI.
-- *Shorter Sukhāvatīvyūha Sūtra* (*Ā-mí-tuó jīng*), translated by Kumārajīva of the Later Qin. Taishō vol. 12, no. 366. Primary source of P11; previewed in §VI.
+- *Sūtra on the Contemplation of Amitāyus* (*Guān wúliàng shòu fó jīng*), translated by Kālayaśas of the Liu-Song. Taishō vol. 12, no. 365. Primary source of P10; touched on in §VI.
+- *Shorter Sukhāvatīvyūha Sūtra* (*Ā-mí-tuó jīng*), translated by Kumārajīva of the Later Qin. Taishō vol. 12, no. 366. Primary source of P11; touched on in §VI.
 - *Commentary on the Sūtra on the Contemplation of Amitāyus* (*Guān wúliàng shòu fó jīng shū* / *Guān jīng sì-tiē shū*), composed by Shandao of the Tang. Taishō vol. 37, no. 1753. Primary source of P08; background citation for Correction 3 in §V.
 - *Pratyutpanna-samādhi Sūtra* (three-fascicle version, *Bān-zhōu sān-mèi jīng*), translated by Lokakṣema of the Later Han. Taishō vol. 13, no. 418. Primary source of P06; background for §I.
 
@@ -528,8 +528,8 @@ _N/A_ — This paper's canonical basis (T0360 / T0362 / Vasubandhu's *Upadeśa*)
 | T1524 | *Upadeśa on the Sūtra of Immeasurable Life* | Taishō vol. 26, no. 1524 | Vasubandhu, tr. Bodhiruci of Northern Wei | **Primary source** (five gates, twenty-nine adornments) |
 | T1957 | *Abridged Treatise on the Meaning of the Land of Peace and Bliss* | Taishō vol. 47, no. 1957 | Tanluan of Northern Wei | **Primary source** (two purities, 17 + 12) |
 | T1958 | *Collection on the Land of Peace and Bliss* | Taishō vol. 47, no. 1958 | Daochuo of Tang | **Primary source** (twelve gates, five great benefits) |
-| T0365 | *Sūtra on the Contemplation of Amitāyus* | Taishō vol. 12, no. 365 | Kālayaśas of Liu-Song | §VI preview (P10 main scene) |
-| T0366 | *Shorter Sukhāvatīvyūha Sūtra* | Taishō vol. 12, no. 366 | Kumārajīva of Later Qin | §VI preview (P11 main scene) |
+| T0365 | *Sūtra on the Contemplation of Amitāyus* | Taishō vol. 12, no. 365 | Kālayaśas of Liu-Song | touched on in §VI (P10 main scene) |
+| T0366 | *Shorter Sukhāvatīvyūha Sūtra* | Taishō vol. 12, no. 366 | Kumārajīva of Later Qin | touched on in §VI (P11 main scene) |
 | T1753 | *Commentary on the Sūtra on the Contemplation of Amitāyus* | Taishō vol. 37, no. 1753 | Shandao of Tang | §V Correction 3 background (P08 primary; P22 main scene) |
 | T0418 | *Pratyutpanna-samādhi Sūtra* (three-fascicle) | Taishō vol. 13, no. 418 | Lokakṣema of Later Han (179 CE) | §I background (primary source of P06) |
 

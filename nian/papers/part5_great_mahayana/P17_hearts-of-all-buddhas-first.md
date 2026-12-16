@@ -446,7 +446,7 @@ P17's argument is here concluded. The seventh layer of the verb-axis, seeing-the
 
 [^38]: The spectrum of Yogācāra positions on the nonduality reading of *tathāgatagarbha* ↔ *ālaya-vijñāna* is as follows. **Adoption end**: the *Mahāyāna-sūtrālaṅkāra* (T1604), fascicles three and six ("sentient beings are called the *tathāgatagarbha*," "the nature of mind is intrinsically pure, defiled through adventitious defilement"); the *Madhyānta-vibhāga* (T1600), fascicle one ("because the nature of mind is intrinsically pure, it is defiled by adventitious defilements"); Paramārtha's translation of the *Mahāyāna-saṃgraha-bhāṣya* (T1595), fascicle one (citing three *Śrīmālā* *tathāgatagarbha* passages within the section on the *ālaya-vijñāna* as ground of the known); Asvabhāva's gloss of the *Mahāyāna-saṃgraha-bhāṣya* (T1598), fascicle five ("in the sacred teaching it is said that all sentient beings have the *tathāgatagarbha*"); and the *Awakening of Faith in the Mahāyāna* (T1666) ("relying on the *tathāgatagarbha* there is the mind of arising-and-ceasing, which is called the *ālaya-vijñāna*"). **Distancing end**: the *Cheng Weishi Lun* (T1585), fascicle two ("'the nature of mind is pure' means the suchness disclosed by the emptiness-principle of mind"). **Middle-reporting end**: Kuiji's *Essentials in the Palm of the Cheng Weishi Lun* (T1831), fascicle one, end (recording the Southern-Road and Northern-Road controversy on the *tathāgatagarbha*); and Kuiji's *Grove of Meanings of the Mahāyāna Dharma Garden* (T1861), fascicle one, the *Chapter on Mind-Only* (citing the *Laṅkā*'s "eight and nine various consciousnesses, like the waves on water" verse).
 
-[^39]: P18 *Ghanavyūha* theme forecast. The *Mahāyāna-ghanavyūha-sūtra* (T0681, trans. Divākara; T0682, trans. Amoghavajra) centers on the manifestation of the *ālaya-vijñāna* (the storehouse consciousness) in the *ghana-vyūha* land (the dense-and-magnificent adornment of the *dharmadhātu*). Its extension of the P17 thesis: how the "seeing-the-mind" act of buddha-recollection (P17's seventh layer) operates within the structure of the *ālaya-vijñāna*'s stream of consciousness, and how *ālaya-parāvṛtti* (the transmutation of the storehouse consciousness) is completed in substance. P18 will take "buddha-recollection as *ālaya*-transmutation" as the eighth layer of the verb-axis: **transmutation**.
+[^39]: P18 *Ghanavyūha* theme. The *Mahāyāna-ghanavyūha-sūtra* (T0681, trans. Divākara; T0682, trans. Amoghavajra) centers on the manifestation of the *ālaya-vijñāna* (the storehouse consciousness) in the *ghana-vyūha* land (the dense-and-magnificent adornment of the *dharmadhātu*). Its extension of the P17 thesis: how the "seeing-the-mind" act of buddha-recollection (P17's seventh layer) operates within the structure of the *ālaya-vijñāna*'s stream of consciousness, and how *ālaya-parāvṛtti* (the transmutation of the storehouse consciousness) is completed in substance. P18 will take "buddha-recollection as *ālaya*-transmutation" as the eighth layer of the verb-axis: **transmutation**.
 
 ---
 
@@ -459,7 +459,7 @@ P17's argument is here concluded. The seventh layer of the verb-axis, seeing-the
 3. *Mahāyāna-laṅkāvatāra-sūtra* (*Dàshèng rù Léngqié jīng* 大乘入楞伽經), trans. Śikṣānanda, Tang Jiushi 1 to Chang'an 4 (700–704 CE), *Taishō* vol. 16, no. T0672, 7 fascicles. Primary sūtra of P17, late translation layer; most editorially rigorous.
 4. *Mañjuśrī's Teaching of the Mahāprajñāpāramitā-sūtra* (trans. Maṇḍala), Southern Liang Tianjian 2 (502 CE) and thereafter, *Taishō* vol. 8, no. T0232, 2 fascicles. Canonical source of the single-practice samādhi.
 5. *Mañjuśrī's Teaching of the Prajñāpāramitā-sūtra* (trans. Saṅghabhadra), Southern Liang Tianjian 5 to Putong 1 (506–520 CE), *Taishō* vol. 8, no. T0233, 1 fascicle. Parallel recension to T0232.
-6. *Mahāyāna-ghanavyūha-sūtra* (trans. Divākara / trans. Amoghavajra), Tang, era of Empress Wu / Tang Daizong, *Taishō* vol. 16, nos. T0681 / T0682. Forecast primary sūtra of P18.
+6. *Mahāyāna-ghanavyūha-sūtra* (trans. Divākara / trans. Amoghavajra), Tang, era of Empress Wu / Tang Daizong, *Taishō* vol. 16, nos. T0681 / T0682. Primary sūtra of P18.
 7. *Śrīmālādevī-siṃhanāda-sūtra*, trans. Guṇabhadra, Liu-Song Yuanjia 13 (436 CE), *Taishō* vol. 12, no. T0353. Cognate *tathāgatagarbha*-family sūtra.
 
 ### II. Patriarchal Commentaries
@@ -505,8 +505,8 @@ P17's argument is here concluded. The seventh layer of the verb-axis, seeing-the
 | T0232 | *Mañjuśrī's Teaching of the Mahāprajñāpāramitā-sūtra* | Maṇḍala | Circa Southern Liang Tianjian 2, 502 CE (canonical source of the single-practice samādhi in Daoxin's formula) |
 | T0233 | *Mañjuśrī's Teaching of the Prajñāpāramitā-sūtra* | Saṅghabhadra | Southern Liang Tianjian 5 – Putong 1, 506–520 CE |
 | T0353 | *Śrīmālādevī-siṃhanāda-sūtra* | Guṇabhadra | Liu-Song Yuanjia 13, 436 CE |
-| T0681 | *Mahāyāna-ghanavyūha-sūtra* | Divākara | Tang, era of Empress Wu (P18 primary sūtra forecast) |
-| T0682 | *Mahāyāna-ghanavyūha-sūtra* | Amoghavajra | Tang Daizong era (P18 primary sūtra forecast) |
+| T0681 | *Mahāyāna-ghanavyūha-sūtra* | Divākara | Tang, era of Empress Wu (P18 primary sūtra) |
+| T0682 | *Mahāyāna-ghanavyūha-sūtra* | Amoghavajra | Tang Daizong era (P18 primary sūtra) |
 | T1585 | *Cheng Weishi Lun* | Composed by Dharmapāla and others / trans. Xuanzang | Tang Xianqing 4, 659 CE (§5.2 distancing-move anchor) |
 | T1595 | *Mahāyāna-saṃgraha-bhāṣya* | Commentary by Vasubandhu / trans. Paramārtha | Chen Tianjia 4, 563 CE (Yogācāra adoption-end) |
 | T1598 | *Mahāyāna-saṃgraha-bhāṣya* | Gloss by Asvabhāva / trans. Xuanzang | Tang Longshuo 3, 663 CE (Yogācāra adoption-end) |

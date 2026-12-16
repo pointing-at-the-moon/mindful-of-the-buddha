@@ -149,7 +149,7 @@ But to see how this cart actually moves, one must first unscrew one of its wheel
 
 ## Notes
 
-[^1]: The previous chapter, *The Rose-Apple Tree and the Two Teachers*, hands forward to this one with the metaphor "two diverging roads, or two wheels of one cart," and announces the core question; this chapter takes up that simile directly and corrects its linear reading, "where concentration reaches its end, wisdom begins." See SAMĀDHI P02 in this series.
+[^1]: The previous chapter, *The Rose-Apple Tree and the Two Teachers*, hands forward to this one with the metaphor "two diverging roads, or two wheels of one cart," and raises the core question; this chapter takes up that simile directly and corrects its linear reading, "where concentration reaches its end, wisdom begins." See SAMĀDHI P02 in this series.
 
 [^2]: The Twos of the *Aṅguttara* (AN 2.31) carry the Pali Text Society numbering AN 2.30; both numbers are in circulation, and a citation should mark both, lest the reader search in vain. For the pairing of calm leading to freedom of heart and insight leading to freedom by wisdom, see the SuttaCentral edition in Bhikkhu Sujato's English translation (CC0).
 
