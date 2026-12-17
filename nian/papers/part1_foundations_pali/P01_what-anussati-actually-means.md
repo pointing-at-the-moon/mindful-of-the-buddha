@@ -398,10 +398,10 @@ In the Pāli canon, *Buddhānussati* — the first of the six, and the most deve
 | Paper | Title (EN) | Core Thesis | Section Link |
 |-------|-------|-------------|----------|
 | P02 | *The Nine Epithets* | The nine epithets as attentional anchors | §3.4 → P02 |
-| P03 | *The Six Recollections* | Confidence as structural mechanism | §3.3 → P03 |
+| P03 | *The Six Recollections* | The six as one system, bidirectionally anchored | §3.3 → P03 |
 | P04 | *Recollection and the Jhānas* | Concentration trajectory comparison | §3.6 → P04 |
 | P05 | *The Early Niànfó Sūtra Before the Word* | Chinese-āgama *nian* 念 semantics | §2.1 → P05 |
-| P06 | *Seeing the Buddhas Face to Face* | From early recollection to Pure Land practice | §3.2 → P06 |
+| P06 | *Seeing the Buddhas Face to Face* | T0418 and the third, visionary register of *niànfó* | §3.2 → P06 |
 
 ---
 

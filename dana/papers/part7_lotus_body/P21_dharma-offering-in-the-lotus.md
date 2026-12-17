@@ -412,7 +412,7 @@ The Dharma-Teacher Chapter, the Ever-Disparaging Chapter, and the Bhaiṣajyarā
 
 **Volume I NIAN**: P19 *ekavyūha*-samādhi (speech / language / dharma-holding axis); P25–P29 Samantabhadra's ten great vows (dharma-offering as buddhānussati perspective)
 
-**Volume II DĀNA**: P11 From Giving to Pāramitā (T1509 vol. 11 base layer); P12 The Fourfold Structure of Dāna-Pāramitā (dharma-giving section T25p0144c base); P20 Śūraṅgama's dāna teaching on the fifty skandha-māras (Part VI seal · dharma-giving > material giving → Part VII opener bridging)
+**Volume II DĀNA**: P11 From Dāna to Dāna-Pāramitā (T1509 vol. 11 base layer); P12 The Fourfold Structure of Dāna-Pāramitā (dharma-giving section T25p0144c base); P20 Śūraṅgama's dāna teaching on the fifty skandha-māras (Part VI seal · dharma-giving > material giving → Part VII opener bridging)
 
 ---
 
