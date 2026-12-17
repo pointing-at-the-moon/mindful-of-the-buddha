@@ -234,7 +234,7 @@ That same sūtra names its own practice "the repentance that is without the mark
 
 ## Footnotes
 
-[^1]: Cf. SILA-P01, *What Sīla Actually Means* (Part I of this volume), §I, for the diagnosis of the "checklist of prohibitions" reading of the precept, together with its forward-pointer (P01:266). P22 is the Mahāyāna-side counterpart of that critique, parallel to P19's pickup of the D1 discipline from DĀNA-P31.
+[^1]: Cf. SILA-P01, *Three Axes of* Sīla (Part I of this volume), §I, for the diagnosis of the "checklist of prohibitions" reading of the precept, together with its forward-pointer (P01:266). P22 is the Mahāyāna-side counterpart of that critique, parallel to P19's pickup of the D1 discipline from DĀNA-P31.
 
 [^2]: Cf. SILA-P21, *The Diamond Sūtra and Sign-less Sīla* (the opening paper of Part VII), on the *Mahāprajñāpāramitā*'s "doctrinal exposition" of the perfection of pure precepts and its "corpus-silence" structure. On the register-distinction between P21 and P22, see the close of §I above.
 

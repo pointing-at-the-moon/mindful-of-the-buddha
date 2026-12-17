@@ -354,7 +354,7 @@ The open question left for the reader: if Shandao's act is the *Tang-completed d
 
 | Abbrev. | Full Name | Author/Translator | Taisho |
 |---------|---------|---------|-------|
-| 觀經四帖 | 觀經四帖疏 | unknown | T1753 |
+| 觀經四帖 | 觀經四帖疏 | 唐善導撰 | T1753 |
 
 
 ---

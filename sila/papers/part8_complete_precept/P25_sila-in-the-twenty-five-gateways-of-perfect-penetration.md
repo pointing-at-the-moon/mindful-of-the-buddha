@@ -204,7 +204,7 @@ Yet here a new question arises, left for the next paper. If the precept can be a
 
 [^12]: Kevin Buckelew, "Possessing Enlightenment," *Numen* 70, no. 4 (2023): 337–368.
 
-[^13]: This series' DĀNA P19, *The Giving-Face in the Twenty-Five Gateways*, once read the same fascicle from the angle of giving (Ucchuṣma = fire-giving, Mahākāśyapa = dhutaṅga-giving, Upāli = precept-giving in a single phrase). The present paper takes the "precept"-face of the same three sages; the "giving"-face and the "precept"-face each take one corner and do not overlap.
+[^13]: This series' DĀNA P19, *Dāna in the Twenty-Five Gateways of Perfect Penetration*, once read the same fascicle from the angle of giving (Ucchuṣma = fire-giving, Mahākāśyapa = dhutaṅga-giving, Upāli = precept-giving in a single phrase). The present paper takes the "precept"-face of the same three sages; the "giving"-face and the "precept"-face each take one corner and do not overlap.
 
 ---
 
