@@ -16,7 +16,6 @@ canonical_source:
   - "T25n1509"
   - "T37n1753"
   - "T37n1762"
-  - "T47n1980"
   - "T48n2017"
 license: "CC BY-NC-SA 4.0"
 ---
@@ -155,7 +154,7 @@ This double articulation of the merit-tier — "gains only worldly good-reward" 
 
 *Zhixu*'s three-axis architecture is not an isolated articulation; it is the continuation of a critical line spanning some thirteen hundred years of Chinese Pure Land tradition. Its four anchor-points are as follows.
 
-**Shandao** (7c, second patriarch of the Pure Land school), in his *Wangsheng lizan ji* (Hymns of Praise for Birth in the Pure Land), gives an austere statement of the doctrinal grade of merit-seeking *nianfo*:
+**Shandao** (7c, second patriarch of the Pure Land school), in his *Guan jing shu* (Commentary on the Sūtra on Visualizing Amitābha), fascicle four, gives an austere statement of the doctrinal grade of merit-seeking *nianfo*:
 
 > Though one rouses the three karmas, this is called **mixed-poison goodness** — also called false-and-empty action, not true work … and to turn such mixed-poison action toward birth in that Buddha's pure land, this is impossible.[^17]
 
@@ -289,7 +288,7 @@ One final cross-volume forward pointer, an anchor for what follows, must be set 
 
 [^16]: *Yongming Yanshou*, *Wanshan tonggui ji*, T2017 p.0962a22–a27; *Yongming* here cites the *Mahāprajñāpāramitā-sūtra* (*Da pin*); CBETA XML verified.
 
-[^17]: *Shandao*, *Wangsheng lizan ji*, T1980 (also embedded in the *Guan jing shu* tradition) p.0271a02 zone; CBETA XML T1753 lines 2418–2426 verified.
+[^17]: *Shandao*, *Guan jing shu*, fascicle four (T37 No. 1753, 0271a02–05); CBETA XML T1753 lines 2418–2426 verified.
 
 [^18]: *Shandao*'s three-mind architecture is set out in detail in the *Commentary on the Sūtra on Visualizing Amitābha* (*Guan jing shu*), fascicle four, "Section on Scattered Goodness," T1753. Its isomorphism with *Zhixu*'s three-axis *xin-yuan-xing* is a standard observation in modern Pure Land studies; see *Mochizuki Shinkō*, *History of Chinese Pure Land Doctrine*, ch. 12.
 
@@ -326,7 +325,6 @@ One final cross-volume forward pointer, an anchor for what follows, must be set 
 | T1509 | *Mahāprajñāpāramitā-śāstra* (*Da zhidu lun*) | *Kumārajīva* (Yao Qin, 401–406 CE) | fasc. 11, 14, 19 | §I, §III, §V, §VI |
 | T1753 | *Commentary on the Sūtra on Visualizing Amitābha* (*Guan jing shu*) | *Shandao* (Tang, 613–681 CE) | fasc. 4, "Section on Scattered Goodness" | §IV |
 | T1762 | *Essential Commentary on the Amitābha-sūtra* (*Amituo jing yaojie*) | *Zhixu* (*Ouyi*; late Ming, 1599–1655 CE) | whole | §IV |
-| T1980 | *Wangsheng lizan ji* | *Shandao* | — | §IV (*Shandao*'s "mixed-poison goodness" citation) |
 | T2017 | *Wanshan tonggui ji* | *Yongming Yanshou* (Five Dynasties / Northern Song, 904–975 CE) | fasc. 1 | §IV, §VI |
 
 ### Pāli sources (PTS / translations)

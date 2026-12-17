@@ -230,13 +230,13 @@ To end, a line of the Vinaya for the paper's signboard: **to disclose is ease; t
 
 [^6]: The disclosure formula: *Dharmaguptaka Vinaya* (《四分律》), fascicle 36 (Precept-recitation section), Taishō Tripiṭaka vol. 22, no. 1428.
 
-[^7]: The purity-ladder: the "cleared by disclosure" status of *pāṭidesanīya* appears in the *Dharmaguptaka Bhikṣu Prātimokṣa* (《四分僧戒本》), fascicle 1, Taishō Tripiṭaka vol. 22, no. 1429; the six-night *parivāsa* of *saṅghādisesa* and the twenty-monk *abbhāna* act appear in the *Dharmaguptaka Vinaya* (《四分律》), fascicle 45, Taishō Tripiṭaka vol. 22, no. 1428.
+[^7]: The purity-ladder: the "cleared by disclosure" status of *pāṭidesanīya* appears in the *Dharmaguptaka Bhikṣu Prātimokṣa* (《四分律比丘戒本》), fascicle 1, Taishō Tripiṭaka vol. 22, no. 1429; the six-night *parivāsa* of *saṅghādisesa* and the twenty-monk *abbhāna* act appear in the *Dharmaguptaka Vinaya* (《四分律》), fascicle 45, Taishō Tripiṭaka vol. 22, no. 1428.
 
-[^8]: The *uposatha* purity-checkpoint and the Vinaya's self-gloss: *Dharmaguptaka Bhikṣu Prātimokṣa* (《四分僧戒本》), fascicle 1, no. 1429 (= *Dharmaguptaka Vinaya* fascicle 35, no. 1428). The Vinaya's self-gloss holds that an unrepented offense obstructs the first through fourth *jhāna*, the three *samādhi*-gates (emptiness, signlessness, wishlessness), and the fruits from stream-entry to *arahant*-ship; this "emptiness, signlessness, wishlessness" refers to the three *samādhis* as fruits of purity, within the phenomenal-repentance context, and is *not* the "emptiness" of noumenal repentance — the reader should not conflate them.
+[^8]: The *uposatha* purity-checkpoint and the Vinaya's self-gloss: *Dharmaguptaka Bhikṣu Prātimokṣa* (《四分律比丘戒本》), fascicle 1, no. 1429 (= *Dharmaguptaka Vinaya* fascicle 35, no. 1428). The Vinaya's self-gloss holds that an unrepented offense obstructs the first through fourth *jhāna*, the three *samādhi*-gates (emptiness, signlessness, wishlessness), and the fruits from stream-entry to *arahant*-ship; this "emptiness, signlessness, wishlessness" refers to the three *samādhis* as fruits of purity, within the phenomenal-repentance context, and is *not* the "emptiness" of noumenal repentance — the reader should not conflate them.
 
 [^9]: *Pavāraṇā*: the mutual correction by the three things *seen, heard, suspected*, and the statement that *pavāraṇā is itself the recitation of the precepts*, appear in the *Dharmaguptaka Vinaya* (《四分律》), fascicles 37 and 38, Taishō Tripiṭaka vol. 22, no. 1428.
 
-[^10]: The lending and proxy-conveyance of purity: the whole-Saṅgha-offended case of seeking purity from a *visiting bhikkhu* appears in the *Dharmaguptaka Vinaya* (《四分律》), fascicle 36; the proxy-conveyance of "consent and purity" (說欲及清淨) appears in the *Dharmaguptaka Bhikṣu Prātimokṣa* (《四分僧戒本》), fascicle 1 (no. 1429).
+[^10]: The lending and proxy-conveyance of purity: the whole-Saṅgha-offended case of seeking purity from a *visiting bhikkhu* appears in the *Dharmaguptaka Vinaya* (《四分律》), fascicle 36; the proxy-conveyance of "consent and purity" (說欲及清淨) appears in the *Dharmaguptaka Bhikṣu Prātimokṣa* (《四分律比丘戒本》), fascicle 1 (no. 1429).
 
 [^11]: The "knowing for oneself, seeing for oneself, repenting → future arising of the restraint-precepts" fixed formula, three witnesses: *Saṃyukta Āgama* (《雜阿含經》), fascicles 21, 30, and 41, Taishō Tripiṭaka vol. 2, no. 0099.
 

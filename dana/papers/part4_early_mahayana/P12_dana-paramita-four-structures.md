@@ -418,7 +418,7 @@ Lamotte, Étienne. *Le Traité de la Grande Vertu de Sagesse de Nāgārjuna (Mah
 
 ### III. Sūtra and Śāstra Index
 
-| Abbrev. | Full Title | Author / Translator | Taishō |
+| Abbrev. | Full Title | Taishō | Author / Translator |
 |---|---|---|---|
 | *Dà zhìdù lùn* | 《大智度論》 *juan* 11–12, 60 | T25 no. 1509 | Nāgārjuna / Kumārajīva |
 | *Mahāyāna-sūtrālaṃkāra* | 《大乘莊嚴經論》 *juan* 8 | T31 no. 1604 | Asaṅga / Prabhākaramitra |
@@ -426,7 +426,7 @@ Lamotte, Étienne. *Le Traité de la Grande Vertu de Sagesse de Nāgārjuna (Mah
 | *Mahāprajñāpāramitā-sūtra* | 《大般若經》 *juan* 571 | T05–07 no. 220 | Xuanzang |
 | *Dazhangfu Lun* | 《大丈夫論》 | T30 no. 1577 | Devala, tr. Daotai |
 | *Mahāyāna-saṃgraha* | 《攝大乘論》 | T31 no. 1592 | Asaṅga / Xuanzang |
-| *Púsà dìchí jīng* | 《菩薩地持經》 | T30 no. 1579 | Kumārajīva |
+| *Yújiā shīdì lùn* | 《瑜伽師地論》 | T30 no. 1579 | Xuanzang |
 
 ---
 
