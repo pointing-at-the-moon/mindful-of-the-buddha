@@ -12,8 +12,9 @@ part_number: 4
 date: 2026-06
 version: "1.0"
 canonical_source:
-  - "T33n1698"
+  - "T33n1699"
   - "T46n1911"
+  - "T46n1916"
   - "T46n1931"
   - "T48n2008"
 license: CC BY-NC-SA 4.0
@@ -37,7 +38,7 @@ license: CC BY-NC-SA 4.0
 
 ## Abstract
 
-The four lines every Chinese Buddhist knows by heart — "Sentient beings are numberless; I vow to liberate them. Afflictions are inexhaustible; I vow to sever them. Dharma-gates are measureless; I vow to study them. The Buddha-Way is unsurpassed; I vow to accomplish it" — are recited until automatic, yet rarely interrogated: why precisely these four? Is there a grammar binding them? Zhiyi's answer is unexpected: these are not four wishes but the Four Noble Truths cast in another mode. Drawing primarily on the Tiantai sources (Zhiyi's *Commentary on the Diamond Sūtra*, T1698; the Tiantai *Digest of the Fourfold Teaching* recorded by Chegwan, T1931; and the *Mohe Zhiguan*, T1911), with the Chan *Platform Sūtra*'s (T2008) self-nature reading as corroboration, this paper argues that the Four Great Vows are the *active voice* of the Four Noble Truths: the same suffering–origin–cessation–path that the śrāvaka *knows* in order to escape (knowing suffering, severing its origin, longing for cessation, cultivating the path), the bodhisattva rewrites truth by truth into a vow (vowing, *because of suffering*, to liberate; *because of origin*, to sever; *because of path*, to study every gate; *because of cessation*, to accomplish the Buddha-Way). A further bifurcation of compassion structures the set: great compassion takes the suffering-and-origin pair and *removes* (the first two vows); great loving-kindness takes the path-and-cessation pair and *gives* (the latter two). What makes the four a *grammar* rather than a *checklist* is that they are a *form*: the object aspired-to may turn outward (Tiantai's objects of the Four Truths) or inward (Chan's sentient beings within one's own mind) while the form holds invariant — one and the same four-vow form fitted with different objects, which is precisely the proof that it is a syntax governing *how* a vow is made, not four targets to be hit. Using the speech-act category of the commissive and Wittgenstein's notion of grammar as mirrors, the paper illuminates how the vow makes the world conform to the word (its direction of fit), and corrects three misreadings. It closes by setting a signpost — vows are established first, deeds come to fill them (*xing-xing tian-yuan*) — for the volume's later parts, and leaves for the next paper the barb these four conceal: do not "numberless" and "inexhaustible" doom the vow never to be finished?
+The four lines every Chinese Buddhist knows by heart — "Sentient beings are numberless; I vow to liberate them. Afflictions are inexhaustible; I vow to sever them. Dharma-gates are measureless; I vow to study them. The Buddha-Way is unsurpassed; I vow to accomplish it" — are recited until automatic, yet rarely interrogated: why precisely these four? Is there a grammar binding them? Zhiyi's answer is unexpected: these are not four wishes but the Four Noble Truths cast in another mode. Drawing primarily on the two Tiantai sources (the Tiantai *Digest of the Fourfold Teaching* recorded by Chegwan, T1931; and the *Mohe Zhiguan*, T1911), with Jizang's *Commentary on the Diamond Prajñā* (T1699) on the two gates of vow and deed and the Chan *Platform Sūtra*'s (T2008) self-nature reading as corroboration, this paper argues that the Four Great Vows are the *active voice* of the Four Noble Truths: the same suffering–origin–cessation–path that the śrāvaka *knows* in order to escape (knowing suffering, severing its origin, longing for cessation, cultivating the path), the bodhisattva rewrites truth by truth into a vow (vowing, *because of suffering*, to liberate; *because of origin*, to sever; *because of path*, to study every gate; *because of cessation*, to accomplish the Buddha-Way). A further bifurcation of compassion structures the set: great compassion takes the suffering-and-origin pair and *removes* (the first two vows); great loving-kindness takes the path-and-cessation pair and *gives* (the latter two). What makes the four a *grammar* rather than a *checklist* is that they are a *form*: the object aspired-to may turn outward (Tiantai's objects of the Four Truths) or inward (Chan's sentient beings within one's own mind) while the form holds invariant — one and the same four-vow form fitted with different objects, which is precisely the proof that it is a syntax governing *how* a vow is made, not four targets to be hit. Using the speech-act category of the commissive and Wittgenstein's notion of grammar as mirrors, the paper illuminates how the vow makes the world conform to the word (its direction of fit), and corrects three misreadings. It closes by setting a signpost — vows are established first, deeds come to fill them (*xing-xing tian-yuan*) — for the volume's later parts, and leaves for the next paper the barb these four conceal: do not "numberless" and "inexhaustible" doom the vow never to be finished?
 
 **Keywords:** the Four Great Vows, the Four Noble Truths, grammar, active voice, the gate of vows and the gate of deeds, vowing upon the Four Truths, the bifurcation of compassion, the self-nature Four Vows, commissive speech-acts, Wittgenstein, deeds filling the vow, Zhiyi, the *Platform Sūtra*
 
@@ -57,19 +58,19 @@ Where does the trouble lie? This paper will argue that the trouble lies in the v
 
 To put it another way, what makes the four vows the four vows is not *which four things they vow* but the fact that they exhibit *how a vow is made at all*. They are a grammar, not a list. The paper's claim can be stated in a single sentence: the Four Great Vows are the *active voice* of the Four Noble Truths. The same suffering–origin–cessation–path that the śrāvaka receives in the mood of *knowing* (knowing suffering, severing the origin, longing for cessation, cultivating the path, all in order to win his own escape), the bodhisattva takes up by flipping the mood of each truth from *knowing* to *vowing* (vowing, because of suffering, to liberate all beings; because of origin, to sever all afflictions; because of path, to study every dharma-gate; because of cessation, to accomplish the unsurpassed Buddha-Way, all in order to deliver the multitude). The map is one and the same; the śrāvaka uses it to leave the field, the bodhisattva to stay.
 
-The argument proceeds thus. Section II lays the textual ground: how Tiantai divides the bodhisattva path into the two gates of vow and deed, and how it ties each of the four vows, in plain words, to one of the Four Truths (Sections II and III together form the spine of the argument). Section III distils the central thesis — the active voice of the Four Truths — and supplies the inner rule of the bifurcation of compassion that runs through it. Section IV holds up two mirrors, the speech-act theory of the commissive and Wittgenstein's notion of grammar, to make clear what "the four vows are a form, not a list" actually means. Section V corrects three misreadings into which one easily slips. Section VI closes with the strongest corroboration — the Chan *Platform Sūtra*'s self-nature Four Vows, where the form holds while the object changes — sets a signpost, and leaves one question open.
+The argument proceeds thus. Section II lays the textual ground: how the bodhisattva path divides into the two gates of vow and deed, and how Tiantai ties each of the four vows, in plain words, to one of the Four Truths (Sections II and III together form the spine of the argument). Section III distils the central thesis — the active voice of the Four Truths — and supplies the inner rule of the bifurcation of compassion that runs through it. Section IV holds up two mirrors, the speech-act theory of the commissive and Wittgenstein's notion of grammar, to make clear what "the four vows are a form, not a list" actually means. Section V corrects three misreadings into which one easily slips. Section VI closes with the strongest corroboration — the Chan *Platform Sūtra*'s self-nature Four Vows, where the form holds while the object changes — sets a signpost, and leaves one question open.
 
 ## II. The Canonical Basis
 
 ### 2.1 The Gate of Vows and the Gate of Deeds: The Four Vows as the Summa of "Vow"
 
-To see where the four vows stand, one must first see how Tiantai zones the bodhisattva path as a whole. Zhiyi's *Commentary on the Diamond Sūtra*, lower fascicle, gives an exceedingly spare division:[^1]
+To see where the four vows stand, one must first see how the bodhisattva path as a whole is zoned. Tiantai's own textual ground follows in the next two subsections; here a division from another house of the same period is taken as corroboration — that of Jizang of the Sanlun school, whose *Commentary on the Diamond Prajñā*, fascicle two, puts it with exceeding spareness:[^1]
 
 > "The bodhisattva's path, though it has many gates, in its great gathering comes to no more than vow and deed. The gate of vows, though many, is summed up as the Four Great Vows; the gate of deeds, though measureless, is summed up as the six pāramitās. The Four Great Vows are these: first, those who have not yet crossed the sea of suffering, to bring them across; second, those not yet freed from the bonds of karmic affliction, to free them; third, those who have not yet gained the peace of the truth of the path, to settle them in it; fourth, those who have not yet gained the nirvāṇa of the truth of cessation, to bring them to nirvāṇa."
 
 The passage first draws the whole bodhisattva path into two great gates — vow and deed: however many its threads, they reduce to these two kinds. Then it gives the summa of each. The gate of vows, many as it is, is headed by the Four Great Vows; the gate of deeds, measureless as it is, is headed by the six pāramitās. With that, the skeleton of the entire bodhisattva path stands clear: the four vows are the leading thread on the side of vow, the six pāramitās the leading thread on the side of deed. The vow establishes the direction first; the deed comes to accomplish the matter. (The six pāramitās as the summa of the gate of deeds is the subject of an earlier paper in this series; here it is cited only for its structural position over against the four vows, and its content is not rehearsed.[^p06])
 
-More telling is the second half of the passage. Zhiyi takes the four vows apart line by line, and beneath each he marks the object that is "not yet crossed / not yet freed / not yet settled / not yet gained" — the sea of suffering, the bonds of karmic affliction, the peace of the truth of the path, the nirvāṇa of the truth of cessation. In other words, behind each line of the four vows stands one of the Four Noble Truths. This already lays the groundwork for the explicit assignment, in the next section, of each vow to its truth.
+More telling is the second half of the passage. Jizang takes the four vows apart line by line, and beneath each he marks the object that is "not yet crossed / not yet freed / not yet settled / not yet gained" — the sea of suffering, the bonds of karmic affliction, the peace of the truth of the path, the nirvāṇa of the truth of cessation. In other words, behind each line of the four vows stands one of the Four Noble Truths. So the Sanlun house has it. Zhiyi himself, in the first fascicle of his *Sequential Dharma-Gates of the Perfection of Dhyāna* (*Shi chan boluomi cidi famen*), having listed the four vows, goes on at once: "These four dharmas correspond to the Four Truths."[^1a] And the explicit Tiantai assignment of each vow to its truth, in the next section, pairs them in the same way.
 
 ### 2.2 Vowing the Four Great Vows upon the Objects of the Four Noble Truths
 
@@ -177,7 +178,9 @@ The structural significance of this passage lies exactly in this: it moves the *
 
 [^p06]: For the six pāramitās as the summa of the "gate of deeds," and their juxtaposition with the "gate of vows," see this series' *Pāramitā — The Vow as a Vehicle to the Far Shore* (Part III · P06) and the papers of the giving (dāna) volume; the present paper takes only its structural position over against the four vows and does not rehearse the content of the six pāramitās.
 
-[^1]: *Commentary on the Diamond Sūtra* (*Jin'gang banruo jing shu*), spoken by Zhiyi, Taishō vol. 33, No. 1698, lower fascicle, p. 102b–c.
+[^1]: *Commentary on the Diamond Prajñā* (*Jin'gang banruo shu*), by Jizang, Taishō vol. 33, No. 1699, fascicle two, p. 102b–c (T33n1699_p0102b28–c04).
+
+[^1a]: *Shi chan boluomi cidi famen* (*Sequential Dharma-Gates of the Perfection of Dhyāna*), spoken by Zhiyi, recorded by Fashen, revised by Guanding, Taishō vol. 46, No. 1916, fascicle one, p. 476b (T46n1916_p0476b14–22). The same passage goes on to cite the *Yingluo jing*, pairing crossing-over with the truth of suffering, release with origin, settling with path, and realization with cessation.
 
 [^2]: *Tiantai Sijiao Yi* (*Digest of the Fourfold Teaching of Tiantai*), recorded by the Korean monk Chegwan, Taishō vol. 46, No. 1931, p. 777b. The work is a systematized digest of the Tiantai doctrine of the five periods and eight teachings, a faithful redaction of Zhiyi's teaching but not from Zhiyi's own hand; when cited it is described as "a digest of Tiantai teaching (recorded by Chegwan)."
 
@@ -201,8 +204,9 @@ The structural significance of this passage lies exactly in this: it moves the *
 
 ### I. Primary Buddhist Sources
 
-- *Jin'gang banruo jing shu* (*Commentary on the Diamond Sūtra*), spoken by Zhiyi, Taishō vol. 33, No. 1698.
+- *Jin'gang banruo shu* (*Commentary on the Diamond Prajñā*), by Jizang, Taishō vol. 33, No. 1699.
 - *Mohe Zhiguan*, spoken by Zhiyi, recorded by Guanding, Taishō vol. 46, No. 1911.
+- *Shi chan boluomi cidi famen* (*Sequential Dharma-Gates of the Perfection of Dhyāna*), spoken by Zhiyi, recorded by Fashen, revised by Guanding, Taishō vol. 46, No. 1916.
 - *Tiantai Sijiao Yi* (*Digest of the Fourfold Teaching of Tiantai*), recorded by the Korean monk Chegwan, Taishō vol. 46, No. 1931.
 - *Liuzu dashi fabao tan jing* (*Platform Sūtra of the Sixth Patriarch*, Zongbao recension), Taishō vol. 48, No. 2008.
 
@@ -216,8 +220,9 @@ The structural significance of this passage lies exactly in this: it moves the *
 
 | Short title | Full title | Taishō no. | Author / Translator / Recorder |
 |------|------|-----------|------------|
-| Commentary on the Diamond Sūtra | Jin'gang banruo jing shu | T1698 (vol. 33) | Spoken by Zhiyi |
+| Commentary on the Diamond Prajñā | Jin'gang banruo shu | T1699 (vol. 33) | By Jizang |
 | Mohe Zhiguan | Mohe Zhiguan | T1911 (vol. 46) | Spoken by Zhiyi · recorded by Guanding |
+| Sequential Dharma-Gates of the Perfection of Dhyāna | Shi chan boluomi cidi famen | T1916 (vol. 46) | Spoken by Zhiyi · recorded by Fashen · revised by Guanding |
 | Tiantai Sijiao Yi | Tiantai Sijiao Yi | T1931 (vol. 46) | Recorded by Chegwan (Korea) |
 | Platform Sūtra | Liuzu dashi fabao tan jing (Zongbao recension) | T2008 (vol. 48) | Compiled by Fahai · edited by Zongbao |
 
@@ -230,5 +235,5 @@ This paper opens Part IV (the Four Great Vows). Following the abstract groundwor
 *Paper:* PRANIDHANA-P09 · The Four Great Vows: The Grammar of Universal Aspiration · **PRAṆIDHĀNA · Part IV · The Four Great Vows**
 *Author:* 釋慧鏡 (Shi Huijing) · *Project:* Waken · *Series:* The Six Practice Gates （六行門）
 *License:* CC BY-NC-SA 4.0
-*CBETA collation:* All citations verified against the CBETA edition (Commentary on the Diamond Sūtra T1698; Mohe Zhiguan T1911; Tiantai Sijiao Yi T1931; Platform Sūtra T2008).
+*CBETA collation:* All citations verified against the CBETA edition (Commentary on the Diamond Prajñā T1699; Mohe Zhiguan T1911; Shi chan boluomi cidi famen T1916; Tiantai Sijiao Yi T1931; Platform Sūtra T2008).
 *Repository:* https://github.com/pointing-at-the-moon/six-practice-gates
