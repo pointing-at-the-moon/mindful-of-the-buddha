@@ -275,7 +275,7 @@ The rest is just time, and repetition.
 
 [^2]: For the philological derivation of the *itipi so* nine epithets, see P02 *The Nine Epithets*. The nine items (*Araham* through *Bhagavā*) are drawn from the Pāli canonical tradition (AN 3.34, 5.33, 9.41) and constitute the standardised attentional template of *buddhānusmṛti*. Each of the nine is an independent entrance, not item nine on a checklist; P02 provides the full argument. P11 supplies the dual-verb gloss (*zhi* 執 = decisive cutting + *chi* 持 = guarded preservation, drawn from Yunqi Zhuhong's *Aluo lo* gloss on the *Smaller Sukhāvatī-vyūha*) that helps us read the density of the template.
 
-[^3]: For the systematicity of the Six Recollections (*cha anussatiyo*), see P03 *The Six Recollections as a System*. P03 argues that the Six are not a juxtaposed list of six items but a system; *buddhānusmṛti* sits first because the other five (Dharma, Saṅgha, *devas*, generosity, moral conduct) all take the Buddha's qualities as background object. The first ring of the Six Recollections is *buddhānusmṛti* itself — not "one option among six," but the entrance to the system.
+[^3]: For the systematicity of the Six Recollections (*cha anussatiyo*), see P03 *The Six Recollections*. P03 argues that the Six are not a juxtaposed list of six items but a system; *buddhānusmṛti* sits first because the other five (Dharma, Saṅgha, *devas*, generosity, moral conduct) all take the Buddha's qualities as background object. The first ring of the Six Recollections is *buddhānusmṛti* itself — not "one option among six," but the entrance to the system.
 
 [^4]: *Ajjhāyatana* (sustained object-base) is a key Pāli technical term naming the operative state of *anussati*; see DN 22, MN 10, etc. The Sinitic translation is *niàn* (念), defined as "with respect to a previously experienced object, causing the mind to clearly remember without forgetting." The "maintaining the link" of §I and §IV inherits this term directly.
 
@@ -342,12 +342,12 @@ The rest is just time, and repetition.
 
 - P01 *What Anussati Actually Means*: structure of *anussati* and its difference from *sati* (§I, §IV).
 - P02 *The Nine Epithets*: the nine entrances of *itipi so* (§I).
-- P03 *The Six Recollections as a System*: the systematicity of the Six Recollections (§I).
+- P03 *The Six Recollections*: the systematicity of the Six Recollections (§I).
 - P05 *The Sūtra in Forty-Two Sections*: the primordial Sinitic form of *buddhānusmṛti* (§II).
-- P06 *Seeing the Buddha Face to Face*: the experiential turn of direct sighting (§II).
+- P06 *Seeing the Buddhas Face to Face*: the experiential turn of direct sighting (§II).
 - P09 *The Forty-Eight Vows*: the foundation of vow-power in the *Sukhāvatī-vyūha* (§II).
 - P10 *The Sixteen Contemplations*: the Sixteen Contemplations and floor structure (§II).
-- P11 *The Smaller Sūtra and the Single Name*: the double-axis deepening of name-holding (§II).
+- P11 *Holding the Name*: the double-axis deepening of name-holding (§II).
 - P12 *The Śūraṅgama*: the operative pivot — gathering the six faculties, pure recollection in unbroken succession (§II, §IV, footnotes).
 - P18 *The Ghanavyūha*: *buddhānusmṛti* as *ālaya-parāvṛtti* (§III).
 - P22 *The Pure Land Patriarchs II: Shandao's Settling of the Name*: from a single lifetime to ten recollections at minimum (§V).

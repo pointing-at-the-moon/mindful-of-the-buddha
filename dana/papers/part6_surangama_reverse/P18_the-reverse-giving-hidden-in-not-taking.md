@@ -263,7 +263,7 @@ The thread from precept-body flowing to giving-body is planted in Mañjuśrī's 
 
 [^2]: Ibid., p0132b22–b28.
 
-[^3]: P15 *The Diamond Sūtra on Giving* establishes the dialectic of prajñā and dāna through non-abiding giving: "practicing giving with no abode as method" (應無所住行於布施).
+[^3]: P15 *Diamond Sutra Giving Treatise* establishes the dialectic of prajñā and dāna through non-abiding giving: "practicing giving with no abode as method" (應無所住行於布施).
 
 [^4]: P16 *The Silence of the Heart Sūtra* argues that the *Heart Sūtra*'s "no wisdom, no attainment" is the summary statement of the six pāramitās; the absence of giving in the *Heart Sūtra*'s text is an active choice.
 

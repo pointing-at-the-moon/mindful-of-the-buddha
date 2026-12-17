@@ -455,9 +455,9 @@ Schopen, Gregory. *Bones, Stones, and Buddhist Monks: Collected Papers on the Ar
 ### IV. Cross-Reference to Series Papers
 
 - P25 *Samantabhadra's Ten Great Vows: An Introduction*: the vow-king structural operator;the Vow-King’s totalizing function; the Vow-King as the integrating mechanism.
-- P26 *Reverencing Buddhas, Praising Tathāgatas, Cultivating Offerings*:愿1-3 as the body-speech-mind triad.
+- P26 *Reverencing All Buddhas, Praising the Tathāgatas, and Extensively Making Offerings*:愿1-3 as the body-speech-mind triad.
 - P27 *Repenting Karmic Obstructions, Rejoicing in Merit*:愿4-5 as karma's twin wings (減損/增益).
-- P29 *Constantly Following the Buddha, Accommodating Sentient Beings, Universal Dedication*:愿8-10 as the upward-downward + dedication triad.
+- P29 *Constantly Following the Buddha in Study, Accommodating Sentient Beings, Universal Dedication*:愿8-10 as the upward-downward + dedication triad.
 - P24 *The Synthesis from Yongming through Yunqi to Ouyi*: Pure Land-Huayan confluence textual seam.
 - P11 *Holding the Name*:六時禮讚奉請-勸請-讚請三聯 as practical framework.
 

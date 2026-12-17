@@ -378,7 +378,7 @@ This cycle's completion is not an endpoint but a new beginning. The core questio
 
 [^22]: Cf. Fazang's *Prajñāpāramitā-hṛdaya-sūtra-nidāna-vyākhyā-bhāṣyālaṅkāra* T1712 preface. Original basis for the 廣略隨緣 framework.
 
-[^23]: P15 *Diamond Sūtra dāna discourse* (金剛般若波羅蜜經施論), Kumārajīva trans., T0235; P16 *Heart Sūtra Silence dāna discourse* (心經靜默施論), Shi Huijing, CC BY-NC-SA 4.0.
+[^23]: P15 *Diamond Sutra Giving Treatise* (金剛般若波羅蜜經施論), Kumārajīva trans., T0235; P16 *The Silence of the Heart Sūtra* (心經靜默施論), Shi Huijing, CC BY-NC-SA 4.0.
 
 [^24]: Cf. Conze, Edward. *The Prajñāpāramitā Literature*. The Hague: Mouton, 1978. The broad-versus-abbreviated division of prajñāpāramitā literature.
 

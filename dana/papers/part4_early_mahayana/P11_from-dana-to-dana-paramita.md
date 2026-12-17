@@ -328,17 +328,17 @@ Nattier, Jan. *A Few Good Men: The Bodhisattva Path according to The Inquiry of 
 
 **Backward pointers (completed Parts I–III):**
 
-- DANA-P01 *The Three Senses of Dāna*: the semantic field of *dāna* assumed in §I and §II is fixed in P01; not re-exposited here.
-- DANA-P05 *The Ladder of the Velāmasutta*: P11's reading of AN 9.20 implicit in §I is anchored at P05.
-- DANA-P07 *The Fourteen Recipients of the Dakkhiṇāvibhaṅgasutta*: P11's reference to MN 142 / T0026 *juan* 47 as the Āgama-stratum recipient-axis taxonomy is anchored at P07.
-- DANA-P08 *The Three Bases of Meritorious Acting*: the three-fold of *dāna*, *śīla*, and *bhāvanā* assumed in §III is anchored at P08.
+- DANA-P01 *What Dāna Actually Means*: the semantic field of *dāna* assumed in §I and §II is fixed in P01; not re-exposited here.
+- DANA-P05 *The Velāma Sūtra*: P11's reading of AN 9.20 implicit in §I is anchored at P05.
+- DANA-P07 *The Dakkhiṇāvibhaṅga Sutta*: P11's reference to MN 142 / T0026 *juan* 47 as the Āgama-stratum recipient-axis taxonomy is anchored at P07.
+- DANA-P08 *The Three Bases of Meritorious Activity*: the three-fold of *dāna*, *śīla*, and *bhāvanā* assumed in §III is anchored at P08.
 - DANA-P09 *The Saṅgha as a Field of Merit*: the institutionalization of the *cātuddisa saṅgha* assumed in §I is anchored at P09.
 - DANA-P10 *The Emergence of Abhayadāna*: the third slot of the three-gift triad and the *śīla/dāna* interface-derivation thesis are anchored at P10. P11 carries forward P10's open question concerning the *śūnyatā* restructuring of the triad.
 
 **Forward pointers (Part IV and beyond):**
 
 - DANA-P12 *Nāgārjuna's Dāna-Pāramitā Chapter I — The Systematic Articulation of Trimaṇḍala-Śūnya*: takes up the structural unfolding of the three-wheels-emptied operation under T1509's *dāna-pāramitā* chapters proper (*juan* 11–13).
-- DANA-P13 *Nāgārjuna's Dāna-Pāramitā Chapter II — The Sources of Trimaṇḍala-Śūnya*: traces the *prajñāpāramitā* sources behind the three-wheels-emptied formulation.
+- DANA-P13 *The Sources of Trilakṣaṇa-Śūnya*: traces the *prajñāpāramitā* sources behind the three-wheels-emptied formulation.
 
 ---
 

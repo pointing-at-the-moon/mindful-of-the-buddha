@@ -418,10 +418,10 @@ Gregory, Peter N. *Tsung-mi and the Sinification of Buddhism*. Princeton: Prince
 
 ### IV. Cross-Reference to Series Papers
 
-- P26 *Reverencing Buddhas, Praising Tathāgatas, Cultivating Offerings*: vows 1-3 as the three-业合構 structure (body-speech-mind triad).
+- P26 *Reverencing All Buddhas, Praising the Tathāgatas, and Extensively Making Offerings*: vows 1-3 as the three-业合構 structure (body-speech-mind triad).
 - P27 *Repenting Karmic Obstructions, Rejoicing in Merit*: vows 4-5 as karma's twin wings (減損/增益).
 - P28 *Requesting the Turning of the Dharma-wheel, Requesting the Buddhas to Abide*: vows 6-7 as法之久住雙模.
-- P29 *Constantly Following the Buddha, Accommodating Sentient Beings, Universal Dedication*: vows 8-10 as the upward-downward + dedication triad.
+- P29 *Constantly Following the Buddha in Study, Accommodating Sentient Beings, Universal Dedication*: vows 8-10 as the upward-downward + dedication triad.
 - P24 *The Synthesis from Yongming through Yunqi to Ouyi*: the textual seam of Pure Land-Huayan confluence (§三.4 of P25).
 
 ### V. Sūtra & Śāstra Index

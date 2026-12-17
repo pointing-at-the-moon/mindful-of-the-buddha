@@ -206,7 +206,7 @@ But to see how this cart actually moves, one must first unscrew one of its wheel
 ## Cross-References
 
 - **Inherits from:** P01, *What Samādhi Actually Means* (the relation of calm and insight, deferred there to a later chapter and redeemed here); P02, *The Rose-Apple Tree and the Two Teachers* (the wall that the highest formless concentration ≠ liberation, and its closing question, "two roads or two wheels").
-- **Points toward:** P04, *The Four Jhānas and the Four Formless Attainments* (the volume's spine; unscrewing the calm track and raising its scale of graded depth).
+- **Points toward:** P04, *The Four Jhānas and the Formless Attainments* (the volume's spine; unscrewing the calm track and raising its scale of graded depth).
 - **Further on:** the systematisation of calm-and-insight in the Yogācāra line (the nine stages of mental abiding, Part IV); the systematisation of concentration and the momentary-/access-concentration dispute over wisdom-liberation (Part III); the practice of insight itself (a later series).
 - **Long-range lock:** the volume's closing chapter redeems the asymmetry that "concentration must return to wisdom, and even the deepest concentration is ungraspable."
 

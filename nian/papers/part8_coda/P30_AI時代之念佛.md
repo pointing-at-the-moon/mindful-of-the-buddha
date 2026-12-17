@@ -418,8 +418,8 @@ NIAN 終卷之事到此為止。念佛仍是念佛。AI 在側之 2026 年，末
 本篇與前後論文之教證連結如下。
 
 **NIAN 系列內**：
-- P22《淨土祖師 II：善導之名號安立》：本論 §3.5 引「上盡一形下收十念」為 floor 之教義配置；持名信仰之教門 architecture 為 P22 主場，本論不重展。
-- P25《普賢十大願：總序》、P26-P29《十大願分論》：法界念佛之 totalisation 為 Part VII 主場，本論收於「念-lineage 全書」之 retrospective gesture，不重 derive。
+- P22《淨土祖師之二》：本論 §3.5 引「上盡一形下收十念」為 floor 之教義配置；持名信仰之教門 architecture 為 P22 主場，本論不重展。
+- P25《普賢十大願·導論》、P26-P29《十大願分論》：法界念佛之 totalisation 為 Part VII 主場，本論收於「念-lineage 全書」之 retrospective gesture，不重 derive。
 - P29《常隨佛學・恆順眾生・普皆迴向》：上承下化之收攝三聯為 P29 主場；本論承 P29 結尾之 forward hook（「全書 1-30 之念-lineage 在 AI 時代如何仍是『念』？」），翻為當代問之入口。
 - P31《念佛的內部步驟》：全書 retrospective、念佛內部結構釐清、與讀者下手處屬 P31 主場，本論留為開放 forward reference。
 

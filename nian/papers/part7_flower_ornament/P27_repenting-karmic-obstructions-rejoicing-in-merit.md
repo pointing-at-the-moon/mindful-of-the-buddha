@@ -506,9 +506,9 @@ Stevenson, Daniel B. "Protocols of Power: Tz'u-yün Tsun-shih and the Sung Dynas
 ### IV. Cross-Reference to Series Papers
 
 - P25 *Samantabhadra's Ten Great Vows: An Introduction*: the vow-king structural operator;愿王整体化.
-- P26 *Reverencing Buddhas, Praising Tathāgatas, Cultivating Offerings*:愿1-3三業合構; the body-speech-mind triad.
+- P26 *Reverencing All Buddhas, Praising the Tathāgatas, and Extensively Making Offerings*:愿1-3三業合構; the body-speech-mind triad.
 - P28 *Requesting the Turning of the Dharma-wheel, Requesting the Buddhas to Abide*:愿6+7 as法之久住雙模; follows愿4-5.
-- P29 *Constantly Following the Buddha, Accommodating Sentient Beings, Universal Dedication*:愿8-10 as the upward-downward + dedication triad.
+- P29 *Constantly Following the Buddha in Study, Accommodating Sentient Beings, Universal Dedication*:愿8-10 as the upward-downward + dedication triad.
 - P24 *The Synthesis from Yongming through Yunqi to Ouyi*: 永明—雲棲—蕅益合流; Pure Land-Huayan confluence.
 - P16 *Confession as Buddha Recollection*: Zhiyi's repentance liturgy as structural tool.
 
@@ -527,7 +527,7 @@ Stevenson, Daniel B. "Protocols of Power: Tz'u-yün Tsun-shih and the Sung Dynas
 | 大智度論 | 《大智度論》 | 龍樹造、鳩摩羅什譯 | T1509 | 25 |
 | 中論 | 《中論》 | 龍樹造、鳩摩羅什譯 | T1564 | 30 |
 | 成唯識論 | 《成唯識論》 | 護法等造、玄奘譯 | T1585 | 31 |
-| 三論疏 | 《三論疏》 | 吉藏撰 | T1824/1827 | 42 |
+| 三論疏 | 《中觀論疏》／《百論疏》 | 吉藏撰 | T1824/1827 | 42 |
 | 摩訶止觀 | 《摩訶止觀》 | 智顗講、灌頂筆錄 | T1911 | 46 |
 | 法華懺儀 | 《法華三昧懺儀》 | 智顗撰 | T1941 | 46 |
 | 往生禮讚偈 | 《往生禮讚偈》 | 善導集記 | T1980 | 47 |

@@ -409,13 +409,13 @@ Wittgenstein, Ludwig. *Philosophische Untersuchungen / Philosophical Investigati
 
 **Backward pointers (completed Parts I–III):**
 
-- DANA-P01 *The Three Senses of Dāna*: the semantic field of *dāna* assumed in §I is fixed in P01; not re-exposited here.
-- DANA-P02 *Cāga as a Stream-Entry Factor*: P10's mechanism anchors in §2.2 do *not* follow P02's moral-psychological path via *cāga*; P02 holds the home-court on *cāga* as a factor of stream-entry.
-- DANA-P03 *Recollection of Giving among the Six Recollections*: P10 does not engage the analysis of *cāgānussati* and its objects.
+- DANA-P01 *What Dāna Actually Means*: the semantic field of *dāna* assumed in §I is fixed in P01; not re-exposited here.
+- DANA-P02 *Cāga as a Faculty of Stream-Entry*: P10's mechanism anchors in §2.2 do *not* follow P02's moral-psychological path via *cāga*; P02 holds the home-court on *cāga* as a factor of stream-entry.
+- DANA-P03 *Cāga as an Object of Recollection*: P10 does not engage the analysis of *cāgānussati* and its objects.
 - DANA-P04 *The Eight Bases of Giving*: P10 §III does not re-exposit the motive-axis of the eight-base taxonomy.
-- DANA-P05 *The Ladder of the Velāmasutta*: P10 §2.1 cites AN 9.20 only as an ascending-series anchor; the home-court of the ascending-series structure is P05.
-- DANA-P06 *The Present-Life Fruit of the Sīhasutta*: P10 does not engage the *sandiṭṭhika* (directly visible in the present life) four-plus-one temporal axis.
-- DANA-P07 *The Fourteen Recipients of the Dakkhiṇāvibhaṅgasutta*: P10 §3.1 cites MN 142 / T0026 *juan* 47 only to establish the closure of the recipient-axis; the home-court of the fourteen-field re-ranking is P07.
+- DANA-P05 *The Velāma Sūtra*: P10 §2.1 cites AN 9.20 only as an ascending-series anchor; the home-court of the ascending-series structure is P05.
+- DANA-P06 *The Sīha Sutta*: P10 does not engage the *sandiṭṭhika* (directly visible in the present life) four-plus-one temporal axis.
+- DANA-P07 *The Dakkhiṇāvibhaṅga Sutta*: P10 §3.1 cites MN 142 / T0026 *juan* 47 only to establish the closure of the recipient-axis; the home-court of the fourteen-field re-ranking is P07.
 - DANA-P08 *Three Bases of Meritorious Activity*: P10 §3.1 cites AN 8.36 only as the baseline three-parallel (*dāna* / *sīla* / *bhāvanā*); P08 holds the home-court as the closing container of Part II. P08 and P10 collaborate at this juncture: P08 establishes the parallel-separation, P10 reads AN 8.39's transgressive lexicalizing move.
 - DANA-P09 *The Saṅgha as a Field of Merit*: P10 §I carries forward from P09's institutionalization of *cātuddisa saṅgha* property; P09 establishes *cātuddisa saṅgha* as the class-beneficiary for material giving, and P10 inherits the "city where fearlessness is given" idiom as the social-idiom face of this institutional material-gift field, pivoting to non-material giving.
 
@@ -424,7 +424,7 @@ Wittgenstein, Ludwig. *Philosophische Untersuchungen / Philosophical Investigati
 - DANA-P11 *From Dāna to Dāna-pāramitā*: P10's §3.4 and §VI open-question constitute the philological groundwork for P11 — the three-wheel-emptying calculus can operate only on the content-axis; P11 will address the *śūnyatā* restructuring of the triad within the *pāramitā* system.
 - DANA-P12–P13 *Nāgārjuna on Dāna*: P10 §2.5 and §3.3 cite T1509 strictly within *juan* 14's first-appearance of the triad and *juan* 81's "mutual inclusion" chapter; the full exposition of *dāna-pāramitā* is deferred to P12–P13.
 - DANA-P14 *The Dāna Chapter of the Bodhisattva-bhūmi*: P10 does not expound the ninefold giving; the *Yogācārabhūmi*'s elaborate *dāna*-taxonomy is the home-court of P14.
-- DANA-P15 *Non-Abiding Giving in the Diamond Sūtra*: P10 does not expound "giving without abiding anywhere"; the integration of *dāna* and emptiness in the *Vajracchedikā* is the home-court of P15.
+- DANA-P15 *Diamond Sutra Giving Treatise*: P10 does not expound "giving without abiding anywhere"; the integration of *dāna* and emptiness in the *Vajracchedikā* is the home-court of P15.
 - DANA-P20–P22 *Body-Giving in the Lotus Sūtra*: P10 does not engage body-life giving; the body-offering narratives across the *Lotus*'s chapters are the home-court of P20–P22.
 - DANA-P24–P25 *Samantabhadra's Vast Offerings*: P10's "city where fearlessness is given" idiom does not extend into the *Avataṃsaka*'s Dharmadhātu-scale offering; the third of Samantabhadra's ten great vows ("vast-offering cultivation") is the home-court of P24–P25.
 

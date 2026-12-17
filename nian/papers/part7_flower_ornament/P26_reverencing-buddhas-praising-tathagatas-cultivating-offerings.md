@@ -478,7 +478,7 @@ Sharf, Robert H. "Ritual." In *Critical Terms for the Study of Buddhism*, edited
 - P25 *Samantabhadra's Ten Great Vows: An Introduction*: the vow-king (願王) structural operator and the four-exhaustion-four-inexhaustion closure formula.
 - P27 *Repenting Karmic Obstructions, Rejoicing in Merit*:vows 4–5 following vows 1–3; karma’s two wings.
 - P28 *Requesting the Turning of the Dharma-wheel, Requesting the Buddhas to Abide*:vows 6–7 as the dual modes by which the Dharma endures.
-- P29 *Constantly Following the Buddha, Accommodating Sentient Beings, Universal Dedication*:愿8-10 as the upward-downward + dedication triad.
+- P29 *Constantly Following the Buddha in Study, Accommodating Sentient Beings, Universal Dedication*:愿8-10 as the upward-downward + dedication triad.
 - P11 *Holding the Name*: six times of reverence-praise (六時禮讚) as practical framework.
 
 ### V. Sūtra & Śāstra Index

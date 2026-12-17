@@ -275,7 +275,7 @@ Three correctives run through the paper:
 
 **Forward to Part IX.** Part IX (P29–P31) will carry giving out of the scriptural corpus and into the modern diagnosis — a diagnosis adjacent to McMindfulness, of giving as transactionalized — together with the AI coda and the volume's general close.
 
-**Forward to the Śīla volume.** And as the DĀNA volume turns toward its own closure, the seam to Volume 3 *śīla* has already been anchored — the Mahādeva passage from the polyphony of the fifty-three teachers (treated in P27) marks the point where giving hands off to the perfection of precepts; the present paper, the penultimate piece of Volume 2 DĀNA, therefore gestures not only toward this volume's own destination but also across the seam, toward Volume 3.
+**Forward to the Śīla volume.** And as the DĀNA volume turns toward its own closure, the seam to Volume 4 *śīla* has already been anchored — the Mahādeva passage from the polyphony of the fifty-three teachers (treated in P27) marks the point where giving hands off to the perfection of precepts; the present paper, the penultimate piece of Volume 2 DĀNA, therefore gestures not only toward this volume's own destination but also across the seam, toward the Śīla volume.
 
 ---
 
@@ -403,7 +403,7 @@ Vaidya, P. L., ed. *Gaṇḍavyūha-sūtra*. Darbhanga: Mithila Institute, 1960.
 
 **Forward to Part IX (closure of the DĀNA volume):** P29 the modern diagnosis + P30 the AI coda + P31 the volume's general close. **Note:** the closure of the "Entry into the Dharma-Realm" (P28) is *paper-level* (Part VIII closer), distinct in level from the *volume-level* closure of the DĀNA volume (Part IX P29–P31); §VI of the present paper has made this distinction explicit.
 
-**Forward to Volume 3 (ŚĪLA):** The passage on the twenty-third spiritual friend, the Great Deity, where the perfection of giving is named alongside the perfection of precepts (the cross-volume seam already handled in P27), is restated here in a single sentence: this volume's closure also points toward the entry-gate of Volume 3 on the perfection of precepts.
+**Forward to Volume 4 (ŚĪLA):** The passage on the twenty-third spiritual friend, the Great Deity, where the perfection of giving is named alongside the perfection of precepts (the cross-volume seam already handled in P27), is restated here in a single sentence: this volume's closure also points toward the entry-gate of Volume 4 on the perfection of precepts.
 
 ---
 

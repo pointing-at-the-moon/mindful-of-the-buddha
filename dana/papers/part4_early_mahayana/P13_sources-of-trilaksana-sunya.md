@@ -346,7 +346,7 @@ This paper hands off to P14: how does T1604's "three-wheel purification" further
 
 ### Forward pointers (Part IV and beyond)
 
-- DANA-P14 *Nāgārjuna's Treatise on Giving II — The Yogācāra Counter-Construction*: Takes up T1604's "three-wheel purification" and develops it into the complete Yogācāra dāna framework (T1579 nine types of giving).
+- DANA-P14 *The Nine Characteristics of Giving*: Takes up T1604's "three-wheel purification" and develops it into the complete Yogācāra dāna framework (T1579 nine types of giving).
 
 ### Cross-series pointers
 

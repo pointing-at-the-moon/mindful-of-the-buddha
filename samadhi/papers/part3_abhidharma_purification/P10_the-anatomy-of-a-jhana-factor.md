@@ -338,7 +338,7 @@ To close, the whole chapter can be gathered into a single line. The four jhānas
 
 ## Cross-References
 
-- **P04, *The Four Jhānas and the Four Formless Attainments*:** the construction of the four-jhāna ladder and the layer-by-layer falling-away 5→4→3→2 — not re-walked here; the stock formula is quoted only to mark the verbs of falling-away.
+- **P04, *The Four Jhānas and the Formless Attainments*:** the construction of the four-jhāna ladder and the layer-by-layer falling-away 5→4→3→2 — not re-walked here; the stock formula is quoted only to mark the verbs of falling-away.
 - **P07, *The Concentration Factor among the Seven Awakening-Factors*:** the place of rapture and tranquillity as awakening-factors leading toward nibbāna — held off here; this chapter treats them only as jhāna-factors / in the arising of concentration.
 - **P09, *The Forty Meditation-Objects: A Taxonomy*:** the axis of the person (object matched to temperament) — the preceding chapter; this chapter is the axis of the factor.
 - **P11:** the axis of the nature of concentration — what attaining absorption itself consists in, and the two-school dispute over it — teed at this chapter's close.

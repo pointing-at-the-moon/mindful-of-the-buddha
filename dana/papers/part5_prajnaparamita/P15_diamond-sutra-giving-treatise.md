@@ -487,7 +487,7 @@ T0235 closes with "not grasping marks, thus and so immovable" -- this is the con
 | DANA-P04 | Giving in the four *grahyas* | P15's altruistic framework |
 | DANA-P05 | Material giving, teaching giving, fearlessness giving | P15's teaching-giving surpasses seven jewels |
 | DANA-P06 | The position of giving-pāramitā in the six pāramitās | P15 encompassing the six pāramitās through dāna |
-| **DANA-P15** | **The Diamond Sūtra's Non-abiding Giving and Empty Merit** | **This paper** |
+| **DANA-P15** | **Diamond Sutra Giving Treatise** | **This paper** |
 
 ### Six Practice Gates Series
 
