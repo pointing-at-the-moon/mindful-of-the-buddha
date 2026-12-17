@@ -342,14 +342,14 @@ One open question is left for the reader and for subsequent papers: if the stabl
 
 - **SĪLA-P09** (Part III #1, immediately prior): *Architecture of the Pāṭimokkha — A Self-Legislating Casuistic Case Law*. The single-tradition architectural reading of the *Pāṭimokkha* as a self-legislating casuistic case law. The present paper extends that reading from single-tradition architecture to the cross-tradition synchronic comparison at the five-recension array. P09's *Suttavibhaṅga*-versus-*Pāṭimokkha* intra-tradition split corresponds, in the present paper, to the T1451-versus-T1443 intra-tradition register-split within Mūlasarvāstivāda (§3.2).
 - **SĪLA-P08** (Part II SEALED): *Sīla-gandha — The Fragrance That Travels Against the Wind*. AN 4.245 / AN 11.1 cross-paper anchor carry. The outward social-domain framing of *sīla* at the lay–*saṅgha* interface is the complement to the inward monastic-internal frame of the *Vinaya* explored here.
-- **SĪLA-P07** (Part II): *Uposatha and the Genius of Intermittent Monasticism*. AN 11.1 cross-paper anchor carry; the fortnightly-recitation institutional frame.
-- **SĪLA-P01** (Part I opener): *What Sīla Actually Means*. The three-axis (Pāli / Sanskrit / Chinese) reading foundation on which the present paper's five-recension comparison rests.
+- **SĪLA-P07** (Part II): *The Uposatha and the Genius of Intermittent Monasticism*. AN 11.1 cross-paper anchor carry; the fortnightly-recitation institutional frame.
+- **SĪLA-P01** (Part I opener): *Three Axes of Sīla*. The three-axis (Pāli / Sanskrit / Chinese) reading foundation on which the present paper's five-recension comparison rests.
 
 ### Within-volume forward links (SĪLA later papers)
 
-- **SĪLA-P11** (Part III #3, immediately next): *The Second Council and the Devadatta Episodes*. The present paper focuses on synchronic structure; P11 turns to the diachronic narrative axis — the Second Council at Vaiśālī and the Mūlasarvāstivāda–Pāli inversion of the fifth of Devadatta's five demands (T1450 fascicle 10 "dwelling in village dwellings" against the Pāli forest-only requirement).
-- **SĪLA-P12** (Part IV opener): *The Threefold Pure Precept-Collection*. The three-restraint architecture (*saṃvara-śīla* / *kuśaladharma-saṃgrāhaka-śīla* / *sattvārthakriyā-śīla*); P09's eightfold *prātimokṣa-saṃvara* and the present paper's cross-recension *prātimokṣa* stability together form the *saṃvara-śīla* foundation rung.
-- **SĪLA-P17** (Part V): *Daoxuan's Sifenlü Xingshichao Unfolded*. The present paper engages Daoxuan only at the cross-recension comparative-method layer; P17 is the venue for Daoxuan's full *Vinaya*-compendium exegesis.
+- **SĪLA-P11** (Part III #3, immediately next): *Two Sangha Crises and the Mechanism of Boundary-Renegotiation*. The present paper focuses on synchronic structure; P11 turns to the diachronic narrative axis — the Second Council at Vaiśālī and the Mūlasarvāstivāda–Pāli inversion of the fifth of Devadatta's five demands (T1450 fascicle 10 "dwelling in village dwellings" against the Pāli forest-only requirement).
+- **SĪLA-P12** (Part IV opener): *The Three-Body Architecture of Bodhisattva Sīla*. The three-restraint architecture (*saṃvara-śīla* / *kuśaladharma-saṃgrāhaka-śīla* / *sattvārthakriyā-śīla*); P09's eightfold *prātimokṣa-saṃvara* and the present paper's cross-recension *prātimokṣa* stability together form the *saṃvara-śīla* foundation rung.
+- **SĪLA-P17** (Part V): *Daoxuan's Vinaya Compendium as the Source*. The present paper engages Daoxuan only at the cross-recension comparative-method layer; P17 is the venue for Daoxuan's full *Vinaya*-compendium exegesis.
 
 ### Cross-volume polyphony anchors
 

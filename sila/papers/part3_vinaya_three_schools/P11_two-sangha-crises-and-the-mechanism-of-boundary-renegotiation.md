@@ -349,19 +349,19 @@ A final note. Yijing's seventh-century recommendation — to verify by the *Vina
 
 ### Part III internal
 
-- **P9** (*The Architecture of the* Pātimokkha) — single-tradition self-legislating casuistic case-law; Part III's first paper. The present paper's §VI retrospect of Part III references P9 as the recension-internal layer of the volume's *Vinaya* method.
+- **P9** (*Architecture of the* Pāṭimokkha) — single-tradition self-legislating casuistic case-law; Part III's first paper. The present paper's §VI retrospect of Part III references P9 as the recension-internal layer of the volume's *Vinaya* method.
 - **P10** (*Three Vinaya Lineages in Conversation*) — synchronic five-recension comparison of the eight *garudhammas*' placement; Part III's second paper and the present paper's direct predecessor. P10's *stable-core / variable-periphery* finding parallels the present paper's *judgment-core / ordering-variance* finding on the *dasa-vatthūni*; P10's *Mūlasarvāstivāda double-register* finding is a structural cousin to the present paper's *Mūlasarvāstivāda cluster non-monolithic* finding on T1450 fascicle 10. P10 §VI's forward-link to P11 is honoured here in §I as the synchronic-to-diachronic axis-pivot.
 
 ### Forward-link within the volume
 
-- **P12** (*The Three-fold Ethical Scheme of the Bodhisattva — Triśīla and the Three-Body Architecture*) — opens Part IV. The present paper's §VI forward-link prepares the Mahāyāna reframing of the *saṅgha*-boundary question as the bodhisattva's three-fold ethical question. *Triśīla* / 三聚淨戒 territory is reserved to P12; the present paper invokes it only as forward-link, not as in-scope material.
+- **P12** (*The Three-Body Architecture of Bodhisattva Sīla*) — opens Part IV. The present paper's §VI forward-link prepares the Mahāyāna reframing of the *saṅgha*-boundary question as the bodhisattva's three-fold ethical question. *Triśīla* / 三聚淨戒 territory is reserved to P12; the present paper invokes it only as forward-link, not as in-scope material.
 - **P16–P18** (Daoxuan *jietigui* architecture) — the *Vinaya*-substance ontology is reserved to these papers. The present paper's §V uses Daoxuan in the register of *mechanism-classifier*, not as ontologist; the eighteen-point taxonomy of nine deviations / nine correctitudes is invoked only by taxonomic name, without expansion.
 - **P24** (Śūraṅgama Four-fold Pure Instruction) — the *sīla*-to-*dhyāna* transition territory. The present paper's §VI extension of "boundary from intra-*saṅgha* procedural to bodhisattva cross-realm ethical" is one step preparatory to the further extension treated in P24.
 
 ### Volume-internal
 
-- **SĪLA Part II** (P7 *Uposatha and the Genius of Intermittent Monasticism*; P8 *Sīlagandha — the Fragrance That Travels Against the Wind*) — AN 11.1's *kimatthiya* eleven-link chain placing *sīla* at the head of the path to wisdom is canonical ground shared across the *Vinaya*-lineages; the present paper's *Vinaya*-diachronic reading rests on the *sikkhā* axis presented in Part II.
-- **SĪLA Part I** (P1 *What* Sīla *Actually Means*) — the volume's three-axis foundational reading.
+- **SĪLA Part II** (P7 *The Uposatha and the Genius of Intermittent Monasticism*; P8 *Sīla-gandha*) — AN 11.1's *kimatthiya* eleven-link chain placing *sīla* at the head of the path to wisdom is canonical ground shared across the *Vinaya*-lineages; the present paper's *Vinaya*-diachronic reading rests on the *sikkhā* axis presented in Part II.
+- **SĪLA Part I** (P1 *Three Axes of* Sīla) — the volume's three-axis foundational reading.
 
 ### Cross-volume
 

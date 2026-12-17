@@ -276,7 +276,7 @@ A closing image. The tenth mode of *pariśuddhi-śīla*, "no loss of what was fi
 
 ### Within Volume IV SĪLA
 
-- **SILA-P15** *The Yingluo Sūtra and the East Asian Receiving-Architecture* — direct successor; how the nine-fold / three-cluster lands in China as the prototype of an ordination liturgy (the open question on which the present paper closes).
+- **SILA-P15** *Receiving as Gate* — direct successor; how the nine-fold / three-cluster lands in China as the prototype of an ordination liturgy (the open question on which the present paper closes).
 - **SILA-P16–P18** *The Precept-Substance Studies* — the precept-substance (戒體) dimension of *svabhāva-śīla*'s "reception from another" is deliberately *not* opened in the present paper; it is reserved for these dedicated papers.
 - **SILA-P23** *Three-Circle Emptiness Applied to Sīla* — the *trimaṇḍala-pariśuddhi* analysis of śīla lies outside the present paper's scope.
 

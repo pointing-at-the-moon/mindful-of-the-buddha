@@ -386,15 +386,15 @@ P11 closed Part III of this volume by reading the *śrāvaka*-internal historica
 ### Part IV internal (this paper's volume position)
 
 - **P11** (*Two Sangha Crises and the Mechanism of Boundary-Renegotiation*) — Part III's concluding paper, treating the diachronic *śrāvaka*-internal crises of Vesālī and Devadatta as paradigms of procedural boundary-renegotiation and foundational-posture conflict. The present paper's §I opens Part IV by reframing the boundary question itself: from the procedural-boundary question that P11 closes upon to the three-dimensional architectural design that P12 advances.
-- **P13** (*Śīla-Pāramitā in the Mahāprajñāpāramitā-śāstra*) — the present paper's structural argument establishes the three-cluster framework; P13 takes up the question of how the bodhisattva precepts become a *pāramitā* (a perfection of the bodhisattva path), the central concern of T1509 *Mahāprajñāpāramitā-śāstra*. The present paper's §V records T1509's structural absence from the three-cluster framework precisely as preparation for the P13 treatment of T1509's distinct *śīla-pāramitā* discussion.
-- **P14** (*The Nine Precept-Categories of the Bodhisattvabhūmi Śīlapaṭala*) — the present paper's three-cluster framework serves as the framing structure within which the nine-fold *navavidha-śīla* taxonomy operates. P14 will develop the nine subdivisions within the three-fold frame established here.
-- **P15** (*The Pusa Yingluo Benyejing and the East Asian Ordination Architecture*) — the present paper's record of T1485's distinct ordering (§3.4) will be developed in full in P15's treatment of T1485.
+- **P13** (*Nāgārjuna on Śīla-Pāramitā*) — the present paper's structural argument establishes the three-cluster framework; P13 takes up the question of how the bodhisattva precepts become a *pāramitā* (a perfection of the bodhisattva path), the central concern of T1509 *Mahāprajñāpāramitā-śāstra*. The present paper's §V records T1509's structural absence from the three-cluster framework precisely as preparation for the P13 treatment of T1509's distinct *śīla-pāramitā* discussion.
+- **P14** (*The Bodhisattvabhūmi Chapter on Sīla*) — the present paper's three-cluster framework serves as the framing structure within which the nine-fold *navavidha-śīla* taxonomy operates. P14 will develop the nine subdivisions within the three-fold frame established here.
+- **P15** (*Receiving as Gate*) — the present paper's record of T1485's distinct ordering (§3.4) will be developed in full in P15's treatment of T1485.
 
 ### Volume-internal (Volume IV SĪLA)
 
-- **SĪLA Part I** (P1 *What* Sīla *Actually Means*) — the volume's foundational reading of the term *śīla*. The present paper's three-fold structural design of bodhisattva ethics builds upon the volume's foundational understanding.
-- **SĪLA Part II** (P7 *Uposatha and the Genius of Intermittent Monasticism*; P8 *Sīlagandha — the Fragrance That Travels Against the Wind*) — the *śīla* axis of the Pāli-canonical foundation; the present paper presupposes the Pāli-canonical grounding established in Part II.
-- **SĪLA Part III** (P9 *The Architecture of the* Pātimokkha; P10 *Three Vinaya Lineages in Conversation*; P11 *Two Sangha Crises and the Mechanism of Boundary-Renegotiation*) — the *śrāvaka*-internal *Vinaya* literature treated in Part III is what the present paper, opening Part IV, brings into the Mahāyāna structural reframing.
+- **SĪLA Part I** (P1 *Three Axes of* Sīla) — the volume's foundational reading of the term *śīla*. The present paper's three-fold structural design of bodhisattva ethics builds upon the volume's foundational understanding.
+- **SĪLA Part II** (P7 *The Uposatha and the Genius of Intermittent Monasticism*; P8 *Sīla-gandha*) — the *śīla* axis of the Pāli-canonical foundation; the present paper presupposes the Pāli-canonical grounding established in Part II.
+- **SĪLA Part III** (P9 *Architecture of the* Pāṭimokkha; P10 *Three Vinaya Lineages in Conversation*; P11 *Two Sangha Crises and the Mechanism of Boundary-Renegotiation*) — the *śrāvaka*-internal *Vinaya* literature treated in Part III is what the present paper, opening Part IV, brings into the Mahāyāna structural reframing.
 
 ### Cross-volume
 

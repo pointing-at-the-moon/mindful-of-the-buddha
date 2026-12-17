@@ -319,7 +319,7 @@ One thing must finally be set down affirmatively. The *Yingluo* and the *Brahmā
 ### Within Volume IV SĪLA, preceding
 
 - **SILA-P12** *The Three-Body Architecture of Bodhisattva Sīla* — the home subject for the detailed analysis of the *content* of the three clusters; the present paper takes only their name, order, and term-history as background, and does not restate the content of the three clusters.
-- **SILA-P14** *The Bodhisattvabhūmi Chapter on Śīla* — the home subject for the four qualities of *svabhāva-śīla* and the foremost quality, "reception from another"; the present paper makes "reception from another" the hinge of P14↔P15 (§3.4).
+- **SILA-P14** *The Bodhisattvabhūmi Chapter on Sīla* — the home subject for the four qualities of *svabhāva-śīla* and the foremost quality, "reception from another"; the present paper makes "reception from another" the hinge of P14↔P15 (§3.4).
 - (SILA-P13 *Nāgārjuna on Śīla-Pāramitā* — not cross-referenced here; a different axis.)
 
 ### Within Volume IV SĪLA

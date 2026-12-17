@@ -180,8 +180,8 @@ As to the open question: the practice-precept disclosed by the "Chapter on Peace
 - **SĪLA P12 (the three-fold pure precepts)** — the correspondence precept-by-restraint ≈ the precept of restraint, precept-by-action ≈ the precept of cultivating-good; that paper owns it, cited here in one line, undeveloped.
 
 **Read alongside (other volumes · cited by reference here, undeveloped)**
-- **DĀNA P22 *Sadāparibhūta's Bodily Prostration*** — Zhiyi's three-track correlation of "the robe and the seat of the Tathāgata," and the unfolding of the vow-peaceful-practice into Sadāparibhūta; that paper owns it.
-- **KSAMA P13 *The Lotus-Samādhi Rite of Repentance* / NIAN P23 (the four samādhis)** — the peaceful practices' inclusion in the half-walking-half-sitting / Lotus-samādhi; those papers own it.
+- **DĀNA P22 *Sadāparibhūta*** — Zhiyi's three-track correlation of "the robe and the seat of the Tathāgata," and the unfolding of the vow-peaceful-practice into Sadāparibhūta; that paper owns it.
+- **KSAMA P13 *The Lotus Samādhi Repentance Rite* / NIAN P23 (the four samādhis)** — the peaceful practices' inclusion in the half-walking-half-sitting / Lotus-samādhi; those papers own it.
 - **NIAN P15** — the precept-marks and precept-essence of the *Brahmā-Net Sūtra*'s ten major and forty-eight minor precepts; that paper owns it.
 
 **Pointing ahead**

@@ -340,7 +340,7 @@ A methodological hallmark of this project is to mark, in each paper, the red lin
 
 ### Within Volume IV SĪLA
 
-- **SILA-P18** *Precept-Substance and the Afflicted Mind* — the seed / perfuming / *manas* / transformation-of-the-basis mechanics of the substance-received; the present paper states only that the substance is founded at receiving and actualized through following, deferring the deeper seed-mechanics to P18.
+- **SILA-P18** *Precept-Substance and Manas* — the seed / perfuming / *manas* / transformation-of-the-basis mechanics of the substance-received; the present paper states only that the substance is founded at receiving and actualized through following, deferring the deeper seed-mechanics to P18.
 
 ### Cross-paper recurring anchors
 

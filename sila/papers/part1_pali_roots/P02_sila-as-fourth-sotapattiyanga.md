@@ -439,7 +439,7 @@ The paper points forward in three directions. P03 will take *sīlānussati* as i
 
 ### Antecedent
 
-- **P01 *What Sīla Actually Means*** §VI — citing AN 11.1's closing line "*kusalāni sīlāni anupubbena aggāya parentī*" ("skillful ethics gradually lead up to the highest"). The present paper §VI echoes that closing and adds the mirror-reverse SN 55.40 chain.
+- **P01 *Three Axes of Sīla*** §VI — citing AN 11.1's closing line "*kusalāni sīlāni anupubbena aggāya parentī*" ("skillful ethics gradually lead up to the highest"). The present paper §VI echoes that closing and adds the mirror-reverse SN 55.40 chain.
 
 ### Subsequent
 
