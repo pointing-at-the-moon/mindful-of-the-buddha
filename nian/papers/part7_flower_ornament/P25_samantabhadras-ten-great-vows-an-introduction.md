@@ -126,9 +126,9 @@ A methodological aside is owed at this point. The order of enumeration — rever
 
 The second layer requires stepping back into the *Entering the Dharmadhātu* chapter (*Gaṇḍavyūha*) of the *Avataṃsaka* as a whole. The eighty-fascicle recension (T0279) places this chapter in its final nine fascicles, narrating the journey of the youth Sudhana, who after generating the awakening-mind under Mañjuśrī travels southward to visit fifty-three teachers — the monk Meghaśrī, the monk Sāgaramegha, the monk Supratiṣṭhita, the elder Megha, the lay-elder Vimuktika, and so on — culminating in encounters with Maitreya, with Mañjuśrī once again, and finally with Samantabhadra. This fifty-three-visit sequence is not arbitrarily ordered. Chengguan, in his *Great Commentary*, writes:
 
-> "The three pairs are all displayed: agent and patient, understanding and practice, principle and wisdom. Mañjuśrī presides over wisdom; Samantabhadra presides over practice. Two saints, three pairs — exhaustive of all."[^7]
+> "The assemblies here do not go beyond Mañjuśrī and Samantabhadra. … Three pairs are set out in brief. First, as agent and object paired: Samantabhadra represents the dharma-realm that is relied upon … Mañjuśrī represents the mind that is able to believe. … Second, as understanding and practice paired: Samantabhadra represents the myriad practices that are given rise to … Mañjuśrī represents the understanding that is able to give rise to them. … Third, as principle and wisdom paired: Samantabhadra is the dharma-realm that is realized … Mañjuśrī is the great wisdom that is able to realize it."[^7]
 
-Mañjuśrī presides over wisdom; Samantabhadra over practice. Sudhana begins with Mañjuśrī (wisdom) and culminates with Samantabhadra (practice). The fifty-three-visit trajectory is, in this reading, the architectural arc *from wisdom-as-beginning to practice-as-completion* — and the fifty-three encounters between are stages in the unfolding of wisdom into practice.
+In all three pairs Mañjuśrī stands on the side of what is *able*: the mind able to believe, the understanding able to give rise to practice, the great wisdom able to realize. Samantabhadra stands on the side of what is relied upon, given rise to, and realized: the dharma-realm and the myriad practices. Chengguan adduces Sudhana's own course as evidence: Sudhana first generates the great mind on seeing Mañjuśrī, and only after seeing Mañjuśrī a second time does he see Samantabhadra. The fifty-three-visit trajectory is, in this reading, an arc from the able to what it enters: Mañjuśrī's faith, understanding, and wisdom at the beginning, Samantabhadra's dharma-realm and myriad practices at the end, and the fifty-three encounters between as stages in the unfolding from one to the other.
 
 The eighty-fascicle recension's closing of the chapter, after Samantabhadra's display of countless wonders, opens onto the gestalt phrase *the ocean of Samantabhadra's practice-vows*. The sūtra further declares:
 
@@ -355,7 +355,7 @@ The closing verses of fascicle forty supply the introduction's final word. Mañj
 
 [^6]: T10.0844c07–11 (T0293 fascicle 40, the vow of reverence). The closure-formula recurs at the end of each of the ten vows, ten times in all.
 
-[^7]: Chéngguān (澄觀), *Mahāvaipulya-buddhāvataṃsaka-sūtra-vyākhyāna*, T35.0918a09–22 (T1735 fascicle 60).
+[^7]: Chéngguān (澄觀), *Mahāvaipulya-buddhāvataṃsaka-sūtra-vyākhyāna*, T35.0918a08–21 (T1735 fascicle 55).
 
 [^8]: T0279 *Entering the Dharmadhātu* chapter, the *Samantabhadra's pure buddha-field* passage (CBETA T10.0440 region; precise page-and-line).
 

@@ -168,7 +168,7 @@ Watching the *huatou* is not the watching of the word "*wú*," but the turning o
 
 [^12]: *Essentials of Chan of Chan Master Gaofeng Yuanmiao*, Zokuzōkyō vol. 70, no. X1401, p. 0711b14.
 
-[^13]: *The Gateless Barrier*, case one, Taishō vol. 48, no. T2005, p. 0293a02–a06.
+[^13]: *The Gateless Barrier*, case one, Taishō vol. 48, no. T2005, p. 0292c23–0293a06.
 
 [^14]: For Huineng's repudiation of "fixing the mind and contemplating stillness is a disease, not Chan," see this Part's P23. This paper cites it in contrast and does not restate the text.
 

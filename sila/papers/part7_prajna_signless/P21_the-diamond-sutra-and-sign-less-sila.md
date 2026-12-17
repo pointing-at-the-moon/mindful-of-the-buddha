@@ -111,7 +111,7 @@ Enter the first division of the *Mahāprajñāpāramitā*, and the treatment of 
 
 > 復次，舍利子！諸菩薩摩訶薩修行淨戒波羅蜜多時，以應一切智智心，而修淨戒波羅蜜多，以無所得而為方便，與一切有情同共迴向阿耨多羅三藐三菩提，於淨戒法住如幻、如夢、如像、如響、如光影、如空花、如尋香城、如變化事想，於清淨戒不恃不著，於破戒惡不厭不取，由持與犯本性空故。
 > *"Again, Śāriputra: when bodhisattva-mahāsattvas cultivate the perfection of pure precepts, they cultivate it with a mind directed to the all-knowing wisdom, taking non-apprehension as their skillful means, dedicating it together with all beings to unsurpassed perfect awakening; toward the dharma of pure precepts they hold the perception of it as a phantom, a dream, a reflection, an echo, a shadow, a sky-flower, a city of gandharvas, a thing conjured; toward pure precepts they neither rely nor cling, toward the evil of breakage they neither loathe nor seize — because keeping and breaking are by their very nature empty."*
-> — *Mahāprajñāpāramitā-sūtra*, first division, trans. Xuanzang, T0220, fasc. 48, p. 269b14–b20[^5]
+> — *Mahāprajñāpāramitā-sūtra*, first division, trans. Xuanzang, T0220, fasc. 48, p. 269b13–b20[^5]
 
 This is the paper's main anchor. In a single short passage the skeleton of the sign-less precept is already laid out whole: when the bodhisattva cultivates "the perfection of pure precepts," it is "with non-apprehension (Skt. *anupalabdhi*) as skillful means"; he holds the dharma of pure precepts to be "like a phantom, like a dream, like a thing conjured"; and so "toward pure precepts he neither relies nor clings, toward the evil of breakage he neither loathes nor seizes" — neither self-reliant nor adhesive toward his own precept-keeping, neither resentful nor grasping toward another's breakage; and the ground on which he can be so is "because keeping and breaking are by nature empty."
 
@@ -241,7 +241,7 @@ Where this paper argues to "keeping and breaking empty by nature" and "not raisi
 
 [^4]: "One and the same corpus" is said with respect to the Prajñāpāramitā lineage and the Taishō cataloguing; this version of the *Diamond Sūtra* is Kumārajīva's, the first division of the *Mahāprajñāpāramitā* is Xuanzang's (660–663), and the two belong to different translation-strata, not to a single act of translation.
 
-[^5]: *Mahāprajñāpāramitā-sūtra*, first division, trans. Xuanzang, T0220 (T05n0220a), vol. 5, fasc. 48, p. 269b14–b20. This is the paper's main anchor.
+[^5]: *Mahāprajñāpāramitā-sūtra*, first division, trans. Xuanzang, T0220 (T05n0220a), vol. 5, fasc. 48, p. 269b13–b20. This is the paper's main anchor.
 
 [^6]: Translation-stratum contrast: Xuanzang's *Mahāprajñāpāramitā* (T0220) uses "the perfection of pure precepts" (淨戒波羅蜜多) and not "*śīla-pāramitā*"; Kumārajīva's *Dà zhì dù lùn* (T1509, vol. 25) uses "*śīla-pāramitā*" (尸羅波羅蜜, over two hundred occurrences) and not "the perfection of pure precepts." The *Dà zhì dù lùn*'s *śīla-pāramitā* is the precedent of Kumārajīva's stratum; this paper notes it only as a translation-stratum contrast and reserves its detailed treatment for another paper (P13).
 

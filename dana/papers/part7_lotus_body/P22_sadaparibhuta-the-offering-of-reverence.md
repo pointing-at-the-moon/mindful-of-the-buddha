@@ -77,7 +77,7 @@ Traditionally, *dāna* is divided into material giving (財施) and dharma-givin
 
 Nāgārjuna provides a third category in the *Mahāprajñāpāramitāupadeśa*: **the offering of reverence** (供養恭敬施, *prasāda-dāna*).[^2]
 
-> "Furthermore, generosity has three types: one is material giving, two is the offering of reverence, three is dharma-giving. Regarding the offering of reverence: with faith purified, with reverential prostration, with welcoming and escorting, with circumambulation and offering — these and the like are called the offering of reverence."[^3]
+> "Furthermore, generosity has three types: one is material giving, two is the offering of reverence, three is dharma-giving. … Regarding the offering of reverence: with faith purified, with reverential prostration, with welcoming and escorting, with circumambulation and offering — these and the like are called the offering of reverence."[^3]
 
 The eight characters "with faith purified, with reverential prostration" (信心清淨，恭敬禮拜) are the standard Chinese rendering of *prasāda-dāna*. Sadāparibhūta's "he would prostrate to them and praise them" falls precisely within Nāgārjuna's cell of "the offering of reverence." This is not a retrospective academic classification but a generosity category explicitly delineated by Nāgārjuna himself.
 

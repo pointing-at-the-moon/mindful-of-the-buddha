@@ -207,7 +207,7 @@ P23's push-back to Moerman is at the scope level. Moerman's ritual-landscape fra
 
 Nāgārjuna's firewall for body-giving is not "未證不退轉位不應妄行燃身" — this formulation does not exist in Nāgārjuna, and the opposite is true. Volume 96 explicitly defends the body-giving of one who has not attained *avaivartika*:
 
-> 「薩陀波崙未得阿鞞跋致……以深念般若波羅蜜故……不惜身命、有大功德故，亦名菩薩摩訶薩。」[^55]
+> 「薩陀波崙未得阿鞞跋致……而能深念般若波羅蜜故，不惜身命、有大功德故，亦名菩薩摩訶薩。」[^55]
 
 Nāgārjuna directly addresses the question "can one who has not attained *avaivartika* practice auto-immolation?" — the answer is yes, on the condition of "deep contemplation of the Prajñāpāramitā."[^56] The task of middle-way correction is not to cancel auto-immolation, but to mark its **view-condition**.[^57]
 
@@ -223,7 +223,7 @@ The axis of middle-way correction is **view-based** (can one observe three-event
 
 Nāgārjuna's positive answer to "can a bodhisattva who has not attained *avaivartika* practice body-giving?" rests on the technical definition of wisdom-convenience (*upāya-prajñā*, 慧方便):
 
-> 「慧方便者，所謂三事不可得者。」[^57]
+> 「慧方便，今此中說：所謂三事不可得者是。」[^57]
 
 The technical definition of wisdom-convenience is three-events-unobtainable. This means: the legitimacy of body-giving does not rest on the practitioner's attainment-stage, but on their view (whether one can observe three-events-unobtainable).[^63]
 

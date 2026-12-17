@@ -299,9 +299,9 @@ The thread from precept-body flowing to giving-body is planted in Mañjuśrī's 
 
 [^20]: Ouyi, *Lengyan Jing Wenju*, X13n0285, X13p0325b09–b12.
 
-[^21]: Zhenjian, *Zhengmai Shu*, X0275, L3870–3890.
+[^21]: Zhenjian, *Zhengmai Shu*, X0275, X12.0378c08–c16.
 
-[^22]: Ibid., L3902–3906.
+[^22]: Ibid., 0378c23–c24.
 
 [^23]: Hanshan, *Lengyan Jing Tongyi*, X12p0603a03–a07.
 

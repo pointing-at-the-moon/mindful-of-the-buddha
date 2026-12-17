@@ -450,7 +450,7 @@ Part V, across its eight papers — P12 (the *Śūraṃgama* on "gathering the s
 
 [^29]: T1958 *Ānlè Jí* 安樂集 (compiled by Daochuo), fascicle two, CBETA vol. 47, No. 1958, 15a. "The first two clarify the one-aspect samādhi. The subsequent six, based on conditioned marks, clarify *buddhānusmṛti-samādhi*."
 
-[^30]: Ibid., 15a–b. Daochuo's verbatim quotation of the T0232 one-practice samādhi passage as the second pillar.
+[^30]: Ibid., 14c21–29. Daochuo's verbatim quotation of the T0232 one-practice samādhi passage as the second pillar.
 
 [^31]: T2017 *Wànshàn Tóngguī Jí* 萬善同歸集 (compiled by Yongming Yanshou, three fascicles), CBETA vol. 48, No. 2017. The compound "one-practice samādhi" occurs only once in the whole work, at 962b25, in the upper fascicle.
 
@@ -458,7 +458,7 @@ Part V, across its eight papers — P12 (the *Śūraṃgama* on "gathering the s
 
 [^33]: Ibid., 962b. Closing line: "Thus is known that the Buddha's power is inconceivable; mysterious penetration rarely fathomed, as stone drawing iron, as water thrown into the river."
 
-[^34]: Ibid., upper fascicle, 960a–b. Yongming's self-power / other-power parity doctrine: "The dharma-gates of all buddhas are not of one direction; all have self-power, other-power, own-mark, and shared-mark."
+[^34]: Ibid., upper fascicle, 961c13–24. Yongming's self-power / other-power parity doctrine: "The dharma-gates of all buddhas are not of one direction; all have self-power, other-power, own-mark, and shared-mark."
 
 [^35]: Ibid., upper fascicle, 961a. Citation of the *Avataṃsaka*'s gate of *buddha-recollection through the self-abiding mind*.
 

@@ -230,9 +230,9 @@ The core here is "廣略隨緣" (broad and abbreviated adapting to context) — 
 
 ### 4.2 Shihui's Further Elaboration
 
-Shihui (*師會*), late Tang, further elaborated in his *Prajñāpāramitā-hṛdaya-sūtra-nidāna-sphuṭa-vyākhyā-laṅkāra-sambandha* (《般若心經略疏連珠記》):
+Shihui (*師會*), late Tang, in his *Prajñāpāramitā-hṛdaya-sūtra-nidāna-sphuṭa-vyākhyā-laṅkāra-sambandha* (《般若心經略疏連珠記》), under the section heading 「廣略由機」, first cites the author of the commentary and then elaborates further:
 
-> 「廣略由機。機緣感異，聖應所以殊分……如來則以廣說修多羅、略說修多羅以應之，故曰廣略隨緣。」[^17]
+> 「機緣感異，聖應所以殊分……如來則以廣說修多羅、略說修多羅以應之，故曰廣略隨緣。」[^17]
 
 "廣略由機" — the difference between broad and abbreviated stems from the difference in contexts. Sentient beings' spiritual capacities (根機) differ, and the Buddha's response differs: to those needing broad exposition, he teaches the broad canon; to those able to accept abbreviated teaching, the abbreviated canon. Both are "聖應" (appropriate responses of the Buddha), neither superior nor inferior.
 
@@ -366,7 +366,7 @@ This cycle's completion is not an endpoint but a new beginning. The core questio
 
 [^16]: *Prajñāpāramitā-hṛdaya-sūtra-nidāna-vyākhyā-bhāṣyālaṅkāra* (般若波羅蜜多心經略疏), Fazang, 702 CE, *大正藏* vol. 33, No. T1712. Verified against CBETA: T33n1712 · T33p0552a20–22
 
-[^17]: *Prajñāpāramitā-hṛdaya-sūtra-nidāna-sphuṭa-vyākhyā-laṅkāra-sambandha* (般若心經略疏連珠記), Shihui, Song dynasty, *大正藏* vol. 33, No. T1713.
+[^17]: *Prajñāpāramitā-hṛdaya-sūtra-nidāna-sphuṭa-vyākhyā-laṅkāra-sambandha* (般若心經略疏連珠記), Shihui, Song dynasty, *大正藏* vol. 33, No. T1713, 0558b29–c03.
 
 [^18]: *Prajñāpāramitā-hṛdaya-sūtra-stotra* (般若波羅蜜多心經贊), Wŏnch'ŭk, *大正藏* vol. 33, No. T1711.
 

@@ -10,7 +10,7 @@ But the close of the *Avataṃsaka*, through Samantabhadra's own mouth, turns th
 
 Sudhana has entered Samantabhadra's body, and Samantabhadra opens his mouth and tells his own story—his original course through measureless *kalpas*, world-ages past counting. The account is long and dense, all in the first person, "I." And its content, overwhelmingly, is giving:
 
-> "Across past kalpas as numerous as the dust-motes of inexpressibly inexpressible buddha-fields, I practiced the bodhisattva-practice in pursuit of all-wisdom…giving up all that was inner and outer…all I relinquished, with not a single grudge."
+> "Across past kalpas as numerous as the dust-motes of inexpressibly inexpressible buddha-fields, I practiced the bodhisattva-practice in pursuit of all-wisdom…giving up all that was inner and outer, begrudging not even body and life."
 
 Wealth relinquished; cities relinquished; kingship relinquished; wife and children relinquished; even head, eyes, bone, and marrow relinquished. More than thirty lines of self-account, and the list is nothing but relinquishing.
 
