@@ -8,7 +8,7 @@ Master Zhiyi of Tiantai's answer is unexpected. These four sentences, he says, a
 
 ### The Gate of Vows and the Gate of Deeds
 
-First, see how Master Zhiyi divides the whole bodhisattva path. In his commentary on the Diamond Prajñā Sūtra he says that the bodhisattva's way, though it has a thousand gates and ten thousand doors, gathered up—
+First, see how the whole bodhisattva path is divided. Master Jizang of the Sanlun school, a contemporary of Master Zhiyi, says in his commentary on the Diamond Prajñā Sūtra that the bodhisattva's way, though it has a thousand gates and ten thousand doors, gathered up—
 
 > "comes to no more than vow and deed. The gate of vows, though many, is summed up as the Four Great Vows; the gate of deeds, though measureless, is summed up as the six pāramitās."
 
