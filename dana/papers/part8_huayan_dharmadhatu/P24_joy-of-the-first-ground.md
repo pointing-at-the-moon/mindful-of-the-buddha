@@ -412,7 +412,7 @@ The door to the Joyful Ground is not the result of contemplating Indra's net but
 
 [^37]: Fazang never said "the Joyful Ground = the giving that accomplishes joy in self and other." The one who said this was Zhiyan, glossing the Joyful Practice of the Ten Practices Chapter.
 
-[^38]: T35n1733, p. 0301b01–b05 (opening of fascicle 10). The four meanings of entering the ground: having great compassion as the cause.
+[^38]: T35n1733, p. 0301b01–b05 (fascicle 10). The four meanings of entering the ground: having great compassion as the cause.
 
 [^39]: T35n1733, p. 0306a29–b11 (fascicle 11). The ten names of the ten great vows, from the *Liang Compendium of the Mahāyāna*.
 
