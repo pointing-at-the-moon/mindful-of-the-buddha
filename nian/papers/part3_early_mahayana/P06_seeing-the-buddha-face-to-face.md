@@ -130,7 +130,7 @@ This chapter does not re-cite Pāli primary material. Part I (P01 on the dynamic
 
 The NIAN series' dual-track citation discipline (NIAN-A provision) calls, wherever *anussati* at the Nikāya layer is at issue, for the Chinese and Pāli sides to be cited together. T0418 sits outside the normal reach of NIAN-A—it is not a Nikāya text but an early Mahāyāna work. The chapter therefore extends the dual-track principle to a **dual track of absences**: the Pāli side's structural absence is named and marked, rather than quietly skipped.
 
-NIAN P05 has already pointed out: the move from T0784 to T0418 is the **first register-jump** of Chinese reception. This chapter receives that jump directly, without softening its discontinuity.
+NIAN P05, at the close of Part II, has already pointed out: the move from T0784 to T0418 is the **first register-jump** of Chinese reception. This chapter receives that jump directly, without softening its discontinuity.
 
 ---
 

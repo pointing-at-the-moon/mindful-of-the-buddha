@@ -386,7 +386,7 @@ The Chinese word 一心 — one-mind — has carried this paper's argument acros
 
 - **SILA P03** *Sīlānussati: Sīla as an Object of Recollection* — direct predecessor; supplies the two reasons (*gambhīratā* and *nānappakāra-guṇānussaraṇa-adhimuttatā*) that the present paper generalises into the categorical object-structure constraint. §V completes P03's special-case-to-universal-rule progression.
 - **SILA P02** *Ariyakanta-sīla as the Fourth Sotāpattiyaṅga* — the eight virtues read on the subject-side (P02) and on the object-side (P03) now form, together with the present paper's universal structural reading (P04), the three-step structural progression of Part I.
-- **SILA P01** *What Sīla Actually Means* — the three-axis foundation (*sīla*, *saṃvara*, *vinaya*) referenced at §I.5 in the architectural positioning of the four-paper Part I structure; the *vinaya* axis remains the structural background for the moral-neutrality discussion of §V.4.
+- **SILA P01** *Three Axes of Sīla* — the three-axis foundation (*sīla*, *saṃvara*, *vinaya*) referenced at §I.5 in the architectural positioning of the four-paper Part I structure; the *vinaya* axis remains the structural background for the moral-neutrality discussion of §V.4.
 
 ### Within-Volume Forward Links
 

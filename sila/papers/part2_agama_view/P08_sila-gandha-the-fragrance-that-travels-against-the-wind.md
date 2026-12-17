@@ -230,7 +230,7 @@ The doctrinal architecture of the *prātimokṣa-saṃvara* is given systematic 
 
 ### 5.3 The *Mahāprajñāpāramitā-śāstra* *Śīla-pāramitā* chapter and the *Upāsaka-śīla-sūtra*
 
-The *Śīla-pāramitā* (尸羅波羅蜜) chapter of the *Mahāprajñāpāramitā-śāstra* (*Mahāprajñāpāramitā-śāstra*, Kumārajīva 鳩摩羅什 trans., T1509, Later Qin 401–413 CE), fascicles 13–14, is the principal canonical document for the Mahāyāna expansion of *sīla*; its main contents, however, are reserved for full treatment at P12 of the present volume, and only a brief citation is offered here.[^15]
+The *Śīla-pāramitā* (尸羅波羅蜜) chapter of the *Mahāprajñāpāramitā-śāstra* (*Mahāprajñāpāramitā-śāstra*, Kumārajīva 鳩摩羅什 trans., T1509, Later Qin 401–413 CE), fascicles 13–14, is the principal canonical document for the Mahāyāna expansion of *sīla*; its main contents, however, are reserved for full treatment at P13 of the present volume, and only a brief citation is offered here.[^15]
 
 The *Upāsaka-śīla-sūtra* (Dharmakṣema 曇無讖 trans., T1488, Northern Liáng Xuán-shǐ 玄始, 426 CE, Liángzhou court) is the dedicated Chinese-Mahāyāna sūtra on lay-precept observance. The CBETA XML edition is the only publication-safe digital text independently consulted here for T1488 fascicles 6 and 7.[^16] T1488 is here cited only by brief mention — acknowledgement of its standing in the Chinese-Mahāyāna lay-precept tradition — without unfolding its precept-substance doctrinal content (the doctrine of precept-substance is reserved for P16 of the present volume).
 
@@ -298,7 +298,7 @@ The socially perceivable effect of *sīla-gandha* holds a distinctive position w
 
 [^14]: *Abhidharma-samuccaya-vyākhyā* fascicles 7–8. Sthiramati (安慧), trans. Xuanzang, Tang Zhēnguān 646–648 CE. *Taishō* vol. 31, No. T1606, fascicles 7–8. The analysis of the ten *karmapathāḥ* (killing = anger-terminated; stealing and sexual misconduct = greed-terminated; false speech = terminated in any one of the three poisons; intoxicants not included within the ten *karmapathāḥ*) is the abhidharmic-layer doctrinal basis for the karma-path categorial criterion at §III.4.
 
-[^15]: *Mahāprajñāpāramitā-śāstra* fascicles 13–14, *Śīla-pāramitā* (尸羅波羅蜜) chapter. Kumārajīva (鳩摩羅什) trans., Later Qin 401–413 CE. *Taishō* vol. 25, No. T1509, fascicles 13–14. The principal canonical document for the Mahāyāna expansion of *sīla*. Main contents reserved for P12 of the present volume; brief citation only here, acknowledging the place of the text in the canonical expansion of *sīla*.
+[^15]: *Mahāprajñāpāramitā-śāstra* fascicles 13–14, *Śīla-pāramitā* (尸羅波羅蜜) chapter. Kumārajīva (鳩摩羅什) trans., Later Qin 401–413 CE. *Taishō* vol. 25, No. T1509, fascicles 13–14. The principal canonical document for the Mahāyāna expansion of *sīla*. Main contents reserved for P13 of the present volume; brief citation only here, acknowledging the place of the text in the canonical expansion of *sīla*.
 
 [^16]: *Upāsaka-śīla-sūtra* fascicles 6 and 7. Dharmakṣema (曇無讖) trans., Northern Liáng Xuán-shǐ 玄始, year 15 (426 CE), Liángzhou court. *Taishō* vol. 24, No. T1488, fascicles 6 and 7. The dedicated Chinese-Mahāyāna sūtra on lay-precept observance; the CBETA Electronic Tripiṭaka XML edition was the only publication-safe digital text independently consulted here. Brief citation only here; the doctrine of precept-substance is reserved for P16 of the present volume.
 
@@ -334,7 +334,7 @@ The socially perceivable effect of *sīla-gandha* holds a distinctive position w
 - *Madhyama-āgama* (Saṅghadeva, Eastern Jin Lóng-ān 隆安 397–398 CE; translator-court attribution corrected per the philological correction adopted at P06 + P07): **fascicle 10 sūtra 42 *Kimatthiya-sūtra* 何義經 (T0026)** — Chinese parallel to AN 11.1
 - *Dīrgha-āgama* (Buddhayaśas 佛陀耶舍 + Zhu Fonian 竺佛念, Later Qin Hong-shi 弘始 412–413 CE, Dharmaguptaka): fascicle 8 *Saṅgīti-sūtra* 眾集經 + fascicle 9 *Dasuttara-sūtra* 十上經 + fascicle 17 *Sāmaññaphala-sūtra* 沙門果經 (T0001) — three-skandha + five-dhamma-skandha enumeration supplementary evidence + the Ajātasattu narrative frame (the sīla-skandha three-stratum enumeration not present; supplementary only)
 - *Upāsaka-śīla-sūtra* (Dharmakṣema 曇無讖, Northern Liáng Xuán-shǐ 玄始 426 CE, Liángzhou court; CBETA XML edition): fascicles 6 + 7 (T1488) — Mahāyāna lay-precept treatise; brief citation (precept-substance doctrine reserved for P16)
-- *Mahāprajñāpāramitā-śāstra* (Kumārajīva 鳩摩羅什, Later Qin 401–413 CE): fascicles 13–14 *Śīla-pāramitā* chapter (T1509) — brief citation (P12 reserved)
+- *Mahāprajñāpāramitā-śāstra* (Kumārajīva 鳩摩羅什, Later Qin 401–413 CE): fascicles 13–14 *Śīla-pāramitā* chapter (T1509) — brief citation (P13 reserved)
 - *Yogācārabhūmi-śāstra* (Xuanzang 玄奘, Tang Zhēnguān 貞觀 646–648 CE): **fascicle 22 *Viniścaya-saṃgrahaṇī* Śrāvakabhūmi section (T1579) — present paper's single strongest doctrinal anchor · sīla-skandha three aspects + six canonical names *ṣaṭ-paryāya* + *Gandha-sutta* gāthā quotation**, verified at CBETA T30n1579_p0402a–c
 - *Abhidharma-samuccaya* (Asaṅga 無著, Xuanzang trans.): fascicle 4 (T1605) — *prātimokṣa-saṃvara* + ten *karmapathāḥ* (intoxicant excluded; P06 carry) + three pure precept-collections (P12 reserved)
 - *Abhidharma-samuccaya-vyākhyā* (Sthiramati 安慧, Xuanzang trans.): fascicles 7–8 (T1606) — ten *karmapathāḥ* motive-categorisation (intoxicant absent)
@@ -382,7 +382,7 @@ The socially perceivable effect of *sīla-gandha* holds a distinctive position w
 - T0125 *Ekottara-āgama* — fascicle 13 *Gandha-varga* 香品 — third cross-witness · *gandha* / *suta* / *cāga* triad source
 - T1442 *Mūla-sarvāstivāda-vinaya* — fascicle 5 three-skandha correspondence at T23 p.0685b14–16 (P09 + P10 reserved)
 - T1488 *Upāsaka-śīla-sūtra* — fascicles 6 + 7 (CBETA XML edition; no separate edition independently checked · P16 reserved)
-- T1509 *Mahāprajñāpāramitā-śāstra* — fascicles 13–14 *Śīla-pāramitā* (P12 reserved)
+- T1509 *Mahāprajñāpāramitā-śāstra* — fascicles 13–14 *Śīla-pāramitā* (P13 reserved)
 - T1579 *Yogācārabhūmi-śāstra* — **fascicle 22 *Viniścaya-saṃgrahaṇī* Śrāvakabhūmi · present paper's single strongest doctrinal anchor · CBETA T30n1579_p0402a–c**
 - T1605 *Abhidharma-samuccaya* — fascicle 4 (*prātimokṣa-saṃvara* + ten *karmapathāḥ* + three pure precept-collections)
 - T1606 *Abhidharma-samuccaya-vyākhyā* — fascicles 7–8 (ten *karmapathāḥ* motive-categorisation)

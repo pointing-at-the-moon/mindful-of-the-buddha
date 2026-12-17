@@ -356,13 +356,13 @@ The canonical compendium of this trilemma is Daoxuan's *Practice-Commentary*, wh
 ### Within Volume IV SĪLA, preceding
 
 - **SILA-P15** *Receiving as Gate* — its "the precepts of all bodhisattvas, ordinary or noble, have mind as their substance" was used as a *positive* receiving-frame; the present paper re-functions that line as one *pole* of Zhiyi's "there is no separate non-acting" debate (cf. P15, with the changed function flagged).
-- **SILA-P12** *The Three-Body Architecture of Bodhisattva Sīla* / **SILA-P14** *The* Bodhisattvabhūmi *Chapter on Śīla* — Sthiramati's *Abhidharmasamuccaya-bhāṣya* (T1606) was the doctrinal-endorsement anchor there; the present paper uses only its "non-informative → form-induced-by-reception" passage (a different passage and function — prior use noted).
+- **SILA-P12** *The Three-Body Architecture of Bodhisattva Sīla* / **SILA-P14** *The* Bodhisattvabhūmi *Chapter on Sīla* — Sthiramati's *Abhidharmasamuccaya-bhāṣya* (T1606) was the doctrinal-endorsement anchor there; the present paper uses only its "non-informative → form-induced-by-reception" passage (a different passage and function — prior use noted).
 - **SILA-P13** *Nāgārjuna on Śīla-Pāramitā* — its "no Pāli precedent for the East Asian crystallization" finding carries forward and is sharpened here (the Theravāda takes the explicit negative).
 
 ### Within Volume IV SĪLA
 
-- **SILA-P17** *Daoxuan's* Practice-Commentary *as the Source-Compendium* — the canonical compendium of this trilemma; the full received-and-followed procedure and authority live there, while the present paper takes only the ontology of the substance-received. (The P17 entry carries forward the T1805 byline erratum lock.)
-- **SILA-P18** *Precept-Substance and the Afflicted Mind* — the store-consciousness / *manas* / transformation-of-the-basis / six-characteristics-of-seeds / perfuming deep-dive; the present paper states only the basic *volition → seed → continuity → protection* claim.
+- **SILA-P17** *Daoxuan's Vinaya Compendium as the Source* — the canonical compendium of this trilemma; the full received-and-followed procedure and authority live there, while the present paper takes only the ontology of the substance-received. (The P17 entry carries forward the T1805 byline erratum lock.)
+- **SILA-P18** *Precept-Substance and Manas* — the store-consciousness / *manas* / transformation-of-the-basis / six-characteristics-of-seeds / perfuming deep-dive; the present paper states only the basic *volition → seed → continuity → protection* claim.
 
 ### Cross-paper recurring anchors
 

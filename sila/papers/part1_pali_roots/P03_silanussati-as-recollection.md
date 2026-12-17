@@ -270,7 +270,7 @@ The closing line of Guṇabhadra's sūtra 931 — 念戒所熏，昇進涅槃 ("
 
 - **SILA P02** *Ariyakanta-sīla as the Fourth Sotāpattiyaṅga* — direct predecessor; the same eight-virtue formula read here as recollection-object rather than as stream-entry attribute. The sourcing-correction footnote [^3] of the present paper repairs the fascicle-33 / fascicle-30 lineage of citation registered in P02's §II.3 footnote.
 - **SILA P04** (on *ekaggatā* / single-pointedness) — direct successor; the single-homogeneous-object structure stands in contrast with the present paper's multi-object recollection structure, and supplies the object-side complement to the access-versus-absorption boundary argued in §V.
-- **SILA P01** *What Sīla Actually Means* — three-axis foundation; §I.2 of the present paper contrasts the third axis (*vinaya*, the external institutional discipline) with the reflexive interiorised *sīla* that constitutes *sīlānussati*'s recollection-object.
+- **SILA P01** *Three Axes of Sīla* — three-axis foundation; §I.2 of the present paper contrasts the third axis (*vinaya*, the external institutional discipline) with the reflexive interiorised *sīla* that constitutes *sīlānussati*'s recollection-object.
 
 ### Cross-Volume Acknowledgment (architectural only; no §11 footnote activated)
 

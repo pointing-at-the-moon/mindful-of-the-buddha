@@ -315,7 +315,7 @@ T1509 fascicles 13–14 are the master architectural treatment of *śīla-pāram
 
 ### Within Volume IV SĪLA, preceding
 
-- **SILA-P09** *The Architecture of the Pāṭimokkha* — the volume's foundational treatment of *śrāvaka* precept-architecture; the present paper's path-stage three-precept classification of T1509 (§2.3) shares structural continuity with the *prātimokṣa*-foundation established there.
+- **SILA-P09** *Architecture of the Pāṭimokkha* — the volume's foundational treatment of *śrāvaka* precept-architecture; the present paper's path-stage three-precept classification of T1509 (§2.3) shares structural continuity with the *prātimokṣa*-foundation established there.
 - **SILA-P10** *Three Vinaya Lineages in Conversation* — five-recension comparative *vinaya*-philology; the present paper does not engage *vinaya*-comparison and references it only at the level of shared precept-keeping foundation.
 - **SILA-P11** *Two Sangha Crises and the Mechanism of Boundary-Renegotiation* — the case-by-case attribution discipline (interpretive application vs. textual self-gloss) that the present paper applies is part of the same discipline-thread codified at P11.
 - **SILA-P12** *The Three-Body Architecture of Bodhisattva Sīla* — direct predecessor; the present paper's opening recapitulates P12's three-cluster framework and asks the question of how the bodhisattva precepts become a *pāramitā*. The attribution-mode continuity (Zhiyi-explicit in P12; T1509-self-glossing in P13) is identified as belonging to the same attribution-class.
@@ -330,13 +330,13 @@ T1509 fascicles 13–14 are the master architectural treatment of *śīla-pāram
 ### Cross-paper recurring anchors
 
 - *Aṅguttara Nikāya* 5.213 *Sīlasutta* and 11.1 *Kimatthiyasutta* — the Pāli baseline for *sīla*'s doctrinal weight, shared across SILA-P02, P06, P07, P08, P09, P13, and P23, each citing from a different angle.
-- The "fragrance of *śīla*" (T1509 fascicle 13 p0153c17) — main locus is SILA-P08 *Sīlagandha — the Fragrance That Travels Against the Wind*; not engaged in the present paper.
+- The "fragrance of *śīla*" (T1509 fascicle 13 p0153c17) — main locus is SILA-P08 *Sīla-gandha*; not engaged in the present paper.
 - The three-mode attribution discipline (P11 interpretive application / P12 explicit textual claim / P13 textual self-gloss) — codified in `tasks/lessons.md` (2026-05-19 entry) as a case-by-case discipline for citing source-internal claims.
 
 ### Cross-volume polyphonic anchors
 
-- **NIAN-P03** *Mindfulness as Salutation* — the *anupalabdhi* axis of the present paper shares a non-objectifying register with the no-object dimension of mindfulness-as-salutation, though the textual corpora are entirely distinct.
-- **DĀNA-P15** *The Non-Abiding Gift* — the *Vajracchedikā*'s "should generate the mind without abiding on anything" shares the prajñā-apophatic axis with the present paper's *anupalabdhi*; the full cross-reading is reserved for SILA-P21.
+- **NIAN-P03** *The Six Recollections* — the *anupalabdhi* axis of the present paper shares a non-objectifying register with the no-object dimension of mindfulness, though the textual corpora are entirely distinct.
+- **DĀNA-P15** *Diamond Sutra Giving Treatise* — the *Vajracchedikā*'s "should generate the mind without abiding on anything" shares the prajñā-apophatic axis with the present paper's *anupalabdhi*; the full cross-reading is reserved for SILA-P21.
 - **SAMĀDHI volume** — the *anupalabdhi* layer of *śīla* established here is foundational for the *samādhi* and *paññā* axes of the next volume; the *Śūraṅgama*'s "Four Pure Instructions" (the SAMĀDHI volume's *śīla*–*samādhi* hinge) will systematically connect the present paper's *anupalabdhi*-foundation to *samādhi*-preparation.
 
 ---

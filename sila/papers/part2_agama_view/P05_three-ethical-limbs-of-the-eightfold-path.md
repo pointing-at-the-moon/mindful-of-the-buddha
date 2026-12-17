@@ -327,7 +327,7 @@ The precepts are present; their architectural placement determines their canonic
 - **SILA P04** *Ekaggatā: Single-Pointedness and the Object-Structure Argument* — direct predecessor · Part I closer establishing object-structure as the determinant of the access / absorption ceiling · the present paper takes the analogous categorical reading inside *sīla* itself (the three ethical limbs as constitutive path-elements, not pre-path constraints); together P04 + P05 form the SĪLA volume's double categorical discipline (external *sīla*→*samādhi* transition at P04 · internal path-architecture of *sīla* at P05).
 - **SILA P03** *Sīlānussati: Sīla as an Object of Recollection* — the strict *sati* / *anussati* distinction carries forward · the *Concede + Extend* two-step rhetorical structure was inaugurated at P04 and continues here.
 - **SILA P02** *Ariyakanta-sīla as the Fourth Sotāpattiyaṅga* — the eight-virtue subject-side reading remains the canonical-layer background; the present paper's path-element reading of the three eightfold-path limbs is independent of the eight-virtue stream-entry sequence but compatible with it.
-- **SILA P01** *What Sīla Actually Means* — the three-axis foundation (*sīla* / *saṃvara* / *vinaya*); the present paper's argument bears most directly on the *sīla* axis (character-ethics as developmental path), least on the *vinaya* axis (institutional ruleset).
+- **SILA P01** *Three Axes of Sīla* — the three-axis foundation (*sīla* / *saṃvara* / *vinaya*); the present paper's argument bears most directly on the *sīla* axis (character-ethics as developmental path), least on the *vinaya* axis (institutional ruleset).
 
 ### Within-volume forward links
 
