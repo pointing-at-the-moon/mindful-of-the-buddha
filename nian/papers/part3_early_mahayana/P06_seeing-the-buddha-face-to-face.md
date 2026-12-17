@@ -237,7 +237,7 @@ The structure is Madhyamaka-style in advance of Madhyamaka. It dismantles direct
 
 Map the simile to the *samādhi*. The seen buddha does not enter the practitioner from outside (the buddha-realm would then have one buddha fewer); does not exit from inside (the practitioner would then somehow produce an extra buddha). The seen form is the **dependently-arisen manifestation of three cooperating conditions**: the power of the *samādhi*, the awesome spiritual power of the buddha, and the force of one's original merit.
 
-This is **not** an ex-post analytic added by later readers. It is T0418's native treatment of the question. And it is worth remarking that T0418 was translated in 179 CE—earlier than, or contemporary with, Nāgārjuna's (c. 150–250 CE) systematic Madhyamaka. The mirror-simile in T0418 is a sūtra-level precursor of Nāgārjuna's logic, not a downstream application of it.
+This is **not** an ex-post analytic added by later readers. It is T0418's native treatment of the question. And it is worth remarking that T0418 was translated in 179 CE—earlier than, or contemporary with, Nāgārjuna's (c. 150–250 CE) systematic Madhyamaka. The mirror-simile in T0418 is a sūtra-level precursor of Nāgārjuna's logic, not a later application of it.
 
 **Evidence three: "mind is Buddha" as hermeneutic closure of the visionary.**
 

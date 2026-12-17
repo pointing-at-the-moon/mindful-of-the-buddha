@@ -230,9 +230,9 @@ Return to the inversion of the opening. Modern personalized practice takes self-
 - **P06, *Right Concentration as the Eighth Factor of the Path*:** right concentration's place as a path-factor — presupposed by this chapter's "by-person" matching.
 - **P07, *The Concentration Factor among the Seven Awakening-Factors*:** how concentration arises in the sequence of the awakening-factors.
 - **P08, *The Five Hindrances and What Jhāna Clears*:** jhāna-factor against hindrance (suppression ≠ severance); this chapter's antidote is "object against temperament," a different axis, and does not re-walk the per-hindrance scheme.
-- **P10:** the internal anatomy of the jhāna-factors' coming-to-rest (the stilling of applied and sustained thought, the arising of tranquillity and equanimity) — teed at this chapter's close.
+- **P10:** the internal anatomy of the jhāna-factors' coming-to-rest (the stilling of applied and sustained thought, the arising of tranquillity and equanimity) — only touched on at this chapter's close.
 - **P11:** the two-recension comparison of the nature of absorption.
-- **The volume's closing chapter:** concentration suppresses, only wisdom severs; temperament reduces to the three poisons, and the final severing of the three poisons awaits the direct seeing of wisdom — a faint gesture made here.
+- **The volume's closing chapter:** concentration suppresses, only wisdom severs; temperament reduces to the three poisons, and the final severing of the three poisons awaits the direct seeing of wisdom — only touched on here.
 
 ---
 

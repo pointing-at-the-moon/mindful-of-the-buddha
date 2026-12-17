@@ -240,7 +240,7 @@ T1509 fascicles 13–14 are the master architectural treatment of *śīla-pāram
 
 [^9]: T1509 fascicle 14, T25n1509_p0162a11–p0162b02. The quoted passage is an excerpt; the full narrative spans the cited fascicle-14 lines. Cross-reference: CBETA Electronic Tripiṭaka 2024 edition.
 
-[^10]: The 「一日戒」 (*one-day precepts*) is the early designation of what later standardizes as the *aṣṭāṅga-uposatha* — the eight-fold abstinence precepts (no killing, no stealing, no sexual conduct, no false speech, no intoxicants, no perfumes / cosmetics / dancing / entertainment, no eating after midday, no high or luxurious beds). The institutional mechanism of the *uposatha* is treated at length in SILA-P07 *Uposatha and the Genius of Intermittent Monasticism* of this volume; the present paper references it only as narrative backdrop for the poison-dragon's reception of the precept.
+[^10]: The 「一日戒」 (*one-day precepts*) is the early designation of what later standardizes as the *aṣṭāṅga-uposatha* — the eight-fold abstinence precepts (no killing, no stealing, no sexual conduct, no false speech, no intoxicants, no perfumes / cosmetics / dancing / entertainment, no eating after midday, no high or luxurious beds). The institutional mechanism of the *uposatha* is treated at length in SILA-P07 *The Uposatha and the Genius of Intermittent Monasticism* of this volume; the present paper references it only as narrative backdrop for the poison-dragon's reception of the precept.
 
 [^11]: T1509 fascicle 14, T25n1509_p0162a10–11. The clause 「如上《蘇陀蘇摩王經》中說」 ("as stated above in the *Sūtra of King Sutasoma*") indicates explicit back-reference: 「如上」 ("as [stated] above") to material already presented in fascicle 4, rather than a fresh narration.
 
