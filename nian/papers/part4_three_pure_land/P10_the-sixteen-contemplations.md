@@ -497,7 +497,7 @@ The question is not answered within P10's scope. The convergence-differentiation
 - *Mahāyāna Calming-and-Contemplation* (*Móhē zhǐguān* 摩訶止觀), spoken by Zhiyi, recorded by Guanding. Taishō vol. 46, no. 1911. **Primary source** of this paper (four *samādhi*s).
 - *Five Expedient Gates of Buddha-Recollection* (*Wǔ fāngbiàn niànfó mén* 五方便念佛門), attributed to Zhiyi. Taishō vol. 47, no. 1962. Cited in §V for philological clarification.
 - *Sūtra of Immeasurable Life* (*Wúliàngshòu jīng* 無量壽經), traditionally attributed to Saṅghavarman. Taishō vol. 12, no. 360. Primary source of P09; background citation in §I and §VI of this paper.
-- *Shorter Sukhāvatīvyūha Sūtra* (*Ā-mí-tuó jīng* 阿彌陀經), translated by Kumārajīva of the Later Qin. Taishō vol. 12, no. 366. Primary source of P11; previewed in §VI.
+- *Shorter Sukhāvatīvyūha Sūtra* (*Ā-mí-tuó jīng* 阿彌陀經), translated by Kumārajīva of the Later Qin. Taishō vol. 12, no. 366. Primary source of P11; touched on in §VI.
 - *Pratyutpanna-samādhi Sūtra* (*Bān-zhōu sān-mèi jīng* 般舟三昧經), translated by Lokakṣema of the Later Han. Taishō vol. 13, no. 418. Primary source of P06; background citation in §2.5 and §IV.
 - *Upadeśa on the Sūtra of Immeasurable Life* (*Wúliàngshòu jīng yōu-pó-tí-shè* 無量壽經優波提舍), composed by Vasubandhu, translated by Bodhiruci. Taishō vol. 26, no. 1524. Primary source of P09; background citation in §IV.
 
