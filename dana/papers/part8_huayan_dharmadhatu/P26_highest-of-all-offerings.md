@@ -351,7 +351,7 @@ Lamotte, Étienne. *Le Traité de la Grande Vertu de Sagesse de Nāgārjuna (Mah
 
 **Part VIII Forward Pointers:** Paper 27 on Sudhana's pilgrimage of fifty-three teachers (Mañjuśrī's introduction at the opening, terminating at Samantabhadra's arena); Paper 28 on the closing of "Entry into the *Dharmadhātu*" (the doctrinal resolution of mutual interpenetration without obstruction).
 
-**Volume Three (SĪLA) Forward Pointer:** Zongmi's full systematic harmonization program in the *Chanyuan zhuquanji duxu* (the five-doctrine and five-school classification framework) is the principal terrain of the volume-three paper on the contact between *śīla* and Chan; the present paper draws only the minimal contextual background necessary for anchoring the one-practice *samādhi* citation.
+**Volume Four (SĪLA) Forward Pointer:** Zongmi's full systematic harmonization program in the *Chanyuan zhuquanji duxu* (the five-doctrine and five-school classification framework) is the principal terrain of the volume-four paper on the contact between *śīla* and Chan; the present paper draws only the minimal contextual background necessary for anchoring the one-practice *samādhi* citation.
 
 ---
 

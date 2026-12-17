@@ -419,7 +419,7 @@ The doctrinal connections between this paper and adjacent papers are as follows.
 **Within the NIAN series:**
 - P22, *The Pure Land Patriarchs II: Shandao's Settling of the Name* — §3.5 cites "from a single lifetime above to ten recollections below" as the floor's doctrinal configuration; the institutional architecture of name-recitation is P22's home court and is not re-elaborated here.
 - P25, *Samantabhadra's Ten Great Vows: Introduction*, and P26–P29 on the ten vows individually — the *dharmadhātu*-totalisation of *buddhānusmṛti* is Part VII's home court; this paper folds the whole-volume "*nian*-lineage" into a single retrospective gesture without re-derivation.
-- P29, *Vows 8–10: Constant Learning, Universal Accord, Universal Dedication* — this paper picks up P29's closing forward-hook ("how is the entire 1–30 *nian*-lineage still 'recollection' in the age of AI?") and turns it into the entry-point for the contemporary question.
+- P29, *Constantly Following the Buddha in Study, Accommodating Sentient Beings, Universal Dedication* — this paper picks up P29's closing forward-hook ("how is the entire 1–30 *nian*-lineage still 'recollection' in the age of AI?") and turns it into the entry-point for the contemporary question.
 - P31, *The Internal Steps of Buddha-Recollection* — the whole-volume retrospective, the clarification of *buddhānusmṛti*'s internal structure, and the reader's hands-on entry-point are P31's home court; this paper leaves them as an open forward-reference.
 
 **Cross-volume to S4 (the "*Into the Unknown*" octalogy):**

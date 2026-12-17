@@ -206,8 +206,8 @@ This section flags three readings into which it is easiest to slip (marking doct
 ## Cross-References to Other Papers in the Series
 
 - **P05** (*The Directed and the Undirected: Paṇidhi in the Nikāyas*): on prajñā seeing emptiness without forsaking the liberating of beings, P05 builds its argument on *Mahāprajñāpāramitā-śāstra* fascicles 38 and 78 (the Āgama-layer "undirected" coexisting with the original vow); the present paper builds on fascicles 42 and 16 (the Mahāyāna vow-power as the prajñā∩vow hinge). The loci are kept separate and do not overlap.
-- **P06** (*The Vow as the Eighth Perfection*): established the vow's standing; the present paper carries that standing forward and asks after the vow's power.
-- **P07** (*The Vow as the Skeleton of the Path*): established the vow's architecture; the present paper carries that architecture forward and shows the vow's steering.
+- **P06** (*Praṇidhāna as the Eighth Perfection*): established the vow's standing; the present paper carries that standing forward and asks after the vow's power.
+- **P07** (*The Ten Vows of the Ten Grounds*): established the vow's architecture; the present paper carries that architecture forward and shows the vow's steering.
 - The "vow ≠ transaction" red line is carried over from DĀNA (giving ≠ transaction) and KṢAMĀ (receiving repentance ≠ buying-off of guilt), shifted here to vow-power's sense of orientation (not purchase).
 - The two questions "the non-duality of conduct and vow" and "raising a vow with a mind of nothing-to-attain" are signposts set by this paper, reserved for later in the volume (in the strand on the vow and emptiness, and on non-retreat).
 

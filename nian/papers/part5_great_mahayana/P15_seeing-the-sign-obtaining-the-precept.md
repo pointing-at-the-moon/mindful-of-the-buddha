@@ -486,7 +486,7 @@ P15's argument here concludes. The sixth layer, grounding-in-precepts, has estab
 
 ### IV. Cross-Reference to Series Papers
 
-- **P08** *From Recollection to Name-Invocation*: the *niàn-chēng* four-step coupling — the verbal-ontology starting point of recollection / invocation / remembrance / holding. P15's grounding-in-precepts layer assumes that four-step coupling has been established and unfolds the sixth dimension on the precept-architecture.
+- **P08** *From Recollection to Calling*: the *niàn-chēng* four-step coupling — the verbal-ontology starting point of recollection / invocation / remembrance / holding. P15's grounding-in-precepts layer assumes that four-step coupling has been established and unfolds the sixth dimension on the precept-architecture.
 - **P11** *Holding the Name*: severing and preserving as the parallel name-act — the intra-seated internal structure of holding. P15 §V discusses how holding is temporalized through grounding-in-precepts, extending from the seated block to the whole life-span.
 - **P12** *Gathering in the Six Sense-Roots*: spatial inward integration — the dual-axis intra-seated structure of faculty-reception. P15 §V discusses how gathering-the-six-faculties is institutionalized through grounding-in-precepts, taking the precept-clauses as the six-faculty operational norms in daily time.
 - **P13** *Universal-Gate Name-Invocation*: three-karmic outward unfolding — the three-karmic architecture of Lotus buddha-recollection. P15 with P13 composes the outward dimension of final-age practice.

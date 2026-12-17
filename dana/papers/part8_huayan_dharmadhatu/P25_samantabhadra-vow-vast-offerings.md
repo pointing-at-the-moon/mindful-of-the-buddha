@@ -374,7 +374,7 @@ One question is left for what follows. The two-layer frame of "thought after tho
 
 **Volume II · DĀNA:** P11 ("From Dāna to Dāna-Pāramitā" — the emptiness of the three spheres in the *Mahāprajñāpāramitāupadeśa*, cross-reference). P12–P13 (the emptiness of the three spheres — existing DĀNA territory, noted with a single sentence only). P14 (the chapter on giving in the bodhisattva-ground of the *Yogācārabhūmi* — cross-reference). P18–P20 (the *Śūraṅgama* trilogy of Part VI — cross-reference). P21, P22, P23 (the three-part argument-series of Part VII — substitution, axiom, transformation). P24 (the entry-threshold of the Joyful Ground — read together as architecture and unfolding).
 
-**Part VIII Forward-Pointers:** P26 ("Among All Offerings, the Dharma-Offering Is Supreme" — the territory of fascicle 40 of the forty-fascicle text, where the seven kinds of dharma-offering are unfolded item by item and the entrance to the side-attestation of doctrine-and-Chan unity lies). P27 (Sudhana's pilgrimage to fifty-three teachers — the transition by which Mañjuśrī delivers him into Samantabhadra's arena). P28 (the closing of the Entry into the Dharma-Realm Chapter).
+**Part VIII Forward-Pointers:** P26 ("The Highest of All Offerings" — the territory of fascicle 40 of the forty-fascicle text, where the seven kinds of dharma-offering are unfolded item by item and the entrance to the side-attestation of doctrine-and-Chan unity lies). P27 (Sudhana's pilgrimage to fifty-three teachers — the transition by which Mañjuśrī delivers him into Samantabhadra's arena). P28 (the closing of the Entry into the Dharma-Realm Chapter).
 
 ---
 

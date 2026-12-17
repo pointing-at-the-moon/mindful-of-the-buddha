@@ -414,14 +414,14 @@ P17's question is: the Great Prajñāpāramitā (T0220), in six hundred volumes,
 
 | Paper | Topic | Relation to P16 |
 |-------|-------|------|
-| DANA-P01 | *dāna* etymology | P16's terminology foundation |
-| DANA-P02 | Sanskrit semantic field of giving | P16's *dāna/cāga* semantic field |
-| DANA-P03 | Eighteen fields of merit and recipient classification | P16's contrast (giving's breadth vs. Heart Sūtra's silence) |
-| DANA-P04 | Giving in the four embracing practices | P16's altruistic framework |
-| DANA-P05 |material-giving, dharma-giving, fearlessness-giving | P16's wealth autonomy ↔ material-giving |
-| DANA-P06 | Giving's position among the six pāramitās | P16's core reference: giving is first among six |
-| DANA-P15 | Diamond Sūtra non-abiding giving | **P16's predecessor**: from paradoxical saying to silence |
-| **DANA-P16** | **Silence of the Heart Sūtra** | **This paper** |
+| DANA-P01 | What *Dāna* Actually Means | P16's terminology foundation |
+| DANA-P02 | *Cāga* as a Faculty of Stream-Entry | P16's *dāna/cāga* semantic field |
+| DANA-P03 | *Cāga* as an Object of Recollection | — |
+| DANA-P04 | Eight Bases of Giving | — |
+| DANA-P05 | The Velāma Sūtra | — |
+| DANA-P06 | The Sīha Sutta | — |
+| DANA-P15 | Diamond Sutra Giving Treatise | **P16's predecessor**: from paradoxical saying to silence |
+| **DANA-P16** | **The Silence of the Heart Sūtra** | **This paper** |
 
 ### Six Practice Gates Series
 

@@ -245,9 +245,9 @@ To construe it as sagehood is, in that very instant, to take the by-path.
 
 ## Cross-Reference
 
-- **SAMADHI-P19　*The Four Pure Precepts as the Antecedent of Concentration*** (this Part's first paper) → the precept as the gate of concentration. With P20 and the present paper, it composes the triptych of Part VI, the Śūraṅgama.
+- **SAMADHI-P19　*The Gateway to Samādhi*** (this Part's first paper) → the precept as the gate of concentration. With P20 and the present paper, it composes the triptych of Part VI, the Śūraṅgama.
 - **SAMADHI-P20　*The Twenty-Five Gateways from the Samādhi Angle*** (this Part's preceding paper) → perfect penetration as inward-gathering into concentration; this paper takes up the question that follows — what states the road of gathering presents, and how they are adjudged — and is the by-path map of that same road.
-- **SAMADHI-P16　*The Critique of Relishing the Taste of Concentration*** and **SAMADHI-P17　*Mañjuśrī's Sword*** (this volume's *prajñā* Part) → where *prajñā*'s critique of grasping within concentration is argued as theory; this paper makes that critique concrete as a skandha-by-skandha map of remedy, and does not restate it.
+- **SAMADHI-P16　*Prajñā's Critique of Clinging to Dhyāna-States*** and **SAMADHI-P17　*Mañjuśrī's Sword*** (this volume's *prajñā* Part) → where *prajñā*'s critique of grasping within concentration is argued as theory; this paper makes that critique concrete as a skandha-by-skandha map of remedy, and does not restate it.
 - **SAMADHI-P31** (this volume's sealing paper) → where concentration's return to *prajñā* is closed as a loop; this paper's remedy points toward it, marking the direction without unfolding it.
 - **SAMADHI-P22　*Bodhidharma's Wall-Gazing*** (opening this volume's Chan Part) → where the concentration-teaching turns toward the lineage sense of "Chan"; this paper marks only the direction of that turn.
 

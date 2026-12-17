@@ -40,7 +40,7 @@ A noble disciple gives up killing, keeps away from killing. By this he gives to 
 
 To keep away from killing is an act of giving. The receivers are countless sentient beings; what is given out is fearlessness—from the day you keep the killing-precept, no being that stands before you need ever fear you again. Keeping away from stealing, from sexual misconduct, from false speech, from drink—line by line, every one is a great gift of the same kind.
 
-This way of putting it turns the precept around to face the other way. When we ordinarily think of keeping precepts, we think "what I will not do"—held in, turned inward. The Buddha says: every line you do not do is a giving outward—handing the beings of the whole world a share of safety. Under the precept's negative-looking surface lies an enormous act of giving. The previous volume of this book spoke of giving; this volume speaks of the precept—and in the Buddha's hands, the two were always one thing with two faces.
+This way of putting it turns the precept around to face the other way. When we ordinarily think of keeping precepts, we think "what I will not do"—held in, turned inward. The Buddha says: every line you do not do is a giving outward—handing the beings of the whole world a share of safety. Under the precept's negative-looking surface lies an enormous act of giving. The volume on giving in this book spoke of giving; this volume speaks of the precept—and in the Buddha's hands, the two were always one thing with two faces.
 
 ### The Trainee's Carry-Along Equipment
 

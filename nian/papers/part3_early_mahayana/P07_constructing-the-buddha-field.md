@@ -374,11 +374,11 @@ A structural completion of buddha-field ontology has taken place. In Luoyang in 
 | NIAN-P08 | *From Recollection to Calling* | §VI | The verb shift *niàn* → *chēng* |
 | NIAN-P09 | *The Forty-Eight Vows* | §I, §2.3, §VI | T0360 48-vow system |
 | NIAN-P10 | *The Sixteen Contemplations* | §I, §VI | T0365 system of contemplations |
-| NIAN-P11 | *The Shorter Sūtra and the Single Name* | §I, §VI | T0366 description of Sukhāvatī |
+| NIAN-P11 | *Holding the Name* | §I, §VI | T0366 description of Sukhāvatī |
 | NIAN-P12 | *The Śūraṅgama* | §3.4 | Location of the *Mahāsthāmaprāpta* chapter's *niànfó* within the dual-line frame |
 | NIAN-P13 | *The Lotus* | §3.4 | Location of the name-calling of the *Universal Gateway* chapter within the dual-line frame |
 | NIAN-P17 | *The Laṅkāvatāra* | §3.4 | Location of "all buddhas' mind is foremost" within the dual-line frame |
-| NIAN-P22 | *Shandao's Settling of the Name* | §V Caveat 2, §VI | The systematic uptake of name-recitation rebirth and its relation to the present chapter's ontological parity thesis |
+| NIAN-P22 | *The Pure Land Patriarchs II* | §V Caveat 2, §VI | The systematic uptake of name-recitation rebirth and its relation to the present chapter's ontological parity thesis |
 
 
 ---

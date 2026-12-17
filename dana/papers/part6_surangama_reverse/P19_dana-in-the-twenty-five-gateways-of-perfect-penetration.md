@@ -383,16 +383,16 @@ For practitioners, this means that every meditation entry-point is a gift to bei
 
 | Prior Paper | Title | Relation |
 |-------------|-------|----------|
-| DANA-P16 | *The Absence of Giving in the Heart Sūtra as a Statement* | P16 argues that the absence of *dāna* in the *Heart Sūtra* is a positive choice — P19's twenty-five gateways are the positive filling of that absence. |
-| DANA-P17 | *The Synthesis of Giving and Emptiness in the Mahāprajñāpāramitā Sūtra* | P17 argues for the synthesis of *dāna* and emptiness — P19's twenty-five gateways are the deployment of this synthesis in meditative practice. |
+| DANA-P16 | *The Silence of the Heart Sūtra* | P16 argues that the absence of *dāna* in the *Heart Sūtra* is a positive choice — P19's twenty-five gateways are the positive filling of that absence. |
+| DANA-P17 | *The Broad Canon Panorama of Dāna* | P17 argues for the synthesis of *dāna* and emptiness — P19's twenty-five gateways are the deployment of this synthesis in meditative practice. |
 | DANA-P18 | *The Reverse-Giving Hidden in Not-Taking* | P18 establishes the *dāna* of the precept-body — P19 extends this naturally from the precept-body to the *samādhi* and *prajñā* bodies. |
 
 ### References to Future DĀNA Papers
 
 | Future Paper | Title | Relation |
 |--------------|-------|----------|
-| DANA-P20 | *Dharma-Offering in the Lotus Sūtra* | The dharma-giving and body-giving of P19 lay the foundation for the dharma-offering analyzed in P20. |
-| DANA-P21 | *The Constant-Never-Disparaging Bodhisattva — Prostration as Body-Giving* | The body-giving discussed in P19 is expanded in P21 into the specific practice of prostration as *dāna*. |
+| DANA-P21 | *Dharma-Offering in the Lotus Dharma-Teacher Chapter* | The dharma-giving and body-giving of P19 lay the foundation for the dharma-offering analyzed in P21. |
+| DANA-P22 | *Sadāparibhūta* | The body-giving discussed in P19 is expanded in P22 into the specific practice of prostration as *dāna*. |
 
 ---
 
