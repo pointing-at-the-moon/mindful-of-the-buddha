@@ -293,7 +293,7 @@ The forward-anchor to Part VIII, the Avataṃsaka Samantabhadra field, may thus 
 
 [^25]: T34n1718, p0143b03. 「〈藥王〉以苦行乘乘」 — asceticism as vehicle (工具) not destination.
 
-[^26]: T34n1718, vol. 9, p0137b10–11. Zhiyi's structural reading of Bhaiṣajyarāja following the Entrustment Chapter.
+[^26]: T34n1718, vol. 10, p0137b10–11. Zhiyi's structural reading of Bhaiṣajyarāja following the Entrustment Chapter.
 
 [^27]: 「棄身存道」 — "abandon body to preserve the Way" — the Way's ontological priority (道 > 身) not literal self-destruction.
 
@@ -389,7 +389,7 @@ The forward-anchor to Part VIII, the Avataṃsaka Samantabhadra field, may thus 
 |----|--------|--------|--------|--------|-|
 | T0262 | *Saddharma puṇḍarīka Sūtra* (妙法蓮華經) | Kumārajīva (406 CE) | vol. 6, Chapter 23 (Bhaiṣajyarāja) | p0053a04–p0055a15 | §I opening B.1 · §II B.5, B.6, B.7, B.19 · §V B.14 |
 | T0263 | *Zhengfa Hua Jing* (正法華經) | Dharmarakṣa (286 CE) | Chapter 21 (Bhaiṣajyarāja) | p0125a08–p0127a16 | §II B.9, B.10, B.11 |
-| T0264 | *Tianpin Miaofa Lianhua Sūtra* (添品妙法蓮華經) | Jñānagupta + Dharmagupta (601 CE) | vol. 7, Chapter 22 (Bhaiṣajyarāja) | p0187c13–p0190a12 | §II collation |
+| T0264 | *Tianpin Miaofa Lianhua Sūtra* (添品妙法蓮華經) | Jñānagupta + Dharmagupta (601 CE) | vol. 6, Chapter 22 (Bhaiṣajyarāja) | p0187c13–p0190a12 | §II collation |
 | T1718 | *Fahua Wenju* (法華文句) | Zhiyi (538–597) | vol. 10B | T34 p0143b17–21 | §III B.1, B.2, B.4, B.6, B.8, B.16 |
 | T1719 | *Fahua Wenju Ji* (法華文句記) | Zhanran (711–782) | vol. 10B | T34 p0354b21–p0354c26 | §III B.3, B.7, B.8, B.10 |
 | T1721 | *Fahua Yishu* (法華義疏) | Jizang (549–623) | vol. 11 | T34 p0620c10–p0621b05 | §III B.5, B.7, B.8, B.10 |

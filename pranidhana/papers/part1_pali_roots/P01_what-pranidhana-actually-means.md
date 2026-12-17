@@ -57,7 +57,7 @@ To make these two layers clear, one cannot begin by laying out the whole doctrin
 
 ### 2.1 *Praṇidhāna*: The Founding of an Orientation toward Awakening
 
-The root sense of the vow is preserved in its plainest form in a first-person aspiration from the *Āgama* corpus. The *Ekottarāgama*, in the *Chapter on Hearing the Dharma*, records a practitioner who, on seeing a Buddha, was so overcome with joy that he gave rise to this vow: *May I in a future age become a Buddha, even as the Buddha of Lamplight (Dīpaṃkara).*[^1]
+The root sense of the vow is preserved in its plainest form in a first-person aspiration from the *Āgama* corpus. The *Ekottarāgama*, in the *Chapter on Mǎxuè Deva's Questions on the Eight Paths*, records a practitioner who, on seeing a Buddha, was so overcome with joy that he gave rise to this vow: *May I in a future age become a Buddha, even as the Buddha of Lamplight (Dīpaṃkara).*[^1]
 
 The verb deserves attention: he *gave rise to* the vow. The vow is not an admiration suspended in the heart; it is an act of orientation that is *aroused* — set in motion. Nor is its content *to obtain some thing*; its content is *may I in a future age become a Buddha* — the whole of oneself turned toward awakening. The vow is grammatically transitive, but what it reaches is not an acquirable object; it is a *direction of one's existence*. The point looks minor and is in fact the seed of the entire distinction between vow and wish: the object of a wish is a thing (health, wealth, the wanted circumstance); the object of the vow is *one's own orientation itself*.
 
@@ -159,7 +159,7 @@ But its structure is transactional: place the order, await delivery — the whol
 
 ## Footnotes
 
-[^1]: *Ekottarāgama* (《增一阿含經》), fascicle 38, *Chapter on Hearing the Dharma* (聽法品第三十六), translated by Gautama Saṃghadeva (Eastern Jin), Taishō Tripiṭaka vol. 2, no. 0125, p. 758b. This is a first-person aspiration from a past causal ground; *Buddha of Lamplight* (燈光佛) is a variant rendering of Dīpaṃkara (the Chinese tradition also preserves 定光, 錠光, 提和竭羅). The complete primal-vow narrative is treated in a dedicated chapter of this volume (P02); here only the phrase *gave rise to this vow* is taken, to establish the arousing-sense of the vow.
+[^1]: *Ekottarāgama* (《增一阿含經》), fascicle 38, *Chapter on Mǎxuè Deva's Questions on the Eight Paths* (馬血天子問八政品第四十三), translated by Gautama Saṃghadeva (Eastern Jin), Taishō Tripiṭaka vol. 2, no. 0125, p. 758b. This is a first-person aspiration from a past causal ground; *Buddha of Lamplight* (燈光佛) is a variant rendering of Dīpaṃkara (the Chinese tradition also preserves 定光, 錠光, 提和竭羅). The complete primal-vow narrative is treated in a dedicated chapter of this volume (P02); here only the phrase *gave rise to this vow* is taken, to establish the arousing-sense of the vow.
 
 [^2]: *Mahāprajñāpāramitā-śāstra* (《大智度論》), composed by Nāgārjuna, translated by Kumārajīva (Later Qin), Taishō Tripiṭaka vol. 25, no. 1509, p. 411b (*binding the mind to the wish: may I become a Buddha*); see also the treatise's gloss *at the moment the mind is first aroused, one vows: may I become a Buddha*. This chapter takes its constitutive reading — *the vow founds the identity of a bodhisattva*.
 

@@ -186,9 +186,9 @@ With this, Part II of the volume—the aspiration and wholesome desire of the Ā
 
 [^9]: *Mahāprajñāpāramitā-śāstra*, fascicles 49 and 20, Taishō vol. 25, No. 1509, pp. 406b, 207c. "The uncommitted" is the Prajñāpāramitā treatises' rendering of the third door of liberation; it denotes the same *appaṇihita* as the Āgamas' "the undirected / nothingness," without being word-for-word identical.
 
-[^10]: *Mahāprajñāpāramitā-śāstra*, fascicle 38, Taishō vol. 25, No. 1509, p. 283a.
+[^10]: *Mahāprajñāpāramitā-śāstra*, fascicle 30, Taishō vol. 25, No. 1509, p. 283a.
 
-[^11]: *Mahāprajñāpāramitā-śāstra*, fascicle 78, Taishō vol. 25, No. 1509, p. 594b. That the bodhisattva, "though practicing emptiness, does not realize [its] verification," held back by the great-compassionate mind of the original vow, belongs in its meditative-attainment face to a dedicated treatment elsewhere and is not restated here.
+[^11]: *Mahāprajñāpāramitā-śāstra*, fascicle 76, Taishō vol. 25, No. 1509, p. 594b. That the bodhisattva, "though practicing emptiness, does not realize [its] verification," held back by the great-compassionate mind of the original vow, belongs in its meditative-attainment face to a dedicated treatment elsewhere and is not restated here.
 
 ---
 

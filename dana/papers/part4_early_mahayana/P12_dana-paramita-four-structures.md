@@ -330,7 +330,7 @@ T1509 consistently uses "檀" rather than "施" throughout. This is Kumārajīva
 
 [^21]: The three-wheel apprehension for each perfection differs — for dāna it is "I give, that one receives, the thing given"; for śīla it is "I observe, the precept observed, what is observed"; for kṣānti it is "I endure, the insult endured, what is endured" — but the structure is identical.
 
-[^22]: T1604 vol 7, T31p0629b11-13 (verse)：「施彼及共思，二成亦二攝，具住不慳故，法財無畏三。」This verse elucidates the six meanings of dāna-pāramitā.
+[^22]: T1604 vol 8, T31p0629b11-13 (verse)：「施彼及共思，二成亦二攝，具住不慳故，法財無畏三。」This verse elucidates the six meanings of dāna-pāramitā.
 
 [^23]: svabhāva (giving to others = offering one's own wealth to recipients), hetu (the thought-with = non-greed wholesome root and citta-saṃskāra arising together), phala (two-fold attainment = wealth-attainment and body-attainment), karma (two-fold grasping = self-grasping and other-grasping both satisfied), samprayukta (abiding constantly without stinginess = continuously dwelling in the heart of one who does not sting), prakāra (the three of dharma-giving, wealth-giving, fearlessness-giving).
 

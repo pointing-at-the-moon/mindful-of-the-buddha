@@ -145,7 +145,7 @@ And the vow-gate awaits opening.
 
 [^1]: Nāgārjuna, *Daśabhūmika-vibhāṣā* (十住毘婆沙論, *Treatise on the Ten Stages*), tr. Kumārajīva (Later Qin), Taishō vol. 26, No. 1521, fascicle 6, p. 0047b07; the introductory line ("not merely being mindful, naming, and paying homage; one should further, before all the buddhas, repent, entreat, rejoice, and dedicate") appears in the same treatise at p. 0045a22. The phrasing "three by day, three by night / day and night together make six periods" is one of the classical loci of the later "six-period repentance."
 
-[^2]: *Awakening of Faith in the Mahāyāna* (大乘起信論), attrib. Aśvaghoṣa, tr. Paramārtha (Chen), section on cultivating faith, Taishō vol. 32, No. 1666, p. 0582a10. The body reads 常不休廢, "never ceasing" (unbroken, not let to lapse), not "rest"; the variant 休息 "rest" appears in the differing citation of the *Śata-mahāyāna* commentary (釋摩訶衍論, No. 1668), a distinct source, and this paper takes the *Awakening of Faith*'s own wording. The authorship and transmission of the *Awakening of Faith* have long been discussed in scholarship; here the traditional ascription is followed and the matter not unfolded.
+[^2]: *Awakening of Faith in the Mahāyāna* (大乘起信論), attrib. Aśvaghoṣa, tr. Paramārtha (Liang), section on cultivating faith, Taishō vol. 32, No. 1666, p. 0582a10. The body reads 常不休廢, "never ceasing" (unbroken, not let to lapse), not "rest"; the variant 休息 "rest" appears in the differing citation of the *Śata-mahāyāna* commentary (釋摩訶衍論, No. 1668), a distinct source, and this paper takes the *Awakening of Faith*'s own wording. The authorship and transmission of the *Awakening of Faith* have long been discussed in scholarship; here the traditional ascription is followed and the matter not unfolded.
 
 [^3]: That "thought after thought continuous … the deeds of body, speech, and mind without weariness" rests on "the strength of Samantabhadra's contemplative practice" rather than gritted will is set out in the seventh paper of this series. Here only the single sense — that the strength of continuity is not willed strain — is taken, and that paper's argument is not restated.
 
@@ -156,7 +156,7 @@ And the vow-gate awaits opening.
 ### I. Primary Buddhist Sources
 
 - Nāgārjuna, *Daśabhūmika-vibhāṣā* (十住毘婆沙論), tr. Kumārajīva (Later Qin), Taishō vol. 26, No. 1521.
-- *Awakening of Faith in the Mahāyāna* (大乘起信論), attrib. Aśvaghoṣa, tr. Paramārtha (Chen), Taishō vol. 32, No. 1666.
+- *Awakening of Faith in the Mahāyāna* (大乘起信論), attrib. Aśvaghoṣa, tr. Paramārtha (Liang), Taishō vol. 32, No. 1666.
 - Passages on Samantabhadra's vows of practice, as cited in the seventh paper of this series (the *Avataṃsaka Sūtra*, the Chapter on the Practices and Vows of Samantabhadra, on entering the inconceivable realm of liberation).
 - The disciplinary institutions of *uposatha* and *pavāraṇā*, as cited in the second and third papers of this series (the broad Vinaya and the relevant texts of the *Saṃyukta-āgama*).
 - Passages on "to receive is not to be absolved" and on the repentance free of any attributive mark of transgression, as cited in the fourth, fifth, and fifteenth papers of this series.

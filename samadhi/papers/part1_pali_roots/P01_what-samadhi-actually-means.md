@@ -254,7 +254,7 @@ But that is later. This chapter has done its work by loosening three words that 
 
 [^13]: *Prakaraṇapāda* (《阿毘達磨品類足論》), fascicle 8, the definition of the faculty of concentration, where "calming" (攝止), "even-holding" (等持), and "unification of mind upon one object" (心一境性) are set side by side as synonyms of the faculty of concentration, Taishō vol. 26, T1542, 0723b19; compare also fascicle 1 (0693a19): "What is concentration? It is the unification of the mind upon a single object."
 
-[^14]: Fǎyún, *Fānyì míngyì jí* (《翻譯名義集》), T2131, fascicle 10: 三昧 at T54.1114c09–16; 禪那 at T54.1116a25–26; 奢摩他 at T54.1118b14–19; 三摩提／三摩鉢底 and the gloss 等持 at T54.1118c25–28. In fascicle 11, the later 馱那演那 gloss "靜，即定也；慮，即慧" is at T54.1126c18–19. All loci were checked against the current CBETA XML.
+[^14]: Fǎyún, *Fānyì míngyì jí* (《翻譯名義集》), T2131, fascicle 4: 三昧 at T54.1114c09–16; 禪那 at T54.1116a25–26; 奢摩他 at T54.1118b14–19; 三摩提／三摩鉢底 and the gloss 等持 at T54.1118c25–28. In fascicle 4, the later 馱那演那 gloss "靜，即定也；慮，即慧" is at T54.1126c18–19. All loci were checked against the current CBETA XML.
 
 [^15]: *Platform Sūtra of the Sixth Patriarch* (《六祖大師法寶壇經》), the "Concentration and Wisdom" section, "concentration and wisdom are one substance, not two," Taishō vol. 48, T2008. Cited here only in passing; the principal treatment of the Chan doctrine that concentration and wisdom are not two belongs to Part VII of this book.
 

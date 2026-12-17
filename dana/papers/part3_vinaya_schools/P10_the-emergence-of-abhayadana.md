@@ -281,7 +281,7 @@ If *abhayadāna* is the third slot of the triad, how is the triad restructured b
 
 [^8]: The closing formula "these seven are called the noble precepts" (*如是七種，名為聖戒*) demonstrates explicitly that the Sarvāstivāda recension classifies these as precepts, not as gifts. This closing phrase is textual evidence that the Sarvāstivāda Chinese stratum does *not* perform the "precept-as-gift" lexicalizing move.
 
-[^9]: *Zá āhán jīng* 《雜阿含經》, *juan* 43, sūtra 1039, the *Cunda-sūtra* (*Chúntuó xiūduōluō* 《淳陀修多羅》), Taishō vol. 2, no. 99, p. 271c; corresponds to the standard Pāli five-precept pericope *nihita-daṇḍa nihita-sattha … sabbapāṇabhūta-hitānukampī* (fourfold non-harming and compassionate unfolding), attested in hundreds of places across the AN and DN.
+[^9]: *Zá āhán jīng* 《雜阿含經》, *juan* 37, sūtra 1039, the *Cunda-sūtra* (*Chúntuó xiūduōluō* 《淳陀修多羅》), Taishō vol. 2, no. 99, p. 271c; corresponds to the standard Pāli five-precept pericope *nihita-daṇḍa nihita-sattha … sabbapāṇabhūta-hitānukampī* (fourfold non-harming and compassionate unfolding), attested in hundreds of places across the AN and DN.
 
 [^10]: For the structural comparison of the rain-retreat origin-narratives across the four Chinese *vinaya*s, see Bhikkhu Anālayo, *Comparative Studies in the Ekottarika-āgama* (2016) on comparative *vinaya* research. The four-vinaya pattern of "minor wording variants, full structural identity" meets the standard criterion for a pre-schismatic common ancestor.
 
@@ -323,7 +323,7 @@ If *abhayadāna* is the third slot of the triad, how is the triad restructured b
 
 [^29]: *Dà zhìdù lùn*, *juan* 11, Taishō vol. 25, no. 1509, p. 144c09. The Buddha-saying here cited is the Nikāya register preserved in AN 9.20 *Velāmasutta*'s ascending-series passage.
 
-[^30]: *Dà zhìdù lùn*, *juan* 81, "Mutual Inclusion of the Six Pāramitās" 〈釋六度相攝品〉, Taishō vol. 25, no. 1509, p. 632c06–08. The triad here is retroactively absorbed into the definition of *dāna-pāramitā*; this marks the end-point of T1509's own internal developmental arc.
+[^30]: *Dà zhìdù lùn*, *juan* 82, "Mutual Inclusion of the Six Pāramitās" 〈釋六度相攝品〉, Taishō vol. 25, no. 1509, p. 632c06–08. The triad here is retroactively absorbed into the definition of *dāna-pāramitā*; this marks the end-point of T1509's own internal developmental arc.
 
 [^31]: *Zá āhán jīng*, *juan* 31, sūtra 874, Taishō vol. 2, no. 99, p. 220c19 (quotation at 221a08); the recitational appendix here sets "the five precepts" and "faith, precept, giving, hearing, and wisdom" as two *parallel* schemas — a Sarvāstivāda-Chinese editorial trace of "precept is not a kind of giving."
 
