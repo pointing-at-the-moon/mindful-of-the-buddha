@@ -185,11 +185,11 @@ This section marks four readings into which it is easy to slip (❌ for distorti
 
 [^p05]: See the previous paper in this series, *The Directed and the Undirected: Paṇidhi in the Nikāyas* (Part II · P05). That paper argued that vow is the mind's inclining-and-resolving, whose object can climb rung by rung from the wish for a good rebirth up to the orientation toward nirvāṇa, and that the "undirected" (*appaṇihita* / *apraṇihita*) among the three doors of liberation is the no-seeking pole of that spectrum—opposite in tendency to the vow (*praṇidhāna*) treated here, though sharing a Sanskrit root, and to be told apart and not conflated.
 
-[^1]: *Yogācārabhūmi*, fascicle 43, spoken by Maitreya, translated by Xuanzang (Tang), Taishō vol. 30, No. 1579, p. 566a.
+[^1]: *Yogācārabhūmi*, fascicle 49, spoken by Maitreya, translated by Xuanzang (Tang), Taishō vol. 30, No. 1579, p. 566a.
 
-[^2]: *Yogācārabhūmi*, fascicle 43, Taishō vol. 30, No. 1579, p. 565c. "The knowledge that lies further and further ahead" denotes knowledge that mounts higher rung after rung; "longing" is wishing for, leaning toward.
+[^2]: *Yogācārabhūmi*, fascicle 49, Taishō vol. 30, No. 1579, p. 565c. "The knowledge that lies further and further ahead" denotes knowledge that mounts higher rung after rung; "longing" is wishing for, leaning toward.
 
-[^3]: *Yogācārabhūmi*, fascicle 75, Taishō vol. 30, No. 1579, p. 731a. This passage states the auxiliary relation of the perfection of vow to the perfection of vigor.
+[^3]: *Yogācārabhūmi*, fascicle 78, Taishō vol. 30, No. 1579, p. 731a. This passage states the auxiliary relation of the perfection of vow to the perfection of vigor.
 
 [^4]: *Avataṃsaka-sūtra* (eighty-fascicle), fascicle 38, chapter on the Ten Grounds, the eighth Immovable Ground, translated by Śikṣānanda (Tang), Taishō vol. 10, No. 279, p. 201a. "Predominant" denotes preeminence, special manifestness, not exclusive solitary practice; the latter clause, "it is not that the remaining perfections are not practiced, but that they are practiced according to capacity and measure," is a guarding clause and must be read together with the first.
 

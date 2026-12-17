@@ -132,7 +132,7 @@ This bears out a single judgment: **the confession limb is the oldest and most l
 
 ## IV. Why Confession Precedes Practice: The Doctrinal Necessity of the Limb
 
-§II said that the confession limb stands at the gate of "purify-then-increase"; that was an argument from sequence-position. This section asks for the doctrinal ground: why must confession come *first*, and practice after? This necessity is given most completely by Śāntideva's *Śikṣāsamuccaya* (大乘集菩薩學論, in the Northern Song rendering by Dānapāla and others).
+§II said that the confession limb stands at the gate of "purify-then-increase"; that was an argument from sequence-position. This section asks for the doctrinal ground: why must confession come *first*, and practice after? This necessity is given most completely by Śāntideva's *Śikṣāsamuccaya* (大乘集菩薩學論, in the Northern Song rendering by Sūryayaśas and others).
 
 First, "confess first" is a literal command. The treatise, quoting the *Upāliparipṛcchā*, states plainly:
 
@@ -310,7 +310,7 @@ As for the face of principle-repentance — the fault as empty by nature, the re
 
 [^6]: *Mahāprajñāpāramitā-śāstra* (大智度論), fascicle 7, attr. Nāgārjuna, tr. Kumārajīva, Later Qin; Taishō vol. 25, No. 1509 (T25n1509, 110a05). The framing words connecting the passage follow the CBETA reading; the core clause 「於十方現在佛前懺悔，願令滅除，不復更作」 is verified.
 
-[^7]: *Śikṣāsamuccaya* (大乘集菩薩學論) quoting the *Upāliparipṛcchā* (優波離所問經), composed by Śāntideva, tr. Dānapāla (日稱) et al. by imperial decree, Northern Song; Taishō vol. 32, No. 1636 (T32n1636, 108b).
+[^7]: *Śikṣāsamuccaya* (大乘集菩薩學論) quoting the *Upāliparipṛcchā* (優波離所問經), composed by Śāntideva, tr. Sūryayaśas (日稱) et al. by imperial decree, Northern Song; Taishō vol. 32, No. 1636 (T32n1636, 108b).
 
 [^8]: *Śikṣāsamuccaya* (大乘集菩薩學論); Taishō vol. 32, No. 1636 (T32n1636, 109a13–20).
 
@@ -352,7 +352,7 @@ As for the face of principle-repentance — the fault as empty by nature, the re
 | *Daśabhāṇavāra* prātimokṣa | 十誦比丘波羅提木叉戒本 | Taishō vol. 23, No. 1436 | tr. Kumārajīva | §III the Vinaya disclosure anchor |
 | Dharmaguptaka prātimokṣa | 四分僧戒本 | Taishō vol. 22, No. 1430 | — | §III cross-school parallel |
 | *Kṣudraka-vastu* | 根本說一切有部毘奈耶雜事 | Taishō vol. 24, No. 1451 | tr. Yijing, Tang | §III the face-to-face disclosure formula / witness-slot |
-| *Śikṣāsamuccaya* | 大乘集菩薩學論 | Taishō vol. 32, No. 1636 | comp. Śāntideva / tr. Dānapāla et al., N. Song | §IV "confess first" · purify→see-Buddhas→samādhi · concealment-corrodes · three-heap definition |
+| *Śikṣāsamuccaya* | 大乘集菩薩學論 | Taishō vol. 32, No. 1636 | comp. Śāntideva / tr. Sūryayaśas et al., N. Song | §IV "confess first" · purify→see-Buddhas→samādhi · concealment-corrodes · three-heap definition |
 | *Bodhicaryāvatāra* | 菩提行經 | Taishō vol. 32, No. 1662 | tr. Devaśāntika, N. Song | §V structurally weak witness — idiom + function only (fore-leader · sixfold cadence) |
 | *Vinaya-viniścaya-upāliparipṛcchā* | 佛說決定毘尼經 | Taishō vol. 12, No. 325 | Western Jin, catalogue-ascribed | §V the 35-Buddha rite (names → disclosure → return-to-purity → telescoped gāthā) |
 | "Upāli Assembly" | 大寶積經·優波離會第二十四 | Taishō vol. 11, No. 310 | comp./tr. Bodhiruci, Tang | §V the 35-Buddha parallel |

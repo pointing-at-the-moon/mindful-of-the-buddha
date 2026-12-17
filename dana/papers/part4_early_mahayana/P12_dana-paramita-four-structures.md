@@ -330,7 +330,7 @@ T1509 consistently uses "檀" rather than "施" throughout. This is Kumārajīva
 
 [^21]: The three-wheel apprehension for each perfection differs — for dāna it is "I give, that one receives, the thing given"; for śīla it is "I observe, the precept observed, what is observed"; for kṣānti it is "I endure, the insult endured, what is endured" — but the structure is identical.
 
-[^22]: T1604 vol 7, T31p0629b11-13 (verse)：「施彼及共思，二成亦二攝，具住不慳故，法財無畏三。」This verse elucidates the six meanings of dāna-pāramitā.
+[^22]: T1604 vol 8, T31p0629b11-13 (verse)：「施彼及共思，二成亦二攝，具住不慳故，法財無畏三。」This verse elucidates the six meanings of dāna-pāramitā.
 
 [^23]: svabhāva (giving to others = offering one's own wealth to recipients), hetu (the thought-with = non-greed wholesome root and citta-saṃskāra arising together), phala (two-fold attainment = wealth-attainment and body-attainment), karma (two-fold grasping = self-grasping and other-grasping both satisfied), samprayukta (abiding constantly without stinginess = continuously dwelling in the heart of one who does not sting), prakāra (the three of dharma-giving, wealth-giving, fearlessness-giving).
 
@@ -418,7 +418,7 @@ Lamotte, Étienne. *Le Traité de la Grande Vertu de Sagesse de Nāgārjuna (Mah
 
 ### III. Sūtra and Śāstra Index
 
-| Abbrev. | Full Title | Author / Translator | Taishō |
+| Abbrev. | Full Title | Taishō | Author / Translator |
 |---|---|---|---|
 | *Dà zhìdù lùn* | 《大智度論》 *juan* 11–12, 60 | T25 no. 1509 | Nāgārjuna / Kumārajīva |
 | *Mahāyāna-sūtrālaṃkāra* | 《大乘莊嚴經論》 *juan* 8 | T31 no. 1604 | Asaṅga / Prabhākaramitra |
@@ -426,7 +426,7 @@ Lamotte, Étienne. *Le Traité de la Grande Vertu de Sagesse de Nāgārjuna (Mah
 | *Mahāprajñāpāramitā-sūtra* | 《大般若經》 *juan* 571 | T05–07 no. 220 | Xuanzang |
 | *Dazhangfu Lun* | 《大丈夫論》 | T30 no. 1577 | Devala, tr. Daotai |
 | *Mahāyāna-saṃgraha* | 《攝大乘論》 | T31 no. 1592 | Asaṅga / Xuanzang |
-| *Púsà dìchí jīng* | 《菩薩地持經》 | T30 no. 1579 | Kumārajīva |
+| *Yújiā shīdì lùn* | 《瑜伽師地論》 | T30 no. 1579 | Xuanzang |
 
 ---
 

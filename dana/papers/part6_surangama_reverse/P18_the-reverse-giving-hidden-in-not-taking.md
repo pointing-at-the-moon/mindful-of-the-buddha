@@ -271,7 +271,7 @@ The thread from precept-body flowing to giving-body is planted in Mañjuśrī's 
 
 [^6]: The *Madhyama Āgama* T0026 fasc. 30 *Upāsaka Sūtra* gives "abandoning taking what is not given, cutting off taking what is not given, taking only what is given, delighting in taking what is given" as the second of the five precepts.
 
-[^7]: *Madhyama Āgama*, ch.33, T01n0026, p0616b20–b23.
+[^7]: *Madhyama Āgama*, ch.30, T01n0026, p0616b20–b23.
 
 [^8]: *Dharmaguptaka Vinaya* T1428 ch.1 Pārājika 2 six-condition analysis.
 
@@ -365,7 +365,7 @@ The thread from precept-body flowing to giving-body is planted in Mañjuśrī's 
 
 [^53]: Mañjuśrī's selection and the Four Precepts' discrimination are two faces of the same great wisdom.1.
 
-[^54]: *Śūraṅgama Sūtra*, ch.6, T19n0945, p0133c14.
+[^54]: *Śūraṅgama Sūtra*, ch.7, T19n0945, p0133c14.
 
 [^55]: Mañjuśrī's verse embedded dāna term.3.
 

@@ -288,7 +288,7 @@ Transition — next: the deep development of "non-abiding giving" in the prajñ�
 
 ## Footnotes
 
-[^17]: T1604 vol 7, T31p0629b08-13: "The six perfections have six meanings respectively: (1) self-nature, (2) cause, (3) result, (4) function, (5) concomitance, (6) category." The specific application to dāna-pāramitā follows at T31p0629b13-23.
+[^17]: T1604 vol 8, T31p0629b08-13: "The six perfections have six meanings respectively: (1) self-nature, (2) cause, (3) result, (4) function, (5) concomitance, (6) category." The specific application to dāna-pāramitā follows at T31p0629b13-23.
 
 ---
 

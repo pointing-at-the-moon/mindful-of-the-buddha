@@ -231,7 +231,7 @@ One thing must finally be set down affirmatively. The *Yingluo* and the *Brahmā
 
 [^12]: *Brahmā's Net Sūtra*, fascicle [下], the ten major and forty-eight minor precepts run from p. 1004b11 to p. 1009b25; the present paper marks this only as the location of the precept-list and does not enumerate it. *Taishō* vol. 24, No. 1484.
 
-[^13]: *Yogācārabhūmi*, fascicle 40, Chapter on Śīla of the *Bodhisattva Ground*, "if one does not meet a person endowed with the [requisite] qualities, then before an image of the Tathāgata one should receive the bodhisattva's pure precept-restraint by oneself … the second and third are likewise so declared." *Taishō* vol. 30, No. 1579 (trans. Xuanzang), p. 0521b04–18. The Indic self-reception seed of the *Bodhisattvabhūmi*, without an auspicious sign and without grades.
+[^13]: *Yogācārabhūmi*, fascicle 41, Chapter on Śīla of the *Bodhisattva Ground*, "if one does not meet a person endowed with the [requisite] qualities, then before an image of the Tathāgata one should receive the bodhisattva's pure precept-restraint by oneself … the second and third are likewise so declared." *Taishō* vol. 30, No. 1579 (trans. Xuanzang), p. 0521b04–18. The Indic self-reception seed of the *Bodhisattvabhūmi*, without an auspicious sign and without grades.
 
 [^14]: *Pusa dichi jing*, the parallel passage, "if there is no such person endowed with the [requisite] qualities … the bodhisattva should receive by oneself before an image of the Buddha." *Taishō* vol. 30, No. 1581 (trans. Dharmakṣema), p. 0917a20–28.
 

@@ -267,7 +267,7 @@ If *abhayadāna* is the third slot of the triad, how is the triad restructured b
 
 [^1]: *Mūlasarvāstivāda-vinaya* (*Gēnběn shuō yíqiè yǒubù pí-nài-yē* 《根本說一切有部毘奈耶》), *juan* 28, translated by Yijing (義淨), Tang dynasty, Taishō vol. 23, no. 1442, p. 0780b14–16. The scene in which the unbelieving householder questions a bystander; the pursuer negates, in the interrogative mood, the *vihāra*'s social-idiomatic status as a sanctuary from pursuit.
 
-[^2]: Same *vinaya*, *juan* 28 (p. 775a–b, "one man reports to his friend") and *juan* 38 (p. 835b–c, within the prophecy-of-future-Buddhas formula invoking "the Fearlessness-Giving Tathāgata"). The three occurrences share the same rhetorical structure.
+[^2]: Same *vinaya*, *juan* 28 (p. 780b16–19, "one man reports to his friend") and *juan* 38 (p. 835b–c, within the prophecy-of-future-Buddhas formula invoking "the Fearlessness-Giving Tathāgata"). The three occurrences share the same rhetorical structure.
 
 [^3]: *Dà zhìdù lùn* 《大智度論》, *juan* 14, "Explanation of the Remainder of the *Śīla-pāramitā* Section" (釋初品中尸羅波羅蜜義之餘), composed by Nāgārjuna, translated by Kumārajīva, Later Qin, Taishō vol. 25, no. 1509, p. 163b04–14.
 
@@ -281,7 +281,7 @@ If *abhayadāna* is the third slot of the triad, how is the triad restructured b
 
 [^8]: The closing formula "these seven are called the noble precepts" (*如是七種，名為聖戒*) demonstrates explicitly that the Sarvāstivāda recension classifies these as precepts, not as gifts. This closing phrase is textual evidence that the Sarvāstivāda Chinese stratum does *not* perform the "precept-as-gift" lexicalizing move.
 
-[^9]: *Zá āhán jīng* 《雜阿含經》, *juan* 43, sūtra 1039, the *Cunda-sūtra* (*Chúntuó xiūduōluō* 《淳陀修多羅》), Taishō vol. 2, no. 99, p. 271c; corresponds to the standard Pāli five-precept pericope *nihita-daṇḍa nihita-sattha … sabbapāṇabhūta-hitānukampī* (fourfold non-harming and compassionate unfolding), attested in hundreds of places across the AN and DN.
+[^9]: *Zá āhán jīng* 《雜阿含經》, *juan* 37, sūtra 1039, the *Cunda-sūtra* (*Chúntuó xiūduōluō* 《淳陀修多羅》), Taishō vol. 2, no. 99, p. 271c; corresponds to the standard Pāli five-precept pericope *nihita-daṇḍa nihita-sattha … sabbapāṇabhūta-hitānukampī* (fourfold non-harming and compassionate unfolding), attested in hundreds of places across the AN and DN.
 
 [^10]: For the structural comparison of the rain-retreat origin-narratives across the four Chinese *vinaya*s, see Bhikkhu Anālayo, *Comparative Studies in the Ekottarika-āgama* (2016) on comparative *vinaya* research. The four-vinaya pattern of "minor wording variants, full structural identity" meets the standard criterion for a pre-schismatic common ancestor.
 
@@ -293,13 +293,13 @@ If *abhayadāna* is the third slot of the triad, how is the triad restructured b
 
 [^14]: *Móhē sēngqí lǜ* 《摩訶僧祇律》, *juan* 27, translated by Buddhabhadra and Faxian, Eastern Jin, Taishō vol. 22, no. 1425, p. 450c. The "ninety-six kinds of wanderers" line provides the most concentrated of the four *vinaya*s' animal-heterodox analogies.
 
-[^15]: *Mūlasarvāstivāda-vinaya*, *juan* 30, "The Training Rule on Water-with-Living-Creatures" 〈用蟲水學處〉 rule 19, Taishō vol. 23, no. 1442, p. 784a–b. In this *vinaya*'s internal organization, the compassion-rationale of the rain-retreat has been redistributed into the neighbouring "water-with-living-creatures" training rule — an editorial reorganization rather than a deletion.
+[^15]: *Mūlasarvāstivāda-vinaya*, *juan* 30, "The Training Rule on Water-with-Living-Creatures" 〈用蟲水學處〉 rule 19, Taishō vol. 23, no. 1442, p. 789b. In this *vinaya*'s internal organization, the compassion-rationale of the rain-retreat has been redistributed into the neighbouring "water-with-living-creatures" training rule — an editorial reorganization rather than a deletion.
 
 [^16]: *Sìfēn lǜ* 《四分律》, *juan* 2, *Pārājika* 3, Taishō vol. 22, no. 1428, p. 575c–576a; the five Chinese *vinaya*s converge on this rule, with the Vesālī episode of sixty bhikkhus' mis-directed foulness-meditation included. T1425 *juan* 4 preserves the fullest narrative of "Migalaṇḍika the mendicant and Māra's instigation" (p. 254b11 ff.).
 
 [^17]: *Sìfēn lǜ*, *juan* 16, *pācittiya* 61, the rule against taking animal life, Taishō vol. 22, no. 1428, p. 677a–b; *Shísòng lǜ*, *juan* 16, the Kāḷudāyī-shoots-birds origin, Taishō vol. 23, no. 1435, p. 115a–c.
 
-[^18]: *Shísòng lǜ*, *juan* 11, Taishō vol. 23, no. 1435, p. 77a–b (the Chanda passage); *Mūlasarvāstivāda-vinaya*, *juan* 30, Taishō vol. 23, no. 1442, p. 784a–b (the Chandaka passage). The preservation of the same jātaka-protagonist in two sectarian *vinaya* transmissions is a rare piece of cross-school philological evidence.
+[^18]: *Shísòng lǜ*, *juan* 11, Taishō vol. 23, no. 1435, p. 77a–b (the Chanda passage); *Mūlasarvāstivāda-vinaya*, *juan* 30, Taishō vol. 23, no. 1442, p. 789b (the Chandaka passage). The preservation of the same jātaka-protagonist in two sectarian *vinaya* transmissions is a rare piece of cross-school philological evidence.
 
 [^19]: *Shísòng lǜ*, *juan* 44, *Bhikkhunī-vastu*, Taishō vol. 23, no. 1435, p. 318c29–319a01; the **sole** passage in the main body of any of the five Chinese *vinaya*s that directly enumerates *wúwèi-shī* 無畏施 as a category-term, in the context of jātaka-narrative conventional coordinate-listing, not as a rule-body term.
 
@@ -307,7 +307,7 @@ If *abhayadāna* is the third slot of the triad, how is the triad restructured b
 
 [^21]: *Liù dù jí jīng* 《六度集經》, translated by Kāng Sēnghuì, Wu, Taishō vol. 3, no. 152. Across all eight fascicles, the strings *wúwèi-shī* 無畏施 and *shī-wúwèi* 施無畏 yield zero hits; all the giving-narratives are categorized under the single chapter 〈布施度無極章〉. This "substance-full, name-absent" misalignment is the paper's most precise philological surface.
 
-[^22]: *Zá āhán jīng* 《雜阿含經》, *juan* 40, sūtra 1115, Taishō vol. 2, no. 99, p. 294c19 (verse at 295a22); corresponds to SN 11.9 *Isayo Araññakā*. The alternate recension T0100 *juan* 3 also preserves the same verse (Taishō vol. 2, no. 100, p. 382c).
+[^22]: *Zá āhán jīng* 《雜阿含經》, *juan* 40, sūtra 1115, Taishō vol. 2, no. 99, p. 294c19 (verse at 295a22); corresponds to SN 11.9 *Isayo Araññakā*. The alternate recension T0100 *juan* 3 also preserves the same verse (Taishō vol. 2, no. 100, p. 388b).
 
 [^23]: *Dà zhìdù lùn*, *juan* 14, Taishō vol. 25, no. 1509, p. 163b04–14. The first systematic appearance of the three-gift triad in the Chinese commentarial tradition; its placement in the *śīla-pāramitā* chapter rather than the *dāna-pāramitā* chapter is the core philological anchor for §3.3.
 
@@ -323,7 +323,7 @@ If *abhayadāna* is the third slot of the triad, how is the triad restructured b
 
 [^29]: *Dà zhìdù lùn*, *juan* 11, Taishō vol. 25, no. 1509, p. 144c09. The Buddha-saying here cited is the Nikāya register preserved in AN 9.20 *Velāmasutta*'s ascending-series passage.
 
-[^30]: *Dà zhìdù lùn*, *juan* 81, "Mutual Inclusion of the Six Pāramitās" 〈釋六度相攝品〉, Taishō vol. 25, no. 1509, p. 632c06–08. The triad here is retroactively absorbed into the definition of *dāna-pāramitā*; this marks the end-point of T1509's own internal developmental arc.
+[^30]: *Dà zhìdù lùn*, *juan* 82, "Mutual Inclusion of the Six Pāramitās" 〈釋六度相攝品〉, Taishō vol. 25, no. 1509, p. 632c06–08. The triad here is retroactively absorbed into the definition of *dāna-pāramitā*; this marks the end-point of T1509's own internal developmental arc.
 
 [^31]: *Zá āhán jīng*, *juan* 31, sūtra 874, Taishō vol. 2, no. 99, p. 220c19 (quotation at 221a08); the recitational appendix here sets "the five precepts" and "faith, precept, giving, hearing, and wisdom" as two *parallel* schemas — a Sarvāstivāda-Chinese editorial trace of "precept is not a kind of giving."
 

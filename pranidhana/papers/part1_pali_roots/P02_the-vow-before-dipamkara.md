@@ -77,7 +77,7 @@ And then the prediction. The Tathāgata Puguang, having trodden across Sumedha's
 
 With this, the three moments of the scene — the vow, the offering (the spreading of the hair), the prediction — stand fully before us. What deserves close notice is their *order* and their *causality*: it is not that "the hair-spreading bought the prediction," but that the vow comes first, the offering is the bodily expression of that vow, and the prediction is the Buddha's sealing of it. What the prediction seals is not how much hair Sumedha spread, nor how much he gave up, but the direction and depth of this vow itself.
 
-This order can be found echoed in the earliest *Āgama* stratum as well. The *Chapter on Hearing the Dharma* in the *Ekottarāgama*[^5] records a structurally identical vow-utterance: a practitioner, having seen a Buddha and heard the Dharma,
+This order can be found echoed in the earliest *Āgama* stratum as well. The *Chapter on Mǎxuè Deva's Questions on the Eight Paths* in the *Ekottarāgama*[^5] records a structurally identical vow-utterance: a practitioner, having seen a Buddha and heard the Dharma,
 
 > "rejoiced and leapt for joy, unable to contain himself, and gave rise to this vow: 'May I in a future age become a Buddha, even as the Buddha of Lamplight.'"
 
@@ -181,9 +181,9 @@ From a point of departure like this, what kind of road will be walked? This road
 [^2]: Same sūtra, p. 622a (T03n0189, p0622a09). Sumedha's first-person vow at the moment of offering: "In order to accomplish all-knowledge, and to liberate the immeasurable suffering beings."
 [^3]: Same sūtra, p. 622b (p0622b23). The act of spreading the hair over the mud.
 [^4]: Same sūtra, p. 622b (p0622b11). The Tathāgata Puguang's prediction.
-[^5]: *Ekottarāgama* (增一阿含經), fasc. 38, *Chapter on Hearing the Dharma* no. 36, trans. Gautama Saṃghadeva (Eastern Jin), Taishō vol. 2, No. 125, p. 758b (p0758b12). "Buddha of Lamplight" (燈光佛) is this sūtra's alternate rendering of Dīpaṃkara; the *Āgama*'s early, structurally identical vow-utterance is taken in §II as witness to the older stratum.
+[^5]: *Ekottarāgama* (增一阿含經), fasc. 38, *Chapter on Mǎxuè Deva's Questions on the Eight Paths* no. 43, trans. Gautama Saṃghadeva (Eastern Jin), Taishō vol. 2, No. 125, p. 758b (p0758b12). "Buddha of Lamplight" (燈光佛) is this sūtra's alternate rendering of Dīpaṃkara; the *Āgama*'s early, structurally identical vow-utterance is taken in §II as witness to the older stratum.
 [^6]: *Mahāprajñāpāramitā-śāstra* (大智度論), fasc. 4, attrib. Nāgārjuna, trans. Kumārajīva (Later Qin), Taishō vol. 25, No. 1509, p. 87a (p0087a16). The śāstra-layer narration of the hair-spreading and prediction.
-[^7]: *Mahāprajñāpāramitā-śāstra*, fasc. 75, p. 579c (p0579c25): "Scattering five stalks of flower over the Buddha and spreading his hair upon the ground, he received from the Buddha the prediction of *avaivartika*." The prediction = the sealing of *avaivartika* (non-regression). The lotus count here reads "five stalks," differing from fasc. 4's "seven stalks of blue lotus" as the record of differing transmissions; each is kept to its own wording, the two not reconciled.
+[^7]: *Mahāprajñāpāramitā-śāstra*, fasc. 74, p. 579c (p0579c25): "Scattering five stalks of flower over the Buddha and spreading his hair upon the ground, he received from the Buddha the prediction of *avaivartika*." The prediction = the sealing of *avaivartika* (non-regression). The lotus count here reads "five stalks," differing from fasc. 4's "seven stalks of blue lotus" as the record of differing transmissions; each is kept to its own wording, the two not reconciled.
 [^8]: *Mahāprajñāpāramitā-śāstra*, fasc. 4, p. 86a (p0086b08), verse: "When first the mind is aroused and the vow is made to become a Buddha, one has already passed beyond all the worlds and is worthy to receive the worlds' offerings."
 [^9]: *Mahāprajñāpāramitā-śāstra*, fasc. 4, the passage on the division of the three incalculable aeons. The author marks the turning of the bodhisattva's stage by "the mind knows it will surely become a Buddha but the mouth does not yet declare it" (second incalculable aeon) → "the mouth utters of itself: I shall become a Buddha in a future age" (third incalculable aeon).
 
@@ -192,8 +192,8 @@ From a point of departure like this, what kind of road will be walked? This road
 | No. | Text | Fascicle / Page | Function |
 |------|------|--------|------|
 | T0189 | Sūtra on Past and Present Causes and Effects | fasc. 1, p0622a09 / b11 / b23 | Continuous biographical spine (vow + hair-spreading + prediction) |
-| T1509 | Mahāprajñāpāramitā-śāstra | fasc. 4 p0087a16 · p0086b08 · three-aeon division; fasc. 75 p0579c25 | Doctrinal gloss (vow as identity-founding · prediction = *avaivartika*) |
-| T0125 | Ekottarāgama | Chapter on Hearing the Dharma no. 36, p0758b12 | Early *Āgama* vow-language |
+| T1509 | Mahāprajñāpāramitā-śāstra | fasc. 4 p0087a16 · p0086b08 · three-aeon division; fasc. 74 p0579c25 | Doctrinal gloss (vow as identity-founding · prediction = *avaivartika*) |
+| T0125 | Ekottarāgama | Chapter on Mǎxuè Deva's Questions on the Eight Paths no. 43, p0758b12 | Early *Āgama* vow-language |
 | T0152 | Sūtra of the Collection of the Six Perfections | fasc. 8 · *Sūtra of Megha's Prediction* | Jātaka narrative (supporting) |
 | T0235 | Vajracchedikā-prajñāpāramitā-sūtra | Dīpaṃkara prediction passage | Standard prediction formula (supporting) |
 

@@ -386,7 +386,7 @@ The three-fold typological arc of Dharma-Teacher Chapter substitution-move → S
 
 [^9]: *Tianpin Miaofa Lianhua Jing* (添品妙法蓮華經) volume 6, Sadāparibhūta Chapter 19, Jñānagupta + Dharmagupta translation, *Taishō* vol. 9, No. T0264. T09n0264, vol. 6, **p.0184c27-p.0185a02**.
 
-[^10]: *Miaofa Lianhua Jing Wenju* (妙法蓮華經文句) volume 9 (Explication of Bestowal of Prophecy Chapter), Zhiyi, *Taishō* vol. 34, No. T1718. T34n1718, vol. 9, **p.0097a21-a24**.
+[^10]: *Miaofa Lianhua Jing Wenju* (妙法蓮華經文句) volume 7 (Explication of Bestowal of Prophecy Chapter), Zhiyi, *Taishō* vol. 34, No. T1718. T34n1718, vol. 7, **p.0097a21-a24**.
 
 [^11]: *Miaofa Lianhua Jing Wenju* volume 10A, T34n1718, vol. 10A, **p.0141a13-a17**.
 

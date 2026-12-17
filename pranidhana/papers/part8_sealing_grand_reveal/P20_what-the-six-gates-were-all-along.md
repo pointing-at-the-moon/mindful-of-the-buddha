@@ -203,7 +203,7 @@ It removes all suffering; it is real, not false. This is not a promise held out 
 | *Heart Sūtra* | Prajñāpāramitā-hṛdaya-sūtra | T0251 (vol. 8) | Xuanzang | p. 848c06–18 (the six passages; the verdict "it removes all suffering") |
 | *Mahāprajñāpāramitā-sūtra*: Contemplative Illumination | Mahāprajñāpāramitā-sūtra, Second Division, fasc. 404 (Contemplative Illumination, ch. 3) | CBETA T07n0220c (vol. 7) | Xuanzang | p.0019a01–02: prajñā-practice "gradually increases" |
 | *Mahāprajñāpāramitā-sūtra*: Gradual Steps | Mahāprajñāpāramitā-sūtra, Second Division (Gradual Steps, ch. 73) | CBETA T07n0220c (vol. 7) | Xuanzang | p.0353b21 title; p.0354c24–25 and p.0355a12–13 gradual activity, training, and practice |
-| *Mahāprajñāpāramitā-śāstra* | Treatise on the Great Perfection of Wisdom | T1509 (vol. 25) | Nāgārjuna; trans. Kumārajīva | fasc. 44, p. 430a (the three trainings' mutual generation; the sealed-room lamp) |
+| *Mahāprajñāpāramitā-śāstra* | Treatise on the Great Perfection of Wisdom | T1509 (vol. 25) | Nāgārjuna; trans. Kumārajīva | fasc. 52, p. 430a (the three trainings' mutual generation; the sealed-room lamp) |
 | *Sūtra on Contemplating Samantabhadra* | Sūtra on Contemplating the Practice of Samantabhadra Bodhisattva | T0277 (vol. 9) | Dharmamitra | pp. 392c–393b (empty nature of transgression); p. 394a (the fivefold dharma-body; "from this the Buddhas are born") |
 | *Brahmā's-Net Sūtra* | Brahmā's-Net Sūtra | T1484 (vol. 24) | Kumārajīva | p. 1004a (receiving the Buddha-precepts, entering the rank of the Buddhas) |
 
