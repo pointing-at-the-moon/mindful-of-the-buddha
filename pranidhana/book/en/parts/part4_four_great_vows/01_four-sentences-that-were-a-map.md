@@ -8,7 +8,7 @@ Master Zhiyi of Tiantai's answer is unexpected. These four sentences, he says, a
 
 ### The Gate of Vows and the Gate of Deeds
 
-First, see how the whole bodhisattva path is divided. Master Jizang of the Sanlun school, a contemporary of Master Zhiyi, says in his commentary on the Diamond Prajñā Sūtra that the bodhisattva's way, though it has a thousand gates and ten thousand doors, gathered up—
+First, see how the whole bodhisattva path is divided. Master Jiaxiang (Jizang) of the Sanlun school, a contemporary of Master Zhiyi, says in his commentary on the Diamond Prajñā Sūtra that the bodhisattva's way, though it has a thousand gates and ten thousand doors, gathered up—
 
 > "comes to no more than vow and deed. The gate of vows, though many, is summed up as the Four Great Vows; the gate of deeds, though measureless, is summed up as the six pāramitās."
 
@@ -16,7 +16,7 @@ The entire bodhisattva path, drawn together, is two great gates: the gate of vow
 
 ### One Sentence to Each Truth
 
-Then how was this governing cord composed? The Tiantai teaching outline, the *Sijiaoyi*, hands over the whole account:
+Then how was this governing cord composed? Master Zhiyi, having listed the four vows in his *Sequential Dharma-Gates of the Perfection of Dhyāna*, says next: "These four dharmas correspond to the Four Truths." The Tiantai teaching outline, the *Sijiaoyi*, then hands over the whole account:
 
 > "From the first arising of the mind, taking the objects of the Four Truths as one's field, one raises the Four Great Vows and cultivates the conduct of the six pāramitās."
 

@@ -14,6 +14,7 @@ version: "1.0"
 canonical_source:
   - "T33n1699"
   - "T46n1911"
+  - "T46n1916"
   - "T46n1931"
   - "T48n2008"
 license: CC BY-NC-SA 4.0
@@ -69,7 +70,7 @@ To see where the four vows stand, one must first see how the bodhisattva path as
 
 The passage first draws the whole bodhisattva path into two great gates — vow and deed: however many its threads, they reduce to these two kinds. Then it gives the summa of each. The gate of vows, many as it is, is headed by the Four Great Vows; the gate of deeds, measureless as it is, is headed by the six pāramitās. With that, the skeleton of the entire bodhisattva path stands clear: the four vows are the leading thread on the side of vow, the six pāramitās the leading thread on the side of deed. The vow establishes the direction first; the deed comes to accomplish the matter. (The six pāramitās as the summa of the gate of deeds is the subject of an earlier paper in this series; here it is cited only for its structural position over against the four vows, and its content is not rehearsed.[^p06])
 
-More telling is the second half of the passage. Jizang takes the four vows apart line by line, and beneath each he marks the object that is "not yet crossed / not yet freed / not yet settled / not yet gained" — the sea of suffering, the bonds of karmic affliction, the peace of the truth of the path, the nirvāṇa of the truth of cessation. In other words, behind each line of the four vows stands one of the Four Noble Truths. So the Sanlun house has it; and the explicit Tiantai assignment of each vow to its truth, in the next section, pairs them in the same way.
+More telling is the second half of the passage. Jizang takes the four vows apart line by line, and beneath each he marks the object that is "not yet crossed / not yet freed / not yet settled / not yet gained" — the sea of suffering, the bonds of karmic affliction, the peace of the truth of the path, the nirvāṇa of the truth of cessation. In other words, behind each line of the four vows stands one of the Four Noble Truths. So the Sanlun house has it. Zhiyi himself, in the first fascicle of his *Sequential Dharma-Gates of the Perfection of Dhyāna* (*Shi chan boluomi cidi famen*), having listed the four vows, goes on at once: "These four dharmas correspond to the Four Truths."[^1a] And the explicit Tiantai assignment of each vow to its truth, in the next section, pairs them in the same way.
 
 ### 2.2 Vowing the Four Great Vows upon the Objects of the Four Noble Truths
 
@@ -179,6 +180,8 @@ The structural significance of this passage lies exactly in this: it moves the *
 
 [^1]: *Commentary on the Diamond Prajñā* (*Jin'gang banruo shu*), by Jizang, Taishō vol. 33, No. 1699, fascicle two, p. 102b–c (T33n1699_p0102b28–c04).
 
+[^1a]: *Shi chan boluomi cidi famen* (*Sequential Dharma-Gates of the Perfection of Dhyāna*), spoken by Zhiyi, recorded by Fashen, revised by Guanding, Taishō vol. 46, No. 1916, fascicle one, p. 476b (T46n1916_p0476b14–22). The same passage goes on to cite the *Yingluo jing*, pairing crossing-over with the truth of suffering, release with origin, settling with path, and realization with cessation.
+
 [^2]: *Tiantai Sijiao Yi* (*Digest of the Fourfold Teaching of Tiantai*), recorded by the Korean monk Chegwan, Taishō vol. 46, No. 1931, p. 777b. The work is a systematized digest of the Tiantai doctrine of the five periods and eight teachings, a faithful redaction of Zhiyi's teaching but not from Zhiyi's own hand; when cited it is described as "a digest of Tiantai teaching (recorded by Chegwan)."
 
 [^3]: The non-dual structure of vow and deed in "deeds come to fill the vow" is only signposted here; its unfolding (how deeds fill the vow, how the vow steers deeds, down to the sense of unbroken continuity thought after thought without weariness) belongs to the papers on Samantabhadra's vows-and-conduct in the volume's later parts.
@@ -203,6 +206,7 @@ The structural significance of this passage lies exactly in this: it moves the *
 
 - *Jin'gang banruo shu* (*Commentary on the Diamond Prajñā*), by Jizang, Taishō vol. 33, No. 1699.
 - *Mohe Zhiguan*, spoken by Zhiyi, recorded by Guanding, Taishō vol. 46, No. 1911.
+- *Shi chan boluomi cidi famen* (*Sequential Dharma-Gates of the Perfection of Dhyāna*), spoken by Zhiyi, recorded by Fashen, revised by Guanding, Taishō vol. 46, No. 1916.
 - *Tiantai Sijiao Yi* (*Digest of the Fourfold Teaching of Tiantai*), recorded by the Korean monk Chegwan, Taishō vol. 46, No. 1931.
 - *Liuzu dashi fabao tan jing* (*Platform Sūtra of the Sixth Patriarch*, Zongbao recension), Taishō vol. 48, No. 2008.
 
@@ -218,6 +222,7 @@ The structural significance of this passage lies exactly in this: it moves the *
 |------|------|-----------|------------|
 | Commentary on the Diamond Prajñā | Jin'gang banruo shu | T1699 (vol. 33) | By Jizang |
 | Mohe Zhiguan | Mohe Zhiguan | T1911 (vol. 46) | Spoken by Zhiyi · recorded by Guanding |
+| Sequential Dharma-Gates of the Perfection of Dhyāna | Shi chan boluomi cidi famen | T1916 (vol. 46) | Spoken by Zhiyi · recorded by Fashen · revised by Guanding |
 | Tiantai Sijiao Yi | Tiantai Sijiao Yi | T1931 (vol. 46) | Recorded by Chegwan (Korea) |
 | Platform Sūtra | Liuzu dashi fabao tan jing (Zongbao recension) | T2008 (vol. 48) | Compiled by Fahai · edited by Zongbao |
 
@@ -230,5 +235,5 @@ This paper opens Part IV (the Four Great Vows). Following the abstract groundwor
 *Paper:* PRANIDHANA-P09 · The Four Great Vows: The Grammar of Universal Aspiration · **PRAṆIDHĀNA · Part IV · The Four Great Vows**
 *Author:* 釋慧鏡 (Shi Huijing) · *Project:* Waken · *Series:* The Six Practice Gates （六行門）
 *License:* CC BY-NC-SA 4.0
-*CBETA collation:* All citations verified against the CBETA edition (Commentary on the Diamond Prajñā T1699; Mohe Zhiguan T1911; Tiantai Sijiao Yi T1931; Platform Sūtra T2008).
+*CBETA collation:* All citations verified against the CBETA edition (Commentary on the Diamond Prajñā T1699; Mohe Zhiguan T1911; Shi chan boluomi cidi famen T1916; Tiantai Sijiao Yi T1931; Platform Sūtra T2008).
 *Repository:* https://github.com/pointing-at-the-moon/six-practice-gates
