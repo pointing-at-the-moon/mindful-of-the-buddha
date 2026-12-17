@@ -337,7 +337,7 @@ Nattier, Jan. *A Few Good Men: The Bodhisattva Path according to The Inquiry of 
 
 **Forward pointers (Part IV and beyond):**
 
-- DANA-P12 *Nāgārjuna's Dāna-Pāramitā Chapter I — The Systematic Articulation of Trimaṇḍala-Śūnya*: takes up the structural unfolding of the three-wheels-emptied operation under T1509's *dāna-pāramitā* chapters proper (*juan* 11–13).
+- DANA-P12 *The Fourfold Structure of Dāna-Pāramitā*: takes up the structural unfolding of the three-wheels-emptied operation under T1509's *dāna-pāramitā* chapters proper (*juan* 11–13).
 - DANA-P13 *The Sources of Trilakṣaṇa-Śūnya*: traces the *prajñāpāramitā* sources behind the three-wheels-emptied formulation.
 
 ---

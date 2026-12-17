@@ -315,7 +315,7 @@ Transition — next: the deep development of "non-abiding giving" in the prajñ�
 ### Within This Volume
 
 - P11 "From Dāna to Dāna-Pāramitā" → this paper: P11 established the "prajñā condition," P13 traced its prajñāpāramitā sources, this paper provides the Yogācāra counter-construction through T1579.
-- P12 "The Four-Chapter Structure of Dāna-Pāramitā" → this paper: P12 mapped T1509's giving framework, this paper provides Yogācāra's positive construction through T1579.
+- P12 "The Fourfold Structure of Dāna-Pāramitā" → this paper: P12 mapped T1509's giving framework, this paper provides Yogācāra's positive construction through T1579.
 - P13 "The Sources of Trilakṣaṇa-Śūnya" → this paper: P13 established the Madhyamaka path of "contemplating emptiness," this paper provides Yogācāra's path of "constructing characteristics," forming a symmetric pair.
 - P14 → P15: The Yogācāra nine-fold framework established here will be dialogued with prajñāpāramitā's "non-abiding giving" in P15 — how does Yogācāra's "purified" dialogue with prajñāpāramitā's "nowhere-abiding"?
 
