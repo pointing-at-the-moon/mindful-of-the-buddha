@@ -167,7 +167,7 @@ The clause establishes a **fortnightly collective precept-recitation rhythm**. B
 
 **Third, the eighteen-items configuration:** the bodhisattva on *dhūta* must carry eighteen items, including **buddha-and-bodhisattva images**:[^15]
 
-> "Willow twig and soap-bean; the three robes, bottle, bowl, sitting-cloth, and staff; incense-burner and water-strainer; hand-towel, knife; fire-striker and tweezers; rope-bed, scriptures and *vinaya*; **buddha-and-bodhisattva images**. When bodhisattvas walk the *dhūta*, or wander on journeys a hundred or a thousand *li*, these eighteen items ever follow the body." (T1484, fasc. 2, p.1007c27–1008a02; translation mine)
+> "Willow twig and soap-bean; the three robes, bottle, bowl, sitting-cloth, and staff; incense-burner and water-strainer; hand-towel, knife; fire-striker and tweezers; rope-bed, scriptures and *vinaya*; **buddha-and-bodhisattva images**. When bodhisattvas walk the *dhūta*, or wander on journeys a hundred or a thousand *li*, these eighteen items ever follow the body." (T1484, fasc. 2, p.1008a14–a17; translation mine)
 
 Images rank with robes, bowl, and staff among the *dhūta*'s essentials — the *materialization* of recollection. The image functions as the extension of the ascetic's body; wherever the bodhisattva walks, the buddha is present. Walking a thousand *li*, with no fixed dwelling, the precept-body's contact with the buddhas is never broken, because the image walks with the body — *poṣadha* may be held before the image along any route.
 
@@ -422,7 +422,7 @@ P15's argument here concludes. The sixth layer, grounding-in-precepts, has estab
 
 [^14]: T1484, fasc. 2, thirty-seventh minor precept ("Precept on Risking Perilous Travels"), T24n1484, p.1007c23–1008a08; translation mine (quoted in §3.3).
 
-[^15]: The eighteen-items passage is in the same precept, T24n1484, p.1007c27–1008a02; translation mine (quoted in §3.3). Buddha-and-bodhisattva images are listed as essentials of bodhisattva *dhūta*, of equal rank with robes, bowl, and staff.
+[^15]: The eighteen-items passage is in the same precept, T24n1484, p.1008a14–a17; translation mine (quoted in §3.3). Buddha-and-bodhisattva images are listed as essentials of bodhisattva *dhūta*, of equal rank with robes, bowl, and staff.
 
 [^16]: T1484, fasc. 2, forty-first minor precept ("Precept Against Becoming a Master for Profit"), T24n1484, p.1008c12–19; translation mine (quoted in §3.4).
 
@@ -446,7 +446,7 @@ P15's argument here concludes. The sixth layer, grounding-in-precepts, has estab
 
 [^26]: T1813, fasc. 1, "On the Broadness of the Precept's Function" section, T40n1813, p.608a10–12; translation mine (quoted in §4.2). The typical Huayan structure of simultaneous obstruction-and-illumination: three negations (*obstruction*) followed by two affirmations ("though-not-yet-able-to-act" — *illumination*).
 
-[^27]: T1813, fasc. 5, glossing the "Precept on Deceptive Teaching for Profit," "Self-vowed / Master-received" section, T40n1813, p.645a19–b12; translation mine (quoted in §4.3). This is the only passage in the entire commentary that directly treats a "practitioner–buddha contact event." Fazang constructs the strength-spectrum of the contact-event through three kinds of "signs that should be taught" (mind-as-sign / cool winds / Buddha rubbing the crown), and supplies the ontological-necessity argument for the auspicious sign through "since the place of buddhas and bodhisattvas is hard to know, it must be expressed through the auspicious sign."
+[^27]: T1813, fasc. 5, glossing the "Precept on Newly Seeking Learning" (經新求學戒), "Self-vowed / Master-received" section, T40n1813, p.645a19–b12; translation mine (quoted in §4.3). This is the only passage in the entire commentary that directly treats a "practitioner–buddha contact event." Fazang constructs the strength-spectrum of the contact-event through three kinds of "signs that should be taught" (mind-as-sign / cool winds / Buddha rubbing the crown), and supplies the ontological-necessity argument for the auspicious sign through "since the place of buddhas and bodhisattvas is hard to know, it must be expressed through the auspicious sign."
 
 ---
 

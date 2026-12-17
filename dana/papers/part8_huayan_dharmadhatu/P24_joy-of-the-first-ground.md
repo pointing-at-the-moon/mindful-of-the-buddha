@@ -408,13 +408,13 @@ The door to the Joyful Ground is not the result of contemplating Indra's net but
 
 [^35]: Zhiyan's phrase here concerns the first practice of the Ten Practices Chapter (a pre-ground station), not the first ground of the Ten Bhūmis Chapter (a station upon the grounds). Zhiyan's reading is a side-attestation for the *dāna*–*prāmodya* etymological link, not a direct gloss on the *pramuditā-bhūmi*.
 
-[^36]: T35n1733, p. 0023a04–a07 (fascicle 9). Fazang's three meanings: the twofold benefit newly accomplished, the true principle newly attested, the holy station newly attained.
+[^36]: T35n1733, p. 0287b02–b03 (fascicle 9). Fazang's three meanings: the twofold benefit newly accomplished, the true principle newly attested, the holy station newly attained.
 
 [^37]: Fazang never said "the Joyful Ground = the giving that accomplishes joy in self and other." The one who said this was Zhiyan, glossing the Joyful Practice of the Ten Practices Chapter.
 
-[^38]: T35n1733, p. 0023b25–c02 (opening of fascicle 10). The four meanings of entering the ground: having great compassion as the cause.
+[^38]: T35n1733, p. 0301b01–b05 (opening of fascicle 10). The four meanings of entering the ground: having great compassion as the cause.
 
-[^39]: T35n1733, p. 0027b–c (fascicle 11). The ten names of the ten great vows, from the *Liang Compendium of the Mahāyāna*.
+[^39]: T35n1733, p. 0306a29–b11 (fascicle 11). The ten names of the ten great vows, from the *Liang Compendium of the Mahāyāna*.
 
 [^40]: "The ten vows of that treatise issue from this sūtra, since there is no text for them anywhere else." — Fazang determines the Ten Bhūmis Chapter to be the root-sūtra of the ten great vows.
 
