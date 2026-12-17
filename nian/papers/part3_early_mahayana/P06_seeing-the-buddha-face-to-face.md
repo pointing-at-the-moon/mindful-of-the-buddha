@@ -130,7 +130,7 @@ This chapter does not re-cite Pāli primary material. Part I (P01 on the dynamic
 
 The NIAN series' dual-track citation discipline (NIAN-A provision) calls, wherever *anussati* at the Nikāya layer is at issue, for the Chinese and Pāli sides to be cited together. T0418 sits outside the normal reach of NIAN-A—it is not a Nikāya text but an early Mahāyāna work. The chapter therefore extends the dual-track principle to a **dual track of absences**: the Pāli side's structural absence is named and marked, rather than quietly skipped.
 
-NIAN P05 closed with a forward-looking flag: the move from T0784 to T0418 is the **first register-jump** of Chinese reception. This chapter receives that jump directly, without softening its discontinuity.
+NIAN P05 has already pointed out: the move from T0784 to T0418 is the **first register-jump** of Chinese reception. This chapter receives that jump directly, without softening its discontinuity.
 
 ---
 
@@ -371,9 +371,9 @@ The three-sense framework of *niànfó sānmèi* in P04 §3.5 receives here its 
 - *Bá-pō púsà jīng* 拔陂菩薩經, translator uncertain (traditionally ascribed to Lokakṣema). *Taishō* vol. 13, no. 419. Not directly cited here.
 - *Sìshí'èr zhāng jīng* 四十二章經, translated by Kāśyapa Mātaṅga and Zhu Falan in the Later Han. *Taishō* vol. 17, no. 784. Primary source of NIAN P05; used here as the register-contrast background.
 - *Fó shuō Dà Ān-bān shǒu-yì jīng* 佛說大安般守意經, translated by An Shigao in the Later Han. *Taishō* vol. 15, no. 602. NIAN P05 comparative source.
-- *Zuòchán sānmèi jīng* 坐禪三昧經, translated by Kumārajīva in the Later Qin. *Taishō* vol. 15, no. 614. NIAN Part V comparative text; cited here only as preview.
-- *Guānfó sānmèi hǎi jīng* 觀佛三昧海經, translated by Buddhabhadra in the Eastern Jin. *Taishō* vol. 15, no. 643. NIAN Part V comparative text; cited here only as preview.
-- *Wúliàng shòu jīng* 無量壽經, *Taishō* vol. 12, no. 360; *Guān wúliàng shòu jīng* 觀無量壽經, no. 365; *Āmítuó jīng* 阿彌陀經, no. 366. NIAN Part IV primary sources; cited here only as preview.
+- *Zuòchán sānmèi jīng* 坐禪三昧經, translated by Kumārajīva in the Later Qin. *Taishō* vol. 15, no. 614. NIAN Part V comparative text; cited here only as a cross-reference.
+- *Guānfó sānmèi hǎi jīng* 觀佛三昧海經, translated by Buddhabhadra in the Eastern Jin. *Taishō* vol. 15, no. 643. NIAN Part V comparative text; cited here only as a cross-reference.
+- *Wúliàng shòu jīng* 無量壽經, *Taishō* vol. 12, no. 360; *Guān wúliàng shòu jīng* 觀無量壽經, no. 365; *Āmítuó jīng* 阿彌陀經, no. 366. NIAN Part IV primary sources; cited here only as a cross-reference.
 
 **Pāli canonical sources (inherited baseline from Part I)**
 
@@ -404,11 +404,11 @@ _N/A_ — This paper's canonical basis (T0418 / Nikāya / *Visuddhimagga*) does 
 | T0419 | *Bá-pō púsà jīng* | *Taishō* T13 No. 419 | Attributed to Lokakṣema | Not cited |
 | T0784 | *Sìshí'èr zhāng jīng* | *Taishō* T17 No. 784 | Kāśyapa Mātaṅga / Zhu Falan | P05 primary; register-contrast |
 | T0602 | *Fó shuō Dà Ān-bān shǒu-yì jīng* | *Taishō* T15 No. 602 | An Shigao (Later Han) | P05 comparative |
-| T0614 | *Zuòchán sānmèi jīng* | *Taishō* T15 No. 614 | Kumārajīva (Later Qin) | Part V preview |
-| T0643 | *Guānfó sānmèi hǎi jīng* | *Taishō* T15 No. 643 | Buddhabhadra (Eastern Jin) | Part V preview |
-| T0360 | *Wúliàng shòu jīng* | *Taishō* T12 No. 360 | — | Part IV preview |
-| T0365 | *Guān wúliàng shòu jīng* | *Taishō* T12 No. 365 | Kālayaśas (Liu-Song) | Part IV preview |
-| T0366 | *Āmítuó jīng* | *Taishō* T12 No. 366 | Kumārajīva (Later Qin) | Part IV preview |
+| T0614 | *Zuòchán sānmèi jīng* | *Taishō* T15 No. 614 | Kumārajīva (Later Qin) | Part V main treatment |
+| T0643 | *Guānfó sānmèi hǎi jīng* | *Taishō* T15 No. 643 | Buddhabhadra (Eastern Jin) | Part V main treatment |
+| T0360 | *Wúliàng shòu jīng* | *Taishō* T12 No. 360 | — | Part IV main treatment |
+| T0365 | *Guān wúliàng shòu jīng* | *Taishō* T12 No. 365 | Kālayaśas (Liu-Song) | Part IV main treatment |
+| T0366 | *Āmítuó jīng* | *Taishō* T12 No. 366 | Kumārajīva (Later Qin) | Part IV main treatment |
 | T0224 | *Dàohàng bōrě jīng* | *Taishō* T08 No. 224 | Lokakṣema (Later Han) | Translator-context reference |
 | — | *Aṅguttara Nikāya* 6.10, 11.11–12 | PTS AN iii 285; v 328, 332 | — | Part I baseline |
 | — | *Visuddhimagga* VII | PTS Vism 197–228 | Buddhaghosa | Part I baseline (paraphrase only) |

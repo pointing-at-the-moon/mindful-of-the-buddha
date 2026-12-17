@@ -268,7 +268,7 @@ T0784 (ethical register) and An Shigao's T0602 (technical register) coexisted in
 
 T0784's object distribution (path, body, precepts, breath, death, impermanence) provides historical confirmation of P03's "one engine, multiple objects" frame: the engine is stable; the distribution of objects is culturally and historically determined. The reception-history of *anussati* in China can be read as a long-term process of "stable engine, gradually filled-in objects"; T0784 is its earliest snapshot.
 
-**Preview of P06**: From T0784 (traditionally dated 67 CE, no compound *niànfó*, no meditative-absorption vocabulary, ethical register) to Lokakṣema's translation of the *Pratyutpanna-samādhi Sūtra* (T0418, 179 CE, the direct introduction of *pratyutpanna-samādhi* 般舟三昧 as visionary *samādhi* in which one sees the Buddhas of the ten directions)—this is the **first register-jump** in Chinese Buddhist reception. This jump corresponds historically to the shift, within P04 §3.5's "three senses of *niànfó-sānmèi*," from Sense A (*upacāra* platform) to Sense C (Mahāyāna visionary). P06 will address how T0418, for the first time in China, **explicitly establishes the Buddha as the object of *niàn*** and introduces the Mahāyāna visionary mode.
+**Cross-reference to P06**: From T0784 (traditionally dated 67 CE, no compound *niànfó*, no meditative-absorption vocabulary, ethical register) to Lokakṣema's translation of the *Pratyutpanna-samādhi Sūtra* (T0418, 179 CE, the direct introduction of *pratyutpanna-samādhi* 般舟三昧 as visionary *samādhi* in which one sees the Buddhas of the ten directions)—this is the **first register-jump** in Chinese Buddhist reception. This jump corresponds historically to the shift, within P04 §3.5's "three senses of *niànfó-sānmèi*," from Sense A (*upacāra* platform) to Sense C (Mahāyāna visionary). P06 will address how T0418, for the first time in China, **explicitly establishes the Buddha as the object of *niàn*** and introduces the Mahāyāna visionary mode.
 
 ---
 
@@ -314,7 +314,7 @@ T0784's object distribution (path, body, precepts, breath, death, impermanence) 
 
 - *Sīshí'èr zhāng jīng* (四十二章經, *Sūtra in Forty-Two Sections*). *Taishō* T17 No. 784. Later Han, joint translation of Kāśyapa Mātaṅga and Dharmaratna (traditional attribution).
 - *Fó shuō Dà Ān-bān shǒu-yì Jīng* (佛說大安般守意經). *Taishō* T15 No. 602. Later Han, translated by An Shigao.
-- *Bānzhōu sānmèi jīng* (般舟三昧經, *Pratyutpanna-samādhi Sūtra*). *Taishō* T13 No. 418. Later Han, translated by Lokakṣema (179 CE). Primary source of NIAN P06; cited here only as preview.
+- *Bānzhōu sānmèi jīng* (般舟三昧經, *Pratyutpanna-samādhi Sūtra*). *Taishō* T13 No. 418. Later Han, translated by Lokakṣema (179 CE). Primary source of NIAN P06; cited here only as a cross-reference.
 
 **Pāli canonical sources**
 
@@ -333,7 +333,7 @@ T0784's object distribution (path, body, precepts, breath, death, impermanence) 
 - Tang Yongtong (湯用彤). *Hàn Wèi liǎng Jìn Nán-Běi cháo Fójiào shǐ* (漢魏兩晉南北朝佛教史, *A History of Buddhism in the Han, Wei, Two Jin, and Northern and Southern Dynasties*). Beijing: Zhonghua Shuju, 1983 reprint (originally 1938).
 - Lü Cheng (呂澂). *Zhōngguó Fóxué yuánliú luè jiǎng* (中國佛學源流略講, *A Brief Introduction to the Origins and Streams of Chinese Buddhist Studies*). Beijing: Zhonghua Shuju, 1979.
 - Skinner, Quentin. "Meaning and Understanding in the History of Ideas." *History and Theory* 8, no. 1 (1969): 3–53.
-- Harrison, Paul. *The Samādhi of Direct Encounter with the Buddhas of the Present*. Tokyo: International Institute for Buddhist Studies, 1990. (Principal English scholarly reference for NIAN P06; cited here only as preview.)
+- Harrison, Paul. *The Samādhi of Direct Encounter with the Buddhas of the Present*. Tokyo: International Institute for Buddhist Studies, 1990. (Principal English scholarly reference for NIAN P06; cited here only as a cross-reference.)
 - Bodhi, Bhikkhu, trans. *The Numerical Discourses of the Buddha*. Boston: Wisdom, 2012.
 
 ### IV. Cross-Reference to Series Papers

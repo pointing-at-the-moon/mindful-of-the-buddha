@@ -365,9 +365,9 @@ The next paper, P05, checks the uses of *niàn* in T0784, the *Sūtra in Forty-T
 | **Chinese Āgama** | 《中阿含經》 | T1, No. 26 | MN parallel corpus |
 | **Chinese Āgama** | 《增壹阿含經》 | T2, No. 125 | AN parallel corpus |
 | **Early Chinese** | 《四十二章經》 | T17, No. 784 | P05 context |
-| **Early Chinese** | 《般舟三昧經》 | T13, No. 418 | Part III preview |
-| **Early Chinese** | 《坐禪三昧經》 | T15, No. 614 | Part V preview |
-| **Early Chinese** | 《觀佛三昧海經》 | T15, No. 643 | Part V preview |
+| **Early Chinese** | 《般舟三昧經》 | T13, No. 418 | Part III main treatment |
+| **Early Chinese** | 《坐禪三昧經》 | T15, No. 614 | Part V main treatment |
+| **Early Chinese** | 《觀佛三昧海經》 | T15, No. 643 | Part V main treatment |
 | **Indian Śāstra** | 《大智度論》卷 7, 21, 22 | T25, No. 1509 | *buddhānussati* / *anusmṛti* |
 | **Indian Śāstra** | Buddhaghosa, *Visuddhimagga* VII | PTS pp. 197–228 | six recollections commentary |
 | **Yogācāra** | 《瑜伽師地論·聲聞地》 | T30, No. 1579 | *smṛti* / *anusmṛti* taxonomy |
