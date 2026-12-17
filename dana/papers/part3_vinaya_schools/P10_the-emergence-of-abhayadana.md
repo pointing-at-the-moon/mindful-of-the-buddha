@@ -435,7 +435,7 @@ Wittgenstein, Ludwig. *Philosophische Untersuchungen / Philosophical Investigati
 | Abbrev. | Full Name | Author/Translator | Taisho |
 |---------|---------|---------|-------|
 | 雜阿含經 | 雜阿含經 | unknown | T0100 |
-| 雜寶藏經 | 雜寶藏經 | unknown | T0203 |
+| 雜寶藏經 | 雜寶藏經 | 吉迦夜、曇曜譯 | T0203 |
 | 四分律 | 四分律 | unknown | T1425 |
 | 優婆塞戒 | 優婆塞戒經 | unknown | T1509 |
 
