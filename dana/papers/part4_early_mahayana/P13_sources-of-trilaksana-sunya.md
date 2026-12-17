@@ -342,7 +342,7 @@ This paper hands off to P14: how does T1604's "three-wheel purification" further
 ### Backward pointers (Part IV)
 
 - DANA-P11 *From Dāna to Dāna-Pāramitā*: P11 establishes the "prajñā condition"; P13 verifies this condition's *prajñāpāramitā* sūtra sources via T0220e.
-- DANA-P12 *Nāgārjuna's Dāna-Pāramitā Chapter I — The Systematic Articulation of Trimaṇḍala-Śūnya*: P12 maps T1509's four-chapter structure; P13 traces its sūtra-level sources.
+- DANA-P12 *The Fourfold Structure of Dāna-Pāramitā*: P12 maps T1509's four-chapter structure; P13 traces its sūtra-level sources.
 
 ### Forward pointers (Part IV and beyond)
 

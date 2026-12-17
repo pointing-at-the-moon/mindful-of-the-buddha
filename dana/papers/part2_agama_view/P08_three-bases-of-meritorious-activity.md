@@ -301,6 +301,15 @@ Giving being the entrance to the three bases, how does the institutionalized fie
 
 **Forward indicator**: This paper is the closing paper of Part II, handing off to the ninth paper *The Sangha as a Field of Merit* of Part III — the institutionalization of the field of merit and the vinaya-side structure of *cātuddisa saṅgha* (the sangha of the four quarters), the three-layer (doctrinal / practical / vinaya) structure of the sangha as a "sustainable communal undertaking" institutional field of merit.
 
+### IV. Sūtra & Śāstra Index
+
+| Short form | Full name | Taishō / PTS reference | Translator / Author |
+|---|---|---|---|
+| *Dīrghāgama* | 《長阿含經》 | T 01 No. 0001 | Buddhayaśas and Zhu Fonian (Later Qin) |
+| *Madhyamāgama* | 《中阿含經》 | T 01 No. 0026 | Gautama Saṅghadeva (Eastern Jin) |
+| *Saṃyuktāgama* | 《雜阿含經》 | T 02 No. 0099 | Guṇabhadra (Liu-Song) |
+| *Ekottarikāgama* | 《增壹阿含經》 | T 02 No. 0125 | Gautama Saṅghadeva (Eastern Jin) |
+
 
 ---
 
