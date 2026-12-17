@@ -391,8 +391,8 @@ For practitioners, this means that every meditation entry-point is a gift to bei
 
 | Future Paper | Title | Relation |
 |--------------|-------|----------|
-| DANA-P20 | *Dharma-Offering in the Lotus Sūtra* | The dharma-giving and body-giving of P19 lay the foundation for the dharma-offering analyzed in P20. |
-| DANA-P21 | *The Constant-Never-Disparaging Bodhisattva — Prostration as Body-Giving* | The body-giving discussed in P19 is expanded in P21 into the specific practice of prostration as *dāna*. |
+| DANA-P21 | *Dharma-Offering in the Lotus Dharma-Teacher Chapter* | The dharma-giving and body-giving of P19 lay the foundation for the dharma-offering analyzed in P21. |
+| DANA-P22 | *Sadāparibhūta* | The body-giving discussed in P19 is expanded in P22 into the specific practice of prostration as *dāna*. |
 
 ---
 

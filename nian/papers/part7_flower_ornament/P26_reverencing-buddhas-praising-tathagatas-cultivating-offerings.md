@@ -478,16 +478,16 @@ Sharf, Robert H. "Ritual." In *Critical Terms for the Study of Buddhism*, edited
 - P25 *Samantabhadra's Ten Great Vows: An Introduction*: the vow-king (願王) structural operator and the four-exhaustion-four-inexhaustion closure formula.
 - P27 *Repenting Karmic Obstructions, Rejoicing in Merit*:vows 4–5 following vows 1–3; karma’s two wings.
 - P28 *Requesting the Turning of the Dharma-wheel, Requesting the Buddhas to Abide*:vows 6–7 as the dual modes by which the Dharma endures.
-- P29 *Constantly Following the Buddha in Study, Accommodating Sentient Beings, Universal Dedication*:愿8-10 as the upward-downward + dedication triad.
+- P29 *Constantly Following the Buddha in Study, Accommodating Sentient Beings, Universal Dedication*: vows 8-10 as the upward-downward + dedication triad.
 - P11 *Holding the Name*: six times of reverence-praise (六時禮讚) as practical framework.
 
 ### V. Sūtra & Śāstra Index
 
 | 簡稱 | 全名 | 造／譯者 | T／X 編號 | 冊數 |
 |------|------|----------|-----------|------|
-| 雜阿含 | 《雜阿含經》 | 求那跋陀羅譯 | T099 | 2 |
-| 增一阿含 | 《增壹阿含經》 | 僧伽提婆譯 | T125 | 2 |
-| 法華經 | 《妙法蓮華經》 | 鳩摩羅什譯 | T262 | 9 |
+| 雜阿含 | 《雜阿含經》 | 求那跋陀羅譯 | T0099 | 2 |
+| 增一阿含 | 《增壹阿含經》 | 僧伽提婆譯 | T0125 | 2 |
+| 法華經 | 《妙法蓮華經》 | 鳩摩羅什譯 | T0262 | 9 |
 | 行願品 | 《大方廣佛華嚴經·普賢行願品》 | 般若譯 | T0293 | 10 |
 | 觀經疏 | 《觀無量壽佛經疏》 | 善導撰 | T1753 | 37 |
 | 阿弥陀經要解 | 《阿彌陀經要解》 | 蕅益智旭撰 | T1762 | 37 |

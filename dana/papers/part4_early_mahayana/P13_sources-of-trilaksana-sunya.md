@@ -350,7 +350,7 @@ This paper hands off to P14: how does T1604's "three-wheel purification" further
 
 ### Cross-series pointers
 
-- NIAN-P17 *The Silence of the Heart Sūtra on Giving*: The Heart Sūtra's "absence" as a positive statement, symmetric with T1509's "three-wheels-emptied."
+- DANA-P16 *The Silence of the Heart Sūtra*: The Heart Sūtra's "absence" as a positive statement, symmetric with T1509's "three-wheels-emptied."
 
 ---
 

@@ -417,9 +417,9 @@ Williams, Paul. *Mahāyāna Buddhism: The Doctrinal Foundations*. 2nd ed. London
 ### 4. Cross-Reference to Series Papers
 
 - P25 *Samantabhadra's Ten Great Vows: An Introduction*: the vow-king (願王) as the integrating operator; vows 8–10 as the three directions of essence, form, and function.
-- P26 *Reverencing All Buddhas, Praising the Tathāgatas, and Extensively Making Offerings*:愿1-3三業合構.
-- P27 *Repenting Karmic Obstructions, Rejoicing in Merit*:愿4-5业之雙翼.
-- P28 *Requesting the Turning of the Dharma-wheel, Requesting the Buddhas to Abide*:愿6-7法之久住雙模.
+- P26 *Reverencing All Buddhas, Praising the Tathāgatas, and Extensively Making Offerings*: vows 1-3 as the three-karma set.
+- P27 *Repenting Karmic Obstructions, Rejoicing in Merit*: vows 4-5 as karma's twin wings.
+- P28 *Requesting the Turning of the Dharma-wheel, Requesting the Buddhas to Abide*: vows 6-7 as the twin modes of the Dharma's long abiding.
 - P24 *The Synthesis from Yongming through Yunqi to Ouyi*: Pure Land-Huayan confluence;普賢願王導歸極樂.
 - P17 *Hearts of All Buddhas First*: Śūraṅgama sūtra's pure recollection as the operational pivot.
 - P22 *The Pure Land Patriarchs II: Shandao's Settling of the Name*: 善導's name-settling as the ultimate dedication.

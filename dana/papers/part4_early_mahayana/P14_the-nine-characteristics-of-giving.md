@@ -321,7 +321,7 @@ Transition — next: the deep development of "non-abiding giving" in the prajñ�
 
 ### Within the Series
 
-- NIAN-P17 "The Absence of Giving in the Heart Sūtra" → this paper: the Heart Sūtra's "absence of giving" and T1579's "ten phases of purity" form an interesting contrast — one through emptiness, one through characteristics.
+- DANA-P16 "The Silence of the Heart Sūtra" → this paper: the Heart Sūtra's "absence of giving" and T1579's "ten phases of purity" form an interesting contrast — one through emptiness, one through characteristics.
 
 ---
 

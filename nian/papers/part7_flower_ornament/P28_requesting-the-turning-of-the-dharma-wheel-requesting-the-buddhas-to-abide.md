@@ -455,9 +455,9 @@ Schopen, Gregory. *Bones, Stones, and Buddhist Monks: Collected Papers on the Ar
 ### IV. Cross-Reference to Series Papers
 
 - P25 *Samantabhadra's Ten Great Vows: An Introduction*: the vow-king structural operator;the Vow-King’s totalizing function; the Vow-King as the integrating mechanism.
-- P26 *Reverencing All Buddhas, Praising the Tathāgatas, and Extensively Making Offerings*:愿1-3 as the body-speech-mind triad.
-- P27 *Repenting Karmic Obstructions, Rejoicing in Merit*:愿4-5 as karma's twin wings (減損/增益).
-- P29 *Constantly Following the Buddha in Study, Accommodating Sentient Beings, Universal Dedication*:愿8-10 as the upward-downward + dedication triad.
+- P26 *Reverencing All Buddhas, Praising the Tathāgatas, and Extensively Making Offerings*: vows 1-3 as the body-speech-mind triad.
+- P27 *Repenting Karmic Obstructions, Rejoicing in Merit*: vows 4-5 as karma's twin wings (decrement / increment).
+- P29 *Constantly Following the Buddha in Study, Accommodating Sentient Beings, Universal Dedication*: vows 8-10 as the upward-downward + dedication triad.
 - P24 *The Synthesis from Yongming through Yunqi to Ouyi*: Pure Land-Huayan confluence textual seam.
 - P11 *Holding the Name*:六時禮讚奉請-勸請-讚請三聯 as practical framework.
 
@@ -466,9 +466,9 @@ Schopen, Gregory. *Bones, Stones, and Buddhist Monks: Collected Papers on the Ar
 | 簡稱 | 全名 | 造／譯者 | T／X 編號 | 冊數 |
 |------|------|----------|-----------|------|
 | 長阿含 | 《長阿含經》 | 佛陀耶舍譯 | T0001 | 1 |
-| 中阿含 | 《中阿含經》 | 僧伽提婆譯 | T026 | 1 |
-| 雜阿含 | 《雜阿含經》 | 求那跋陀羅譯 | T099 | 2 |
-| 法華經 | 《妙法蓮華經》 | 鳩摩羅什譯 | T262 | 9 |
+| 中阿含 | 《中阿含經》 | 僧伽提婆譯 | T0026 | 1 |
+| 雜阿含 | 《雜阿含經》 | 求那跋陀羅譯 | T0099 | 2 |
+| 法華經 | 《妙法蓮華經》 | 鳩摩羅什譯 | T0262 | 9 |
 | 行願品 | 《大方廣佛華嚴經·普賢行願品》 | 般若譯 | T0293 | 10 |
 | 維摩詰經 | 《維摩詰所說經》 | 鳩摩羅什譯 | T0475 | 14 |
 | 大智度論 | 《大智度論》 | 龍樹造、鳩摩羅什譯 | T1509 | 25 |

@@ -481,12 +481,12 @@ T0235 closes with "not grasping marks, thus and so immovable" -- this is the con
 
 | Paper | Topic | Connection to P15 |
 |-------|-------|-------------------|
-| DANA-P01 | Meaning of *dāna* and the original context of giving | Starting point of P15: the original semantics of "giving" |
-| DANA-P02 | Sanskrit semantic field of giving (dāna / prīti / udsṛga) | Terminological foundation of P15 |
-| DANA-P03 | Eighteen fields of merit and classification of recipients | P15's analysis of the recipient characteristic |
-| DANA-P04 | Giving in the four *grahyas* | P15's altruistic framework |
-| DANA-P05 | Material giving, teaching giving, fearlessness giving | P15's teaching-giving surpasses seven jewels |
-| DANA-P06 | The position of giving-pāramitā in the six pāramitās | P15 encompassing the six pāramitās through dāna |
+| DANA-P01 | What *Dāna* Actually Means | Starting point of P15: the original semantics of "giving" |
+| DANA-P02 | *Cāga* as a Faculty of Stream-Entry | — |
+| DANA-P03 | *Cāga* as an Object of Recollection | — |
+| DANA-P04 | Eight Bases of Giving | — |
+| DANA-P05 | The Velāma Sūtra | — |
+| DANA-P06 | The Sīha Sutta | — |
 | **DANA-P15** | **Diamond Sutra Giving Treatise** | **This paper** |
 
 ### Six Practice Gates Series

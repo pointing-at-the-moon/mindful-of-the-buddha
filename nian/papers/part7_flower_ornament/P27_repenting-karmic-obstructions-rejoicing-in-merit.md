@@ -505,21 +505,21 @@ Stevenson, Daniel B. "Protocols of Power: Tz'u-yün Tsun-shih and the Sung Dynas
 
 ### IV. Cross-Reference to Series Papers
 
-- P25 *Samantabhadra's Ten Great Vows: An Introduction*: the vow-king structural operator;愿王整体化.
-- P26 *Reverencing All Buddhas, Praising the Tathāgatas, and Extensively Making Offerings*:愿1-3三業合構; the body-speech-mind triad.
-- P28 *Requesting the Turning of the Dharma-wheel, Requesting the Buddhas to Abide*:愿6+7 as法之久住雙模; follows愿4-5.
-- P29 *Constantly Following the Buddha in Study, Accommodating Sentient Beings, Universal Dedication*:愿8-10 as the upward-downward + dedication triad.
-- P24 *The Synthesis from Yongming through Yunqi to Ouyi*: 永明—雲棲—蕅益合流; Pure Land-Huayan confluence.
+- P25 *Samantabhadra's Ten Great Vows: An Introduction*: the vow-king structural operator; integration under the vow-king.
+- P26 *Reverencing All Buddhas, Praising the Tathāgatas, and Extensively Making Offerings*: vows 1-3 as the three-karma set; the body-speech-mind triad.
+- P28 *Requesting the Turning of the Dharma-wheel, Requesting the Buddhas to Abide*: vows 6+7 as the twin modes of the Dharma's long abiding; follows vows 4-5.
+- P29 *Constantly Following the Buddha in Study, Accommodating Sentient Beings, Universal Dedication*: vows 8-10 as the upward-downward + dedication triad.
+- P24 *The Synthesis from Yongming through Yunqi to Ouyi*: the Yongming–Yunqi–Ouyi synthesis; Pure Land-Huayan confluence.
 - P16 *Confession as Buddha Recollection*: Zhiyi's repentance liturgy as structural tool.
 
 ### V. Sūtra & Śāstra Index
 
-| 簡稱 | 全名 | 造／譯者 | T／X 編號 | 冊數 |
+| Abbrev. | Full Title | Author / Translator | T / X No. | Vol. |
 |------|------|----------|-----------|------|
 | 長阿含 | 《長阿含經》 | 佛陀耶舍譯 | T0001 | 1 |
-| 中阿含 | 《中阿含經》 | 僧伽提婆譯 | T026 | 1 |
-| 雜阿含 | 《雜阿含經》 | 求那跋陀羅譯 | T099 | 2 |
-| 法華經 | 《妙法蓮華經》 | 鳩摩羅什譯 | T262 | 9 |
+| 中阿含 | 《中阿含經》 | 僧伽提婆譯 | T0026 | 1 |
+| 雜阿含 | 《雜阿含經》 | 求那跋陀羅譯 | T0099 | 2 |
+| 法華經 | 《妙法蓮華經》 | 鳩摩羅什譯 | T0262 | 9 |
 | 普賢觀經 | 《觀普賢菩薩行法經》 | 劉宋曇無蜜多譯 | T0277 | 9 |
 | 行願品 | 《大方廣佛華嚴經·普賢行願品》 | 般若譯 | T0293 | 10 |
 | 金光明經 | 《金光明經》 | 曇無讖譯 | T0663 | 16 |

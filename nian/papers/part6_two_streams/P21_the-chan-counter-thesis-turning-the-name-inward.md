@@ -513,14 +513,6 @@ One open question is left to the reader: if Part VI's Two Streams have, througho
 - **S5 (*Laṅkāvatāra*):** The S5 series reserves the *Laṅkāvatāra*'s "mind-as-juggler" passage as material for a sixth-consciousness *kōan* treatment; this paper's §3.1 strictly avoids that passage (see the P17-vs-S5 *Laṅkāvatāra* demarcation in NIAN_PLAN §VI), using only the "mind of all buddhas is foremost" passage as the textual root for Daoxin's dual-scripture declaration, without intruding into the reserved S5 ground.
 
 
-
-### IV. Sutra & Śāstra Index
-
-| Abbrev. | Full Name | Author/Translator | Taisho |
-|---------|---------|---------|-------|
-| 楞伽 | 楞伽 | unknown | T0232 |
-
-
 ---
 
 *CBETA collation: all T-number / X-number citations verified against the CBETA Electronic Tripiṭaka 2024 edition.*

@@ -440,7 +440,7 @@ Lamotte, Étienne. *Le Traité de la Grande Vertu de Sagesse de Nāgārjuna (Mah
 
 ### Across the Series
 
-- NIAN-P17 "The Absence of Giving in the Heart Sūtra" → This paper: the Heart Sūtra's "absence" as a positive statement, symmetric with T1509's "三輪體空" — both express emptiness through negation.
+- DANA-P16 "The Silence of the Heart Sūtra" → This paper: the Heart Sūtra's "absence" as a positive statement, symmetric with T1509's "三輪體空" — both express emptiness through negation.
 
 ---
 

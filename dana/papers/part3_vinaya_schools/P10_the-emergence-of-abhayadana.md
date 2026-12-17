@@ -423,21 +423,10 @@ Wittgenstein, Ludwig. *Philosophische Untersuchungen / Philosophical Investigati
 
 - DANA-P11 *From Dāna to Dāna-pāramitā*: P10's §3.4 and §VI open-question constitute the philological groundwork for P11 — the three-wheel-emptying calculus can operate only on the content-axis; P11 will address the *śūnyatā* restructuring of the triad within the *pāramitā* system.
 - DANA-P12–P13 *Nāgārjuna on Dāna*: P10 §2.5 and §3.3 cite T1509 strictly within *juan* 14's first-appearance of the triad and *juan* 81's "mutual inclusion" chapter; the full exposition of *dāna-pāramitā* is deferred to P12–P13.
-- DANA-P14 *The Dāna Chapter of the Bodhisattva-bhūmi*: P10 does not expound the ninefold giving; the *Yogācārabhūmi*'s elaborate *dāna*-taxonomy is the home-court of P14.
+- DANA-P14 *The Nine Characteristics of Giving*: P10 does not expound the ninefold giving; the *Yogācārabhūmi*'s elaborate *dāna*-taxonomy is the home-court of P14.
 - DANA-P15 *Diamond Sutra Giving Treatise*: P10 does not expound "giving without abiding anywhere"; the integration of *dāna* and emptiness in the *Vajracchedikā* is the home-court of P15.
-- DANA-P20–P22 *Body-Giving in the Lotus Sūtra*: P10 does not engage body-life giving; the body-offering narratives across the *Lotus*'s chapters are the home-court of P20–P22.
-- DANA-P24–P25 *Samantabhadra's Vast Offerings*: P10's "city where fearlessness is given" idiom does not extend into the *Avataṃsaka*'s Dharmadhātu-scale offering; the third of Samantabhadra's ten great vows ("vast-offering cultivation") is the home-court of P24–P25.
-
-
-
-### IV. Sutra & Śāstra Index
-
-| Abbrev. | Full Name | Author/Translator | Taisho |
-|---------|---------|---------|-------|
-| 雜阿含經 | 雜阿含經 | unknown | T0100 |
-| 雜寶藏經 | 雜寶藏經 | 吉迦夜、曇曜譯 | T0203 |
-| 四分律 | 四分律 | unknown | T1425 |
-| 優婆塞戒 | 優婆塞戒經 | unknown | T1509 |
+- DANA-P21–P23 *Body-Giving in the Lotus Sūtra*: P10 does not engage body-life giving; the body-offering narratives across the *Lotus*'s chapters are the home-court of P21–P23.
+- DANA-P25–P26 *Samantabhadra's Vast Offerings*: P10's "city where fearlessness is given" idiom does not extend into the *Avataṃsaka*'s Dharmadhātu-scale offering; the third of Samantabhadra's ten great vows ("vast-offering cultivation") is the home-court of P25–P26.
 
 
 ---
