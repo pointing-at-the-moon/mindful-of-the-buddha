@@ -106,7 +106,7 @@ The reader who wants to know how a term is written in the original, and what it 
 - **Zhiyi** — 智顗 — (Tiantai school, Sui) — "The Dharma may serve as the norm, but it does not carry itself abroad"; the true dharma-offering is wisdom-contemplation turned within.
 - **Fazang** — 法藏 — (Huayan school, Tang) — "One practice is all practices"; uses giving to explain the mutual inclusion of pure and mixed practice; "vast or brief, according to conditions."
 - **Chengqian** — 承遷 — (Huayan commentator, Song) — Annotator of the *Treatise on the Golden Lion*; uses "one act of giving gathers all practices" to show how one practice includes the many.
-- **Chengguan** — 澄觀 — (Huayan school, Tang) — "If the gift of wealth accords with the Dharma, it is all dharma-offering"; "the dharma-gates of the two sages interfuse."
+- **Chengguan** — 澄觀 — (Huayan school, Tang) — "If the gift of wealth accords with the Dharma, it is all dharma-offering" (*Huayan Jing Xingyuanpin Shu* X0227, fascicle 10, 0193c15–16); "the dharma-gates of the two sages interfuse" (*Huayan Jing Shu* T1735, fascicle 55, 0918a26).
 - **Zongmi** — 宗密 — (Huayan and Chan, Tang) — Commentator on the chapter of Samantabhadra's practices and vows; joined the teachings and Chan through "thought after thought continuing without interruption."
 - **Jizang** — 吉藏 — (Sanlun school, Sui–Tang) — In his Lotus commentary: "reverence to the body is reverence to the Buddha to come."
 - **Zhanran** — 湛然 — (Tiantai school, Tang) — The warning: "if it is not so, it becomes useless asceticism."
