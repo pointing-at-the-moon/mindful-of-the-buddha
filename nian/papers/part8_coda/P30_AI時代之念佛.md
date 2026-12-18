@@ -334,7 +334,7 @@ NIAN 終卷之事到此為止。念佛仍是念佛。AI 在側之 2026 年，末
 
 [^21]:《大般涅槃經》（北本）卷二十七，T0374, T12.0524b20–c05。一闡提皆有佛性與酪轉酥之譬喻。
 
-[^22]: 此 disclaimer 直接 acknowledge Donald S. Lopez Jr.《The Scientific Buddha》（Yale UP, 2012; Terry Lectures）之 critique。本論之機制保留動作不主張任何「先見預言」式語彙。
+[^22]: 此撇清聲明直接 acknowledge Donald S. Lopez Jr.《The Scientific Buddha》（Yale UP, 2012; Terry Lectures）之 critique。本論之機制保留動作不主張任何「先見預言」式語彙。
 
 ---
 
