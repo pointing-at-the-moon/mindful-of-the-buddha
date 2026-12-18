@@ -272,31 +272,31 @@ This paper treats the restoration procedure rather than enumerating the offences
 
 ## Footnotes
 
-[^1]: *Dharmaguptaka Bhikṣu Prātimokṣa*, fascicle 1, the procedural coda to the thirteen *saṅghādisesa*: "If a monk commits any one such act and, knowing, conceals it, he must be made to undergo *parivāsa*; *parivāsa* completed, he is given the further six nights of *mānatta*; *mānatta* performed, there remains rehabilitation. This monk's offense is to be removed amid a Saṅgha of twenty; if one is short, the assembly not reaching twenty, the offense of this monk is not removed …" Taishō Tripiṭaka vol. 22, no. 1429. *Saṅghādisesa* (transliterated 僧伽婆尸沙) denotes a class of offense the jurists judge "treatable by the Saṅgha, not yet grounds for permanent expulsion"; this paper does not unfold its precept-content (which belongs to the domain of the precepts), treating only its restoration procedure.
+[^1]: *Dharmaguptaka Bhikṣu Prātimokṣa*, fascicle 1, the procedural coda to the thirteen *saṅghādisesa*: "If a monk commits any one such act and, knowing, conceals it, he must be made to undergo *parivāsa*; *parivāsa* completed, he is given the further six nights of *mānatta*; *mānatta* performed, there remains rehabilitation. This monk's offense is to be removed amid a Saṅgha of twenty; if one is short, the assembly not reaching twenty, the offense of this monk is not removed …" Taishō Tripiṭaka vol. 22, no. T1429. *Saṅghādisesa* (transliterated 僧伽婆尸沙) denotes a class of offense the jurists judge "treatable by the Saṅgha, not yet grounds for permanent expulsion"; this paper does not unfold its precept-content (which belongs to the domain of the precepts), treating only its restoration procedure.
 
-[^2]: *Dharmaguptaka Vinaya* (《四分律》), fascicle 45, Taishō Tripiṭaka vol. 22, no. 1428.
+[^2]: *Dharmaguptaka Vinaya* (《四分律》), fascicle 45, Taishō Tripiṭaka vol. 22, no. T1428.
 
-[^3]: *Dharmaguptaka Vinaya* (《四分律》), fascicle 45 (the phrase "according to the days concealed" recurs throughout this fascicle), Taishō Tripiṭaka vol. 22, no. 1428. "The formal act of one motion and three proclamations" (白四羯磨): a Saṅgha resolution of one announcement (the motion), three solicitations (the act), passed by silence.
+[^3]: *Dharmaguptaka Vinaya* (《四分律》), fascicle 45 (the phrase "according to the days concealed" recurs throughout this fascicle), Taishō Tripiṭaka vol. 22, no. T1428. "The formal act of one motion and three proclamations" (白四羯磨): a Saṅgha resolution of one announcement (the motion), three solicitations (the act), passed by silence.
 
-[^4]: *Mahīśāsaka Vinaya* (《彌沙塞部和醯五分律》), fascicle 23, Taishō Tripiṭaka vol. 22, no. 1421.
+[^4]: *Mahīśāsaka Vinaya* (《彌沙塞部和醯五分律》), fascicle 23, Taishō Tripiṭaka vol. 22, no. T1421.
 
-[^5]: *Mahāsāṃghika Vinaya* (《摩訶僧祇律》), fascicle 26, Taishō Tripiṭaka vol. 22, no. 1425.
+[^5]: *Mahāsāṃghika Vinaya* (《摩訶僧祇律》), fascicle 26, Taishō Tripiṭaka vol. 22, no. T1425.
 
 [^6]: Theravāda *Vinaya, Cullavagga, Samuccaya-kkhandhaka* (the thirteenth *khandhaka*), the Udāyī case, *ekāhappaṭicchannāya ekāhaparivāsaṁ* ("for one day concealed, one day's probation"). The Pāli follows the Mahāsaṅgīti edition (CC0). The Pali Text Society pagination falls at approximately Vin ii 38–40 (range only; verify exact page). The Chinese is the principal citation, the Pāli the scholarly parallel; both point to the same day-for-day rule.
 
-[^7]: *Dharmaguptaka Vinaya* (《四分律》), fascicle 46, the Concealment *khandhaka* (the thirteenth), Taishō Tripiṭaka vol. 22, no. 1428.
+[^7]: *Dharmaguptaka Vinaya* (《四分律》), fascicle 46, the Concealment *khandhaka* (the thirteenth), Taishō Tripiṭaka vol. 22, no. T1428.
 
 [^8]: Theravāda *Vinaya, Cullavagga, Pārivāsika-kkhandhaka* (the twelfth *khandhaka*): a monk undergoing probation must declare his status to the monks he meets, declare it on the *uposatha* day, declare it on the *pavāraṇā* day (this declaration is *ārocana*; the act, *ārocetabbaṁ*, "is to be declared"). Mahāsaṅgīti edition (CC0). The Pali Text Society pagination falls at approximately Vin ii 31–38 (range; verify exact page).
 
-[^9]: *Dharmaguptaka Vinaya* (《四分律》), fascicle 45, Taishō Tripiṭaka vol. 22, no. 1428. "Reset to day one" (本日治) corresponds to the Pāli *mūlāya paṭikassanā* (Theravāda *Vinaya, Cullavagga*, the thirteenth *khandhaka*; *mūlāya paṭikasseyya*, "should send back to the beginning"), meaning "sent back to the root, pulled back to the first day."
+[^9]: *Dharmaguptaka Vinaya* (《四分律》), fascicle 45, Taishō Tripiṭaka vol. 22, no. T1428. "Reset to day one" (本日治) corresponds to the Pāli *mūlāya paṭikassanā* (Theravāda *Vinaya, Cullavagga*, the thirteenth *khandhaka*; *mūlāya paṭikasseyya*, "should send back to the beginning"), meaning "sent back to the root, pulled back to the first day."
 
 [^10]: Theravāda *Vinaya, Cullavagga, Pārivāsika-kkhandhaka* (the twelfth *khandhaka*), the three "night-breaks" (*ratticchedā*): *Tayo … ratticchedā. Sahavāso, vippavāso, anārocanā* — dwelling under one roof (*sahavāsa*), dwelling apart alone (*vippavāsa*), and non-declaration (*anārocanā*). Mahāsaṅgīti edition (CC0).
 
-[^11]: *Dharmaguptaka Vinaya* (《四分律》), fascicle 44, Taishō Tripiṭaka vol. 22, no. 1428.
+[^11]: *Dharmaguptaka Vinaya* (《四分律》), fascicle 44, Taishō Tripiṭaka vol. 22, no. T1428.
 
-[^12]: *Dharmaguptaka Vinaya* (《四分律》), fascicle 45, the rehabilitation petition (retracing the whole chain: concealment → according-to-the-days-concealed probation → reset → six nights of *mānatta* → present petition for rehabilitation), Taishō Tripiṭaka vol. 22, no. 1428. "Rehabilitation" (出罪) corresponds to the Pāli *abbhāna* (Theravāda *Vinaya, Cullavagga*, the thirteenth *khandhaka*; *saṅgho … abbheti*, "the Saṅgha rehabilitates"), literally "to draw out, to call back."
+[^12]: *Dharmaguptaka Vinaya* (《四分律》), fascicle 45, the rehabilitation petition (retracing the whole chain: concealment → according-to-the-days-concealed probation → reset → six nights of *mānatta* → present petition for rehabilitation), Taishō Tripiṭaka vol. 22, no. T1428. "Rehabilitation" (出罪) corresponds to the Pāli *abbhāna* (Theravāda *Vinaya, Cullavagga*, the thirteenth *khandhaka*; *saṅgho … abbheti*, "the Saṅgha rehabilitates"), literally "to draw out, to call back."
 
-[^13]: *Dharmaguptaka Vinaya* (《四分律》), fascicle 45, Taishō Tripiṭaka vol. 22, no. 1428.
+[^13]: *Dharmaguptaka Vinaya* (《四分律》), fascicle 45, Taishō Tripiṭaka vol. 22, no. T1428.
 
 ---
 
@@ -304,11 +304,11 @@ This paper treats the restoration procedure rather than enumerating the offences
 
 | Vinaya | Fascicle / Locus | Taishō | Used in |
 |---|---|---|---|
-| *Dharmaguptaka Bhikṣu Prātimokṣa* | fasc. 1 (procedural coda to the *saṅghādisesa*) | vol. 22 No. 1429 | §I / §II aggravation clause |
-| *Dharmaguptaka Vinaya* | fasc. 44 (quorum) · fasc. 45 (the whole machinery) · fasc. 46 (Concealment *khandhaka*, discipline of probation) | vol. 22 No. 1428 | §II / §III main mechanism |
-| *Mahīśāsaka Vinaya* | fasc. 23 (one night concealed → one night probation) | vol. 22 No. 1421 | §II day-for-day (one) |
-| *Mahāsāṃghika Vinaya* | fasc. 26 (ten nights → ten nights) | vol. 22 No. 1425 | §II day-for-day (ten) |
-| *Sarvāstivāda Vinaya* | (the source of the calque "別住") | vol. 23 No. 1435 | §II the term "probation" |
+| *Dharmaguptaka Bhikṣu Prātimokṣa* | fasc. 1 (procedural coda to the *saṅghādisesa*) | vol. 22 No. T1429 | §I / §II aggravation clause |
+| *Dharmaguptaka Vinaya* | fasc. 44 (quorum) · fasc. 45 (the whole machinery) · fasc. 46 (Concealment *khandhaka*, discipline of probation) | vol. 22 No. T1428 | §II / §III main mechanism |
+| *Mahīśāsaka Vinaya* | fasc. 23 (one night concealed → one night probation) | vol. 22 No. T1421 | §II day-for-day (one) |
+| *Mahāsāṃghika Vinaya* | fasc. 26 (ten nights → ten nights) | vol. 22 No. T1425 | §II day-for-day (ten) |
+| *Sarvāstivāda Vinaya* | (the source of the calque "別住") | vol. 23 No. T1435 | §II the term "probation" |
 | Theravāda *Vinaya, Cullavagga* | *Pārivāsika-kkhandhaka* (12) · *Samuccaya-kkhandhaka* (13) | Mahāsaṅgīti edition (CC0) | §II / §III Pāli parallels — day-for-day, discipline of probation, reset, rehabilitation |
 
 ---

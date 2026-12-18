@@ -48,7 +48,7 @@ order_in_series: 75
 
 > 佛子！受戒有三種受：一者諸佛菩薩現在前受，得真實上品戒……三佛滅度後千里內無法師之時，應在諸佛菩薩形像前，胡跪合掌自誓受戒……是下品戒。佛子！是三攝受、三種受戒，過去佛已說、未來佛當說、現在佛今說。
 > *(Translator's rendering: "Sons of the Buddha! There are three kinds of receiving the precepts. First, receiving them in the present presence of the buddhas and bodhisattvas — this attains the true higher-grade precept … Third, when the buddhas have passed away and within a thousand* li *there is no preceptor, one should, before the images of the buddhas and bodhisattvas, kneel with palms joined and receive the precepts by self-vow … this is the lower-grade precept. Sons of the Buddha! These three receptions, these three kinds of precept-receiving, the past buddhas have already taught, the future buddhas will teach, and the present buddhas now teach.")*
-> — *Pusa yingluo benye jing* (*Yingluo Sūtra*), fascicle [下] (*Taishō* vol. 24, No. 1485, p. 1020c04–c14)
+> — *Pusa yingluo benye jing* (*Yingluo Sūtra*), fascicle [下] (*Taishō* vol. 24, No. T1485, p. 1020c04–c14)
 
 ---
 
@@ -207,59 +207,59 @@ One thing must finally be set down affirmatively. The *Yingluo* and the *Brahmā
 
 ## Footnotes
 
-[^1]: *Pusa yingluo benye jing* (*Yingluo Sūtra*), fascicle [下]: "When one first enters the ocean of the Three Jewels, faith is the root; when one dwells in the household of the Buddha, the precept is the root" — marking faith as the gate of entry and the precept as the abode. *Taishō* vol. 24, No. 1485, p. 1020b22–23.
+[^1]: *Pusa yingluo benye jing* (*Yingluo Sūtra*), fascicle [下]: "When one first enters the ocean of the Three Jewels, faith is the root; when one dwells in the household of the Buddha, the precept is the root" — marking faith as the gate of entry and the precept as the abode. *Taishō* vol. 24, No. T1485, p. 1020b22–23.
 
-[^2]: *Pusa yingluo benye jing*, fascicle [下], the three grades of reception (higher = present-presence reception, middle = preceptor reception, lower = self-ordination) sealed by the three-time formula. *Taishō* vol. 24, No. 1485, p. 1020c04–c14. This is the principal anchor of the ordination architecture in the present paper.
+[^2]: *Pusa yingluo benye jing*, fascicle [下], the three grades of reception (higher = present-presence reception, middle = preceptor reception, lower = self-ordination) sealed by the three-time formula. *Taishō* vol. 24, No. T1485, p. 1020c04–c14. This is the principal anchor of the ordination architecture in the present paper.
 
-[^3]: *Pusa yingluo benye jing*, fascicle [下], "namely the three gates of reception: the precept of gathering wholesome dharmas … of embracing beings … of restraint." *Taishō* vol. 24, No. 1485, p. 1020b29–c03. The sūtra's own term is "three gates of reception / three embracing receptions"; the four-character "three pure precept clusters" scores zero hits in the whole sūtra; the order of the three members runs gathering-wholesome → embracing-beings → restraint, inverting the standard sequence of the *Dichi*.
+[^3]: *Pusa yingluo benye jing*, fascicle [下], "namely the three gates of reception: the precept of gathering wholesome dharmas … of embracing beings … of restraint." *Taishō* vol. 24, No. T1485, p. 1020b29–c03. The sūtra's own term is "three gates of reception / three embracing receptions"; the four-character "three pure precept clusters" scores zero hits in the whole sūtra; the order of the three members runs gathering-wholesome → embracing-beings → restraint, inverting the standard sequence of the *Dichi*.
 
-[^4]: Zhiyi, *Pusajie yishu* (*Commentary on the Meaning of the Bodhisattva Precepts*), fascicle [上], "the name of these three-cluster precepts comes from the *Vaipulya* and the *Dichi* … the *Yingluo Sūtra* says …" *Taishō* vol. 40, No. 1811 (spoken by Zhiyi of the Sui, recorded by Guanding), p. 0563b27 + p. 0563c06. Zhiyi explicitly cites the *Yingluo* to define the content of the three clusters — direct evidence of indigenous Chinese commentarial uptake.
+[^4]: Zhiyi, *Pusajie yishu* (*Commentary on the Meaning of the Bodhisattva Precepts*), fascicle [上], "the name of these three-cluster precepts comes from the *Vaipulya* and the *Dichi* … the *Yingluo Sūtra* says …" *Taishō* vol. 40, No. T1811 (spoken by Zhiyi of the Sui, recorded by Guanding), p. 0563b27 + p. 0563c06. Zhiyi explicitly cites the *Yingluo* to define the content of the three clusters — direct evidence of indigenous Chinese commentarial uptake.
 
-[^5]: Mingkuang, *Tiantai pusajie shu* (*Tiantai Commentary on the Bodhisattva Precepts*), fascicle [下], "seeking the three pure precept clusters for the sake of unsurpassed awakening — the three pure precept clusters, what dharma do they not embrace?" *Taishō* vol. 40, No. 1812 (abridged and supplemented by Mingkuang of the Tang), p. 0599c13–14; also p. 0587c08, "truly receiving the three pure precept clusters." This is evidence of the Tang consolidation of the four-character term. Note: T1812 is ascribed to "the Tiantai monk Mingkuang of the Tang, abridging and supplementing," and is not a work of Zhiyi; it must be distinguished from Zhiyi's T1811.
+[^5]: Mingkuang, *Tiantai pusajie shu* (*Tiantai Commentary on the Bodhisattva Precepts*), fascicle [下], "seeking the three pure precept clusters for the sake of unsurpassed awakening — the three pure precept clusters, what dharma do they not embrace?" *Taishō* vol. 40, No. T1812 (abridged and supplemented by Mingkuang of the Tang), p. 0599c13–14; also p. 0587c08, "truly receiving the three pure precept clusters." This is evidence of the Tang consolidation of the four-character term. Note: T1812 is ascribed to "the Tiantai monk Mingkuang of the Tang, abridging and supplementing," and is not a work of Zhiyi; it must be distinguished from Zhiyi's T1811.
 
-[^6]: Daoxuan, *Sifenlü shanfan buque xingshi chao* (*Abridged and Supplemented Commentary on Practice from the Dharmaguptaka Vinaya*), "now, in raising the aspiration to receive the precepts, in order to complete the three-cluster precept, one approaches the three gates of liberation." *Taishō* vol. 40, No. 1804, p. 0026a29. A further Tang-era instance of the "three-cluster precept" term.
+[^6]: Daoxuan, *Sifenlü shanfan buque xingshi chao* (*Abridged and Supplemented Commentary on Practice from the Dharmaguptaka Vinaya*), "now, in raising the aspiration to receive the precepts, in order to complete the three-cluster precept, one approaches the three gates of liberation." *Taishō* vol. 40, No. T1804, p. 0026a29. A further Tang-era instance of the "three-cluster precept" term.
 
-[^7]: *Pusa yingluo benye jing*, fascicle [下], the dictum that "spouses and the six kinds of kin may serve as mutual preceptors," loosening the qualification of the conferrer. *Taishō* vol. 24, No. 1485, p. 1021b10–13.
+[^7]: *Pusa yingluo benye jing*, fascicle [下], the dictum that "spouses and the six kinds of kin may serve as mutual preceptors," loosening the qualification of the conferrer. *Taishō* vol. 24, No. T1485, p. 1021b10–13.
 
-[^8]: Zhiyi, *Pusajie yishu*, the six base-texts for receiving (the *Brahmā's Net* base, the *Dichi* base, the Gaochang base, the *Yingluo* base, the newly-composed base, the Zhizhi base), p. 0568a06; "if, after the Buddha's *parinirvāṇa*, there is no preceptor within a thousand *li*, and one receives by self-vow before the images of the buddhas and bodhisattvas — this is named the lower-grade precept," p. 0569a04. *Taishō* vol. 40, No. 1811. Zhiyi states directly the lower-grade self-ordination of the *Yingluo*'s three grades.
+[^8]: Zhiyi, *Pusajie yishu*, the six base-texts for receiving (the *Brahmā's Net* base, the *Dichi* base, the Gaochang base, the *Yingluo* base, the newly-composed base, the Zhizhi base), p. 0568a06; "if, after the Buddha's *parinirvāṇa*, there is no preceptor within a thousand *li*, and one receives by self-vow before the images of the buddhas and bodhisattvas — this is named the lower-grade precept," p. 0569a04. *Taishō* vol. 40, No. T1811. Zhiyi states directly the lower-grade self-ordination of the *Yingluo*'s three grades.
 
-[^9]: *Brahmā's Net Sūtra* (*Fanwang jing*), fascicle [下], "before the images of the buddhas and bodhisattvas one receives by self-vow … repenting before the Buddha for seven days, on obtaining the auspicious sign one then attains the precepts … if one does not obtain the sign, then though one receive before the image, one does not attain [them]." *Taishō* vol. 24, No. 1484, p. 1006c05–10. In 「欲心好心」 the first 心 reads 以 in the Song, Yuan, Ming, and Palace editions. The auspicious sign is the hard validity-gate of self-ordination.
+[^9]: *Brahmā's Net Sūtra* (*Fanwang jing*), fascicle [下], "before the images of the buddhas and bodhisattvas one receives by self-vow … repenting before the Buddha for seven days, on obtaining the auspicious sign one then attains the precepts … if one does not obtain the sign, then though one receive before the image, one does not attain [them]." *Taishō* vol. 24, No. T1484, p. 1006c05–10. In 「欲心好心」 the first 心 reads 以 in the Song, Yuan, Ming, and Palace editions. The auspicious sign is the hard validity-gate of self-ordination.
 
-[^10]: *Brahmā's Net Sūtra*, fascicle [下], "at the time of receiving before a preceptor one need not see an auspicious sign … because the preceptor stands in a master-to-master transmission, no auspicious sign is required." *Taishō* vol. 24, No. 1484, p. 1006c10–13. The lineage-witness of master-to-master transmission stands opposite the responsive-sign witness of the auspicious sign.
+[^10]: *Brahmā's Net Sūtra*, fascicle [下], "at the time of receiving before a preceptor one need not see an auspicious sign … because the preceptor stands in a master-to-master transmission, no auspicious sign is required." *Taishō* vol. 24, No. T1484, p. 1006c10–13. The lineage-witness of master-to-master transmission stands opposite the responsive-sign witness of the auspicious sign.
 
-[^11]: In the root text of the *Brahmā's Net* the "auspicious sign" is only those two characters; the specific signs (the Buddha rubbing one's crown, seeing light, seeing flowers) are supplied by Zhiyi and other commentators and do not belong to the root text. See Zhiyi, *Pusajie yishu*, "before an image one receives by self-vow and must see the auspicious sign to attain it; under master-to-master transmission, one need not see a sign." *Taishō* vol. 40, No. 1811, p. 0577a11.
+[^11]: In the root text of the *Brahmā's Net* the "auspicious sign" is only those two characters; the specific signs (the Buddha rubbing one's crown, seeing light, seeing flowers) are supplied by Zhiyi and other commentators and do not belong to the root text. See Zhiyi, *Pusajie yishu*, "before an image one receives by self-vow and must see the auspicious sign to attain it; under master-to-master transmission, one need not see a sign." *Taishō* vol. 40, No. T1811, p. 0577a11.
 
-[^12]: *Brahmā's Net Sūtra*, fascicle [下], the ten major and forty-eight minor precepts run from p. 1004b11 to p. 1009b25; the present paper marks this only as the location of the precept-list and does not enumerate it. *Taishō* vol. 24, No. 1484.
+[^12]: *Brahmā's Net Sūtra*, fascicle [下], the ten major and forty-eight minor precepts run from p. 1004b11 to p. 1009b25; the present paper marks this only as the location of the precept-list and does not enumerate it. *Taishō* vol. 24, No. T1484.
 
-[^13]: *Yogācārabhūmi*, fascicle 41, Chapter on Śīla of the *Bodhisattva Ground*, "if one does not meet a person endowed with the [requisite] qualities, then before an image of the Tathāgata one should receive the bodhisattva's pure precept-restraint by oneself … the second and third are likewise so declared." *Taishō* vol. 30, No. 1579 (trans. Xuanzang), p. 0521b04–18. The Indic self-reception seed of the *Bodhisattvabhūmi*, without an auspicious sign and without grades.
+[^13]: *Yogācārabhūmi*, fascicle 41, Chapter on Śīla of the *Bodhisattva Ground*, "if one does not meet a person endowed with the [requisite] qualities, then before an image of the Tathāgata one should receive the bodhisattva's pure precept-restraint by oneself … the second and third are likewise so declared." *Taishō* vol. 30, No. T1579 (trans. Xuanzang), p. 0521b04–18. The Indic self-reception seed of the *Bodhisattvabhūmi*, without an auspicious sign and without grades.
 
-[^14]: *Pusa dichi jing*, the parallel passage, "if there is no such person endowed with the [requisite] qualities … the bodhisattva should receive by oneself before an image of the Buddha." *Taishō* vol. 30, No. 1581 (trans. Dharmakṣema), p. 0917a20–28.
+[^14]: *Pusa dichi jing*, the parallel passage, "if there is no such person endowed with the [requisite] qualities … the bodhisattva should receive by oneself before an image of the Buddha." *Taishō* vol. 30, No. T1581 (trans. Dharmakṣema), p. 0917a20–28.
 
-[^15]: *Pusa shanjie jing*, whose section on receiving centers upon the master's conferral through "examining the preceptor by eight criteria," with no discrete self-reception fallback. *Taishō* vol. 30, No. 1582 (trans. Guṇavarman), p. 0992a29–b20. The self-reception seed thus occupies only two of the three Chinese recensions of the *Bodhisattvabhūmi*.
+[^15]: *Pusa shanjie jing*, whose section on receiving centers upon the master's conferral through "examining the preceptor by eight criteria," with no discrete self-reception fallback. *Taishō* vol. 30, No. T1582 (trans. Guṇavarman), p. 0992a29–b20. The self-reception seed thus occupies only two of the three Chinese recensions of the *Bodhisattvabhūmi*.
 
-[^16]: *Prātimokṣa* full ordination is always other-conferred (the Buddha's "come, monk" or the saṅgha's motion-and-three-proclamations act); the Buddha's "come, monk" is the Buddha's sole prerogative, and the Vinaya explicitly forbids monks to imitate it by self-declaration. See the *Wufenlü* (Mahīśāsaka Vinaya), fascicle 016, *Taishō* vol. 22, No. 1421; and the *Sifenlü* (Dharmaguptaka Vinaya), No. 1428. "Self-vowed reception / reception before a buddha-image" scores zero hits in the reception-*skandhakas*.
+[^16]: *Prātimokṣa* full ordination is always other-conferred (the Buddha's "come, monk" or the saṅgha's motion-and-three-proclamations act); the Buddha's "come, monk" is the Buddha's sole prerogative, and the Vinaya explicitly forbids monks to imitate it by self-declaration. See the *Wufenlü* (Mahīśāsaka Vinaya), fascicle 016, *Taishō* vol. 22, No. T1421; and the *Sifenlü* (Dharmaguptaka Vinaya), No. T1428. "Self-vowed reception / reception before a buddha-image" scores zero hits in the reception-*skandhakas*.
 
-[^17]: The Vinaya's mechanisms of precept-loss: automatic loss with removal from communion upon *pārājika* defeat, and the active relinquishment of the precepts to return to lay life; the Vinaya further distinguishes valid from invalid relinquishment. See the *Sifenlü*, fascicle 001, *Taishō* vol. 22, No. 1428.
+[^17]: The Vinaya's mechanisms of precept-loss: automatic loss with removal from communion upon *pārājika* defeat, and the active relinquishment of the precepts to return to lay life; the Vinaya further distinguishes valid from invalid relinquishment. See the *Sifenlü*, fascicle 001, *Taishō* vol. 22, No. T1428.
 
-[^18]: The Vinaya's qualifications for reception: age twenty, parental consent, not a debtor, not a slave, not a *paṇḍaka*, with the thirteen bars excluding others. See the reception-*skandhaka* of the *Sifenlü*, *Taishō* vol. 22, No. 1428.
+[^18]: The Vinaya's qualifications for reception: age twenty, parental consent, not a debtor, not a slave, not a *paṇḍaka*, with the thirteen bars excluding others. See the reception-*skandhaka* of the *Sifenlü*, *Taishō* vol. 22, No. T1428.
 
 [^19]: The Pāli Vinaya's *Mahāvagga* passages on *upasampadā* likewise present it as the saṅgha's other-conferred act, not accomplished by self-vow (PTS Vin i 12 / 22 / 56, conveyed through scholarly paraphrase, not directly quoted).
 
-[^20]: *Pusa yingluo benye jing*, fascicle [下], "thus know that the bodhisattva precepts have a law of reception but no law of relinquishment; not lost even by transgression, unto the very end of future time." *Taishō* vol. 24, No. 1485, p. 1021b07–08.
+[^20]: *Pusa yingluo benye jing*, fascicle [下], "thus know that the bodhisattva precepts have a law of reception but no law of relinquishment; not lost even by transgression, unto the very end of future time." *Taishō* vol. 24, No. T1485, p. 1021b07–08.
 
-[^21]: *Pusa yingluo benye jing*, fascicle [下], "the precepts of all bodhisattvas, ordinary or noble, have mind as their substance throughout … because the mind is inexhaustible the precept too is inexhaustible. Beings of the six destinies, on receiving the precepts, so long as they understand the words, attain them and do not lose them." *Taishō* vol. 24, No. 1485, p. 1021b20–22. The textual root of "mind as precept-substance"; the present paper takes it only in the sense of "the ground of reception."
+[^21]: *Pusa yingluo benye jing*, fascicle [下], "the precepts of all bodhisattvas, ordinary or noble, have mind as their substance throughout … because the mind is inexhaustible the precept too is inexhaustible. Beings of the six destinies, on receiving the precepts, so long as they understand the words, attain them and do not lose them." *Taishō* vol. 24, No. T1485, p. 1021b20–22. The textual root of "mind as precept-substance"; the present paper takes it only in the sense of "the ground of reception."
 
-[^22]: *Pusa yingluo benye jing*, fascicle [下], "to have [the precept] and transgress is superior to lacking it and never transgressing; one who has the precepts and transgresses is [still] a bodhisattva, one who never [receives] them is an outsider." *Taishō* vol. 24, No. 1485, p. 1021b15–16.
+[^22]: *Pusa yingluo benye jing*, fascicle [下], "to have [the precept] and transgress is superior to lacking it and never transgressing; one who has the precepts and transgresses is [still] a bodhisattva, one who never [receives] them is an outsider." *Taishō* vol. 24, No. T1485, p. 1021b15–16.
 
-[^23]: *Pusa yingluo benye jing*, fascicle [下], stating that the newly aspiring laymen and laywomen, even those of impaired faculties, even the various identities held in low regard by the world and barred by the *prātimokṣa* code of individual liberation, all "attain the precepts, because all have the mind that turns toward [the path]." *Taishō* vol. 24, No. 1485, p. 1020b23–25. The original text lists various identities by name; out of tact toward the living tradition, the present paper summarizes the category as "the various identities barred by the code of individual liberation," preserving the sense without enumerating them one by one.
+[^23]: *Pusa yingluo benye jing*, fascicle [下], stating that the newly aspiring laymen and laywomen, even those of impaired faculties, even the various identities held in low regard by the world and barred by the *prātimokṣa* code of individual liberation, all "attain the precepts, because all have the mind that turns toward [the path]." *Taishō* vol. 24, No. T1485, p. 1020b23–25. The original text lists various identities by name; out of tact toward the living tradition, the present paper summarizes the category as "the various identities barred by the code of individual liberation," preserving the sense without enumerating them one by one.
 
-[^24]: *Brahmā's Net Sūtra*, fascicle [下], "when beings receive the Buddha's precepts, they at once enter the rank of the buddhas; their station being now the same as the Great Awakened One's, they are truly sons of the buddhas." *Taishō* vol. 24, No. 1484, p. 1004a19–21.
+[^24]: *Brahmā's Net Sūtra*, fascicle [下], "when beings receive the Buddha's precepts, they at once enter the rank of the buddhas; their station being now the same as the Great Awakened One's, they are truly sons of the buddhas." *Taishō* vol. 24, No. T1484, p. 1004a19–21.
 
-[^25]: *Brahmā's Net Sūtra*, fascicle [下], "whoever can understand the preceptor's words receives and attains the precepts in full, and is in every case called one of foremost purity." *Taishō* vol. 24, No. 1484, p. 1004b09–10. The criterion of attainment is understanding, not category of status.
+[^25]: *Brahmā's Net Sūtra*, fascicle [下], "whoever can understand the preceptor's words receives and attains the precepts in full, and is in every case called one of foremost purity." *Taishō* vol. 24, No. T1484, p. 1004b09–10. The criterion of attainment is understanding, not category of status.
 
-[^26]: *Pusa yingluo benye jing*, fascicle [下], "one who receives the precepts enters the number of bodhisattvas in the realm of the buddhas and transcends the suffering of birth-and-death through three kalpas; therefore one should receive them." *Taishō* vol. 24, No. 1485, p. 1021b13–14.
+[^26]: *Pusa yingluo benye jing*, fascicle [下], "one who receives the precepts enters the number of bodhisattvas in the realm of the buddhas and transcends the suffering of birth-and-death through three kalpas; therefore one should receive them." *Taishō* vol. 24, No. T1485, p. 1021b13–14.
 
-[^27]: *Yogācārabhūmi*, fascicle 40, Chapter on Śīla of the *Bodhisattva Ground*, the first of the four qualities of intrinsic-nature śīla being "reception from another." *Taishō* vol. 30, No. 1579, p. 0510c16. See in detail the previous paper, P14.
+[^27]: *Yogācārabhūmi*, fascicle 40, Chapter on Śīla of the *Bodhisattva Ground*, the first of the four qualities of intrinsic-nature śīla being "reception from another." *Taishō* vol. 30, No. T1579, p. 0510c16. See in detail the previous paper, P14.
 
 [^28]: Paul Groner, *Saichō: The Establishment of the Japanese Tendai School* (Berkeley Buddhist Studies, 1984; repr. University of Hawai‘i Press, 2000), and his various studies on the *Brahmā's Net*, self-ordination, and the perfect-and-sudden precepts. The present paper draws on his account of the receiving-mechanism and the history of ordination, engaged through paraphrase (the originals being under copyright).
 
@@ -277,16 +277,16 @@ One thing must finally be set down affirmatively. The *Yingluo* and the *Brahmā
 
 ### Primary Buddhist Sources
 
-- *Pusa yingluo benye jing* (菩薩瓔珞本業經, *Yingluo Sūtra*); ascribed to Zhu Fonian of the Later Qin; *Taishō* vol. 24, No. 1485.
-- *Fanwang jing* (梵網經, *Brahmā's Net Sūtra*, "Chapter on the Mind-Ground Precepts of the Bodhisattva"); ascribed to Kumārajīva; *Taishō* vol. 24, No. 1484.
-- *Yogācārabhūmi*, *Bodhisattvabhūmi*, Chapter on Śīla (瑜伽師地論·菩薩地〈戒品〉); translated by Xuanzang of the Tang; *Taishō* vol. 30, No. 1579.
-- *Pusa dichi jing* (菩薩地持經, *Bodhisattvabhūmi*); translated by Dharmakṣema of the Northern Liang; *Taishō* vol. 30, No. 1581.
-- *Pusa shanjie jing* (菩薩善戒經); translated by Guṇavarman of the Liu-Song; *Taishō* vol. 30, No. 1582.
-- *Sifenlü* (四分律, Dharmaguptaka Vinaya); translated by Buddhayaśas et al. of the Later Qin; *Taishō* vol. 22, No. 1428.
-- *Wufenlü* (五分律, Mahīśāsaka Vinaya); translated by Buddhajīva et al. of the Liu-Song; *Taishō* vol. 22, No. 1421.
-- *Pusajie yishu* (菩薩戒義疏, *Commentary on the Meaning of the Bodhisattva Precepts*); spoken by Zhiyi, recorded by Guanding, of the Sui; *Taishō* vol. 40, No. 1811.
-- *Tiantai pusajie shu* (天台菩薩戒疏, *Tiantai Commentary on the Bodhisattva Precepts*); abridged and supplemented by Mingkuang of the Tang; *Taishō* vol. 40, No. 1812.
-- *Sifenlü shanfan buque xingshi chao* (四分律刪繁補闕行事鈔); by Daoxuan of the Tang; *Taishō* vol. 40, No. 1804.
+- *Pusa yingluo benye jing* (菩薩瓔珞本業經, *Yingluo Sūtra*); ascribed to Zhu Fonian of the Later Qin; *Taishō* vol. 24, No. T1485.
+- *Fanwang jing* (梵網經, *Brahmā's Net Sūtra*, "Chapter on the Mind-Ground Precepts of the Bodhisattva"); ascribed to Kumārajīva; *Taishō* vol. 24, No. T1484.
+- *Yogācārabhūmi*, *Bodhisattvabhūmi*, Chapter on Śīla (瑜伽師地論·菩薩地〈戒品〉); translated by Xuanzang of the Tang; *Taishō* vol. 30, No. T1579.
+- *Pusa dichi jing* (菩薩地持經, *Bodhisattvabhūmi*); translated by Dharmakṣema of the Northern Liang; *Taishō* vol. 30, No. T1581.
+- *Pusa shanjie jing* (菩薩善戒經); translated by Guṇavarman of the Liu-Song; *Taishō* vol. 30, No. T1582.
+- *Sifenlü* (四分律, Dharmaguptaka Vinaya); translated by Buddhayaśas et al. of the Later Qin; *Taishō* vol. 22, No. T1428.
+- *Wufenlü* (五分律, Mahīśāsaka Vinaya); translated by Buddhajīva et al. of the Liu-Song; *Taishō* vol. 22, No. T1421.
+- *Pusajie yishu* (菩薩戒義疏, *Commentary on the Meaning of the Bodhisattva Precepts*); spoken by Zhiyi, recorded by Guanding, of the Sui; *Taishō* vol. 40, No. T1811.
+- *Tiantai pusajie shu* (天台菩薩戒疏, *Tiantai Commentary on the Bodhisattva Precepts*); abridged and supplemented by Mingkuang of the Tang; *Taishō* vol. 40, No. T1812.
+- *Sifenlü shanfan buque xingshi chao* (四分律刪繁補闕行事鈔); by Daoxuan of the Tang; *Taishō* vol. 40, No. T1804.
 - *Vinaya Piṭaka, Mahāvagga* (PTS edition, Vin i).
 
 ### Modern Scholarship
@@ -301,16 +301,16 @@ One thing must finally be set down affirmatively. The *Yingluo* and the *Brahmā
 
 | Short title | Full title | Author / Translator | *Taishō* No. | Use in this paper |
 |------|------|---------|-----------|---------|
-| *Yingluo* | *Pusa yingluo benye jing* | (attrib.) Zhu Fonian, Later Qin | T24, No. 1485 | Principal anchor: three grades, self-ordination, three gates of reception, indestructible precept-substance, mind as substance, universal eligibility |
-| *Fanwang* | *Fanwang jing* (*Brahmā's Net*) | (attrib.) Kumārajīva | T24, No. 1484 | Companion anchor: the auspicious-sign gate, master-to-master transmission, the reception verse, "whoever understands the preceptor's words" |
-| *Bodhisattvabhūmi* | *Yogācārabhūmi*, *Bodhisattvabhūmi*, Chapter on Śīla | trans. Xuanzang, Tang | T30, No. 1579 | The Indic self-reception seed; the first quality of *svabhāva-śīla*, "reception from another" |
-| *Dichi* | *Pusa dichi jing* | trans. Dharmakṣema, N. Liang | T30, No. 1581 | Parallel to the self-reception seed; prototype of the three-cluster terminology |
-| *Shanjie* | *Pusa shanjie jing* | trans. Guṇavarman, Liu-Song | T30, No. 1582 | Record of *no* self-reception fallback (honest cross-check) |
-| *Sifenlü* | Dharmaguptaka Vinaya | trans. Buddhayaśas et al., Later Qin | T22, No. 1428 | Vinaya contrast: other-conferred / losable / restricted reception |
-| *Wufenlü* | Mahīśāsaka Vinaya | trans. Buddhajīva et al., Liu-Song | T22, No. 1421 | Mahīśāsaka contrast: "come, monk" the Buddha's alone; motion-and-three-proclamations |
-| *Yishu* | *Pusajie yishu* | spoken by Zhiyi, recorded by Guanding, Sui | T40, No. 1811 | Indigenous principal anchor: Zhiyi's explicit *Yingluo* citation defining the three clusters, the six receiving-texts, self-ordination, the auspicious-sign gate |
-| *Jieshu* | *Tiantai pusajie shu* | abr. & suppl. by Mingkuang, Tang | T40, No. 1812 | Tang consolidation of the four-character "three pure precept clusters" |
-| *Xingshi chao* | *Sifenlü shanfan buque xingshi chao* | Daoxuan, Tang | T40, No. 1804 | A further Tang-era instance of the "three-cluster precept" term |
+| *Yingluo* | *Pusa yingluo benye jing* | (attrib.) Zhu Fonian, Later Qin | T24, No. T1485 | Principal anchor: three grades, self-ordination, three gates of reception, indestructible precept-substance, mind as substance, universal eligibility |
+| *Fanwang* | *Fanwang jing* (*Brahmā's Net*) | (attrib.) Kumārajīva | T24, No. T1484 | Companion anchor: the auspicious-sign gate, master-to-master transmission, the reception verse, "whoever understands the preceptor's words" |
+| *Bodhisattvabhūmi* | *Yogācārabhūmi*, *Bodhisattvabhūmi*, Chapter on Śīla | trans. Xuanzang, Tang | T30, No. T1579 | The Indic self-reception seed; the first quality of *svabhāva-śīla*, "reception from another" |
+| *Dichi* | *Pusa dichi jing* | trans. Dharmakṣema, N. Liang | T30, No. T1581 | Parallel to the self-reception seed; prototype of the three-cluster terminology |
+| *Shanjie* | *Pusa shanjie jing* | trans. Guṇavarman, Liu-Song | T30, No. T1582 | Record of *no* self-reception fallback (honest cross-check) |
+| *Sifenlü* | Dharmaguptaka Vinaya | trans. Buddhayaśas et al., Later Qin | T22, No. T1428 | Vinaya contrast: other-conferred / losable / restricted reception |
+| *Wufenlü* | Mahīśāsaka Vinaya | trans. Buddhajīva et al., Liu-Song | T22, No. T1421 | Mahīśāsaka contrast: "come, monk" the Buddha's alone; motion-and-three-proclamations |
+| *Yishu* | *Pusajie yishu* | spoken by Zhiyi, recorded by Guanding, Sui | T40, No. T1811 | Indigenous principal anchor: Zhiyi's explicit *Yingluo* citation defining the three clusters, the six receiving-texts, self-ordination, the auspicious-sign gate |
+| *Jieshu* | *Tiantai pusajie shu* | abr. & suppl. by Mingkuang, Tang | T40, No. T1812 | Tang consolidation of the four-character "three pure precept clusters" |
+| *Xingshi chao* | *Sifenlü shanfan buque xingshi chao* | Daoxuan, Tang | T40, No. T1804 | A further Tang-era instance of the "three-cluster precept" term |
 
 ---
 

@@ -164,21 +164,21 @@ What this paper can place in the reader's hands is one thing only: in that sente
 
 ## Notes
 
-[^1]: *Heart Sūtra* (*Prajñāpāramitā-hṛdaya-sūtra*), trans. Xuanzang (Tang); Taishō vol. 8, No. 251, p. 0848c. In the closing sentence, "reaches ultimate nirvāṇa. The buddhas of the three periods, relying on the perfection of wisdom, attain anuttarā-samyak-saṃbodhi," the "bodhisattva-being" and the "buddhas of the three periods" stand as two parallel subjects. The rendering above adapts the canonical wording for the Western reader and does not reproduce a modern translation.
+[^1]: *Heart Sūtra* (*Prajñāpāramitā-hṛdaya-sūtra*), trans. Xuanzang (Tang); Taishō vol. 8, No. T0251, p. 0848c. In the closing sentence, "reaches ultimate nirvāṇa. The buddhas of the three periods, relying on the perfection of wisdom, attain anuttarā-samyak-saṃbodhi," the "bodhisattva-being" and the "buddhas of the three periods" stand as two parallel subjects. The rendering above adapts the canonical wording for the Western reader and does not reproduce a modern translation.
 
-[^2]: *Brief Commentary on the Heart Sūtra* (*Prajñāpāramitā-hṛdaya-sūtra* commentary), composed by Fazang (Tang); Taishō vol. 33, No. 1712, p. 0554b. In glossing the segment on "what is attained," Fazang divides it into a prior and a posterior fruit: the bodhisattva's cessation-fruit of nirvāṇa, the buddhas' wisdom-fruit of bodhi. This division of the two fruits serves the present paper as the interpretive backbone for the double climax at the close of the *Heart Sūtra*.
+[^2]: *Brief Commentary on the Heart Sūtra* (*Prajñāpāramitā-hṛdaya-sūtra* commentary), composed by Fazang (Tang); Taishō vol. 33, No. T1712, p. 0554b. In glossing the segment on "what is attained," Fazang divides it into a prior and a posterior fruit: the bodhisattva's cessation-fruit of nirvāṇa, the buddhas' wisdom-fruit of bodhi. This division of the two fruits serves the present paper as the interpretive backbone for the double climax at the close of the *Heart Sūtra*.
 
-[^3]: *Mahāprajñāpāramitā-śāstra* (*Treatise on the Great Perfection of Wisdom*), fascicle 30, attributed to Nāgārjuna, trans. Kumārajīva (Later Qin); Taishō vol. 25, No. 1509, p. 0281b. In glossing "anuttarā-samyak-saṃbodhi," the treatise states it in a grammar of acquisition and plenitude—"furnished with omniscience, the body of the marks and signs, boundless discipline, concentration, wisdom, liberation, and the knowledge-and-vision of liberation, and the three knowledges without hindrance." Note: "the three knowledges" (*tisso vijjā*) are the knowledge of past lives, the divine eye, and the knowledge of the destruction of the taints—not "penetration of the three times." The rendering adapts the canonical wording and does not reproduce a modern translation.
+[^3]: *Mahāprajñāpāramitā-śāstra* (*Treatise on the Great Perfection of Wisdom*), fascicle 30, attributed to Nāgārjuna, trans. Kumārajīva (Later Qin); Taishō vol. 25, No. T1509, p. 0281b. In glossing "anuttarā-samyak-saṃbodhi," the treatise states it in a grammar of acquisition and plenitude—"furnished with omniscience, the body of the marks and signs, boundless discipline, concentration, wisdom, liberation, and the knowledge-and-vision of liberation, and the three knowledges without hindrance." Note: "the three knowledges" (*tisso vijjā*) are the knowledge of past lives, the divine eye, and the knowledge of the destruction of the taints—not "penetration of the three times." The rendering adapts the canonical wording and does not reproduce a modern translation.
 
-[^4]: *Avataṃsaka Sūtra* (*Mahāvaipulya-buddhāvataṃsaka-sūtra*, eighty-fascicle recension), Chapter on the Manifestation of the Tathāgata, trans. Śikṣānanda (Tang); Taishō vol. 10, No. 279, p. 0273c.
+[^4]: *Avataṃsaka Sūtra* (*Mahāvaipulya-buddhāvataṃsaka-sūtra*, eighty-fascicle recension), Chapter on the Manifestation of the Tathāgata, trans. Śikṣānanda (Tang); Taishō vol. 10, No. T0279, p. 0273c.
 
-[^5]: *Mahāprajñāpāramitā-śāstra*, fascicle 7; Taishō vol. 25, No. 1509, pp. 0108b–c. The figure "merit is the ox, the vow is the charioteer" occurs in a context concerning the vow-power required to "adorn a buddha-field"; the present paper borrows it to show transference-and-vow as the pivot directing merit, and does not extend it to a general theory of transference beyond its reach.
+[^5]: *Mahāprajñāpāramitā-śāstra*, fascicle 7; Taishō vol. 25, No. T1509, pp. 0108b–c. The figure "merit is the ox, the vow is the charioteer" occurs in a context concerning the vow-power required to "adorn a buddha-field"; the present paper borrows it to show transference-and-vow as the pivot directing merit, and does not extend it to a general theory of transference beyond its reach.
 
-[^6]: *Mahāprajñāpāramitā-śāstra*, fascicle 81; Taishō vol. 25, No. 1509, p. 0626a.
+[^6]: *Mahāprajñāpāramitā-śāstra*, fascicle 81; Taishō vol. 25, No. T1509, p. 0626a.
 
-[^7]: *Mahāprajñāpāramitā-śāstra*, fascicle 76; Taishō vol. 25, No. 1509, p. 0593c.
+[^7]: *Mahāprajñāpāramitā-śāstra*, fascicle 76; Taishō vol. 25, No. T1509, p. 0593c.
 
-[^8]: *Avataṃsaka Sūtra* (eighty-fascicle recension), Chapter on the Manifestation of the Tathāgata, trans. Śikṣānanda (Tang); Taishō vol. 10, No. 279, p. 0276c.
+[^8]: *Avataṃsaka Sūtra* (eighty-fascicle recension), Chapter on the Manifestation of the Tathāgata, trans. Śikṣānanda (Tang); Taishō vol. 10, No. T0279, p. 0276c.
 
 ---
 
@@ -186,10 +186,10 @@ What this paper can place in the reader's hands is one thing only: in that sente
 
 ### Primary Buddhist Sources
 
-- *Heart Sūtra* (*Prajñāpāramitā-hṛdaya-sūtra*), trans. Xuanzang (Tang); Taishō vol. 8, No. 251.
-- *Brief Commentary on the Heart Sūtra*, composed by Fazang (Tang); Taishō vol. 33, No. 1712.
-- *Mahāprajñāpāramitā-śāstra* (*Treatise on the Great Perfection of Wisdom*), attributed to Nāgārjuna; trans. Kumārajīva (Later Qin), Taishō vol. 25, No. 1509.
-- *Avataṃsaka Sūtra* (*Mahāvaipulya-buddhāvataṃsaka-sūtra*, eighty-fascicle recension, Chapter on the Manifestation of the Tathāgata), trans. Śikṣānanda (Tang); Taishō vol. 10, No. 279.
+- *Heart Sūtra* (*Prajñāpāramitā-hṛdaya-sūtra*), trans. Xuanzang (Tang); Taishō vol. 8, No. T0251.
+- *Brief Commentary on the Heart Sūtra*, composed by Fazang (Tang); Taishō vol. 33, No. T1712.
+- *Mahāprajñāpāramitā-śāstra* (*Treatise on the Great Perfection of Wisdom*), attributed to Nāgārjuna; trans. Kumārajīva (Later Qin), Taishō vol. 25, No. T1509.
+- *Avataṃsaka Sūtra* (*Mahāvaipulya-buddhāvataṃsaka-sūtra*, eighty-fascicle recension, Chapter on the Manifestation of the Tathāgata), trans. Śikṣānanda (Tang); Taishō vol. 10, No. T0279.
 
 ### Modern Scholarship
 

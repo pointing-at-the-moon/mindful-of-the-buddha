@@ -207,7 +207,7 @@ As for what scenery lies within the door of that highest rung — how the offenc
 
 ## Footnotes
 
-[^1]: *Explaining the Stages of the Perfection of Dhyāna* (釋禪波羅蜜次第法門), fascicle 2, Taishō vol. 46, no. 1916 (spoken by the Sui master Zhiyi, recorded by the disciple Fashen, edited and settled by Guanding), 0485c01–c06. The list of three repentances and their pairing with the buttressing of morality, concentration, and wisdom — and the line "these three methods of repentance penetrate in meaning both the Tripiṭaka and the Mahāyāna, spoken only according to the predominant case: the first method belongs mostly to the lesser vehicle, the latter two mostly to the Mahāyāna" — are found here. The textual home of the "three repentances" discussed in this paper is this work and this fascicle, **not** the *Great Calming and Contemplation* (摩訶止觀).
+[^1]: *Explaining the Stages of the Perfection of Dhyāna* (釋禪波羅蜜次第法門), fascicle 2, Taishō vol. 46, no. T1916 (spoken by the Sui master Zhiyi, recorded by the disciple Fashen, edited and settled by Guanding), 0485c01–c06. The list of three repentances and their pairing with the buttressing of morality, concentration, and wisdom — and the line "these three methods of repentance penetrate in meaning both the Tripiṭaka and the Mahāyāna, spoken only according to the predominant case: the first method belongs mostly to the lesser vehicle, the latter two mostly to the Mahāyāna" — are found here. The textual home of the "three repentances" discussed in this paper is this work and this fascicle, **not** the *Great Calming and Contemplation* (摩訶止觀).
 
 [^2]: Ibid., 0485c06–c18. The definition of procedural repentance ("by doing a good deed to reverse an evil deed, this is named repentance"), the rendering "*karman* is here translated 'procedure,'" the citation that the Vinaya "uses this method throughout to extinguish offence" with the procedures of probation and emergence-from-offence, and the texture-framing two negations — "this neither treats of seeing various signs and appearances, nor treats of contemplating emptiness through wisdom" — all appear here. The detail of the probation/emergence machinery by which the saṅgha restores purity is the home ground of this series' earlier papers on the saṅgha; only its outline is taken here. Zhiyi also cites in support the *Sūtra of the Most Excellent First Teaching* (最妙初教經), now largely lost and given here as Zhiyi's paraphrase.
 
@@ -215,11 +215,11 @@ As for what scenery lies within the door of that highest rung — how the offenc
 
 [^4]: Ibid., 0485c29–0486a08. The four kinds of sign (in dream / while practising / in seated stillness / inward realization of dharma-gates), and "Māra too can produce signs of this kind … the false and the true are hard to tell apart and cannot be fixed upon … one must keep close to a good and wise friend, one able to distinguish the false from the true."
 
-[^5]: (No Taishō number.) "Sign-contemplating repentance" (觀相懺) is Zhiyi's own term throughout no. 1916; "sign-based repentance" (取相懺) is the later common name, as in the Song-dynasty Vinaya master Yuanzhao's *Zichi ji* (資持記). Same referent, different name.
+[^5]: (No Taishō number.) "Sign-contemplating repentance" (觀相懺) is Zhiyi's own term throughout no. T1916; "sign-based repentance" (取相懺) is the later common name, as in the Song-dynasty Vinaya master Yuanzhao's *Zichi ji* (資持記). Same referent, different name.
 
 [^6]: Ibid., 0486b22–c14. The three grades of offence — "the path-obstructing offence arising from violating the non-expressive [precept]" (the non-expressive, *avijñapti*); "the offence of intrinsic nature"; "the root offence of ignorance-and-affliction" — and the mapping by which each repentance breaks one grade, with non-arising repentance "ultimately removing the very root-source of offence."
 
-[^7]: Ibid., 0486c09–c11, citing the "*Mahāyāna treatise*": "if a monk breaks the precept against killing, though he repents, the precept-substance is made pure and the path-obstructing offence extinguished, yet the karmic retribution for the killing is not extinguished." The "*Mahāyāna treatise*" Zhiyi names here is Tiantai's customary name for the *Mahāprajñāpāramitā-śāstra* (大智度論), composed by Nāgārjuna and translated by Kumārajīva (Taishō vol. 25, no. 1509); it must **not** be confused with the *Śāstra Explaining the Mahāyāna* (釋摩訶衍論, no. 1668). This line echoes the salt-simile of this volume's earlier paper on retribution.
+[^7]: Ibid., 0486c09–c11, citing the "*Mahāyāna treatise*": "if a monk breaks the precept against killing, though he repents, the precept-substance is made pure and the path-obstructing offence extinguished, yet the karmic retribution for the killing is not extinguished." The "*Mahāyāna treatise*" Zhiyi names here is Tiantai's customary name for the *Mahāprajñāpāramitā-śāstra* (大智度論), composed by Nāgārjuna and translated by Kumārajīva (Taishō vol. 25, no. T1509); it must **not** be confused with the *Śāstra Explaining the Mahāyāna* (釋摩訶衍論, no. T1668). This line echoes the salt-simile of this volume's earlier paper on retribution.
 
 [^8]: Ibid., 0486c20–c28. The three senses of restoration (restoration / surpassing the original / further surpassing the original) and the three-medicine simile — ginger-and-cinnamon, a mineral powder, an elixir of immortality.
 
@@ -233,9 +233,9 @@ As for what scenery lies within the door of that highest rung — how the offenc
 
 ### I. Primary Buddhist Sources
 
-- Zhiyi, *Explaining the Stages of the Perfection of Dhyāna* (釋禪波羅蜜次第法門), recorded by Fashen, edited by Guanding, Sui dynasty, Taishō vol. 46, no. 1916.
-- *Mahāprajñāpāramitā-śāstra* (大智度論), attributed to Nāgārjuna, trans. Kumārajīva, Later Qin, Taishō vol. 25, no. 1509. (Zhiyi's "*Mahāyāna treatise*"; distinguished from the *Śāstra Explaining the Mahāyāna*, no. 1668.)
-- Yuanzhao, *Zichi ji* (四分律行事鈔資持記), Song dynasty, Taishō vol. 40, no. 1805. (For the later name "sign-based repentance.")
+- Zhiyi, *Explaining the Stages of the Perfection of Dhyāna* (釋禪波羅蜜次第法門), recorded by Fashen, edited by Guanding, Sui dynasty, Taishō vol. 46, no. T1916.
+- *Mahāprajñāpāramitā-śāstra* (大智度論), attributed to Nāgārjuna, trans. Kumārajīva, Later Qin, Taishō vol. 25, no. T1509. (Zhiyi's "*Mahāyāna treatise*"; distinguished from the *Śāstra Explaining the Mahāyāna*, no. T1668.)
+- Yuanzhao, *Zichi ji* (四分律行事鈔資持記), Song dynasty, Taishō vol. 40, no. T1805. (For the later name "sign-based repentance.")
 
 ### II. Modern Scholarship (the mirror of comparison in §V, not a proof of Buddhist doctrine)
 

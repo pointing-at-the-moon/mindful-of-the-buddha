@@ -49,7 +49,7 @@ order_in_series: 76
 
 > 且止此等眾多諍論。毘婆沙師說有實物名無表色，是我所宗。
 > *(Translator's rendering: "Let us set aside this whole crowd of disputes. The Vaibhāṣika masters hold that there is a real thing called non-informative form — this is the tenet of our own school.")*
-> — *Abhidharmakośa* (T29, No. 1558, p. 70a21–22)
+> — *Abhidharmakośa* (T29, No. T1558, p. 70a21–22)
 
 ---
 
@@ -247,55 +247,55 @@ The canonical compendium of this trilemma is Daoxuan's *Practice-Commentary*, wh
 
 [^1]: This opening question also meets the live curiosity of a Western reader first encountering East Asian vinaya — "when someone is ordained, what do they actually get?" — which points directly at the ontology of the precept-substance.
 
-[^2]: *Saṃyuktāgama* (*Za ahan jing*), trans. Guṇabhadra of the Liu-Song, fascicle 28: "right action … is abstaining from killing, theft, and sexual misconduct." *Taishō* vol. 2, No. 99, p. 0203a12. Right action is the abstaining itself, with no separately deposited continuum.
+[^2]: *Saṃyuktāgama* (*Za ahan jing*), trans. Guṇabhadra of the Liu-Song, fascicle 28: "right action … is abstaining from killing, theft, and sexual misconduct." *Taishō* vol. 2, No. T0099, p. 0203a12. Right action is the abstaining itself, with no separately deposited continuum.
 
-[^3]: *Saṃyuktāgama*, fascicle 32: through day and night a person has the mind to kill only briefly and lacks it for most of the time. *Taishō* vol. 2, No. 99, p. 0231c14. Analysis by momentary intention is incompatible with positing a continuously deposited substance.
+[^3]: *Saṃyuktāgama*, fascicle 32: through day and night a person has the mind to kill only briefly and lacks it for most of the time. *Taishō* vol. 2, No. T0099, p. 0231c14. Analysis by momentary intention is incompatible with positing a continuously deposited substance.
 
 [^4]: Early Buddhist *sīla* as *virati* (abstention), *saṃvara* (restraint), and *cetanā* (volition) is standard doctrine. The Theravāda Abhidhamma analyzes restraint as three momentary abstinence mental factors (*virati-cetasika*) — mind-conjoined, momentary, not a persisting substance — positively declining a non-informative material residue. The relevant Pāli sources (e.g., the Aṅguttara treatment of the precepts and the *Visuddhimagga*'s section on virtue) are engaged here only through paraphrase, never quoted, for reasons of copyright and corpus-licensing; the quotable baseline is the Chinese *Saṃyuktāgama* (T99). This "no-substance" answer is in effect a fourth comparative position alongside the three Chinese answers.
 
-[^5]: *Abhidharmakośa*, composed by Vasubandhu, trans. Xuanzang of the Tang, Chapter on the Elements: "although the non-informative is of the nature of form-karma … it does not inform others; hence it is called non-informative." *Taishō* vol. 29, No. 1558, p. 0003a23–25.
+[^5]: *Abhidharmakośa*, composed by Vasubandhu, trans. Xuanzang of the Tang, Chapter on the Elements: "although the non-informative is of the nature of form-karma … it does not inform others; hence it is called non-informative." *Taishō* vol. 29, No. T1558, p. 0003a23–25.
 
-[^6]: The non-informative enters the form-aggregate: "form is only the five faculties, the five objects, and the non-informative." *Abhidharmakośa*, *Taishō* vol. 29, No. 1558, p. 0002b07. It is a "form falling under the mental-object base," an object of mind alone.
+[^6]: The non-informative enters the form-aggregate: "form is only the five faculties, the five objects, and the non-informative." *Abhidharmakośa*, *Taishō* vol. 29, No. T1558, p. 0002b07. It is a "form falling under the mental-object base," an object of mind alone.
 
-[^7]: *Abhidharmakośa*, Chapter on Karma: the three non-informatives (restraint, non-restraint, neither) and the three restraints (individual-liberation, meditation-born, path-born). *Taishō* vol. 29, No. 1558, p. 0072b09–16. Full ordination confers the first, individual-liberation restraint (*prātimokṣa-saṃvara*).
+[^7]: *Abhidharmakośa*, Chapter on Karma: the three non-informatives (restraint, non-restraint, neither) and the three restraints (individual-liberation, meditation-born, path-born). *Taishō* vol. 29, No. T1558, p. 0072b09–16. Full ordination confers the first, individual-liberation restraint (*prātimokṣa-saṃvara*).
 
-[^8]: *Abhidharmakośa*: to deny the non-informative form is to lose individual-liberation restraint and any precept-continuity after ordination; the embankment-precept simile. *Taishō* vol. 29, No. 1558, p. 0069a24–28. The mechanism of arising at the first instant of ordination (informative act → non-informative, then continuity from the second moment) is detailed in Saṃghabhadra's *Nyāyānusāra*, *Taishō* vol. 29, No. 1562, p. 0549b08–14.
+[^8]: *Abhidharmakośa*: to deny the non-informative form is to lose individual-liberation restraint and any precept-continuity after ordination; the embankment-precept simile. *Taishō* vol. 29, No. T1558, p. 0069a24–28. The mechanism of arising at the first instant of ordination (informative act → non-informative, then continuity from the second moment) is detailed in Saṃghabhadra's *Nyāyānusāra*, *Taishō* vol. 29, No. T1562, p. 0549b08–14.
 
-[^9]: Saṃghabhadra, *Nyāyānusāra*, trans. Xuanzang of the Tang: "therefore one must definitely admit a real non-informative," *Taishō* vol. 29, No. 1562, p. 0543a25–26; and "there is a distinct factor which … continually manifests in series … thus non-informative form really exists," p. 0542b04–06.
+[^9]: Saṃghabhadra, *Nyāyānusāra*, trans. Xuanzang of the Tang: "therefore one must definitely admit a real non-informative," *Taishō* vol. 29, No. T1562, p. 0543a25–26; and "there is a distinct factor which … continually manifests in series … thus non-informative form really exists," p. 0542b04–06.
 
 [^10]: The Sautrāntika lineage denies the non-informative is real form, reassigning it to volition (*cetanā*) and its perfuming — the first sounding of the seed-school's "dismantling the non-informative and positing the volition-seed" (§IV).
 
-[^11]: *Satyasiddhi-śāstra*, composed by Harivarman, trans. Kumārajīva of the Later Qin, "Chapter on the Non-Acting": the non-acting is not mind but falls under the aggregate of formations (factors dissociated from thought). *Taishō* vol. 32, No. 1646, p. 0290b09–12.
+[^11]: *Satyasiddhi-śāstra*, composed by Harivarman, trans. Kumārajīva of the Later Qin, "Chapter on the Non-Acting": the non-acting is not mind but falls under the aggregate of formations (factors dissociated from thought). *Taishō* vol. 32, No. T1646, p. 0290b09–12.
 
-[^12]: *Satyasiddhi-śāstra*: the non-acting is not form, since form is morally neutral and of the character of distress-and-decay, which is absent from the non-acting. *Taishō* vol. 32, No. 1646, p. 0290b15–17. The two pincers (moral charge; absence of obstruction-and-decay) yield "neither form nor mind."
+[^12]: *Satyasiddhi-śāstra*: the non-acting is not form, since form is morally neutral and of the character of distress-and-decay, which is absent from the non-acting. *Taishō* vol. 32, No. T1646, p. 0290b15–17. The two pincers (moral charge; absence of obstruction-and-decay) yield "neither form nor mind."
 
-[^13]: The *Satyasiddhi-śāstra* keeps three items separate — the acting, the non-acting (a factor dissociated from thought), and mind, that is, volition. See *Taishō* vol. 32, No. 1646, p. 0304a15–20. Hence: the Satyasiddhi precept-substance is *neither-form-nor-mind*, not *volition*. To read it as "the continuation of volition" is the Yogācāra route, which stands opposed to the Satyasiddhi third category.
+[^13]: The *Satyasiddhi-śāstra* keeps three items separate — the acting, the non-acting (a factor dissociated from thought), and mind, that is, volition. See *Taishō* vol. 32, No. T1646, p. 0304a15–20. Hence: the Satyasiddhi precept-substance is *neither-form-nor-mind*, not *volition*. To read it as "the continuation of volition" is the Yogācāra route, which stands opposed to the Satyasiddhi third category.
 
-[^14]: Zhiyi, *Commentary on the Meaning of the Bodhisattva Precepts* (*Pusajie yishu*), recorded by Guanding, of the Sui: the *Satyasiddhi* "Chapter on the Non-Acting" gives a neither-form-nor-mind cluster; on the Abhidharma reading the precept is a form-cluster. *Taishō* vol. 40, No. 1811, p. 0566a19–22. A sixth-century Chinese witness that "form vs. neither-form-nor-mind" was already a named, live debate.
+[^14]: Zhiyi, *Commentary on the Meaning of the Bodhisattva Precepts* (*Pusajie yishu*), recorded by Guanding, of the Sui: the *Satyasiddhi* "Chapter on the Non-Acting" gives a neither-form-nor-mind cluster; on the Abhidharma reading the precept is a form-cluster. *Taishō* vol. 40, No. T1811, p. 0566a19–22. A sixth-century Chinese witness that "form vs. neither-form-nor-mind" was already a named, live debate.
 
-[^15]: *Cheng weishi lun*, composed by Dharmapāla et al., trans. Xuanzang of the Tang: the non-informative is nominally posited on the volition-seed; the three karmas are not denied, only declared "not form." *Taishō* vol. 31, No. 1585, p. 0004c20–28.
+[^15]: *Cheng weishi lun*, composed by Dharmapāla et al., trans. Xuanzang of the Tang: the non-informative is nominally posited on the volition-seed; the three karmas are not denied, only declared "not form." *Taishō* vol. 31, No. T1585, p. 0004c20–28.
 
-[^16]: *Cheng weishi lun*: the precept "has the three kinds of karma at the time of receiving the bodhisattva precepts as its nature." *Taishō* vol. 31, No. 1585, p. 0051b18–20. The precept's nature is the three karmas, not a separately posited non-informative form.
+[^16]: *Cheng weishi lun*: the precept "has the three kinds of karma at the time of receiving the bodhisattva precepts as its nature." *Taishō* vol. 31, No. T1585, p. 0051b18–20. The precept's nature is the three karmas, not a separately posited non-informative form.
 
-[^17]: *Yogācārabhūmi*, spoken by Maitreya, trans. Xuanzang of the Tang, fascicle 53, Section on Ascertainment: the abstention-volition "perpetually operates together with its seed" and "functions protectively in accordance with the restraint formerly received." *Taishō* vol. 30, No. 1579, p. 0590b04–08. The four beats: volition → seed → continuity → protection.
+[^17]: *Yogācārabhūmi*, spoken by Maitreya, trans. Xuanzang of the Tang, fascicle 53, Section on Ascertainment: the abstention-volition "perpetually operates together with its seed" and "functions protectively in accordance with the restraint formerly received." *Taishō* vol. 30, No. T1579, p. 0590b04–08. The four beats: volition → seed → continuity → protection.
 
-[^18]: Sthiramati, *Abhidharmasamuccaya-bhāṣya* (*Dasheng apidamo zaji lun*), trans. Xuanzang of the Tang: the non-informative form is reclassified as form-induced-by-reception, a subtype of the form falling under the mental-object base. *Taishō* vol. 31, No. 1606, p. 0696b27–c02. (This treatise was the doctrinal anchor for the three clusters in P12 and the nine kinds in P14; the passage and function used here differ — flagged to keep the cross-references honest.)
+[^18]: Sthiramati, *Abhidharmasamuccaya-bhāṣya* (*Dasheng apidamo zaji lun*), trans. Xuanzang of the Tang: the non-informative form is reclassified as form-induced-by-reception, a subtype of the form falling under the mental-object base. *Taishō* vol. 31, No. T1606, p. 0696b27–c02. (This treatise was the doctrinal anchor for the three clusters in P12 and the nine kinds in P14; the passage and function used here differ — flagged to keep the cross-references honest.)
 
 [^19]: The formula "the precept-substance is a good seed in the store-consciousness" is the Perfect-Teaching school's synthesis and *appropriation* of the Yogācāra seed-model, not the verbatim doctrine of the three Yogācāra treatises (T1585 / T1579 / T1606), which state only that the precept's nature is the three karmas / the abstention-volition and that after ordination it perpetually operates together with its seed. The afflicted mind (*manas*), the transformation of the basis, the six characteristics of seeds, the fourfold dynamics of perfuming, and the newly-perfumed-vs.-innate question are reserved for P18 (with cross-reference to the *manas* lineage of the NIAN volume).
 
-[^20]: Daoxuan, *Sifenlü shanfan buque xingshi chao* (*Abridged and Supplemented Commentary on Practice from the Dharmaguptaka Vinaya*), of the Tang: "what is received and retained in the mind is called the precept-substance." *Taishō* vol. 40, No. 1804, p. 0004c01–06. Daoxuan's own autograph definition: the substance is in mind, not form.
+[^20]: Daoxuan, *Sifenlü shanfan buque xingshi chao* (*Abridged and Supplemented Commentary on Practice from the Dharmaguptaka Vinaya*), of the Tang: "what is received and retained in the mind is called the precept-substance." *Taishō* vol. 40, No. T1804, p. 0004c01–06. Daoxuan's own autograph definition: the substance is in mind, not form.
 
-[^21]: Daoxuan, *Practice-Commentary*: "to point to form as the substance of karma is wrong; the fourteen kinds of form are all morally indeterminate." *Taishō* vol. 40, No. 1804, p. 0052b02–08. An explicit rejection of the material answer.
+[^21]: Daoxuan, *Practice-Commentary*: "to point to form as the substance of karma is wrong; the fourteen kinds of form are all morally indeterminate." *Taishō* vol. 40, No. T1804, p. 0052b02–08. An explicit rejection of the material answer.
 
-[^22]: Daoxuan, *Practice-Commentary*: the non-acting precept takes the third-category neither-form-nor-mind as its substance, proved by five arguments each that it is not form and not mind. *Taishō* vol. 40, No. 1804, p. 0052b10–17. This is Daoxuan's *operational* (Nominalist-school) layer, adopted because the Dharmaguptaka vinaya is formally a Nominalist text.
+[^22]: Daoxuan, *Practice-Commentary*: the non-acting precept takes the third-category neither-form-nor-mind as its substance, proved by five arguments each that it is not form and not mind. *Taishō* vol. 40, No. T1804, p. 0052b10–17. This is Daoxuan's *operational* (Nominalist-school) layer, adopted because the Dharmaguptaka vinaya is formally a Nominalist text.
 
-[^23]: The three-school judgment and the seed formula are transmitted in Yuanzhao's *Zichiji*: the Realist school (Sarvāstivāda, form-cluster), the Nominalist school (Dharmagupta, the "two negations"), the Perfect-Teaching school (the seed perfumed into the store-consciousness); the Dharmaguptaka, formally Nominalist, incidentally takes in the Sarvāstivāda and ultimately resolves into the Perfect vehicle by "partially opening onto the Mahāyāna." *Taishō* vol. 40, No. 1805, p. 0157b24–c07. Material form assigned to the Existence school: p. 0269c12–18. The seed formula ("forms a good seed in the root store-consciousness — this is the precept-substance"): p. 0270b02–05. All cited within the frame "Yuanzhao's *Zichiji* transmitting Daoxuan's *Karman-Commentary*."
+[^23]: The three-school judgment and the seed formula are transmitted in Yuanzhao's *Zichiji*: the Realist school (Sarvāstivāda, form-cluster), the Nominalist school (Dharmagupta, the "two negations"), the Perfect-Teaching school (the seed perfumed into the store-consciousness); the Dharmaguptaka, formally Nominalist, incidentally takes in the Sarvāstivāda and ultimately resolves into the Perfect vehicle by "partially opening onto the Mahāyāna." *Taishō* vol. 40, No. T1805, p. 0157b24–c07. Material form assigned to the Existence school: p. 0269c12–18. The seed formula ("forms a good seed in the root store-consciousness — this is the precept-substance"): p. 0270b02–05. All cited within the frame "Yuanzhao's *Zichiji* transmitting Daoxuan's *Karman-Commentary*."
 
 [^24]: Philological note on T1805: it is titled *Sifenlü xingshi chao zizhiji* (*Notes Upholding the Practice-Commentary*) and was composed by **Yuanzhao** (元照, 1048–1116) of the Song, *not* by Daoxuan, and is not Daoxuan's *Han-zhu jieben shu* (a *Manji*-canon text, not a *Taishō* number); earlier project and prior-paper references mis-stated the title and author, an erratum corrected here and carried forward to the P17 entry. Daoxuan's autograph is the *Practice-Commentary* (T1804); the three-school judgment and seed formula belong to the layer of his *Karman-Commentary* (*Yeshu* / *Jiemoshu*), surviving as transmitted by Yuanzhao. In the whole *Practice-Commentary* the word "seed" appears only in the agricultural sense of the precept against destroying seeds and plants.
 
 [^25]: Daoxuan's two tiers: operationally Nominalist (because the Dharmaguptaka vinaya is formally a Nominalist text), ultimately Perfect-Teaching seed (by "partially opening onto the Mahāyāna"). The settled label is *Perfect-Teaching seed-substance*, but both tiers should be displayed. His seed-theory draws on *pre-Xuanzang* (Paramārtha-lineage) Yogācāra, not Xuanzang's new translations — guarding against the equation "seed-substance = Xuanzang's Yogācāra."
 
-[^26]: Zhiyi, *Commentary on the Meaning of the Bodhisattva Precepts*: "to say there is none accords with principle; to say there is one accords with the teaching … at the level of the real there is none, yet at the gate of teaching there is." *Taishō* vol. 40, No. 1811, p. 0566b21–26. The provisional-and-real relativization of both poles.
+[^26]: Zhiyi, *Commentary on the Meaning of the Bodhisattva Precepts*: "to say there is none accords with principle; to say there is one accords with the teaching … at the level of the real there is none, yet at the gate of teaching there is." *Taishō* vol. 40, No. T1811, p. 0566b21–26. The provisional-and-real relativization of both poles.
 
 [^27]: At the provisional/teaching level Zhiyi calls the Mahāyāna precepts a *form-cluster* and refuses to let the Mahāyāna borrow the Satyasiddhi neither-form-nor-mind (else it would repeat the *Satyasiddhi* and remain at the lesser-vehicle level), so he is not cleanly a "mind-substance" theorist. His "mind-ground" language belongs to the title-glossing register of his *Profound Meaning*, not to the substance-analysis register, and should not be conflated with a thesis that mind is the precept-substance.
 
@@ -313,17 +313,17 @@ The canonical compendium of this trilemma is Daoxuan's *Practice-Commentary*, wh
 
 ### Primary Buddhist Sources
 
-- *Za ahan jing* (雜阿含經, *Saṃyuktāgama*); trans. Guṇabhadra of the Liu-Song; *Taishō* vol. 2, No. 99.
-- *Abhidharmakośa* (阿毘達磨俱舍論); composed by Vasubandhu, trans. Xuanzang of the Tang; *Taishō* vol. 29, No. 1558.
-- *Nyāyānusāra* (阿毘達磨順正理論); composed by Saṃghabhadra, trans. Xuanzang of the Tang; *Taishō* vol. 29, No. 1562.
-- *Satyasiddhi-śāstra* (成實論); composed by Harivarman, trans. Kumārajīva of the Later Qin; *Taishō* vol. 32, No. 1646.
-- *Cheng weishi lun* (成唯識論); composed by Dharmapāla et al., trans. Xuanzang of the Tang; *Taishō* vol. 31, No. 1585.
-- *Yogācārabhūmi* (瑜伽師地論); spoken by Maitreya, trans. Xuanzang of the Tang; *Taishō* vol. 30, No. 1579.
-- *Abhidharmasamuccaya-bhāṣya* (大乘阿毘達磨雜集論); compiled by Sthiramati, trans. Xuanzang of the Tang; *Taishō* vol. 31, No. 1606.
-- *Sifenlü shanfan buque xingshi chao* (四分律刪繁補闕行事鈔, *Practice-Commentary*); by Daoxuan of the Tang; *Taishō* vol. 40, No. 1804.
+- *Za ahan jing* (雜阿含經, *Saṃyuktāgama*); trans. Guṇabhadra of the Liu-Song; *Taishō* vol. 2, No. T0099.
+- *Abhidharmakośa* (阿毘達磨俱舍論); composed by Vasubandhu, trans. Xuanzang of the Tang; *Taishō* vol. 29, No. T1558.
+- *Nyāyānusāra* (阿毘達磨順正理論); composed by Saṃghabhadra, trans. Xuanzang of the Tang; *Taishō* vol. 29, No. T1562.
+- *Satyasiddhi-śāstra* (成實論); composed by Harivarman, trans. Kumārajīva of the Later Qin; *Taishō* vol. 32, No. T1646.
+- *Cheng weishi lun* (成唯識論); composed by Dharmapāla et al., trans. Xuanzang of the Tang; *Taishō* vol. 31, No. T1585.
+- *Yogācārabhūmi* (瑜伽師地論); spoken by Maitreya, trans. Xuanzang of the Tang; *Taishō* vol. 30, No. T1579.
+- *Abhidharmasamuccaya-bhāṣya* (大乘阿毘達磨雜集論); compiled by Sthiramati, trans. Xuanzang of the Tang; *Taishō* vol. 31, No. T1606.
+- *Sifenlü shanfan buque xingshi chao* (四分律刪繁補闕行事鈔, *Practice-Commentary*); by Daoxuan of the Tang; *Taishō* vol. 40, No. T1804.
 - *Sifenlü shanbu suiji jiemo shu* (四分律刪補隨機羯磨疏, *Karman-Commentary* / *Yeshu*); by Daoxuan of the Tang. (Proximate source of the three-school judgment and the seed-substance; surviving as transmitted by Yuanzhao's *Zichiji*.)
-- *Sifenlü xingshi chao zizhiji* (四分律行事鈔資持記, *Zichiji*); by Yuanzhao (Lingzhi, 1048–1116) of the Song; *Taishō* vol. 40, No. 1805. (The extant witness to the three-school judgment and seed-substance formulae, transmitting Daoxuan's *Karman-Commentary*; *not* Daoxuan's autograph, and *not* the *Han-zhu jieben shu*.)
-- *Pusajie yishu* (菩薩戒義疏, *Commentary on the Meaning of the Bodhisattva Precepts*); spoken by Zhiyi, recorded by Guanding, of the Sui; *Taishō* vol. 40, No. 1811.
+- *Sifenlü xingshi chao zizhiji* (四分律行事鈔資持記, *Zichiji*); by Yuanzhao (Lingzhi, 1048–1116) of the Song; *Taishō* vol. 40, No. T1805. (The extant witness to the three-school judgment and seed-substance formulae, transmitting Daoxuan's *Karman-Commentary*; *not* Daoxuan's autograph, and *not* the *Han-zhu jieben shu*.)
+- *Pusajie yishu* (菩薩戒義疏, *Commentary on the Meaning of the Bodhisattva Precepts*); spoken by Zhiyi, recorded by Guanding, of the Sui; *Taishō* vol. 40, No. T1811.
 - *Vinaya / Visuddhimagga* (Theravāda baseline on *virati-cetasika*) — engaged through paraphrase only, never quoted.
 
 ### Modern Scholarship
@@ -338,16 +338,16 @@ The canonical compendium of this trilemma is Daoxuan's *Practice-Commentary*, wh
 
 | Short title | Full title | Author / Translator | *Taishō* No. | Use in this paper |
 |------|------|---------|-----------|---------|
-| *Saṃyuktāgama* | *Za ahan jing* | trans. Guṇabhadra, Liu-Song | T2, No. 99 | Baseline contrast: right action *is* abstention; momentary intention |
-| *Kośa* | *Abhidharmakośa* | Vasubandhu, trans. Xuanzang, Tang | T29, No. 1558 | Material-substance source: definition of the non-informative, three restraints, embankment simile, Vaibhāṣika self-statement |
-| *Nyāyānusāra* | *Apidamo shun zhengli lun* | Saṃghabhadra, trans. Xuanzang, Tang | T29, No. 1562 | Material-substance defense: informative→non-informative, "must admit a real non-informative," rebuts the Sautrāntika |
-| *Satyasiddhi* | *Chengshi lun* | Harivarman, trans. Kumārajīva, Later Qin | T32, No. 1646 | Neither-form-nor-mind source: the non-acting as a third category; non-acting ≠ volition |
-| *Cheng weishi lun* | *Cheng weishi lun* | Dharmapāla et al., trans. Xuanzang, Tang | T31, No. 1585 | Seed source: dismantles the non-informative, posits the volition-seed; precept's nature = three karmas |
-| *Yogācārabhūmi* | *Yuqie shidi lun* | Maitreya, trans. Xuanzang, Tang | T30, No. 1579 | Seed mechanism (fasc. 53): abstention-volition perpetually operates with its seed, functions protectively |
-| *Samuccaya-bhāṣya* | *Dasheng apidamo zaji lun* | Sthiramati, trans. Xuanzang, Tang | T31, No. 1606 | Transitional hinge: non-informative reclassified as form-induced-by-reception (prior use: P12 / P14) |
-| *Practice-Commentary* | *Sifenlü … xingshi chao* | Daoxuan, Tang | T40, No. 1804 | Daoxuan's autograph anchor: substance received-and-retained in mind, rejection of form, operational Nominalist layer |
-| *Zichiji* | *Sifenlü xingshi chao zizhiji* | Yuanzhao, Song | T40, No. 1805 | Three-school judgment + seed-substance formulae (transmitting Daoxuan's *Karman-Commentary*) |
-| *Yishu* | *Pusajie yishu* | Zhiyi (rec. Guanding), Sui | T40, No. 1811 | Zhiyi as second doxographer: self-listing of form-cluster vs. neither-form-nor-mind; provisional-and-real judgment |
+| *Saṃyuktāgama* | *Za ahan jing* | trans. Guṇabhadra, Liu-Song | T2, No. T0099 | Baseline contrast: right action *is* abstention; momentary intention |
+| *Kośa* | *Abhidharmakośa* | Vasubandhu, trans. Xuanzang, Tang | T29, No. T1558 | Material-substance source: definition of the non-informative, three restraints, embankment simile, Vaibhāṣika self-statement |
+| *Nyāyānusāra* | *Apidamo shun zhengli lun* | Saṃghabhadra, trans. Xuanzang, Tang | T29, No. T1562 | Material-substance defense: informative→non-informative, "must admit a real non-informative," rebuts the Sautrāntika |
+| *Satyasiddhi* | *Chengshi lun* | Harivarman, trans. Kumārajīva, Later Qin | T32, No. T1646 | Neither-form-nor-mind source: the non-acting as a third category; non-acting ≠ volition |
+| *Cheng weishi lun* | *Cheng weishi lun* | Dharmapāla et al., trans. Xuanzang, Tang | T31, No. T1585 | Seed source: dismantles the non-informative, posits the volition-seed; precept's nature = three karmas |
+| *Yogācārabhūmi* | *Yuqie shidi lun* | Maitreya, trans. Xuanzang, Tang | T30, No. T1579 | Seed mechanism (fasc. 53): abstention-volition perpetually operates with its seed, functions protectively |
+| *Samuccaya-bhāṣya* | *Dasheng apidamo zaji lun* | Sthiramati, trans. Xuanzang, Tang | T31, No. T1606 | Transitional hinge: non-informative reclassified as form-induced-by-reception (prior use: P12 / P14) |
+| *Practice-Commentary* | *Sifenlü … xingshi chao* | Daoxuan, Tang | T40, No. T1804 | Daoxuan's autograph anchor: substance received-and-retained in mind, rejection of form, operational Nominalist layer |
+| *Zichiji* | *Sifenlü xingshi chao zizhiji* | Yuanzhao, Song | T40, No. T1805 | Three-school judgment + seed-substance formulae (transmitting Daoxuan's *Karman-Commentary*) |
+| *Yishu* | *Pusajie yishu* | Zhiyi (rec. Guanding), Sui | T40, No. T1811 | Zhiyi as second doxographer: self-listing of form-cluster vs. neither-form-nor-mind; provisional-and-real judgment |
 
 ---
 

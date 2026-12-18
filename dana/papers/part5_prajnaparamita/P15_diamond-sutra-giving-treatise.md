@@ -48,7 +48,7 @@ license: "CC BY-NC-SA 4.0"
 
 ## Abstract
 
-This paper examines the *Vajracchedikā-prajñāpāramitā* (T0235, Kumārajīva's *Diamond Sūtra*) on the reconfiguration of dāna-pāramitā through the paradox of "non-abiding giving" (無住施) and "empty merit" (福德性空). Using CBETA XML as ground truth and systematic full-text searches across the cited prajñāpāramitā, Yogācāra, and madhyamaka corpora -- with parallel comparison against Xuanzang's *Mahāprajñāpāramitā-sūtra* (Taishō no. 220; CBETA T05n0220a), Vasubandhu's *Vajracchedikā-śāstra* (T1511), and six Chinese translations -- I argue that T0235's "non-abiding giving" is not a negative negation of giving but the epistemic condition of giving itself. The merit paradox ("because merit is empty, the Tathāgata says great merit is gained") employs a truncated *X is-not X* triad (missing the third step "is named") to prevent grasping at emptiness itself. A philological finding: T0235 contains zero instances of the term "three wheels empty" (三輪體空) -- a later scholastic summary -- so the text's own vocabulary is "non-grasping at marks" (不住相). The core finding: non-abiding giving is not a utilitarian merit-accumulation strategy but the genuine expression of dharma-empty; when the giver grasps at no marks, merit shifts from limited saṃvṛti-causality to unlimited nirvāṇa-oriented causality.
+This paper examines the *Vajracchedikā-prajñāpāramitā* (T0235, Kumārajīva's *Diamond Sūtra*) on the reconfiguration of dāna-pāramitā through the paradox of "non-abiding giving" (無住施) and "empty merit" (福德性空). Using CBETA XML as ground truth and systematic full-text searches across the cited prajñāpāramitā, Yogācāra, and madhyamaka corpora -- with parallel comparison against Xuanzang's *Mahāprajñāpāramitā-sūtra* (Taishō no. T0220; CBETA T05n0220a), Vasubandhu's *Vajracchedikā-śāstra* (T1511), and six Chinese translations -- I argue that T0235's "non-abiding giving" is not a negative negation of giving but the epistemic condition of giving itself. The merit paradox ("because merit is empty, the Tathāgata says great merit is gained") employs a truncated *X is-not X* triad (missing the third step "is named") to prevent grasping at emptiness itself. A philological finding: T0235 contains zero instances of the term "three wheels empty" (三輪體空) -- a later scholastic summary -- so the text's own vocabulary is "non-grasping at marks" (不住相). The core finding: non-abiding giving is not a utilitarian merit-accumulation strategy but the genuine expression of dharma-empty; when the giver grasps at no marks, merit shifts from limited saṃvṛti-causality to unlimited nirvāṇa-oriented causality.
 
 **Keywords:** non-abiding giving, empty merit, truncated triad, three-wheel emptiness, Vajracchedikā, Mahāprajñāpāramitā-śāstra, Madhyāntavibhāga-ūṇatīkā, merit paradox, Kumārajīva, prajñāpāramitā
 
@@ -392,9 +392,9 @@ T0235 closes with "not grasping marks, thus and so immovable" -- this is the con
 
 ## Footnotes
 
-[^1]: *Vajracchedikā-prajñāpāramitā-sūtra*, translated in the Later Qin period by Kumārajīva, *Taishō Tripiṭaka* Vol. 8, No. 0235. CBETA T08n0235 0749a12–a20. This passage is the core declaration of non-abiding giving, containing the two propositions of "non-abiding in the six sense fields" and "merit is immeasurable."
+[^1]: *Vajracchedikā-prajñāpāramitā-sūtra*, translated in the Later Qin period by Kumārajīva, *Taishō Tripiṭaka* Vol. 8, No. T0235. CBETA T08n0235 0749a12–a20. This passage is the core declaration of non-abiding giving, containing the two propositions of "non-abiding in the six sense fields" and "merit is immeasurable."
 
-[^2]: *Mahāprajñāpāramitā-sūtra* (First Assembly, fascicle 75), translated in the Tang period by Xuanzang, *Taishō Tripiṭaka* Vol. 5, No. 0220; CBETA T05n0220a, T05p0424c16–19 (the "when a bodhisattva-mahāsattva practices giving, the three spheres are pure" supramundane-dāna passage). The letter *a* belongs to the CBETA shard identifier; it is not a suffix to Taishō no. 220.
+[^2]: *Mahāprajñāpāramitā-sūtra* (First Assembly, fascicle 75), translated in the Tang period by Xuanzang, *Taishō Tripiṭaka* Vol. 5, No. T0220; CBETA T05n0220a, T05p0424c16–19 (the "when a bodhisattva-mahāsattva practices giving, the three spheres are pure" supramundane-dāna passage). The letter *a* belongs to the CBETA shard identifier; it is not a suffix to Taishō no. T0220.
 
 [^3]: *Vajracchedikā-prajñāpāramitā-sūtra*, T0235, CBETA T08n0235 0750b29–c03. The metaphor of abiding-giving as entering darkness vs. non-abiding-giving as illuminated by the sun.
 
@@ -412,13 +412,13 @@ T0235 closes with "not grasping marks, thus and so immovable" -- this is the con
 
 [^10]: *Vajracchedikā-prajñāpāramitā-sūtra*, T0235, CBETA T08n0235 0752a25–b02. The "non-reception of merit" passage -- non-clinging to merit after giving.
 
-[^11]: *Vajracchedikā-prajñāpāramitā-śāstra*, by the Bodhisattva Vasubandhu, translated in the Yuan Wei period by Bodhiruci, *Taishō Tripiṭaka* Vol. 25, No. 1511. T25n1511, p.0782b14–16. Vasubandhu's three-layer analysis of "without abiding" (not clinging to oneself / not clinging to repayment / not clinging to the fruit of giving), the systematic interpretive foundation for the later "emptiness of the three spheres."
+[^11]: *Vajracchedikā-prajñāpāramitā-śāstra*, by the Bodhisattva Vasubandhu, translated in the Yuan Wei period by Bodhiruci, *Taishō Tripiṭaka* Vol. 25, No. T1511. T25n1511, p.0782b14–16. Vasubandhu's three-layer analysis of "without abiding" (not clinging to oneself / not clinging to repayment / not clinging to the fruit of giving), the systematic interpretive foundation for the later "emptiness of the three spheres."
 
-[^12]: *Jingangxian lun* 《金剛仙論》, composed by Vasubandhu, explained by Master Jin'gangxian, and translated by Bodhiruci, *Taishō Tripiṭaka* Vol. 25, No. 1512. T25n1512, p.0808b19–21. This passage directly responds to the objection "mindless, therefore meritless," establishing the distinction "non-abiding ≠ mindless."
+[^12]: *Jingangxian lun* 《金剛仙論》, composed by Vasubandhu, explained by Master Jin'gangxian, and translated by Bodhiruci, *Taishō Tripiṭaka* Vol. 25, No. T1512. T25n1512, p.0808b19–21. This passage directly responds to the objection "mindless, therefore meritless," establishing the distinction "non-abiding ≠ mindless."
 
-[^13]: *Jingangxian lun* 《金剛仙論》, composed by Vasubandhu, explained by Master Jin'gangxian, and translated by Bodhiruci, *Taishō Tripiṭaka* Vol. 25, No. 1512. T25n1512, p.0808b21–25. The contrast explanation of defiled cause vs. undefiled cause.
+[^13]: *Jingangxian lun* 《金剛仙論》, composed by Vasubandhu, explained by Master Jin'gangxian, and translated by Bodhiruci, *Taishō Tripiṭaka* Vol. 25, No. T1512. T25n1512, p.0808b21–25. The contrast explanation of defiled cause vs. undefiled cause.
 
-[^14]: *Vajracchedikā-prajñāpāramitā-śāstra*, by the Bodhisattva Vasubandhu, translated in the Yuan Wei period by Bodhiruci, *Taishō Tripiṭaka* Vol. 25, No. 1511. T25n1511, p.0786a15–18. Vasubandhu's Yogācāra interpretation of "adorning a land."
+[^14]: *Vajracchedikā-prajñāpāramitā-śāstra*, by the Bodhisattva Vasubandhu, translated in the Yuan Wei period by Bodhiruci, *Taishō Tripiṭaka* Vol. 25, No. T1511. T25n1511, p.0786a15–18. Vasubandhu's Yogācāra interpretation of "adorning a land."
 
 [^15]: *Vajracchedikā-prajñāpāramitā-sūtra*, T0235, CBETA T08n0235 0750b24. "For the benefit of all beings, the bodhisattva should practice giving in this way" -- the motivational foundation of non-abiding giving.
 
@@ -426,23 +426,23 @@ T0235 closes with "not grasping marks, thus and so immovable" -- this is the con
 
 ### I. Primary Buddhist Sources
 
-1. *Vajracchedikā-prajñāpāramitā-sūtra*, translated in the Later Qin period by Kumārajīva, *Taishō Tripiṭaka* Vol. 8, No. 0235.
+1. *Vajracchedikā-prajñāpāramitā-sūtra*, translated in the Later Qin period by Kumārajīva, *Taishō Tripiṭaka* Vol. 8, No. T0235.
 2. *Vajracchedikā-prajñāpāramitā-sūtra*, translated in the Yuan Wei period by Bodhiruci A, *Taishō Tripiṭaka* Vol. 8, No. 0236a.
 3. *Vajracchedikā-prajñāpāramitā-sūtra*, translated in the Yuan Wei period by Bodhiruci B, *Taishō Tripiṭaka* Vol. 8, No. 0236b.
-4. *Vajracchedikā-prajñāpāramitā-sūtra*, translated by Paramārtha in the Chen period, *Taishō Tripiṭaka* Vol. 8, No. 0237.
-5. *Vajracchedikā-prajñāpāramitā-sūtra*, translated by Jñānagupta in the Sui period, *Taishō Tripiṭaka* Vol. 8, No. 0238.
-6. *Vajracchedikā-prajñāpāramitā-sūtra*, translated by Yìjìng in the Tang period, *Taishō Tripiṭaka* Vol. 8, No. 0239.
-7. *Mahāprajñāpāramitā-sūtra* (First Assembly), translated in the Tang period by Xuanzang, *Taishō Tripiṭaka* Vol. 5, No. 0220; CBETA T05n0220a.
-8. *Mahāprajñāpāramitā-sūtra* (Sixth Division), translated in the Tang period by Xuanzang, *Taishō Tripiṭaka* Vol. 7, No. 0220; CBETA T07n0220h.
-9. *Mahāprajñāpāramitā-śāstra*, by the Bodhisattva Nāgārjuna, translated by Kumārajīva, *Taishō Tripiṭaka* Vol. 25, No. 1509.
-10. *Vajracchedikā-prajñāpāramitā-śāstra*, by the Bodhisattva Vasubandhu, translated by Bodhiruci, *Taishō Tripiṭaka* Vol. 25, No. 1511.
-11. *Jingangxian lun* 《金剛仙論》, composed by Vasubandhu, explained by Master Jin'gangxian, and translated by Bodhiruci, *Taishō Tripiṭaka* Vol. 25, No. 1512.
-12. *Mahāyānasaṃgraha-bhāṣya*, commentary by Vasubandhu, translated by Xuanzang, *Taishō Tripiṭaka* Vol. 31, No. 1597.
+4. *Vajracchedikā-prajñāpāramitā-sūtra*, translated by Paramārtha in the Chen period, *Taishō Tripiṭaka* Vol. 8, No. T0237.
+5. *Vajracchedikā-prajñāpāramitā-sūtra*, translated by Jñānagupta in the Sui period, *Taishō Tripiṭaka* Vol. 8, No. T0238.
+6. *Vajracchedikā-prajñāpāramitā-sūtra*, translated by Yìjìng in the Tang period, *Taishō Tripiṭaka* Vol. 8, No. T0239.
+7. *Mahāprajñāpāramitā-sūtra* (First Assembly), translated in the Tang period by Xuanzang, *Taishō Tripiṭaka* Vol. 5, No. T0220; CBETA T05n0220a.
+8. *Mahāprajñāpāramitā-sūtra* (Sixth Division), translated in the Tang period by Xuanzang, *Taishō Tripiṭaka* Vol. 7, No. T0220; CBETA T07n0220h.
+9. *Mahāprajñāpāramitā-śāstra*, by the Bodhisattva Nāgārjuna, translated by Kumārajīva, *Taishō Tripiṭaka* Vol. 25, No. T1509.
+10. *Vajracchedikā-prajñāpāramitā-śāstra*, by the Bodhisattva Vasubandhu, translated by Bodhiruci, *Taishō Tripiṭaka* Vol. 25, No. T1511.
+11. *Jingangxian lun* 《金剛仙論》, composed by Vasubandhu, explained by Master Jin'gangxian, and translated by Bodhiruci, *Taishō Tripiṭaka* Vol. 25, No. T1512.
+12. *Mahāyānasaṃgraha-bhāṣya*, commentary by Vasubandhu, translated by Xuanzang, *Taishō Tripiṭaka* Vol. 31, No. T1597.
 13. *Madhyāntavibhāga-bhāṣya*, by Vasubandhu, translated by Xuanzang, *Taishō Tripiṭaka* Vol. 31, No. 1595.
-14. *Yogācārabhūmi-śāstra*, translated by Xuanzang, *Taishō Tripiṭaka* Vol. 30, No. 1579.
+14. *Yogācārabhūmi-śāstra*, translated by Xuanzang, *Taishō Tripiṭaka* Vol. 30, No. T1579.
 15. *Mahāyānāntaravibhāga*, by Vasubandhu, translated by Paramārtha, *Taishō Tripiṭaka* Vol. 31, No. 1594.
-16. *Mahāyānasaṃgraha*, by Asaṅga, translated by Paramārtha, *Taishō Tripiṭaka* Vol. 31, No. 1592.
-17. *Avataṃsaka-sūtra*, translated by Śikṣānanda, *Taishō Tripiṭaka* Vol. 10, No. 0279.
+16. *Mahāyānasaṃgraha*, by Asaṅga, translated by Paramārtha, *Taishō Tripiṭaka* Vol. 31, No. T1592.
+17. *Avataṃsaka-sūtra*, translated by Śikṣānanda, *Taishō Tripiṭaka* Vol. 10, No. T0279.
 
 ### II. Modern Scholarship
 
@@ -457,23 +457,23 @@ T0235 closes with "not grasping marks, thus and so immovable" -- this is the con
 
 | Short Name | Full Name | Taishō Number | Author / Translator | Purpose |
 |------------|-----------|---------------|-------------------|---------|
-| T0235 | *Vajracchedikā-prajñāpāramitā-sūtra* | T08, No. 0235 | Later Qin Kumārajīva trans. | **P15 main text** |
+| T0235 | *Vajracchedikā-prajñāpāramitā-sūtra* | T08, No. T0235 | Later Qin Kumārajīva trans. | **P15 main text** |
 | T0236a | *Vajracchedikā-prajñāpāramitā-sūtra* (Version A) | T08, No. 0236a | Yuan Wei Bodhiruci trans. | Footnote: four-clause version |
 | T0236b | *Vajracchedikā-prajñāpāramitā-sūtra* (Version B) | T08, No. 0236b | Yuan Wei Bodhiruci trans. | Footnote: non-grasping series |
-| T0237 | *Vajracchedikā-prajñāpāramitā-sūtra* | T08, No. 0237 | Chen Paramārtha trans. | Footnote: same system as T0236b |
-| T0238 | *Vajracchedikā-prajñāpāramitā-sūtra* | T08, No. 0238 | Sui Dharmagupta trans. | Footnote: Sanskrit literal translation |
-| T0239 | *Vajracchedikā-prajñāpāramitā-sūtra* | T08, No. 0239 | Tang Yìjìng trans. | Footnote: three-clause version |
-| T05n0220a | *Mahāprajñāpāramitā-sūtra* (First Assembly) | T05, No. 0220; CBETA T05n0220a | Tang Xuanzang trans. | §II analysis of purity of three spheres |
-| T07n0220h | *Mahāprajñāpāramitā-sūtra* (Sixth Division) | T07, No. 0220; CBETA T07n0220h | Tang Xuanzang trans. | §II Prajñāpāramitā series confirmation |
-| T1509 | *Mahāprajñāpāramitā-śāstra* | T25, No. 1509 | Nāgārjuna / Kumārajīva trans. | P13→P15 bridge |
-| T1511 | *Vajracchedikā-prajñāpāramitā-śāstra* | T25, No. 1511 | Vasubandhu / Bodhiruci trans. | §III three meanings of non-abiding |
-| T1512 | *Jingangxian lun* | T25, No. 1512 | Vasubandhu / Master Jin'gangxian / Bodhiruci trans. | §III.2 defiled vs. undefiled cause |
-| T1597 | *Mahāyānasaṃgraha-bhāṣya* | T31, No. 1597 | Vasubandhu / Xuanzang trans. | P14→P15 bridge |
-| T1595 | *Mahāyānasaṃgraha-bhāṣya* | T31, No. 1595 | Vasubandhu / Paramārtha trans. | P14 bridge: not abiding in the future |
-| T1594 | *Mahāyānasaṃgraha* | T31, No. 1594 | Asaṅga / Xuanzang trans. | P14 bridge: nothing given |
-| T1592 | *Mahāyānasaṃgraha* | T31, No. 1592 | Asaṅga / Buddhaśānta trans. | P14 bridge: giving without abiding in the extreme of saṃsāra |
-| T1579 | *Yogācārabhūmi-śāstra* | T30, No. 1579 | Xuanzang trans. | P14 bridge: not abiding in the nature of mind |
-| T0279 | *Avataṃsaka-sūtra* | T10, No. 0279 | Śikṣānanda trans. | Huayan three-spheres giving |
+| T0237 | *Vajracchedikā-prajñāpāramitā-sūtra* | T08, No. T0237 | Chen Paramārtha trans. | Footnote: same system as T0236b |
+| T0238 | *Vajracchedikā-prajñāpāramitā-sūtra* | T08, No. T0238 | Sui Dharmagupta trans. | Footnote: Sanskrit literal translation |
+| T0239 | *Vajracchedikā-prajñāpāramitā-sūtra* | T08, No. T0239 | Tang Yìjìng trans. | Footnote: three-clause version |
+| T05n0220a | *Mahāprajñāpāramitā-sūtra* (First Assembly) | T05, No. T0220; CBETA T05n0220a | Tang Xuanzang trans. | §II analysis of purity of three spheres |
+| T07n0220h | *Mahāprajñāpāramitā-sūtra* (Sixth Division) | T07, No. T0220; CBETA T07n0220h | Tang Xuanzang trans. | §II Prajñāpāramitā series confirmation |
+| T1509 | *Mahāprajñāpāramitā-śāstra* | T25, No. T1509 | Nāgārjuna / Kumārajīva trans. | P13→P15 bridge |
+| T1511 | *Vajracchedikā-prajñāpāramitā-śāstra* | T25, No. T1511 | Vasubandhu / Bodhiruci trans. | §III three meanings of non-abiding |
+| T1512 | *Jingangxian lun* | T25, No. T1512 | Vasubandhu / Master Jin'gangxian / Bodhiruci trans. | §III.2 defiled vs. undefiled cause |
+| T1597 | *Mahāyānasaṃgraha-bhāṣya* | T31, No. T1597 | Vasubandhu / Xuanzang trans. | P14→P15 bridge |
+| T1595 | *Mahāyānasaṃgraha-bhāṣya* | T31, No. T1595 | Vasubandhu / Paramārtha trans. | P14 bridge: not abiding in the future |
+| T1594 | *Mahāyānasaṃgraha* | T31, No. T1594 | Asaṅga / Xuanzang trans. | P14 bridge: nothing given |
+| T1592 | *Mahāyānasaṃgraha* | T31, No. T1592 | Asaṅga / Buddhaśānta trans. | P14 bridge: giving without abiding in the extreme of saṃsāra |
+| T1579 | *Yogācārabhūmi-śāstra* | T30, No. T1579 | Xuanzang trans. | P14 bridge: not abiding in the nature of mind |
+| T0279 | *Avataṃsaka-sūtra* | T10, No. T0279 | Śikṣānanda trans. | Huayan three-spheres giving |
 
 ## Series Paper Cross-Reference Index
 

@@ -204,27 +204,27 @@ A closing image. The tenth mode of *pariśuddhi-śīla*, "no loss of what was fi
 
 ## Footnotes
 
-[^1]: *Yogācārabhūmi*, fascicle 40, "Chapter on Śīla, the First Yoga-Basis of the Bodhisattva Ground within the Basic Section": "What is the bodhisattva's perfection of morality? The *uddāna* says … it is the nine-fold śīla that is named the bodhisattva's *śīla-pāramitā*." *Taishō* vol. 30, No. 1579, p0510c08–c15. The full prose names of the nine appear at the same locus, p0510c12–c15.
+[^1]: *Yogācārabhūmi*, fascicle 40, "Chapter on Śīla, the First Yoga-Basis of the Bodhisattva Ground within the Basic Section": "What is the bodhisattva's perfection of morality? The *uddāna* says … it is the nine-fold śīla that is named the bodhisattva's *śīla-pāramitā*." *Taishō* vol. 30, No. T1579, p0510c08–c15. The full prose names of the nine appear at the same locus, p0510c12–c15.
 
-[^2]: *Yogācārabhūmi*, fascicle 40, "What is the bodhisattva's intrinsic-nature śīla? … (1) reception from another, (2) pure wholesome intention, (3) re-purification after breach, (4) reverent focused mindfulness without transgression." *Taishō* vol. 30, No. 1579, p0510c16–c19.
+[^2]: *Yogācārabhūmi*, fascicle 40, "What is the bodhisattva's intrinsic-nature śīla? … (1) reception from another, (2) pure wholesome intention, (3) re-purification after breach, (4) reverent focused mindfulness without transgression." *Taishō* vol. 30, No. T1579, p0510c16–c19.
 
-[^3]: *Yogācārabhūmi*, fascicle 40, the three-plus-one functional division of the four qualities of *svabhāva-śīla*: "by these three the received pure precept is kept from ruin … by this one, recovery is enabled once a breach has occurred." *Taishō* vol. 30, No. 1579, p0510c29–p0511a04.
+[^3]: *Yogācārabhūmi*, fascicle 40, the three-plus-one functional division of the four qualities of *svabhāva-śīla*: "by these three the received pure precept is kept from ruin … by this one, recovery is enabled once a breach has occurred." *Taishō* vol. 30, No. T1579, p0510c29–p0511a04.
 
-[^4]: *Yogācārabhūmi*, fascicle 40, "What is the bodhisattva's all-encompassing śīla? … stated in brief, three kinds: (1) the śīla of restraint, (2) the śīla of gathering wholesome states, (3) the śīla of acting for the welfare of beings." *Taishō* vol. 30, No. 1579, p0511a12–a15. The content of the three-cluster is treated in detail in the previous paper (SILA-P12) and is not restated here.
+[^4]: *Yogācārabhūmi*, fascicle 40, "What is the bodhisattva's all-encompassing śīla? … stated in brief, three kinds: (1) the śīla of restraint, (2) the śīla of gathering wholesome states, (3) the śīla of acting for the welfare of beings." *Taishō* vol. 30, No. T1579, p0511a12–a15. The content of the three-cluster is treated in detail in the previous paper (SILA-P12) and is not restated here.
 
-[^5]: *Yogācārabhūmi*, fascicle 42, the ten modes of *pariśuddhi-śīla*: "What is the bodhisattva's pure śīla? It is, in brief, of ten kinds … (10) the precept of no loss of what was first received." *Taishō* vol. 30, No. 1579, p0522c01–c17. The tenth mode, "no loss of what was first received," points back to the fourth quality of *svabhāva-śīla*, "reverent focused mindfulness without transgression."
+[^5]: *Yogācārabhūmi*, fascicle 42, the ten modes of *pariśuddhi-śīla*: "What is the bodhisattva's pure śīla? It is, in brief, of ten kinds … (10) the precept of no loss of what was first received." *Taishō* vol. 30, No. T1579, p0522c01–c17. The tenth mode, "no loss of what was first received," points back to the fourth quality of *svabhāva-śīla*, "reverent focused mindfulness without transgression."
 
-[^6]: *Yogācārabhūmi*, fascicle 42, the "work of śīla" passage: "All nine kinds of śīla stated above, beginning with intrinsic-nature śīla, are to be known as gathered within the three pure precepts … the śīla of restraint settles the mind; the śīla of gathering wholesome states matures one's own buddha-dharma; the śīla of acting for the welfare of beings matures sentient beings." *Taishō* vol. 30, No. 1579, p0522c27–p0523a03. This passage is the textual basis for the re-gathering of the nine into the three, and together with the second member's containing of the three-cluster (n. 4) constitutes the two-way nesting.
+[^6]: *Yogācārabhūmi*, fascicle 42, the "work of śīla" passage: "All nine kinds of śīla stated above, beginning with intrinsic-nature śīla, are to be known as gathered within the three pure precepts … the śīla of restraint settles the mind; the śīla of gathering wholesome states matures one's own buddha-dharma; the śīla of acting for the welfare of beings matures sentient beings." *Taishō* vol. 30, No. T1579, p0522c27–p0523a03. This passage is the textual basis for the re-gathering of the nine into the three, and together with the second member's containing of the three-cluster (n. 4) constitutes the two-way nesting.
 
-[^7]: *Yogācārabhūmi*, fascicle 40, "thus are named the bodhisattva's four *pārājika*-equivalents," *Taishō* vol. 30, No. 1579, p0515c06. Cited here only to locate the stratum of the precept-enumeration (nesting beneath the second member, *sarva-śīla*), demonstrating that the classificatory architecture and the item-enumeration are not co-ordinate. The enumeration of the four grave and forty-three light precepts belongs to a different register and is not expounded here.
+[^7]: *Yogācārabhūmi*, fascicle 40, "thus are named the bodhisattva's four *pārājika*-equivalents," *Taishō* vol. 30, No. T1579, p0515c06. Cited here only to locate the stratum of the precept-enumeration (nesting beneath the second member, *sarva-śīla*), demonstrating that the classificatory architecture and the item-enumeration are not co-ordinate. The enumeration of the four grave and forty-three light precepts belongs to a different register and is not expounded here.
 
-[^8]: Dharmakṣema, trans., *Pusa dichi jing* (*Bodhisattvabhūmi*), fascicle 4, the nine-list: "What is the bodhisattva's *śīla-pāramitā*? In brief there are nine kinds: (1) intrinsic-nature śīla … (9) pure śīla." *Taishō* vol. 30, No. 1581, p0910a13–16.
+[^8]: Dharmakṣema, trans., *Pusa dichi jing* (*Bodhisattvabhūmi*), fascicle 4, the nine-list: "What is the bodhisattva's *śīla-pāramitā*? In brief there are nine kinds: (1) intrinsic-nature śīla … (9) pure śīla." *Taishō* vol. 30, No. T1581, p0910a13–16.
 
-[^9]: Guṇavarman, trans., *Pusa shanjie jing*, fascicle 4, the nine-list (Chapter on Śīla): "What is called the great bodhisattva's śīla? Śīla has nine kinds: (1) intrinsic-nature śīla … (9) tranquil śīla." *Taishō* vol. 30, No. 1582, p0982b06–09. The same set of nine member-names is borrowed in that text's Chapter on Patience to name "nine kinds of patience" (p0986b and following); the nine cited in the present paper are drawn uniformly from the Chapter on Śīla, not the Chapter on Patience.
+[^9]: Guṇavarman, trans., *Pusa shanjie jing*, fascicle 4, the nine-list (Chapter on Śīla): "What is called the great bodhisattva's śīla? Śīla has nine kinds: (1) intrinsic-nature śīla … (9) tranquil śīla." *Taishō* vol. 30, No. T1582, p0982b06–09. The same set of nine member-names is borrowed in that text's Chapter on Patience to name "nine kinds of patience" (p0986b and following); the nine cited in the present paper are drawn uniformly from the Chapter on Śīla, not the Chapter on Patience.
 
-[^10]: Dharmakṣema, trans., *Pusa dichi jing*, fascicle 5, the nine↔three hinge sentence: "As stated above, the nine kinds of śīla beginning with intrinsic-nature śīla are to be known as gathered within the three precepts … the śīla of restraint causes the mind to settle; the śīla of gathering wholesome states accomplishes the buddha-dharma in oneself; the śīla of gathering beings brings beings to maturity." *Taishō* vol. 30, No. 1581, p0918b01–06. This is the same sentence the previous paper (SILA-P12) used to seal its account of the three-cluster, establishing that the previous paper and the present one are two views of one architecture.
+[^10]: Dharmakṣema, trans., *Pusa dichi jing*, fascicle 5, the nine↔three hinge sentence: "As stated above, the nine kinds of śīla beginning with intrinsic-nature śīla are to be known as gathered within the three precepts … the śīla of restraint causes the mind to settle; the śīla of gathering wholesome states accomplishes the buddha-dharma in oneself; the śīla of gathering beings brings beings to maturity." *Taishō* vol. 30, No. T1581, p0918b01–06. This is the same sentence the previous paper (SILA-P12) used to seal its account of the three-cluster, establishing that the previous paper and the present one are two views of one architecture.
 
-[^11]: Sthiramati, composed; Xuanzang, trans., *Abhidharmasamuccaya-vyākhyā*, fascicle 12: "When one has practiced the six [perfections] such that the sudden cultivation of each mutually pervades the rest, as is stated in the *Bodhisattvabhūmi*. As for the śīla of gathering wholesome states: with respect to the six perfections, taken as pure or as mixed in their mutual support, a fourfold formulation should be made." *Taishō* vol. 31, No. 1606, p0750c08–10. The Abhidharma corpus here explicitly defers the authority for the śīla of gathering wholesome states to the *Bodhisattvabhūmi*. Further: Asaṅga, composed; Xuanzang, trans., *Abhidharmasamuccaya* (No. 1605), contains no rubric of "*śīla-pāramitā*" anywhere, retaining only a gloss on the *prātimokṣa*-restraint (p0680c26) — a register witness.
+[^11]: Sthiramati, composed; Xuanzang, trans., *Abhidharmasamuccaya-vyākhyā*, fascicle 12: "When one has practiced the six [perfections] such that the sudden cultivation of each mutually pervades the rest, as is stated in the *Bodhisattvabhūmi*. As for the śīla of gathering wholesome states: with respect to the six perfections, taken as pure or as mixed in their mutual support, a fourfold formulation should be made." *Taishō* vol. 31, No. T1606, p0750c08–10. The Abhidharma corpus here explicitly defers the authority for the śīla of gathering wholesome states to the *Bodhisattvabhūmi*. Further: Asaṅga, composed; Xuanzang, trans., *Abhidharmasamuccaya* (No. T1605), contains no rubric of "*śīla-pāramitā*" anywhere, retaining only a gloss on the *prātimokṣa*-restraint (p0680c26) — a register witness.
 
 [^12]: The third-cluster renderings of the three recensions: Xuanzang's "śīla of acting for the welfare of beings," Dharmakṣema's "śīla of gathering beings," and Guṇavarman's "śīla practiced for beings' benefit (śīla of benefiting others)" all render the one Sanskrit *sattvārtha-kriyā-śīla*; they may be set side by side at a first cross-recension comparison but are not interchanged within a single citation.
 
@@ -240,12 +240,12 @@ A closing image. The tenth mode of *pariśuddhi-śīla*, "no loss of what was fi
 
 ### Primary Buddhist Sources
 
-- *Yogācārabhūmi* (瑜伽師地論), *Bodhisattvabhūmi*, Chapter on Śīla; spoken by Maitreya Bodhisattva, translated by Xuanzang of the Tang; *Taishō* vol. 30, No. 1579, fascicles 40–42.
-- *Pusa dichi jing* (菩薩地持經, *Bodhisattvabhūmi*); translated by Dharmakṣema of the Northern Liang; *Taishō* vol. 30, No. 1581, fascicles 4–5.
-- *Pusa shanjie jing* (菩薩善戒經); translated by Guṇavarman of the Liu-Song; *Taishō* vol. 30, No. 1582, fascicle 4.
-- *Abhidharmasamuccaya-vyākhyā* (大乘阿毘達磨雜集論); composed by Sthiramati, translated by Xuanzang of the Tang; *Taishō* vol. 31, No. 1606, fascicle 12.
-- *Abhidharmasamuccaya* (大乘阿毘達磨集論); composed by Asaṅga, translated by Xuanzang of the Tang; *Taishō* vol. 31, No. 1605 (register witness).
-- *Mahāprajñāpāramitā-śāstra* (大智度論); composed by Nāgārjuna, translated by Kumārajīva of the Later Qin; *Taishō* vol. 25, No. 1509 (principal anchor of the previous paper, SILA-P13; engaged here as cross-reference only).
+- *Yogācārabhūmi* (瑜伽師地論), *Bodhisattvabhūmi*, Chapter on Śīla; spoken by Maitreya Bodhisattva, translated by Xuanzang of the Tang; *Taishō* vol. 30, No. T1579, fascicles 40–42.
+- *Pusa dichi jing* (菩薩地持經, *Bodhisattvabhūmi*); translated by Dharmakṣema of the Northern Liang; *Taishō* vol. 30, No. T1581, fascicles 4–5.
+- *Pusa shanjie jing* (菩薩善戒經); translated by Guṇavarman of the Liu-Song; *Taishō* vol. 30, No. T1582, fascicle 4.
+- *Abhidharmasamuccaya-vyākhyā* (大乘阿毘達磨雜集論); composed by Sthiramati, translated by Xuanzang of the Tang; *Taishō* vol. 31, No. T1606, fascicle 12.
+- *Abhidharmasamuccaya* (大乘阿毘達磨集論); composed by Asaṅga, translated by Xuanzang of the Tang; *Taishō* vol. 31, No. T1605 (register witness).
+- *Mahāprajñāpāramitā-śāstra* (大智度論); composed by Nāgārjuna, translated by Kumārajīva of the Later Qin; *Taishō* vol. 25, No. T1509 (principal anchor of the previous paper, SILA-P13; engaged here as cross-reference only).
 
 ### Modern Scholarship
 
@@ -258,12 +258,12 @@ A closing image. The tenth mode of *pariśuddhi-śīla*, "no loss of what was fi
 
 | Short title | Full title | Author / Translator | *Taishō* No. | Use in this paper |
 |------|------|---------|-----------|---------|
-| *Yogācārabhūmi* | *Yogācārabhūmi*, *Bodhisattvabhūmi*, Chapter on Śīla | trans. Xuanzang | T30, No. 1579 | Principal anchor: nine-fold framing line, four qualities of *svabhāva-śīla*, three-cluster nesting, work of śīla, ten modes of pure śīla |
-| *Dichi jing* | *Pusa dichi jing* | trans. Dharmakṣema | T30, No. 1581 | Early recension comparison: nine-list, nine↔three hinge sentence |
-| *Shanjie jing* | *Pusa shanjie jing* | trans. Guṇavarman | T30, No. 1582 | Third recension comparison: nine-list (Chapter on Śīla) |
-| *Vyākhyā* | *Abhidharmasamuccaya-vyākhyā* | comp. Sthiramati, trans. Xuanzang | T31, No. 1606 | Abhidharma endorsement: authority deferred to the *Bodhisattvabhūmi* |
-| *Samuccaya* | *Abhidharmasamuccaya* | comp. Asaṅga, trans. Xuanzang | T31, No. 1605 | Register witness |
-| *Śāstra* | *Mahāprajñāpāramitā-śāstra* | trans. Kumārajīva | T25, No. 1509 | Previous paper's anchor; cross-reference |
+| *Yogācārabhūmi* | *Yogācārabhūmi*, *Bodhisattvabhūmi*, Chapter on Śīla | trans. Xuanzang | T30, No. T1579 | Principal anchor: nine-fold framing line, four qualities of *svabhāva-śīla*, three-cluster nesting, work of śīla, ten modes of pure śīla |
+| *Dichi jing* | *Pusa dichi jing* | trans. Dharmakṣema | T30, No. T1581 | Early recension comparison: nine-list, nine↔three hinge sentence |
+| *Shanjie jing* | *Pusa shanjie jing* | trans. Guṇavarman | T30, No. T1582 | Third recension comparison: nine-list (Chapter on Śīla) |
+| *Vyākhyā* | *Abhidharmasamuccaya-vyākhyā* | comp. Sthiramati, trans. Xuanzang | T31, No. T1606 | Abhidharma endorsement: authority deferred to the *Bodhisattvabhūmi* |
+| *Samuccaya* | *Abhidharmasamuccaya* | comp. Asaṅga, trans. Xuanzang | T31, No. T1605 | Register witness |
+| *Śāstra* | *Mahāprajñāpāramitā-śāstra* | trans. Kumārajīva | T25, No. T1509 | Previous paper's anchor; cross-reference |
 
 ---
 

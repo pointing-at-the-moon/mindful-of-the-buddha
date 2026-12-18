@@ -130,23 +130,23 @@ And all of this is still only the *gate* of phenomenal repentance, not its summi
 
 ## Footnotes
 
-[^1]: *Saṃyukta-āgama*, fascicle 45, SĀ 1212, Taishō Tripiṭaka vol. 2, no. 0099. The Buddha, on the fifteenth day at the time of the invitation, asks the assembly to let nothing blameworthy remain in his body, speech, or mind.
+[^1]: *Saṃyukta-āgama*, fascicle 45, SĀ 1212, Taishō Tripiṭaka vol. 2, no. T0099. The Buddha, on the fifteenth day at the time of the invitation, asks the assembly to let nothing blameworthy remain in his body, speech, or mind.
 
 [^2]: SN 8.7 *Pavāraṇā Sutta* (《自恣經》), SuttaCentral, Mahāsaṅgīti edition (CC0). The Buddha invites five hundred monks to reprove his conduct of body and speech; Sāriputta rises and returns the invitation.
 
-[^3]: *Sarvāstivāda Vinaya* (《十誦律》), fascicle 23, Taishō Tripiṭaka vol. 23, no. 1435. Monks who vowed mutual silence through a rains-residence are rebuked by the Buddha as practicing the outsiders' "dumb rule" (瘂法) and "dwelling like enemies"; the practice is abolished and invitation instituted in its place.
+[^3]: *Sarvāstivāda Vinaya* (《十誦律》), fascicle 23, Taishō Tripiṭaka vol. 23, no. T1435. Monks who vowed mutual silence through a rains-residence are rebuked by the Buddha as practicing the outsiders' "dumb rule" (瘂法) and "dwelling like enemies"; the practice is abolished and invitation instituted in its place.
 
-[^4]: *Dharmaguptaka Vinaya* （《四分律》）， Invitation *khandhaka*, fascicle 37, Taishō Tripiṭaka vol. 22, no. 1428.
+[^4]: *Dharmaguptaka Vinaya* （《四分律》）， Invitation *khandhaka*, fascicle 37, Taishō Tripiṭaka vol. 22, no. T1428.
 
-[^5]: *Mahīśāsaka Vinaya* (《五分律》), fascicle 19, Taishō Tripiṭaka vol. 22, no. 1421 ("if you have seen my offense, if you have heard my offense, if you suspect my offense, out of compassion speak the invitation," said three times); *Mahāsāṃghika Vinaya* (《摩訶僧祇律》), fascicle 27, no. 1425 ("offense seen, heard, suspected … out of compassion"); *Sarvāstivāda Vinaya* (《十誦律》), fascicle 23, no. 1435 ("by three matters one asks another to speak the invitation. Which three? Offense seen, heard, or suspected").
+[^5]: *Mahīśāsaka Vinaya* (《五分律》), fascicle 19, Taishō Tripiṭaka vol. 22, no. T1421 ("if you have seen my offense, if you have heard my offense, if you suspect my offense, out of compassion speak the invitation," said three times); *Mahāsāṃghika Vinaya* (《摩訶僧祇律》), fascicle 27, no. T1425 ("offense seen, heard, suspected … out of compassion"); *Sarvāstivāda Vinaya* (《十誦律》), fascicle 23, no. T1435 ("by three matters one asks another to speak the invitation. Which three? Offense seen, heard, or suspected").
 
 [^6]: Mv IV *Pavāraṇākkhandhaka*, SuttaCentral `pli-tv-kd4:1.14`, Mahāsaṅgīti edition (CC0) / Brahmali English translation (CC0).
 
-[^7]: *Dharmaguptaka Vinaya*, Taishō Tripiṭaka vol. 22, no. 1428 ("to invite is to consent. There are two kinds of invitation by monks: by act, and by spoken word").
+[^7]: *Dharmaguptaka Vinaya*, Taishō Tripiṭaka vol. 22, no. T1428 ("to invite is to consent. There are two kinds of invitation by monks: by act, and by spoken word").
 
-[^8]: *Dharmaguptaka Vinaya*, fascicle 37, Taishō Tripiṭaka vol. 22, no. 1428. "Inviting in a mutter" and "inviting in a rush" are the evasive schemes of the group-of-six monks; the Buddha cut them down, requiring that one "invite clearly, so that others can hear" and "invite unhurriedly."
+[^8]: *Dharmaguptaka Vinaya*, fascicle 37, Taishō Tripiṭaka vol. 22, no. T1428. "Inviting in a mutter" and "inviting in a rush" are the evasive schemes of the group-of-six monks; the Buddha cut them down, requiring that one "invite clearly, so that others can hear" and "invite unhurriedly."
 
-[^9]: *Dharmaguptaka Vinaya*, no. 1428 ("the rains over, let there be invitation"; "the rains over, having invited on the fifteenth, on the sixteenth take up robe and bowl"); *Mahīśāsaka Vinaya*, fascicle 19, no. 1421 (invitation on "the last day of the three months of summer").
+[^9]: *Dharmaguptaka Vinaya*, no. T1428 ("the rains over, let there be invitation"; "the rains over, having invited on the fifteenth, on the sixteenth take up robe and bowl"); *Mahīśāsaka Vinaya*, fascicle 19, no. 1421 (invitation on "the last day of the three months of summer").
 
 [^10]: Mv IV, SuttaCentral `pli-tv-kd4:1.13` (*vassaṁvuṭṭhānaṁ bhikkhūnaṁ* — monks who have completed the rains invite by the three matters).
 
@@ -154,7 +154,7 @@ And all of this is still only the *gate* of phenomenal repentance, not its summi
 
 [^12]: Mv II *Uposathakkhandhaka*, SuttaCentral `pli-tv-kd2`.
 
-[^13]: *Dharmaguptaka Vinaya*, fascicle 36, Taishō Tripiṭaka vol. 22, no. 1428.
+[^13]: *Dharmaguptaka Vinaya*, fascicle 36, Taishō Tripiṭaka vol. 22, no. T1428.
 
 [^14]: *Dharmaguptaka Vinaya*, fascicle 36, no. 1428 ("one should not perform the act of reciting the precepts before those not fully ordained").
 
@@ -162,9 +162,9 @@ And all of this is still only the *gate* of phenomenal repentance, not its summi
 
 [^16]: For declaring purity first and the offender not listening, see Mv II, SuttaCentral `pli-tv-kd2` (*pārisuddhiṁ ārocetha*; *na sāpattikena pātimokkhaṁ sotabbaṁ*); for the assembly being impure, the Buddha not reciting, and Moggallāna removing the impure one, see AN 8.20, SuttaCentral `an8.20`, Mahāsaṅgīti edition (CC0).
 
-[^17]: *Mahīśāsaka Vinaya* （《五分律》）， fascicle 19, no. 1421 ("the formal act of invitation is also called *uposatha*").
+[^17]: *Mahīśāsaka Vinaya* （《五分律》）， fascicle 19, no. T1421 ("the formal act of invitation is also called *uposatha*").
 
-[^18]: *Sūtra on the Fast* (《佛說齋經》, trans. Zhi Qian, Wu period), Taishō Tripiṭaka vol. 1, no. 0087 ("a disciple of the Way, on the six fast-days of the month, takes the eight precepts … keeping them for a full day and night, the mind like a true man" — "true man" being Zhi Qian's archaic rendering of "arhat"); *Madhyama-āgama*, Fasting Sūtra (《中阿含經·持齋經》), fascicle 55, no. 0026 ("the noble eight-factored fast").
+[^18]: *Sūtra on the Fast* (《佛說齋經》, trans. Zhi Qian, Wu period), Taishō Tripiṭaka vol. 1, no. T0087 ("a disciple of the Way, on the six fast-days of the month, takes the eight precepts … keeping them for a full day and night, the mind like a true man" — "true man" being Zhi Qian's archaic rendering of "arhat"); *Madhyama-āgama*, Fasting Sūtra (《中阿含經·持齋經》), fascicle 55, no. T0026 ("the noble eight-factored fast").
 
 ---
 

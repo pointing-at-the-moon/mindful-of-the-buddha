@@ -377,13 +377,13 @@ The thread from precept-body flowing to giving-body is planted in Mañjuśrī's 
 
 ### I. Buddhist Primary Sources
 
-- *Śūraṅgama Sūtra* (T0945), trans. Pramiti, Tang dynasty, *Taishō Tripiṭaka* vol.19, No.945.
-- *Madhyama Āgama* (T0026), trans. Saṅghadeva, *Taishō Tripiṭaka* vol.1, No.26.
-- *Dharmaguptaka Vinaya* (T1428), trans. Buddhayaśas with Zhu Fonian and others, *Taishō Tripiṭaka* vol.22, No.1428.
-- *Mahāprajñāpāramitā-śāstra* (T1509), by Nāgārjuna, trans. Kumārajīva, *Taishō Tripiṭaka* vol.25, No.1509.
-- *Yogācārabhūmi* (T1579), heard by Maitreya, trans. Xuanzang, *Taishō Tripiṭaka* vol.30, No.1579.
-- *Brahmajāla Sūtra* (T1484), trans. Kumārajīva, *Taishō Tripiṭaka* vol.24, No.1484.
-- *Upāsakaśīla Sūtra* (T1488), trans. Dharmakṣema, *Taishō Tripiṭaka* vol.24, No.1488.
+- *Śūraṅgama Sūtra* (T0945), trans. Pramiti, Tang dynasty, *Taishō Tripiṭaka* vol.19, No. T0945.
+- *Madhyama Āgama* (T0026), trans. Saṅghadeva, *Taishō Tripiṭaka* vol.1, No. T0026.
+- *Dharmaguptaka Vinaya* (T1428), trans. Buddhayaśas with Zhu Fonian and others, *Taishō Tripiṭaka* vol.22, No. T1428.
+- *Mahāprajñāpāramitā-śāstra* (T1509), by Nāgārjuna, trans. Kumārajīva, *Taishō Tripiṭaka* vol.25, No. T1509.
+- *Yogācārabhūmi* (T1579), heard by Maitreya, trans. Xuanzang, *Taishō Tripiṭaka* vol.30, No. T1579.
+- *Brahmajāla Sūtra* (T1484), trans. Kumārajīva, *Taishō Tripiṭaka* vol.24, No. T1484.
+- *Upāsakaśīla Sūtra* (T1488), trans. Dharmakṣema, *Taishō Tripiṭaka* vol.24, No. T1488.
 - Zhenjian, *Lengyan Jing Zhengmai Shu* (X0275), Ming dynasty, *Wanxin Zuan Dazang Jing* vol.57.
 - Hanshan Deqing, *Lengyan Jing Tongyi* (X12n0279), Ming dynasty, *Wanxin Zuan Dazang Jing* vol.59.
 - Ouyi Zhixu, *Lengyan Jing Wenju* (X13n0285), late Ming–early Qing, *Wanxin Zuan Dazang Jing* vol.60.

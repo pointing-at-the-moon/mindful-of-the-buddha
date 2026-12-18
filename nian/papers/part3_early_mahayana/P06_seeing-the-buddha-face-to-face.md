@@ -83,7 +83,7 @@ The chapter inherits the equipment established in Part I (P01–P04): the *anuss
 
 ### 2.1 Basic Information on the *Pratyutpanna-Samādhi Sūtra*
 
-The primary source of this chapter is the *Bānzhōu sānmèi jīng* 般舟三昧經 in its three-fascicle recension, *Taishō Tripiṭaka* vol. 13, no. 418, translated by Lokakṣema at Luoyang in the second year of the Guānghé era of Emperor Líng of the Later Han (179 CE). The text runs across sixteen chapters (*pǐn* 品) and comprises roughly 25,000 CJK characters. A shorter single-fascicle translation by the same hand is catalogued as T0417, and a further variant—the *Bá-pō púsà jīng* 拔陂菩薩經 attributed to Lokakṣema—as T0419. All citations in this chapter are from the three-fascicle T0418 text unless otherwise noted.[^1]
+The primary source of this chapter is the *Bānzhōu sānmèi jīng* 般舟三昧經 in its three-fascicle recension, *Taishō Tripiṭaka* vol. 13, no. T0418, translated by Lokakṣema at Luoyang in the second year of the Guānghé era of Emperor Líng of the Later Han (179 CE). The text runs across sixteen chapters (*pǐn* 品) and comprises roughly 25,000 CJK characters. A shorter single-fascicle translation by the same hand is catalogued as T0417, and a further variant—the *Bá-pō púsà jīng* 拔陂菩薩經 attributed to Lokakṣema—as T0419. All citations in this chapter are from the three-fascicle T0418 text unless otherwise noted.[^1]
 
 Lokakṣema belonged to the Yuezhi (Kuṣāṇa) people, and his translation activity spans roughly 167–186 CE. He is one of the three foundational translators of early Chinese Buddhism (the other two being the somewhat earlier An Shigao and the somewhat later Zhi Qian), and his translation style is distinctively austere and archaic, often preserving oral-transmission features of the Central Asian source texts. Many specialized terms make their first Chinese appearance in his renderings. T0418 is among his most doctrinally consequential works and is part of the bedrock corpus that carried early Mahāyāna materials into the Chinese sphere.[^2]
 
@@ -332,7 +332,7 @@ The three-sense framework of *niànfó sānmèi* in P04 §3.5 receives here its 
 
 ## Notes
 
-[^1]: *Bānzhōu sānmèi jīng* (*Pratyutpanna-Samādhi-Sūtra*), three-fascicle recension, *Taishō Tripiṭaka* vol. 13, no. 418. The dating and provenance follow the *Chū sānzàng jì jí* and the *Lìdài sānbǎo jì*; modern scholarship (Erik Zürcher, *The Buddhist Conquest of China*, 1959 / 2007; Jan Nattier, *A Guide to the Earliest Chinese Buddhist Translations*, 2008) accepts T0418 as a core text of the Lokakṣema translation corpus. The date 179 CE (second year of the Guānghé era) is the most frequently cited attribution.
+[^1]: *Bānzhōu sānmèi jīng* (*Pratyutpanna-Samādhi-Sūtra*), three-fascicle recension, *Taishō Tripiṭaka* vol. 13, no. T0418. The dating and provenance follow the *Chū sānzàng jì jí* and the *Lìdài sānbǎo jì*; modern scholarship (Erik Zürcher, *The Buddhist Conquest of China*, 1959 / 2007; Jan Nattier, *A Guide to the Earliest Chinese Buddhist Translations*, 2008) accepts T0418 as a core text of the Lokakṣema translation corpus. The date 179 CE (second year of the Guānghé era) is the most frequently cited attribution.
 
 [^2]: For a bibliographic list of Lokakṣema's principal translations see Nattier 2008: core works include the *Dàohàng bōrě jīng* T0224 (*Aṣṭasāhasrikā Prajñāpāramitā*, partial), the *Bānzhōu sānmèi jīng* T0418, the *Āchùfó guó jīng* T0313, and the *Wúliàng qīngjìng píngděng jué jīng* T0361 (one of the *Sukhāvatīvyūha*-family translations in the Lokakṣema line). The stylistic features of his translations include heavy use of transliteration, as-yet-unstabilized technical vocabulary, and syntactic traces of Central Asian oral transmission.
 
@@ -366,14 +366,14 @@ The three-sense framework of *niànfó sānmèi* in P04 §3.5 receives here its 
 
 **Chinese canonical translations (*Taishō Tripiṭaka*)**
 
-- *Bānzhōu sānmèi jīng* 般舟三昧經 (three fascicles), translated by Lokakṣema in the Later Han, 179 CE, Luoyang. *Taishō* vol. 13, no. 418. **Primary source of this chapter.**
-- *Fó shuō bānzhōu sānmèi jīng* 佛說般舟三昧經 (single fascicle), translated by Lokakṣema in the Later Han. *Taishō* vol. 13, no. 417. Shorter variant of T0418; not directly cited here.
-- *Bá-pō púsà jīng* 拔陂菩薩經, translator uncertain (traditionally ascribed to Lokakṣema). *Taishō* vol. 13, no. 419. Not directly cited here.
-- *Sìshí'èr zhāng jīng* 四十二章經, translated by Kāśyapa Mātaṅga and Zhu Falan in the Later Han. *Taishō* vol. 17, no. 784. Primary source of NIAN P05; used here as the register-contrast background.
-- *Fó shuō Dà Ān-bān shǒu-yì jīng* 佛說大安般守意經, translated by An Shigao in the Later Han. *Taishō* vol. 15, no. 602. NIAN P05 comparative source.
-- *Zuòchán sānmèi jīng* 坐禪三昧經, translated by Kumārajīva in the Later Qin. *Taishō* vol. 15, no. 614. NIAN Part V comparative text; cited here only as a cross-reference.
-- *Guānfó sānmèi hǎi jīng* 觀佛三昧海經, translated by Buddhabhadra in the Eastern Jin. *Taishō* vol. 15, no. 643. NIAN Part V comparative text; cited here only as a cross-reference.
-- *Wúliàng shòu jīng* 無量壽經, *Taishō* vol. 12, no. 360; *Guān wúliàng shòu jīng* 觀無量壽經, no. 365; *Āmítuó jīng* 阿彌陀經, no. 366. NIAN Part IV primary sources; cited here only as a cross-reference.
+- *Bānzhōu sānmèi jīng* 般舟三昧經 (three fascicles), translated by Lokakṣema in the Later Han, 179 CE, Luoyang. *Taishō* vol. 13, no. T0418. **Primary source of this chapter.**
+- *Fó shuō bānzhōu sānmèi jīng* 佛說般舟三昧經 (single fascicle), translated by Lokakṣema in the Later Han. *Taishō* vol. 13, no. T0417. Shorter variant of T0418; not directly cited here.
+- *Bá-pō púsà jīng* 拔陂菩薩經, translator uncertain (traditionally ascribed to Lokakṣema). *Taishō* vol. 13, no. T0419. Not directly cited here.
+- *Sìshí'èr zhāng jīng* 四十二章經, translated by Kāśyapa Mātaṅga and Zhu Falan in the Later Han. *Taishō* vol. 17, no. T0784. Primary source of NIAN P05; used here as the register-contrast background.
+- *Fó shuō Dà Ān-bān shǒu-yì jīng* 佛說大安般守意經, translated by An Shigao in the Later Han. *Taishō* vol. 15, no. T0602. NIAN P05 comparative source.
+- *Zuòchán sānmèi jīng* 坐禪三昧經, translated by Kumārajīva in the Later Qin. *Taishō* vol. 15, no. T0614. NIAN Part V comparative text; cited here only as a cross-reference.
+- *Guānfó sānmèi hǎi jīng* 觀佛三昧海經, translated by Buddhabhadra in the Eastern Jin. *Taishō* vol. 15, no. T0643. NIAN Part V comparative text; cited here only as a cross-reference.
+- *Wúliàng shòu jīng* 無量壽經, *Taishō* vol. 12, no. T0360; *Guān wúliàng shòu jīng* 觀無量壽經, no. T0365; *Āmítuó jīng* 阿彌陀經, no. T0366. NIAN Part IV primary sources; cited here only as a cross-reference.
 
 **Pāli canonical sources (inherited baseline from Part I)**
 
@@ -399,17 +399,17 @@ _N/A_ — This paper's canonical basis (T0418 / Nikāya / *Visuddhimagga*) does 
 
 | Abbr. | Full title | Catalogue no. | Translator / author | Use in this paper |
 |---|---|---|---|---|
-| T0418 | *Bānzhōu sānmèi jīng* (three fascicles) | *Taishō* T13 No. 418 | Lokakṣema (Later Han, 179 CE) | **Primary source** |
-| T0417 | *Bānzhōu sānmèi jīng* (single fascicle) | *Taishō* T13 No. 417 | Lokakṣema (Later Han) | Variant; not cited |
-| T0419 | *Bá-pō púsà jīng* | *Taishō* T13 No. 419 | Attributed to Lokakṣema | Not cited |
-| T0784 | *Sìshí'èr zhāng jīng* | *Taishō* T17 No. 784 | Kāśyapa Mātaṅga / Zhu Falan | P05 primary; register-contrast |
-| T0602 | *Fó shuō Dà Ān-bān shǒu-yì jīng* | *Taishō* T15 No. 602 | An Shigao (Later Han) | P05 comparative |
-| T0614 | *Zuòchán sānmèi jīng* | *Taishō* T15 No. 614 | Kumārajīva (Later Qin) | Part V main treatment |
-| T0643 | *Guānfó sānmèi hǎi jīng* | *Taishō* T15 No. 643 | Buddhabhadra (Eastern Jin) | Part V main treatment |
-| T0360 | *Wúliàng shòu jīng* | *Taishō* T12 No. 360 | — | Part IV main treatment |
-| T0365 | *Guān wúliàng shòu jīng* | *Taishō* T12 No. 365 | Kālayaśas (Liu-Song) | Part IV main treatment |
-| T0366 | *Āmítuó jīng* | *Taishō* T12 No. 366 | Kumārajīva (Later Qin) | Part IV main treatment |
-| T0224 | *Dàohàng bōrě jīng* | *Taishō* T08 No. 224 | Lokakṣema (Later Han) | Translator-context reference |
+| T0418 | *Bānzhōu sānmèi jīng* (three fascicles) | *Taishō* T13 No. T0418 | Lokakṣema (Later Han, 179 CE) | **Primary source** |
+| T0417 | *Bānzhōu sānmèi jīng* (single fascicle) | *Taishō* T13 No. T0417 | Lokakṣema (Later Han) | Variant; not cited |
+| T0419 | *Bá-pō púsà jīng* | *Taishō* T13 No. T0419 | Attributed to Lokakṣema | Not cited |
+| T0784 | *Sìshí'èr zhāng jīng* | *Taishō* T17 No. T0784 | Kāśyapa Mātaṅga / Zhu Falan | P05 primary; register-contrast |
+| T0602 | *Fó shuō Dà Ān-bān shǒu-yì jīng* | *Taishō* T15 No. T0602 | An Shigao (Later Han) | P05 comparative |
+| T0614 | *Zuòchán sānmèi jīng* | *Taishō* T15 No. T0614 | Kumārajīva (Later Qin) | Part V main treatment |
+| T0643 | *Guānfó sānmèi hǎi jīng* | *Taishō* T15 No. T0643 | Buddhabhadra (Eastern Jin) | Part V main treatment |
+| T0360 | *Wúliàng shòu jīng* | *Taishō* T12 No. T0360 | — | Part IV main treatment |
+| T0365 | *Guān wúliàng shòu jīng* | *Taishō* T12 No. T0365 | Kālayaśas (Liu-Song) | Part IV main treatment |
+| T0366 | *Āmítuó jīng* | *Taishō* T12 No. T0366 | Kumārajīva (Later Qin) | Part IV main treatment |
+| T0224 | *Dàohàng bōrě jīng* | *Taishō* T08 No. T0224 | Lokakṣema (Later Han) | Translator-context reference |
 | — | *Aṅguttara Nikāya* 6.10, 11.11–12 | PTS AN iii 285; v 328, 332 | — | Part I baseline |
 | — | *Visuddhimagga* VII | PTS Vism 197–228 | Buddhaghosa | Part I baseline (paraphrase only) |
 

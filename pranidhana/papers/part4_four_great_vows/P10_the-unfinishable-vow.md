@@ -171,13 +171,13 @@ This section marks four misreadings into which one easily slips (❌ for a swerv
 
 [^ksama]: Whether "vowing though one knows beings cannot be ferried to the end" falls into a Sisyphean futility — this emotional worry has been met head-on in this series' volume on repentance (see KṢAMĀ, Part III, the paper on Samantabhadra's repentance of karmic obstructions). Its gist: the boundlessness of the object is not a shortfall in me, and the phrase "without weariness" has already disproven the presupposition of "wasted effort" in advance. This paper takes its conclusion without rebuilding its argument, and treats here the positive question of "what structure an ever-unfinished vow is."
 
-[^1]: *Mohe Zhiguan*, fascicle 5, expounded by Zhiyi and recorded by Guanding, Taishō vol. 46, No. 1911, p. 0056a12–17. This passage restates the Four Vows under the Perfect-Teaching horizon of "all dharmas are emptiness," vowing though the object is like empty space — the locus classicus of the "uncontrived Four Vows."
+[^1]: *Mohe Zhiguan*, fascicle 5, expounded by Zhiyi and recorded by Guanding, Taishō vol. 46, No. T1911, p. 0056a12–17. This passage restates the Four Vows under the Perfect-Teaching horizon of "all dharmas are emptiness," vowing though the object is like empty space — the locus classicus of the "uncontrived Four Vows."
 
-[^2]: *Mohe Zhiguan*, fascicle 5, Taishō vol. 46, No. 1911, p. 0056a23–25. The phrases "contending with empty space" and "the genuine raising of the awakening-mind" are the signature formulation of the uncontrived Four Vows.
+[^2]: *Mohe Zhiguan*, fascicle 5, Taishō vol. 46, No. T1911, p. 0056a23–25. The phrases "contending with empty space" and "the genuine raising of the awakening-mind" are the signature formulation of the uncontrived Four Vows.
 
-[^3]: *Mohe Zhiguan*, fascicle 5, Taishō vol. 46, No. 1911, p. 0056b02–06. "Within the nothing-whatsoever, I therefore seek it"; "like planting a tree in empty space, yet making it flower and fruit"; "neither realized nor attained, yet by realizing-nothing it is realized and attained" — the ultimate formulation of the uncontrived.
+[^3]: *Mohe Zhiguan*, fascicle 5, Taishō vol. 46, No. T1911, p. 0056b02–06. "Within the nothing-whatsoever, I therefore seek it"; "like planting a tree in empty space, yet making it flower and fruit"; "neither realized nor attained, yet by realizing-nothing it is realized and attained" — the ultimate formulation of the uncontrived.
 
-[^4]: *Tiantai Sijiao Yi* (Outline of the Tiantai Fourfold Teaching), recorded by the Korean monk Chegwan, Taishō vol. 46, No. 1931, p. 0780c06. At the second of the ten modes of contemplation, "the genuine raising of the awakening-mind," it expressly marks "upon the wondrous object, one raises the uncontrived Four Great Vows," the source of the name "uncontrived Four Vows." Note: this formulation belongs to the Tiantai teaching-manual (Chegwan's record), not to Zhiyi's own words; Zhiyi's own exposition is in the *Mohe Zhiguan* (T1911).
+[^4]: *Tiantai Sijiao Yi* (Outline of the Tiantai Fourfold Teaching), recorded by the Korean monk Chegwan, Taishō vol. 46, No. T1931, p. 0780c06. At the second of the ten modes of contemplation, "the genuine raising of the awakening-mind," it expressly marks "upon the wondrous object, one raises the uncontrived Four Great Vows," the source of the name "uncontrived Four Vows." Note: this formulation belongs to the Tiantai teaching-manual (Chegwan's record), not to Zhiyi's own words; Zhiyi's own exposition is in the *Mohe Zhiguan* (T1911).
 
 [^5]: Kieran Setiya, *Midlife: A Philosophical Guide* (Princeton: Princeton University Press, 2017), on the distinction between telic and atelic activity. This paper borrows the distinction to illuminate the Four Vows' atelic character, not to claim a theoretical equivalence between the two.
 
@@ -195,8 +195,8 @@ This section marks four misreadings into which one easily slips (❌ for a swerv
 
 ### I. Primary Buddhist Sources
 
-- *Mohe Zhiguan* (The Great Calming and Contemplation), expounded by Zhiyi (Sui), recorded by Guanding, Taishō vol. 46, No. 1911.
-- *Tiantai Sijiao Yi* (Outline of the Tiantai Fourfold Teaching), recorded by the Korean monk Chegwan, Taishō vol. 46, No. 1931.
+- *Mohe Zhiguan* (The Great Calming and Contemplation), expounded by Zhiyi (Sui), recorded by Guanding, Taishō vol. 46, No. T1911.
+- *Tiantai Sijiao Yi* (Outline of the Tiantai Fourfold Teaching), recorded by the Korean monk Chegwan, Taishō vol. 46, No. T1931.
 
 ### II. Modern Scholarship
 

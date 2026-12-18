@@ -45,7 +45,7 @@ order_in_series: 78
 
 > 由有末那恒起我執，令善等法有漏義成。
 > *(Translator's rendering: "Because there is the manas perpetually generating the grasping at a self, it comes about that wholesome and other dharmas are tainted.")*
-> — *Cheng weishi lun* (T31, No. 1585, p. 0026a06)
+> — *Cheng weishi lun* (T31, No. T1585, p. 0026a06)
 
 ---
 
@@ -85,7 +85,7 @@ Before any of that can be argued, one thing must be set down honestly, for it is
 
 ### II.1 The Vinaya Line: The Precept-Substance as "the Deluded Mind Perfumed by the Formal Act of Receiving, Forming a Wholesome Seed in the Store-Consciousness"
 
-The Round-Teaching school's definition of the precept-substance in its final sense is transmitted in Yuanzhao's *Zichiji*, conveying Daoxuan's *Yeshu* (the Karman-Commentary) — whose own autograph survives as *Manji*-canon X41, No. 0728 (the *Jiyuanji*).[^3] The definitional sentence reads:
+The Round-Teaching school's definition of the precept-substance in its final sense is transmitted in Yuanzhao's *Zichiji*, conveying Daoxuan's *Yeshu* (the Karman-Commentary) — whose own autograph survives as *Manji*-canon X41, No. X0728 (the *Jiyuanji*).[^3] The definitional sentence reads:
 
 > 故《業疏》云：智知境緣，本是心作；不妄緣境，但唯一識；隨緣轉變，有彼有此；欲了妄情，須知妄業；故作法受還熏妄心，於本藏識，成善種子，此戒體也。
 > *(Translator's rendering: "Thus the *Karman-Commentary* says: wisdom knows that objects-and-conditions are originally mind-made; not falsely taking objects as objects, there is only the one consciousness; following conditions it transforms, and there is 'this' and 'that'; wishing to comprehend deluded feeling, one must know deluded karma; therefore the formal act of receiving turns back and perfumes the deluded mind, and within the underlying store-consciousness forms a wholesome seed — this is the precept-substance.")*[^4]
@@ -102,7 +102,7 @@ The phrase "examining the substance-received, it is a seed perfumed into the sto
 
 The wholesome-root seed is held by the store-consciousness, "ceaseless as the mind"; the constructing waves and the held seeds are wholly consciousness, with no separate dharma besides. With this the substance of the precept-substance — a wholesome seed held by the store-consciousness — is established.
 
-One byline matter must be cleared up at once, since it is easily misread. The sentences quoted above are found in *Taishō* vol. 40, No. 1805, and the author of that work, the *Sifenlü xingshichao zizhiji*, is Yuanzhao of Lingzhi (1048–1116) of the Song — *not* Daoxuan. The whole vocabulary of the Round-Teaching seed (a seed perfumed into the store-consciousness; the deluded mind perfumed by the formal act of receiving into a wholesome seed; the true-and-deluded-combined consciousness) comes from Yuanzhao's stratum *transmitting* Daoxuan's *Yeshu* (the Karman-Commentary). When cited, it must be labeled "Yuanzhao's *Zichiji*, transmitting Daoxuan's *Karman-Commentary*," or "Daoxuan's *Yeshu* (X0728 autograph)" — never as the autograph wording of Daoxuan's *Xingshichao* (T1804). For Daoxuan's *Xingshichao* itself contains not one occurrence of "manas," "ālaya," "store-consciousness," or "transformation-of-the-basis"; its seven instances of "seed" all denote *plant-seeds* (used to figure the precept-clauses), and the entire seed-substance vocabulary sits at the *Yeshu* layer.[^7]
+One byline matter must be cleared up at once, since it is easily misread. The sentences quoted above are found in *Taishō* vol. 40, No. T1805, and the author of that work, the *Sifenlü xingshichao zizhiji*, is Yuanzhao of Lingzhi (1048–1116) of the Song — *not* Daoxuan. The whole vocabulary of the Round-Teaching seed (a seed perfumed into the store-consciousness; the deluded mind perfumed by the formal act of receiving into a wholesome seed; the true-and-deluded-combined consciousness) comes from Yuanzhao's stratum *transmitting* Daoxuan's *Yeshu* (the Karman-Commentary). When cited, it must be labeled "Yuanzhao's *Zichiji*, transmitting Daoxuan's *Karman-Commentary*," or "Daoxuan's *Yeshu* (X0728 autograph)" — never as the autograph wording of Daoxuan's *Xingshichao* (T1804). For Daoxuan's *Xingshichao* itself contains not one occurrence of "manas," "ālaya," "store-consciousness," or "transformation-of-the-basis"; its seven instances of "seed" all denote *plant-seeds* (used to figure the precept-clauses), and the entire seed-substance vocabulary sits at the *Yeshu* layer.[^7]
 
 ### II.2 The Backbone of the Whole Paper: Zero Manas, Zero Transformation-of-the-Basis — and a *True-and-Deluded-Combined* Ālaya
 
@@ -268,7 +268,7 @@ This chapter marks the mis-readings most likely to occur, with ❌ (a logical er
 
 **❌ "Daoxuan founded the precept-substance on the *Cheng weishi lun*."** This is the mis-reading the paper most needs to forestall. The Round-Teaching precept-substance corpus contains zero manas and zero transformation-of-the-basis; its ālaya is the true-and-deluded-combined consciousness, not Xuanzang's deluded consciousness; and Newhall has independently determined that Daoxuan's seed-theory derives from the pre-Xuanzang *Awakening of Faith* and the *Dasheng yizhang*. Hence every link between precept-substance and manas, and between precept-substance and the transformation of the basis, is this paper's constructed synthesis — reading Xuanzang Yogācāra into the Round-Teaching seed-theory — and is not Daoxuan's native doctrine. The correct statement is: this paper uses the *Cheng weishi lun*'s machinery as a lens to read the Round-Teaching's seed-fragment.
 
-**❌ "*Taishō* No. 1805 is Daoxuan's book."** The author of No. 1805, the *Sifenlü xingshichao zizhiji*, is Yuanzhao of the Song, not Daoxuan. The whole vocabulary of the Round-Teaching seed comes from Yuanzhao transmitting Daoxuan's *Yeshu* (the Karman-Commentary, X0728); Daoxuan's *Xingshichao* (T1804) itself has zero Yogācāra-ontological vocabulary, its seven instances of "seed" all denoting plant-seeds. Citations must carry the byline "Yuanzhao's *Zichiji*, transmitting Daoxuan's *Yeshu*," and may not be made directly as Daoxuan's *Xingshichao* autograph. (The Round-Teaching's own *ten* meanings of a seed are Yuanzhao's *Jiyuanji* gloss, distinct from Yogācāra's *six* meanings — itself evidence of appropriation, not verbatim import.)
+**❌ "*Taishō* No. 1805 is Daoxuan's book."** The author of No. T1805, the *Sifenlü xingshichao zizhiji*, is Yuanzhao of the Song, not Daoxuan. The whole vocabulary of the Round-Teaching seed comes from Yuanzhao transmitting Daoxuan's *Yeshu* (the Karman-Commentary, X0728); Daoxuan's *Xingshichao* (T1804) itself has zero Yogācāra-ontological vocabulary, its seven instances of "seed" all denoting plant-seeds. Citations must carry the byline "Yuanzhao's *Zichiji*, transmitting Daoxuan's *Yeshu*," and may not be made directly as Daoxuan's *Xingshichao* autograph. (The Round-Teaching's own *ten* meanings of a seed are Yuanzhao's *Jiyuanji* gloss, distinct from Yogācāra's *six* meanings — itself evidence of appropriation, not verbatim import.)
 
 **❌ "Precept-keeping is just the gradual increase of hearing-perfuming, and perfumed to the end it becomes the transformation of the basis."** The perfuming the *Mahāyānasaṃgraha* describes as "gradually perfumed, gradually increasing → the basis transformed" is the *hearing-perfuming*, which the treatise expressly judges to be comprised within the dharma-body and the liberation-body, *not* the ālaya — i.e. supramundane and undefiled. What an ordinary being's precept-keeping forms is a tainted wholesome seed, utterly distinct in substance. The two admit, at most, a formal analogy, and may not be equated. The safest *substantive* bridge between precept and transformation is conscience, which the *Cheng weishi lun* does list as the motive of the "diminishing-the-force-and-augmenting-the-capacity transformation," and which already stands on the tainted-good side of the restraint discipline, committing no undefiled/tainted conflation.
 
@@ -290,47 +290,47 @@ The question of the precept-substance — from early Buddhism, where no such ind
 
 ## Footnotes
 
-[^1]: *Cheng weishi lun* (成唯識論), fascicle 5: "because there is the manas perpetually generating the grasping at a self, it comes about that wholesome and other dharmas are tainted" — the proof-text for a defiled support, establishing the seventh consciousness; *Taishō* vol. 31, No. 1585, p. 0026a06–08. **Read directly as Yogācāra doctrine; its application to the precept-substance is this paper's synthesis (see §II.2).**
+[^1]: *Cheng weishi lun* (成唯識論), fascicle 5: "because there is the manas perpetually generating the grasping at a self, it comes about that wholesome and other dharmas are tainted" — the proof-text for a defiled support, establishing the seventh consciousness; *Taishō* vol. 31, No. T1585, p. 0026a06–08. **Read directly as Yogācāra doctrine; its application to the precept-substance is this paper's synthesis (see §II.2).**
 
-[^2]: *Cheng weishi lun*, fascicle 5, "though by afflictions it draws forth the karma of giving and the rest" — the treatise itself adduces *giving* (施) as an instance of a tainted wholesome dharma; *Taishō* vol. 31, No. 1585, p. 0025c28.
+[^2]: *Cheng weishi lun*, fascicle 5, "though by afflictions it draws forth the karma of giving and the rest" — the treatise itself adduces *giving* (施) as an instance of a tainted wholesome dharma; *Taishō* vol. 31, No. T1585, p. 0025c28.
 
-[^3]: The autograph of the Round-Teaching seed-substance formulae (a seed perfumed into the store-consciousness; the deluded mind perfumed by the formal act of receiving into a wholesome seed; the true-and-deluded-combined consciousness) lies in Daoxuan's *Sifenlü shanbu suiji jiemo shu* (四分律刪補隨機羯磨疏, the *Yeshu* / Karman-Commentary), extant as *Manji* canon vol. 41, No. 0728 (*Sifenlü shanbu suiji jiemo shu jiyuan ji* — Daoxuan's commentary with Yuanzhao's *Jiyuan ji* sub-commentary).
+[^3]: The autograph of the Round-Teaching seed-substance formulae (a seed perfumed into the store-consciousness; the deluded mind perfumed by the formal act of receiving into a wholesome seed; the true-and-deluded-combined consciousness) lies in Daoxuan's *Sifenlü shanbu suiji jiemo shu* (四分律刪補隨機羯磨疏, the *Yeshu* / Karman-Commentary), extant as *Manji* canon vol. 41, No. X0728 (*Sifenlü shanbu suiji jiemo shu jiyuan ji* — Daoxuan's commentary with Yuanzhao's *Jiyuan ji* sub-commentary).
 
-[^4]: Yuanzhao's *Sifenlü xingshichao zizhiji* (四分律行事鈔資持記, *Zichiji*) transmitting Daoxuan's *Yeshu*; *Taishō* vol. 40, No. 1805, p. 0270b01–05. The seed-substance definition, collated against CBETA. **Byline: Yuanzhao's *Zichiji* transmitting Daoxuan's *Yeshu* — not Daoxuan's *Xingshichao* autograph.**
+[^4]: Yuanzhao's *Sifenlü xingshichao zizhiji* (四分律行事鈔資持記, *Zichiji*) transmitting Daoxuan's *Yeshu*; *Taishō* vol. 40, No. T1805, p. 0270b01–05. The seed-substance definition, collated against CBETA. **Byline: Yuanzhao's *Zichiji* transmitting Daoxuan's *Yeshu* — not Daoxuan's *Xingshichao* autograph.**
 
-[^5]: Yuanzhao's *Zichiji*, transmitting the Round-Teaching school of the *Yeshu*'s three-school judgment; *Taishō* vol. 40, No. 1805, p. 0157c02–06.
+[^5]: Yuanzhao's *Zichiji*, transmitting the Round-Teaching school of the *Yeshu*'s three-school judgment; *Taishō* vol. 40, No. T1805, p. 0157c02–06.
 
-[^6]: Yuanzhao's *Zichiji*, illustrating the Round substance and citing the *Laṅkāvatāra*'s ocean-and-waves simile; *Taishō* vol. 40, No. 1805, p. 0270a22–28.
+[^6]: Yuanzhao's *Zichiji*, illustrating the Round substance and citing the *Laṅkāvatāra*'s ocean-and-waves simile; *Taishō* vol. 40, No. T1805, p. 0270a22–28.
 
-[^7]: On the byline reality: the author of T40, No. 1805 is Yuanzhao of Lingzhi (1048–1116) of the Song; Daoxuan's *Xingshichao* is *Taishō* vol. 40, No. 1804. Full-text search confirms zero occurrences of "manas" and "transformation-of-the-basis" across T1804, T1805, and X0728; the seven instances of "seed" in T1804 all denote plant-seeds (figuring the precept-clauses).
+[^7]: On the byline reality: the author of T40, No. T1805 is Yuanzhao of Lingzhi (1048–1116) of the Song; Daoxuan's *Xingshichao* is *Taishō* vol. 40, No. T1804. Full-text search confirms zero occurrences of "manas" and "transformation-of-the-basis" across T1804, T1805, and X0728; the seven instances of "seed" in T1804 all denote plant-seeds (figuring the precept-clauses).
 
-[^8]: Yuanzhao's *Jiyuan ji* autograph, clarifying that the store-consciousness on which the Round-Teaching relies is the *Awakening of Faith*–lineage true-and-deluded-combined consciousness, and naming the seventh consciousness by functional office (conveyer, defiled); *Manji* canon vol. 41, No. 0728, p. 0257a06–23. The philological lever; corroborated by Newhall (2017).
+[^8]: Yuanzhao's *Jiyuan ji* autograph, clarifying that the store-consciousness on which the Round-Teaching relies is the *Awakening of Faith*–lineage true-and-deluded-combined consciousness, and naming the seventh consciousness by functional office (conveyer, defiled); *Manji* canon vol. 41, No. X0728, p. 0257a06–23. The philological lever; corroborated by Newhall (2017).
 
-[^9]: *Cheng weishi lun*, fascicle 2, the definition of a seed, "the differentiated capacity, within the root consciousness, that directly produces its own fruit"; *Taishō* vol. 31, No. 1585, p. 0008a05–07.
+[^9]: *Cheng weishi lun*, fascicle 2, the definition of a seed, "the differentiated capacity, within the root consciousness, that directly produces its own fruit"; *Taishō* vol. 31, No. T1585, p. 0008a05–07.
 
-[^10]: *Cheng weishi lun*, fascicle 2, the six meanings of a seed (momentary cessation / co-existence with fruit / continuous flow / determinacy of nature / dependence on conditions / producing its own fruit), closing "only the differentiated capacity within the root consciousness fulfils these six and is a seed, not the rest"; *Taishō* vol. 31, No. 1585, p. 0009b07–c01. The original verse of the six meanings is in the *Mahāyānasaṃgraha*, No. 1594, p. 0135a23–26.
+[^10]: *Cheng weishi lun*, fascicle 2, the six meanings of a seed (momentary cessation / co-existence with fruit / continuous flow / determinacy of nature / dependence on conditions / producing its own fruit), closing "only the differentiated capacity within the root consciousness fulfils these six and is a seed, not the rest"; *Taishō* vol. 31, No. T1585, p. 0009b07–c01. The original verse of the six meanings is in the *Mahāyānasaṃgraha*, No. T1594, p. 0135a23–26.
 
-[^11]: *Cheng weishi lun*, fascicle 2, Dharmapāla's two classes, "the arisen / seeds formed by habituation"; *Taishō* vol. 31, No. 1585, p. 0008c01–03.
+[^11]: *Cheng weishi lun*, fascicle 2, Dharmapāla's two classes, "the arisen / seeds formed by habituation"; *Taishō* vol. 31, No. T1585, p. 0008c01–03.
 
-[^12]: *Cheng weishi lun*, fascicle 2, the four marks of the perfumable, "only the maturation consciousness possesses these four marks and can be the perfumable"; *Taishō* vol. 31, No. 1585, p. 0009c07–18. The four marks of the perfumer are in the same fascicle, p. 0009c19–0010a02.
+[^12]: *Cheng weishi lun*, fascicle 2, the four marks of the perfumable, "only the maturation consciousness possesses these four marks and can be the perfumable"; *Taishō* vol. 31, No. T1585, p. 0009c07–18. The four marks of the perfumer are in the same fascicle, p. 0009c19–0010a02.
 
-[^13]: *Mahāyānasaṃgraha* (攝大乘論本), the sesame-and-flower simile of perfuming (perfumer and perfumable arising and ceasing together); composed by Asaṅga, trans. Xuanzang of the Tang; *Taishō* vol. 31, No. 1594, p. 0134c04–10.
+[^13]: *Mahāyānasaṃgraha* (攝大乘論本), the sesame-and-flower simile of perfuming (perfumer and perfumable arising and ceasing together); composed by Asaṅga, trans. Xuanzang of the Tang; *Taishō* vol. 31, No. T1594, p. 0134c04–10.
 
-[^14]: Yuanzhao's *Jiyuan ji* cites the *Saṃyukta-abhidharma-hṛdaya*: "Devadatta, committing a deed of immediate retribution, destroyed the wholesome seed and entered the Avīci hell" — adduced to show keeping-and-transgressing as the seed's increase-and-diminishment; *Manji* canon vol. 41, No. 0728, p. 0258c. The Round-Teaching has its own *ten* meanings of a seed (from "arising from the assembly of conditions" … to "producing manifold issue"), same work, p. 0258b; these ten overlap with but differ from Yogācāra's six (e.g. "abiding nature ever-present" near "continuous flow," "successive continuity" near "producing its own fruit," "arising from conditions" near "dependence on conditions") — internal evidence that the Round-Teaching *appropriates* the Yogācāra seed-model rather than importing it verbatim.
+[^14]: Yuanzhao's *Jiyuan ji* cites the *Saṃyukta-abhidharma-hṛdaya*: "Devadatta, committing a deed of immediate retribution, destroyed the wholesome seed and entered the Avīci hell" — adduced to show keeping-and-transgressing as the seed's increase-and-diminishment; *Manji* canon vol. 41, No. X0728, p. 0258c. The Round-Teaching has its own *ten* meanings of a seed (from "arising from the assembly of conditions" … to "producing manifold issue"), same work, p. 0258b; these ten overlap with but differ from Yogācāra's six (e.g. "abiding nature ever-present" near "continuous flow," "successive continuity" near "producing its own fruit," "arising from conditions" near "dependence on conditions") — internal evidence that the Round-Teaching *appropriates* the Yogācāra seed-model rather than importing it verbatim.
 
-[^15]: *Triṃśikā* (唯識三十論頌, *Thirty Verses on Consciousness-Only*), the definition of the manas (verses 5–7); composed by Vasubandhu, trans. Xuanzang of the Tang; *Taishō* vol. 31, No. 1586, p. 0060b10–15.
+[^15]: *Triṃśikā* (唯識三十論頌, *Thirty Verses on Consciousness-Only*), the definition of the manas (verses 5–7); composed by Vasubandhu, trans. Xuanzang of the Tang; *Taishō* vol. 31, No. T1586, p. 0060b10–15.
 
-[^16]: *Cheng weishi lun*, fascicle 5, the verse on the afflicted mind, "while this mind is not yet extinguished, the bondage of consciousness is never undone"; *Taishō* vol. 31, No. 1585, p. 0025c18–19.
+[^16]: *Cheng weishi lun*, fascicle 5, the verse on the afflicted mind, "while this mind is not yet extinguished, the bondage of consciousness is never undone"; *Taishō* vol. 31, No. T1585, p. 0025c18–19.
 
-[^17]: *Cheng weishi lun*, fascicle 9, the definition of the transformation of the basis, "by transforming the afflictions one attains great nirvāṇa; by transforming the cognitive obstruction one realizes unsurpassed awakening"; *Taishō* vol. 31, No. 1585, p. 0051a06–08.
+[^17]: *Cheng weishi lun*, fascicle 9, the definition of the transformation of the basis, "by transforming the afflictions one attains great nirvāṇa; by transforming the cognitive obstruction one realizes unsurpassed awakening"; *Taishō* vol. 31, No. T1585, p. 0051a06–08.
 
-[^18]: *Cheng weishi lun*, fascicle 4, the manas's content-flip before and after the transformation (the grasped mark of a self → the mark of no-self); *Taishō* vol. 31, No. 1585, p. 0022a21–23. The turning of consciousness into the wisdom of equality is in fascicle 10, p. 0056a17–18.
+[^18]: *Cheng weishi lun*, fascicle 4, the manas's content-flip before and after the transformation (the grasped mark of a self → the mark of no-self); *Taishō* vol. 31, No. T1585, p. 0022a21–23. The turning of consciousness into the wisdom of equality is in fascicle 10, p. 0056a17–18.
 
-[^19]: *Cheng weishi lun*, fascicle 5, "no tainted path can subdue [them]; the noble path of the three vehicles has the power to subdue them — for the genuine insight of no-self runs counter to the grasping at a self"; *Taishō* vol. 31, No. 1585, p. 0023c24–25. That the manas's afflictions are innate, not severed by the path of seeing, and are cut suddenly at the adamantine samādhi, is in the same fascicle, p. 0024a01–05.
+[^19]: *Cheng weishi lun*, fascicle 5, "no tainted path can subdue [them]; the noble path of the three vehicles has the power to subdue them — for the genuine insight of no-self runs counter to the grasping at a self"; *Taishō* vol. 31, No. T1585, p. 0023c24–25. That the manas's afflictions are innate, not severed by the path of seeing, and are cut suddenly at the adamantine samādhi, is in the same fascicle, p. 0024a01–05.
 
-[^20]: *Mahāyānasaṃgraha*, the hearing-perfuming "gradually increasing through low, middle, high grades … the basis transformed," with the express judgment that it is "comprised within the dharma-body and the liberation-body" and "not the ālaya"; *Taishō* vol. 31, No. 1594, p. 0136c21–22. The substance is supramundane and undefiled — *not* the tainted precept-seed (see §III.3 and §V).
+[^20]: *Mahāyānasaṃgraha*, the hearing-perfuming "gradually increasing through low, middle, high grades … the basis transformed," with the express judgment that it is "comprised within the dharma-body and the liberation-body" and "not the ālaya"; *Taishō* vol. 31, No. T1594, p. 0136c21–22. The substance is supramundane and undefiled — *not* the tainted precept-seed (see §III.3 and §V).
 
-[^21]: *Cheng weishi lun*, fascicle 10, the first of the six transformations of the basis, the "diminishing-the-force-and-augmenting-the-capacity transformation," with cultivated resolve and conscience-and-shame as its motive; *Taishō* vol. 31, No. 1585, p. 0054c02–05. The *Mahāyānasaṃgraha* makes "having a sense of shame" the motive of the first-stage transformation, No. 1594, p. 0148c19.
+[^21]: *Cheng weishi lun*, fascicle 10, the first of the six transformations of the basis, the "diminishing-the-force-and-augmenting-the-capacity transformation," with cultivated resolve and conscience-and-shame as its motive; *Taishō* vol. 31, No. T1585, p. 0054c02–05. The *Mahāyānasaṃgraha* makes "having a sense of shame" the motive of the first-stage transformation, No. T1594, p. 0148c19.
 
 [^22]: Lusthaus, Dan. *Buddhist Phenomenology: A Philosophical Investigation of Yogācāra Buddhism and the Ch'eng Wei-shih lun*. London/New York: RoutledgeCurzon, 2002. Engaged here through paraphrase and page-reference citation only; not quoted verbatim.
 
@@ -348,13 +348,13 @@ The question of the precept-substance — from early Buddhism, where no such ind
 
 ### Primary Buddhist Sources
 
-- *Cheng weishi lun* (成唯識論, *Demonstration of Consciousness-Only*); composed by Dharmapāla and others, trans. Xuanzang of the Tang; *Taishō* vol. 31, No. 1585. (The definition and six meanings of a seed; the four marks of perfumer and perfumable; the manas rendering wholesome dharmas tainted; the transformation of the basis and its six modes; conscience-and-shame as the diminishing-and-augmenting motive.)
-- *Triṃśikā* (唯識三十論頌, *Thirty Verses on Consciousness-Only*); composed by Vasubandhu, trans. Xuanzang of the Tang; *Taishō* vol. 31, No. 1586. (The manas verses, 5–7.)
-- *Mahāyānasaṃgraha* (攝大乘論本); composed by Asaṅga, trans. Xuanzang of the Tang; *Taishō* vol. 31, No. 1594. (The original verse of the six meanings of a seed; the sesame-perfuming simile; the hearing-perfuming and the transformation of the basis.)
-- *Mahāyānasaṃgraha* (攝大乘論); composed by Asaṅga, trans. Paramārtha of the Chen; *Taishō* vol. 31, No. 1593. (Paramārtha/Xuanzang translation comparison.)
-- *Sifenlü xingshichao zizhiji* (四分律行事鈔資持記, *Zichiji*); by Yuanzhao (Lingzhi, 1048–1116) of the Song; *Taishō* vol. 40, No. 1805. (Transmits Daoxuan's *Yeshu*: the seed-substance definition, the three-school judgment's Round-Teaching verdict, the *Laṅkāvatāra* ocean-and-waves simile; *not* Daoxuan's autograph.)
-- *Sifenlü shanfan buque xingshichao* (四分律刪繁補闕行事鈔); by Daoxuan of the Tang; *Taishō* vol. 40, No. 1804. (Daoxuan's autograph; contains no manas, ālaya, store-consciousness, or transformation-of-the-basis — its seven "seeds" are plant-seeds.)
-- *Sifenlü shanbu suiji jiemo shu jiyuan ji* (四分律刪補隨機羯磨疏濟緣記, the *Yeshu* with Yuanzhao's *Jiyuan ji*); commentary by Daoxuan of the Tang, sub-commentary by Yuanzhao of the Song; *Manji* canon vol. 41, No. 0728. (The true witness to Daoxuan's *Yeshu*: the seed-substance definition, the ten meanings of a seed, the true-and-deluded-combined ālaya and its functional eight-consciousness offices, the ultimate basis of the non-acting perfuming mechanism.)
+- *Cheng weishi lun* (成唯識論, *Demonstration of Consciousness-Only*); composed by Dharmapāla and others, trans. Xuanzang of the Tang; *Taishō* vol. 31, No. T1585. (The definition and six meanings of a seed; the four marks of perfumer and perfumable; the manas rendering wholesome dharmas tainted; the transformation of the basis and its six modes; conscience-and-shame as the diminishing-and-augmenting motive.)
+- *Triṃśikā* (唯識三十論頌, *Thirty Verses on Consciousness-Only*); composed by Vasubandhu, trans. Xuanzang of the Tang; *Taishō* vol. 31, No. T1586. (The manas verses, 5–7.)
+- *Mahāyānasaṃgraha* (攝大乘論本); composed by Asaṅga, trans. Xuanzang of the Tang; *Taishō* vol. 31, No. T1594. (The original verse of the six meanings of a seed; the sesame-perfuming simile; the hearing-perfuming and the transformation of the basis.)
+- *Mahāyānasaṃgraha* (攝大乘論); composed by Asaṅga, trans. Paramārtha of the Chen; *Taishō* vol. 31, No. T1593. (Paramārtha/Xuanzang translation comparison.)
+- *Sifenlü xingshichao zizhiji* (四分律行事鈔資持記, *Zichiji*); by Yuanzhao (Lingzhi, 1048–1116) of the Song; *Taishō* vol. 40, No. T1805. (Transmits Daoxuan's *Yeshu*: the seed-substance definition, the three-school judgment's Round-Teaching verdict, the *Laṅkāvatāra* ocean-and-waves simile; *not* Daoxuan's autograph.)
+- *Sifenlü shanfan buque xingshichao* (四分律刪繁補闕行事鈔); by Daoxuan of the Tang; *Taishō* vol. 40, No. T1804. (Daoxuan's autograph; contains no manas, ālaya, store-consciousness, or transformation-of-the-basis — its seven "seeds" are plant-seeds.)
+- *Sifenlü shanbu suiji jiemo shu jiyuan ji* (四分律刪補隨機羯磨疏濟緣記, the *Yeshu* with Yuanzhao's *Jiyuan ji*); commentary by Daoxuan of the Tang, sub-commentary by Yuanzhao of the Song; *Manji* canon vol. 41, No. X0728. (The true witness to Daoxuan's *Yeshu*: the seed-substance definition, the ten meanings of a seed, the true-and-deluded-combined ālaya and its functional eight-consciousness offices, the ultimate basis of the non-acting perfuming mechanism.)
 
 ### Modern Scholarship
 
@@ -368,13 +368,13 @@ The question of the precept-substance — from early Buddhism, where no such ind
 
 | Short title | Full title | Author / Translator | *Taishō* / *Manji* |
 |------|------|---------|------------------|
-| *Cheng weishi lun* | 成唯識論 | Dharmapāla et al.; trans. Xuanzang, Tang | T31, No. 1585 |
-| *Triṃśikā* | 唯識三十論頌 | Vasubandhu; trans. Xuanzang, Tang | T31, No. 1586 |
-| *Mahāyānasaṃgraha* (Xuanzang) | 攝大乘論本 | Asaṅga; trans. Xuanzang, Tang | T31, No. 1594 |
-| *Mahāyānasaṃgraha* (Paramārtha) | 攝大乘論 | Asaṅga; trans. Paramārtha, Chen | T31, No. 1593 |
-| *Zichiji* | 四分律行事鈔資持記 | Yuanzhao, Song | T40, No. 1805 |
-| *Xingshichao* | 四分律刪繁補闕行事鈔 | Daoxuan, Tang | T40, No. 1804 |
-| *Yeshu (Jiyuan ji)* | 四分律刪補隨機羯磨疏濟緣記 | Daoxuan (Yuanzhao sub-comm.) | X41, No. 0728 |
+| *Cheng weishi lun* | 成唯識論 | Dharmapāla et al.; trans. Xuanzang, Tang | T31, No. T1585 |
+| *Triṃśikā* | 唯識三十論頌 | Vasubandhu; trans. Xuanzang, Tang | T31, No. T1586 |
+| *Mahāyānasaṃgraha* (Xuanzang) | 攝大乘論本 | Asaṅga; trans. Xuanzang, Tang | T31, No. T1594 |
+| *Mahāyānasaṃgraha* (Paramārtha) | 攝大乘論 | Asaṅga; trans. Paramārtha, Chen | T31, No. T1593 |
+| *Zichiji* | 四分律行事鈔資持記 | Yuanzhao, Song | T40, No. T1805 |
+| *Xingshichao* | 四分律刪繁補闕行事鈔 | Daoxuan, Tang | T40, No. T1804 |
+| *Yeshu (Jiyuan ji)* | 四分律刪補隨機羯磨疏濟緣記 | Daoxuan (Yuanzhao sub-comm.) | X41, No. X0728 |
 
 ---
 
@@ -393,7 +393,7 @@ The question of the precept-substance — from early Buddhism, where no such ind
 ### Cross-paper recurring anchors
 
 - "No Pāli/root precedent for the East-Asian innovation" — here sharpened to "the seed-substance synthesis is a Chinese appropriation of Yogācāra, openly constructed."
-- The zero-hit full-text search as an attribution tool, joined to the constructed-synthesis own-it discipline (new in this paper), continues the CBETA-byline-verification and plan-correction lineage (P14; P15 on *Taishō* No. 1811 ≠ No. 1812; P16 on Daoxuan ≠ material-substance and T1805 = Yuanzhao; P17 on the framework = Daoxuan via X0728).
+- The zero-hit full-text search as an attribution tool, joined to the constructed-synthesis own-it discipline (new in this paper), continues the CBETA-byline-verification and plan-correction lineage (P14; P15 on *Taishō* No. T1811 ≠ No. T1812; P16 on Daoxuan ≠ material-substance and T1805 = Yuanzhao; P17 on the framework = Daoxuan via X0728).
 
 ### Cross-volume polyphonic anchors
 

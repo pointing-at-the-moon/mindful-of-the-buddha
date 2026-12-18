@@ -95,7 +95,7 @@ The question itself presupposes that Amitābha's buddha-field is reachable by so
 
 ### 2.2 The *Akṣobhyavyūha*: The Akṣobhya Line
 
-*Ā-chù fó guó jīng* 阿閦佛國經 (*Akṣobhyavyūha-sūtra*), translated by Lokakṣema in the Later Han, two fascicles, *Taishō* vol. 11 no. 313 (in the *Ratnakūṭa* division). Same translator as T0418, roughly the same period; both Zürcher and Nattier accept this sūtra as a core text of the Lokakṣema corpus.[^4]
+*Ā-chù fó guó jīng* 阿閦佛國經 (*Akṣobhyavyūha-sūtra*), translated by Lokakṣema in the Later Han, two fascicles, *Taishō* vol. 11 no. T0313 (in the *Ratnakūṭa* division). Same translator as T0418, roughly the same period; both Zürcher and Nattier accept this sūtra as a core text of the Lokakṣema corpus.[^4]
 
 **Narrative structure.** In a past age, a thousand buddha-fields to the east, there was a world called Abhirati (*妙喜* "Marvelous Joy"), whose buddha was the Tathāgata Mahānetra (*Dà-mù rúlái* 大目如來). A *bhikṣu* in Mahānetra's presence made vows—the first of which, and every subsequent one, was a chain of "from now until I attain perfect awakening, if I ever…" undertakings:
 
@@ -109,7 +109,7 @@ The question itself presupposes that Amitābha's buddha-field is reachable by so
 
 ### 2.3 The *Wúliàng qīngjìng píngděng jué jīng*: The Early Amitābha Line
 
-*Fó shuō wúliàng qīngjìng píngděng jué jīng* 佛說無量清淨平等覺經, traditionally attributed to Lokakṣema, four fascicles, *Taishō* vol. 12 no. 361 (*Ratnakūṭa* division). The translator attribution has been contested in modern scholarship (Harrison 1987 and Nattier 2008 have variously suggested Zhi Qian or joint translation); this paper does not enter the philological debate and adopts only the minimal consensus: *this sūtra belongs to the early Chinese Sukhāvatīvyūha translations produced in the Luoyang-to-Jianye workshops of the late second through early third centuries, with a translation date approximately contemporary with or slightly later than T0418*.[^6] It runs roughly parallel to T0313.
+*Fó shuō wúliàng qīngjìng píngděng jué jīng* 佛說無量清淨平等覺經, traditionally attributed to Lokakṣema, four fascicles, *Taishō* vol. 12 no. T0361 (*Ratnakūṭa* division). The translator attribution has been contested in modern scholarship (Harrison 1987 and Nattier 2008 have variously suggested Zhi Qian or joint translation); this paper does not enter the philological debate and adopts only the minimal consensus: *this sūtra belongs to the early Chinese Sukhāvatīvyūha translations produced in the Luoyang-to-Jianye workshops of the late second through early third centuries, with a translation date approximately contemporary with or slightly later than T0418*.[^6] It runs roughly parallel to T0313.
 
 **Narrative structure.** In a past age there was a buddha named *Shìráo-wáng* 世饒王 (*Lokeśvararāja*—the standard T0360 correspondence is *Shìzìzàiwáng* 世自在王). A king, having heard his teaching, left home as a *bhikṣu* with the name *Tánmójiāliú* (an early Chinese transliteration of *Dharmākara*; the same figure is also called *Fǎbǎozàng* 法寶藏, "Dharma-Treasury," in the sūtra's later sections). The bodhisattva Dharma-Treasury makes a key request to Lokeśvararāja:
 
@@ -133,7 +133,7 @@ T0361's 24-vow system is shorter than T0360's 48-vow system, but the architectur
 
 ### 2.4 The Zhi Qian Recension
 
-*Fó shuō Āmítuó sānyé sānfó sàlóu fó tán guòdù réndào jīng* 佛說阿彌陀三耶三佛薩樓佛檀過度人道經, translated in the Wu kingdom by the Yuezhi lay translator Zhi Qian 支謙, two fascicles, *Taishō* vol. 12 no. 362, dating to approximately the early third century. It is another Chinese translation from the same *Sukhāvatīvyūha* text-family as T0361. The narrative structure runs closely parallel; Ānanda's question is almost word-for-word shared with T0361:
+*Fó shuō Āmítuó sānyé sānfó sàlóu fó tán guòdù réndào jīng* 佛說阿彌陀三耶三佛薩樓佛檀過度人道經, translated in the Wu kingdom by the Yuezhi lay translator Zhi Qian 支謙, two fascicles, *Taishō* vol. 12 no. T0362, dating to approximately the early third century. It is another Chinese translation from the same *Sukhāvatīvyūha* text-family as T0361. The narrative structure runs closely parallel; Ānanda's question is almost word-for-word shared with T0361:
 
 > "The Buddha must now be recollecting, alone, the buddhas already past, the buddhas yet to come, and the buddhas now present in the buddha-lands of the other quarters."[^10]
 
@@ -300,11 +300,11 @@ A structural completion of buddha-field ontology has taken place. In Luoyang in 
 
 [^3]: T0418 fascicle 1, *Wèn shì pǐn* 問事品 chapter 1. A line within the long passage of bodhisattva-virtues addressed by Bhadrapāla. The phrase *zhuāngyán zhū guótǔ* 莊嚴諸國土 ("adorning the buddha-lands") later becomes the standard verb-object locution in Chinese Buddhist tradition for the purification of the buddha-field; its early appearance is already attested in T0418.
 
-[^4]: *Ā-chù fó guó jīng* (*Akṣobhyavyūha-sūtra*), translated by Lokakṣema in the Later Han, *Taishō* vol. 11, no. 313, two fascicles (in the *Ratnakūṭa* division). Zürcher, *The Buddhist Conquest of China* (Leiden: Brill, 2007, orig. 1959), and Nattier, *A Guide to the Earliest Chinese Buddhist Translations* (Tokyo: IRIAB, 2008), both list this sūtra as a core text of the Lokakṣema corpus. Chapter 1, *Fāyì shòuhuì pǐn* 發意受慧品. The Chinese title renders the name on two registers: "Akṣobhya" (*Ā-chù*) transliterates *Akṣobhya* ("unshakable"), and "buddha-field" (*fó guó*) translates *buddha-kṣetra*.
+[^4]: *Ā-chù fó guó jīng* (*Akṣobhyavyūha-sūtra*), translated by Lokakṣema in the Later Han, *Taishō* vol. 11, no. T0313, two fascicles (in the *Ratnakūṭa* division). Zürcher, *The Buddhist Conquest of China* (Leiden: Brill, 2007, orig. 1959), and Nattier, *A Guide to the Earliest Chinese Buddhist Translations* (Tokyo: IRIAB, 2008), both list this sūtra as a core text of the Lokakṣema corpus. Chapter 1, *Fāyì shòuhuì pǐn* 發意受慧品. The Chinese title renders the name on two registers: "Akṣobhya" (*Ā-chù*) transliterates *Akṣobhya* ("unshakable"), and "buddha-field" (*fó guó*) translates *buddha-kṣetra*.
 
 [^5]: T0313, fascicle 1, *Fāyì shòuhuì pǐn* chapter 1. This passage is the first vow (the vow of non-anger) made by the bodhisattva Akṣobhya—at that time still a *bhikṣu*—in the presence of the Tathāgata Mahānetra. "*Sàyún ruò*" 薩芸若 transliterates *sarvajñā* (omniscience). "*Sēngnà sēngniè*" 僧那僧涅 (*saṃnāha-saṃnaddha*) is the metaphor of the armor of vows donned by the bodhisattva; it is a typical term for the early Mahāyāna bodhisattva's initial resolve.
 
-[^6]: *Fó shuō wúliàng qīngjìng píngděng jué jīng*, currently ascribed in the received tradition to Lokakṣema (Later Han), *Taishō* vol. 12, no. 361, four fascicles (in the *Ratnakūṭa* division). Modern scholarship has contested the translator attribution: Paul Harrison, "Who Gets to Ride in the Great Vehicle? Self-Image and Identity Among the Followers of the Early Mahāyāna," *Journal of the International Association of Buddhist Studies* 10.1 (1987): 67–89, and Nattier 2008, have both suggested either Zhi Qian rather than Lokakṣema or joint translation as the actual origin. Paul Harrison, "Women in the Pure Land: Some Reflections on the Textual Sources," *Journal of Indian Philosophy* 26 (1998): 553–572, contains related discussion. This chapter does not enter the philological argument and relies only on the consensus minimum: the range of translation date (late second through early third century) and the translation milieu (the Lokakṣema workshop at Luoyang and its immediate successors). Within that range no major scholarly disagreement obtains.
+[^6]: *Fó shuō wúliàng qīngjìng píngděng jué jīng*, currently ascribed in the received tradition to Lokakṣema (Later Han), *Taishō* vol. 12, no. T0361, four fascicles (in the *Ratnakūṭa* division). Modern scholarship has contested the translator attribution: Paul Harrison, "Who Gets to Ride in the Great Vehicle? Self-Image and Identity Among the Followers of the Early Mahāyāna," *Journal of the International Association of Buddhist Studies* 10.1 (1987): 67–89, and Nattier 2008, have both suggested either Zhi Qian rather than Lokakṣema or joint translation as the actual origin. Paul Harrison, "Women in the Pure Land: Some Reflections on the Textual Sources," *Journal of Indian Philosophy* 26 (1998): 553–572, contains related discussion. This chapter does not enter the philological argument and relies only on the consensus minimum: the range of translation date (late second through early third century) and the translation milieu (the Lokakṣema workshop at Luoyang and its immediate successors). Within that range no major scholarly disagreement obtains.
 
 [^7]: T0361, fascicle 1. Dharma-Treasury (*Fǎbǎozàng* 法寶藏, an early Chinese form of *Dharmākara*, also given as *Tánmójiāliú* 曇摩迦留) makes this request of the buddha Lokeśvararāja (*Shìráo-wáng* 世饒王; later rendered in T0360 as *Shìzìzàiwáng* 世自在王). T0362 (Zhi Qian) contains a structurally parallel request; T0360 develops it into a longer dialogic passage; the Sanskrit *Sukhāvatīvyūha* has the corresponding scene.
 
@@ -324,14 +324,14 @@ A structural completion of buddha-field ontology has taken place. In Luoyang in 
 
 **Chinese canonical translations (*Taishō Tripiṭaka*)**
 
-- *Bānzhōu sānmèi jīng* 般舟三昧經 (three fascicles), translated by Lokakṣema in the Later Han (179 CE, Luoyang). *Taishō* vol. 13, no. 418. P06 primary source; here cited as the destination-grammar baseline.
-- *Ā-chù fó guó jīng* 阿閦佛國經 (*Akṣobhyavyūha-sūtra*), translated by Lokakṣema in the Later Han. *Taishō* vol. 11, no. 313, two fascicles. **Primary source of this chapter (Akṣobhya line).**
-- *Fó shuō wúliàng qīngjìng píngděng jué jīng* 佛說無量清淨平等覺經, translated by Lokakṣema in the Later Han (attribution contested; see note [^6]). *Taishō* vol. 12, no. 361, four fascicles. **Primary source of this chapter (early Amitābha line).**
-- *Fó shuō Āmítuó sānyé sānfó sàlóu fó tán guòdù réndào jīng* 佛說阿彌陀三耶三佛薩樓佛檀過度人道經, translated by Zhi Qian in the Wu kingdom. *Taishō* vol. 12, no. 362, two fascicles. Recension witness for T0361.
-- *Wúliàng shòu jīng* 無量壽經 (the *Larger Sukhāvatīvyūha*), traditionally ascribed to Saṅghavarman of the Cao-Wei (attribution contested). *Taishō* vol. 12, no. 360. Cross-referenced here to Part IV.
-- *Guān wúliàng shòu jīng* 觀無量壽經 (*Contemplation Sūtra*), translated by Kālayaśas in the Liu-Song. *Taishō* vol. 12, no. 365. See Part IV.
-- *Āmítuó jīng* 阿彌陀經 (the *Shorter Sukhāvatīvyūha*), translated by Kumārajīva in the Later Qin. *Taishō* vol. 12, no. 366. See Part IV.
-- *Sìshí'èr zhāng jīng* 四十二章經, *Taishō* vol. 17, no. 784. P05 primary source; cited here as the register-inheritance background.
+- *Bānzhōu sānmèi jīng* 般舟三昧經 (three fascicles), translated by Lokakṣema in the Later Han (179 CE, Luoyang). *Taishō* vol. 13, no. T0418. P06 primary source; here cited as the destination-grammar baseline.
+- *Ā-chù fó guó jīng* 阿閦佛國經 (*Akṣobhyavyūha-sūtra*), translated by Lokakṣema in the Later Han. *Taishō* vol. 11, no. T0313, two fascicles. **Primary source of this chapter (Akṣobhya line).**
+- *Fó shuō wúliàng qīngjìng píngděng jué jīng* 佛說無量清淨平等覺經, translated by Lokakṣema in the Later Han (attribution contested; see note [^6]). *Taishō* vol. 12, no. T0361, four fascicles. **Primary source of this chapter (early Amitābha line).**
+- *Fó shuō Āmítuó sānyé sānfó sàlóu fó tán guòdù réndào jīng* 佛說阿彌陀三耶三佛薩樓佛檀過度人道經, translated by Zhi Qian in the Wu kingdom. *Taishō* vol. 12, no. T0362, two fascicles. Recension witness for T0361.
+- *Wúliàng shòu jīng* 無量壽經 (the *Larger Sukhāvatīvyūha*), traditionally ascribed to Saṅghavarman of the Cao-Wei (attribution contested). *Taishō* vol. 12, no. T0360. Cross-referenced here to Part IV.
+- *Guān wúliàng shòu jīng* 觀無量壽經 (*Contemplation Sūtra*), translated by Kālayaśas in the Liu-Song. *Taishō* vol. 12, no. T0365. See Part IV.
+- *Āmítuó jīng* 阿彌陀經 (the *Shorter Sukhāvatīvyūha*), translated by Kumārajīva in the Later Qin. *Taishō* vol. 12, no. T0366. See Part IV.
+- *Sìshí'èr zhāng jīng* 四十二章經, *Taishō* vol. 17, no. T0784. P05 primary source; cited here as the register-inheritance background.
 
 **Pāli canonical sources (inherited baseline from Part I)**
 
@@ -353,14 +353,14 @@ A structural completion of buddha-field ontology has taken place. In Luoyang in 
 
 | Abbr. | Full title | Catalogue no. | Translator / author | Use in this paper |
 |---|---|---|---|---|
-| T0418 | *Bānzhōu sānmèi jīng* (three fascicles) | *Taishō* T13 No. 418 | Lokakṣema (Later Han, 179 CE) | P06 primary; §2.1 / §3.1 baseline |
-| T0313 | *Ā-chù fó guó jīng* (*Akṣobhyavyūha*) | *Taishō* T11 No. 313 | Lokakṣema (Later Han) | **Primary source (Akṣobhya line)** |
-| T0361 | *Fó shuō wúliàng qīngjìng píngděng jué jīng* | *Taishō* T12 No. 361 | Lokakṣema (Later Han; attribution contested) | **Primary source (early Amitābha line)** |
-| T0362 | *Fó shuō Āmítuó sānyé sānfó sàlóu fó tán guòdù réndào jīng* | *Taishō* T12 No. 362 | Zhi Qian (Wu) | §2.4 recension witness |
-| T0360 | *Wúliàng shòu jīng* | *Taishō* T12 No. 360 | Trad. Saṅghavarman (Cao-Wei) | See Part IV |
-| T0365 | *Guān wúliàng shòu jīng* | *Taishō* T12 No. 365 | Kālayaśas (Liu-Song) | See Part IV |
-| T0366 | *Āmítuó jīng* | *Taishō* T12 No. 366 | Kumārajīva (Later Qin) | See Part IV |
-| T0784 | *Sìshí'èr zhāng jīng* | *Taishō* T17 No. 784 | Kāśyapa Mātaṅga / Zhu Falan | P05 register background |
+| T0418 | *Bānzhōu sānmèi jīng* (three fascicles) | *Taishō* T13 No. T0418 | Lokakṣema (Later Han, 179 CE) | P06 primary; §2.1 / §3.1 baseline |
+| T0313 | *Ā-chù fó guó jīng* (*Akṣobhyavyūha*) | *Taishō* T11 No. T0313 | Lokakṣema (Later Han) | **Primary source (Akṣobhya line)** |
+| T0361 | *Fó shuō wúliàng qīngjìng píngděng jué jīng* | *Taishō* T12 No. T0361 | Lokakṣema (Later Han; attribution contested) | **Primary source (early Amitābha line)** |
+| T0362 | *Fó shuō Āmítuó sānyé sānfó sàlóu fó tán guòdù réndào jīng* | *Taishō* T12 No. T0362 | Zhi Qian (Wu) | §2.4 recension witness |
+| T0360 | *Wúliàng shòu jīng* | *Taishō* T12 No. T0360 | Trad. Saṅghavarman (Cao-Wei) | See Part IV |
+| T0365 | *Guān wúliàng shòu jīng* | *Taishō* T12 No. T0365 | Kālayaśas (Liu-Song) | See Part IV |
+| T0366 | *Āmítuó jīng* | *Taishō* T12 No. T0366 | Kumārajīva (Later Qin) | See Part IV |
+| T0784 | *Sìshí'èr zhāng jīng* | *Taishō* T17 No. T0784 | Kāśyapa Mātaṅga / Zhu Falan | P05 register background |
 
 ---
 

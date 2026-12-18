@@ -175,21 +175,21 @@ That is, the "exhaustion" spoken of in the sūtra means "continuing unbroken to 
 
 ## Notes
 
-[^1]: *Mahāvaipulya-buddhâvataṃsaka-sūtra* (eighty-fascicle recension), fascicle 34, "Ten Grounds" chapter 26, part 1, Ground of Joy. *Taishō* vol. 10, no. 279, p. 181b.
+[^1]: *Mahāvaipulya-buddhâvataṃsaka-sūtra* (eighty-fascicle recension), fascicle 34, "Ten Grounds" chapter 26, part 1, Ground of Joy. *Taishō* vol. 10, no. T0279, p. 181b.
 
 [^2]: Ibid., p. 182b. The "ten exhaustion clauses" refer to the ten parallel sentences that follow—"should… be exhausted, my vow would be exhausted"—the locus of the tenth vow's "inexhaustible" close (see note 7).
 
-[^3]: *Daśabhūmika-sūtra-śāstra*, fascicle 3, composed by Vasubandhu (Tianqin), trans. Bodhiruci et al. (Later Wei). *Taishō* vol. 26, no. 1522, p. 138b.
+[^3]: *Daśabhūmika-sūtra-śāstra*, fascicle 3, composed by Vasubandhu (Tianqin), trans. Bodhiruci et al. (Later Wei). *Taishō* vol. 26, no. T1522, p. 138b.
 
 [^4]: Ibid., p. 141a.
 
-[^5]: *Commentary on the Mahāvaipulya-buddhâvataṃsaka-sūtra*, fascicle 34, by Chengguan (Tang). *Taishō* vol. 35, no. 1735, p. 761b.
+[^5]: *Commentary on the Mahāvaipulya-buddhâvataṃsaka-sūtra*, fascicle 34, by Chengguan (Tang). *Taishō* vol. 35, no. T1735, p. 761b.
 
 [^6]: Ibid., p. 764d. Here Chengguan establishes the ten vows of the Ground of Joy as the master-thread of every buddha-vow, holding that Bhaiṣajyaguru's twelve vows can be subsumed under the vow to attain perfect awakening, and Amitābha's forty-eight vows under the vow to purify buddha-lands.
 
-[^7]: *Mahāvaipulya-buddhâvataṃsaka-sūtra* (eighty-fascicle recension), fascicle 34. *Taishō* vol. 10, no. 279, p. 182b. The quotation here is an abbreviated form of the conditional; its full parallel runs through ten clauses covering the world, the realm of empty space, the Dharma-realm, the realm of nirvāṇa, the realm of buddhas' appearing, the realm of tathāgata-wisdom, the realm of mind's objects, the realm of the objects entered by buddha-wisdom, and the realm of the turning of the world, the turning of the Dharma, and the turning of wisdom—each running "should… be exhausted, my vow would be exhausted; but because… cannot be exhausted, the wholesome root of this great vow has no exhaustion." The sixty-fascicle recension, fascicle 23 (*Taishō* vol. 9, no. 278, p. 545b), gives a numbered variant rendering—"first, beings cannot be exhausted… so too the wholesome roots of my vows cannot be exhausted"—differing in wording but not in sense; the eighty-fascicle recension is followed here.
+[^7]: *Mahāvaipulya-buddhâvataṃsaka-sūtra* (eighty-fascicle recension), fascicle 34. *Taishō* vol. 10, no. T0279, p. 182b. The quotation here is an abbreviated form of the conditional; its full parallel runs through ten clauses covering the world, the realm of empty space, the Dharma-realm, the realm of nirvāṇa, the realm of buddhas' appearing, the realm of tathāgata-wisdom, the realm of mind's objects, the realm of the objects entered by buddha-wisdom, and the realm of the turning of the world, the turning of the Dharma, and the turning of wisdom—each running "should… be exhausted, my vow would be exhausted; but because… cannot be exhausted, the wholesome root of this great vow has no exhaustion." The sixty-fascicle recension, fascicle 23 (*Taishō* vol. 9, no. T0278, p. 545b), gives a numbered variant rendering—"first, beings cannot be exhausted… so too the wholesome roots of my vows cannot be exhausted"—differing in wording but not in sense; the eighty-fascicle recension is followed here.
 
-[^8]: *Daśabhūmika-sūtra-śāstra*, fascicle 3. *Taishō* vol. 26, no. 1522, p. 141b.
+[^8]: *Daśabhūmika-sūtra-śāstra*, fascicle 3. *Taishō* vol. 26, no. T1522, p. 141b.
 
 ---
 
@@ -197,10 +197,10 @@ That is, the "exhaustion" spoken of in the sūtra means "continuing unbroken to 
 
 ### I. Primary Buddhist Sources
 
-- *Mahāvaipulya-buddhâvataṃsaka-sūtra* (*Avataṃsaka-sūtra*, eighty-fascicle recension), fascicle 34, "Ten Grounds" chapter. Trans. Śikṣānanda (Tang). *Taishō* vol. 10, no. 279.
-- *Mahāvaipulya-buddhâvataṃsaka-sūtra* (*Avataṃsaka-sūtra*, sixty-fascicle recension), fascicle 23. Trans. Buddhabhadra (Eastern Jin). *Taishō* vol. 9, no. 278.
-- *Daśabhūmika-sūtra-śāstra*, fascicle 3. Composed by Vasubandhu (Tianqin); trans. Bodhiruci et al. (Later Wei). *Taishō* vol. 26, no. 1522.
-- *Commentary on the Mahāvaipulya-buddhâvataṃsaka-sūtra*, fascicle 34. By Chengguan (Tang). *Taishō* vol. 35, no. 1735.
+- *Mahāvaipulya-buddhâvataṃsaka-sūtra* (*Avataṃsaka-sūtra*, eighty-fascicle recension), fascicle 34, "Ten Grounds" chapter. Trans. Śikṣānanda (Tang). *Taishō* vol. 10, no. T0279.
+- *Mahāvaipulya-buddhâvataṃsaka-sūtra* (*Avataṃsaka-sūtra*, sixty-fascicle recension), fascicle 23. Trans. Buddhabhadra (Eastern Jin). *Taishō* vol. 9, no. T0278.
+- *Daśabhūmika-sūtra-śāstra*, fascicle 3. Composed by Vasubandhu (Tianqin); trans. Bodhiruci et al. (Later Wei). *Taishō* vol. 26, no. T1522.
+- *Commentary on the Mahāvaipulya-buddhâvataṃsaka-sūtra*, fascicle 34. By Chengguan (Tang). *Taishō* vol. 35, no. T1735.
 
 ### II. Modern Scholarship
 

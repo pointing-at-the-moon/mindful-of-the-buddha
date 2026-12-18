@@ -153,7 +153,7 @@ It removes all suffering; it is real, not false. This is not a promise held out 
 
 [^2]: That "the alignment of the six gates with the *Heart Sūtra*" and "the cross-gate dying-and-being-reborn" are alike an interpretive framework the series takes responsibility for, and not the sūtra's explicit text—this honest disclosure the series has already made twice in the body of the repentance volume (once in its study gathering the six gates together, once in its phrase-by-phrase reading of the *Heart Sūtra*). The sealing paper restates the disclosure, keeping faith with the whole series' discipline of honesty.
 
-[^3]: *Prajñāpāramitā-hṛdaya-sūtra* (*Heart Sūtra*), trans. Xuanzang (Tang), Taishō vol. 8, No. 251, p. 848c. The six passages appear in order at p. 848c06–17. The English renderings are adapted from the Chinese for the Western reader and do not reproduce any modern translation.
+[^3]: *Prajñāpāramitā-hṛdaya-sūtra* (*Heart Sūtra*), trans. Xuanzang (Tang), Taishō vol. 8, No. T0251, p. 848c. The six passages appear in order at p. 848c06–17. The English renderings are adapted from the Chinese for the Western reader and do not reproduce any modern translation.
 
 [^4]: That Repentance is "emptiness," the one subtractive gate among the six—its doctrinal ground (the repentance of principle, contemplating the empty nature of transgression) is treated in this series' phrase-by-phrase reading of the *Heart Sūtra* in the repentance volume and is not restated here. The repentance of principle (contemplating the empty nature of transgression) carries this alignment to "emptiness"; the repentance of phenomena (disclosure, Samantabhadra's repentance of karmic obstructions) is a different face, treated separately.
 
@@ -165,19 +165,19 @@ It removes all suffering; it is real, not false. This is not a promise held out 
 
 [^8]: "Attaining bodhi (the attainment of rounded wisdom) ≠ ultimate nirvāṇa (the severance of exhausted obstruction); the latter completes the former without being the former"—the doctrinal unfolding of this distinction (including Fazang's *Brief Commentary on the Heart Sūtra* and its judgment of the fruit of severance and the fruit of cognition) belongs to the preceding paper of this part and is not restated here.
 
-[^9]: *Mahāprajñāpāramitā-sūtra*, Second Division, fascicle 404, "Chapter 3: Contemplative Illumination" (觀照品第三), trans. Xuanzang (Tang), *Taishō* vol. 7, No. 0220; CBETA T07n0220c, p.0019a01–02: "the practice of prajñā-pāramitā gradually increases, purifying buddha-fields and ripening sentient beings." Separately, the Second Division's "Chapter of Gradual Steps," chapter 73, begins at p.0353b21 and reads 作漸次業、修漸次學、行漸次行 at fascicle 466, p.0354c24–25 and p.0355a12–13. The body keeps the chapter title and triad distinct from the fascicle-404 quotation. The *Mahāprajñāpāramitā-śāstra* likewise speaks repeatedly of "entering deep into prajñā-pāramitā," in a register of shallow and deep.
+[^9]: *Mahāprajñāpāramitā-sūtra*, Second Division, fascicle 404, "Chapter 3: Contemplative Illumination" (觀照品第三), trans. Xuanzang (Tang), *Taishō* vol. 7, No. T0220; CBETA T07n0220c, p.0019a01–02: "the practice of prajñā-pāramitā gradually increases, purifying buddha-fields and ripening sentient beings." Separately, the Second Division's "Chapter of Gradual Steps," chapter 73, begins at p.0353b21 and reads 作漸次業、修漸次學、行漸次行 at fascicle 466, p.0354c24–25 and p.0355a12–13. The body keeps the chapter title and triad distinct from the fascicle-404 quotation. The *Mahāprajñāpāramitā-śāstra* likewise speaks repeatedly of "entering deep into prajñā-pāramitā," in a register of shallow and deep.
 
 [^10]: The doctrine of the three empty spheres (giver, receiver, and gift all ungraspable) is treated in the relevant studies of this series' giving and precepts volumes; it is carried over here to the first "losing of the self" and not restated.
 
-[^11]: "My own mind is of itself empty, merit and fault have no owner" and "sitting upright, mindful of the real mark, the host of transgressions like frost and dew"—the scriptural ground for the repentance of principle's contemplation of the empty nature of transgression is in the *Sūtra on Contemplating the Practice of Samantabhadra Bodhisattva*, trans. Dharmamitra, Taishō vol. 9, No. 277, pp. 392c–393b.
+[^11]: "My own mind is of itself empty, merit and fault have no owner" and "sitting upright, mindful of the real mark, the host of transgressions like frost and dew"—the scriptural ground for the repentance of principle's contemplation of the empty nature of transgression is in the *Sūtra on Contemplating the Practice of Samantabhadra Bodhisattva*, trans. Dharmamitra, Taishō vol. 9, No. T0277, pp. 392c–393b.
 
-[^12]: *Sūtra on Contemplating the Practice of Samantabhadra Bodhisattva*, trans. Dharmamitra, Taishō vol. 9, No. 277, p. 394a07–08: "one naturally completes the fivefold dharma-body: morality, samādhi, wisdom, liberation, and the knowledge-and-vision of liberation. From this the Buddhas and Tathāgatas are born." The word "born" is the sūtra's own text; to thread this "born" into a cross-gate arc of "dying and being reborn" across Giving, Repentance, and Precepts is, however, the series' synthetic judgment.
+[^12]: *Sūtra on Contemplating the Practice of Samantabhadra Bodhisattva*, trans. Dharmamitra, Taishō vol. 9, No. T0277, p. 394a07–08: "one naturally completes the fivefold dharma-body: morality, samādhi, wisdom, liberation, and the knowledge-and-vision of liberation. From this the Buddhas and Tathāgatas are born." The word "born" is the sūtra's own text; to thread this "born" into a cross-gate arc of "dying and being reborn" across Giving, Repentance, and Precepts is, however, the series' synthetic judgment.
 
-[^13]: *Brahmā's-Net Sūtra*, trans. Kumārajīva (Yao Qin), Taishō vol. 24, No. 1484, p. 1004a20–21: "When beings receive the Buddha-precepts, they enter the rank of the Buddhas; their rank one with great awakening, they are truly the Buddhas' own children."
+[^13]: *Brahmā's-Net Sūtra*, trans. Kumārajīva (Yao Qin), Taishō vol. 24, No. T1484, p. 1004a20–21: "When beings receive the Buddha-precepts, they enter the rank of the Buddhas; their rank one with great awakening, they are truly the Buddhas' own children."
 
-[^14]: The chain of mutual generation among the three trainings—"keeping precepts can give rise to meditative concentration; meditative concentration can give rise to true wisdom"—is in the *Mahāprajñāpāramitā-śāstra*, fascicle 52, Taishō vol. 25, No. 1509, p. 430a; the figure of "lighting a lamp in a sealed room" is in fascicle 81 of the same treatise, p. 630a. The concluding study of the samādhi volume already gathers the threefold-training circle by this chain; the six gates, as the threefold training unfolded sixfold, follow from it.
+[^14]: The chain of mutual generation among the three trainings—"keeping precepts can give rise to meditative concentration; meditative concentration can give rise to true wisdom"—is in the *Mahāprajñāpāramitā-śāstra*, fascicle 52, Taishō vol. 25, No. T1509, p. 430a; the figure of "lighting a lamp in a sealed room" is in fascicle 81 of the same treatise, p. 630a. The concluding study of the samādhi volume already gathers the threefold-training circle by this chain; the six gates, as the threefold training unfolded sixfold, follow from it.
 
-[^15]: *Prajñāpāramitā-hṛdaya-sūtra* (*Heart Sūtra*), trans. Xuanzang (Tang), Taishō vol. 8, No. 251, p. 848c17–18: "it removes all suffering; it is real, not false." This is the verdict the *Heart Sūtra* passes, at the close of its own body, upon the single practice of prajñā—a certification, not an efficacy promised to the reader; the present paper keeps its third-person register of certification and does not turn it into solicitation.
+[^15]: *Prajñāpāramitā-hṛdaya-sūtra* (*Heart Sūtra*), trans. Xuanzang (Tang), Taishō vol. 8, No. T0251, p. 848c17–18: "it removes all suffering; it is real, not false." This is the verdict the *Heart Sūtra* passes, at the close of its own body, upon the single practice of prajñā—a certification, not an efficacy promised to the reader; the present paper keeps its third-person register of certification and does not turn it into solicitation.
 
 ---
 
@@ -185,12 +185,12 @@ It removes all suffering; it is real, not false. This is not a promise held out 
 
 ### Primary Buddhist Sources
 
-- *Prajñāpāramitā-hṛdaya-sūtra* (*Heart Sūtra*), trans. Xuanzang (Tang), Taishō vol. 8, No. 251.
-- *Mahāprajñāpāramitā-sūtra*, Second Division, fascicle 404 ("Chapter 3: Contemplative Illumination"), trans. Xuanzang (Tang), *Taishō* vol. 7, No. 0220; CBETA T07n0220c.
-- *Mahāprajñāpāramitā-sūtra*, Second Division ("Chapter of Gradual Steps," ch. 73), trans. Xuanzang (Tang), *Taishō* vol. 7, No. 0220; CBETA T07n0220c.
-- *Mahāprajñāpāramitā-śāstra* (*Treatise on the Great Perfection of Wisdom*), by Nāgārjuna; trans. Kumārajīva (Later Qin), Taishō vol. 25, No. 1509.
-- *Sūtra on Contemplating the Practice of Samantabhadra Bodhisattva*, trans. Dharmamitra (Liu Song), Taishō vol. 9, No. 277.
-- *Brahmā's-Net Sūtra*, trans. Kumārajīva (Yao Qin), Taishō vol. 24, No. 1484.
+- *Prajñāpāramitā-hṛdaya-sūtra* (*Heart Sūtra*), trans. Xuanzang (Tang), Taishō vol. 8, No. T0251.
+- *Mahāprajñāpāramitā-sūtra*, Second Division, fascicle 404 ("Chapter 3: Contemplative Illumination"), trans. Xuanzang (Tang), *Taishō* vol. 7, No. T0220; CBETA T07n0220c.
+- *Mahāprajñāpāramitā-sūtra*, Second Division ("Chapter of Gradual Steps," ch. 73), trans. Xuanzang (Tang), *Taishō* vol. 7, No. T0220; CBETA T07n0220c.
+- *Mahāprajñāpāramitā-śāstra* (*Treatise on the Great Perfection of Wisdom*), by Nāgārjuna; trans. Kumārajīva (Later Qin), Taishō vol. 25, No. T1509.
+- *Sūtra on Contemplating the Practice of Samantabhadra Bodhisattva*, trans. Dharmamitra (Liu Song), Taishō vol. 9, No. T0277.
+- *Brahmā's-Net Sūtra*, trans. Kumārajīva (Yao Qin), Taishō vol. 24, No. T1484.
 
 ### Modern Scholarship
 

@@ -547,7 +547,7 @@ Washing mind-filth, reviving the decaying wind -- this is dharma-giving's core: 
 
 ### I. Buddhist Primary Sources
 
-- T0945 *Da Foding Rulai Miyin Xiuzheng Liaoyi Zhupusa Wanxing Shoulengyan Jing* (*Śūraṅgama Sūtra*), trans. Pramiti (Tang), *Taishō Tripiṭaka* vol. 19, No. 945.
+- T0945 *Da Foding Rulai Miyin Xiuzheng Liaoyi Zhupusa Wanxing Shoulengyan Jing* (*Śūraṅgama Sūtra*), trans. Pramiti (Tang), *Taishō Tripiṭaka* vol. 19, No. T0945.
 - X12n0275 Zhijian (真鑑), *Da Foding Rulai Miyin Xiuzheng Liaoyi Zhupusa Wanxing Shoulengyan Jing Zhengmai Shu* (*Zhengmai Shu* on the Śūraṅgama), *Wanxin Zuan Dazang Jing* vol. 72.
 - X11n0270 Jiehuan (戒環), *Shoulengyan Jing Yaojie* (*Yaojie* on the Śūraṅgama), *Wanxin Zuan Dazang Jing* vol. 71.
 - X12n0279 Hanshan Deqing (憨山德清), *Da Foding Rulai Miyin Xiuzheng Liaoyi Zhupusa Wanxing Shoulengyan Jing Tongyi* (*Tongyi* on the Śūraṅgama), *Wanxin Zuan Dazang Jing* vol. 72.
@@ -563,7 +563,7 @@ Washing mind-filth, reviving the decaying wind -- this is dharma-giving's core: 
 
 | Short | Full Name | T/X | Author/Translator |
 |-------|-------|-----|--------|
-| T0945 | (*Śūraṅgama Sūtra*) | 19, no. 945 | Pramiti, trans. |
+| T0945 | (*Śūraṅgama Sūtra*) | 19, no. T0945 | Pramiti, trans. |
 | X12n0275 | (*Zhengmai Shu*) | 72 | Ming · Jiaoguang Zhijian |
 | X11n0270 | (*Yaojie*) | 71 | Song · Wenling Jiehuan |
 | X12n0279 | (*Tongyi*) | 72 | Ming · Hanshan Deqing |

@@ -436,15 +436,15 @@ The three-fold typological arc of Dharma-Teacher Chapter substitution-move → S
 
 ### I. Primary Buddhist Sources
 
-1. *Lotus Sūtra* (妙法蓮華經) (T0262), Kumārajīva translation, *Taishō* vol. 9, No. 0262.
-2. *Zhengfa Hua Jing* (正法華經) (T0263), Dharmarakṣa translation, *Taishō* vol. 9, No. 0263.
-3. *Tianpin Miaofa Lianhua Jing* (添品妙法蓮華經) (T0264), Jñānagupta + Dharmagupta translation, *Taishō* vol. 9, No. 0264.
-4. *Miaofa Lianhua Jing Wenju* (妙法蓮華經文句) (T1718), Zhiyi, *Taishō* vol. 34, No. 1718.
-5. *Miaofa Lianhua Jing Xuan yi* (妙法蓮華經玄義) (T1716), Zhiyi, *Taishō* vol. 33, No. 1716.
-6. *Fahua Yishu* (法華義疏) (T1721), Jizang, *Taishō* vol. 34, No. 1721.
-7. *Fahua Wenju Ji* (法華文句記) (T1719), Zhanran, *Taishō* vol. 34, No. 1719.
-8. *Mahāprajñāpāramitāupadeśa* (大智度論) (T1509), Nāgārjuna composed, Kumārajīva translation, *Taishō* vol. 25, No. 1509.
-9. *Buddhāvataṃsaka-nāma-mahāvaipulya-sūtra* volume 40 (T0293), Prajñā translation, *Taishō* vol. 10, No. 0293.
+1. *Lotus Sūtra* (妙法蓮華經) (T0262), Kumārajīva translation, *Taishō* vol. 9, No. T0262.
+2. *Zhengfa Hua Jing* (正法華經) (T0263), Dharmarakṣa translation, *Taishō* vol. 9, No. T0263.
+3. *Tianpin Miaofa Lianhua Jing* (添品妙法蓮華經) (T0264), Jñānagupta + Dharmagupta translation, *Taishō* vol. 9, No. T0264.
+4. *Miaofa Lianhua Jing Wenju* (妙法蓮華經文句) (T1718), Zhiyi, *Taishō* vol. 34, No. T1718.
+5. *Miaofa Lianhua Jing Xuan yi* (妙法蓮華經玄義) (T1716), Zhiyi, *Taishō* vol. 33, No. T1716.
+6. *Fahua Yishu* (法華義疏) (T1721), Jizang, *Taishō* vol. 34, No. T1721.
+7. *Fahua Wenju Ji* (法華文句記) (T1719), Zhanran, *Taishō* vol. 34, No. T1719.
+8. *Mahāprajñāpāramitāupadeśa* (大智度論) (T1509), Nāgārjuna composed, Kumārajīva translation, *Taishō* vol. 25, No. T1509.
+9. *Buddhāvataṃsaka-nāma-mahāvaipulya-sūtra* volume 40 (T0293), Prajñā translation, *Taishō* vol. 10, No. T0293.
 
 ### II. Modern Scholarship
 
@@ -458,15 +458,15 @@ The three-fold typological arc of Dharma-Teacher Chapter substitution-move → S
 
 | Short | Full Name | Taishō | Composer/Translator |
 |-------|-----------|--------|---------------------|
-| T0262 | *Saddharmapuṇḍarīka Sūtra* (妙法蓮華經) | vol. 9, No. 0262 | Kumārajīva, 406 CE |
-| T0263 | *Zhengfa Hua Jing* (正法華經) | vol. 9, No. 0263 | Dharmarakṣa, 286 CE |
-| T0264 | *Tianpin Miaofa Lianhua Jing* (添品妙法蓮華經) | vol. 9, No. 0264 | Jñānagupta + Dharmagupta, 601 CE |
-| T1509 | *Mahāprajñāpāramitāupadeśa* (大智度論) | vol. 25, No. 1509 | Nāgārjuna, Kumārajīva trans., 405 CE |
-| T0293 | *Buddhāvataṃsaka-nāma-mahāvaipulya-sūtra* vol. 40 (大方廣佛華嚴經卷四十) | vol. 10, No. 0293 | Prajñā, ~795-798 CE |
-| T1716 | *Miaofa Lianhua Jing Xuan yi* (妙法蓮華經玄義) | vol. 33, No. 1716 | Zhiyi |
-| T1718 | *Miaofa Lianhua Jing Wenju* (妙法蓮華經文句) | vol. 34, No. 1718 | Zhiyi |
-| T1719 | *Fahua Wenju Ji* (法華文句記) | vol. 34, No. 1719 | Zhanran |
-| T1721 | *Fahua Yishu* (法華義疏) | vol. 34, No. 1721 | Jizang |
+| T0262 | *Saddharmapuṇḍarīka Sūtra* (妙法蓮華經) | vol. 9, No. T0262 | Kumārajīva, 406 CE |
+| T0263 | *Zhengfa Hua Jing* (正法華經) | vol. 9, No. T0263 | Dharmarakṣa, 286 CE |
+| T0264 | *Tianpin Miaofa Lianhua Jing* (添品妙法蓮華經) | vol. 9, No. T0264 | Jñānagupta + Dharmagupta, 601 CE |
+| T1509 | *Mahāprajñāpāramitāupadeśa* (大智度論) | vol. 25, No. T1509 | Nāgārjuna, Kumārajīva trans., 405 CE |
+| T0293 | *Buddhāvataṃsaka-nāma-mahāvaipulya-sūtra* vol. 40 (大方廣佛華嚴經卷四十) | vol. 10, No. T0293 | Prajñā, ~795-798 CE |
+| T1716 | *Miaofa Lianhua Jing Xuan yi* (妙法蓮華經玄義) | vol. 33, No. T1716 | Zhiyi |
+| T1718 | *Miaofa Lianhua Jing Wenju* (妙法蓮華經文句) | vol. 34, No. T1718 | Zhiyi |
+| T1719 | *Fahua Wenju Ji* (法華文句記) | vol. 34, No. T1719 | Zhanran |
+| T1721 | *Fahua Yishu* (法華義疏) | vol. 34, No. T1721 | Jizang |
 
 ---
 

@@ -210,37 +210,37 @@ This chapter marks several limits of the reading, to guard against over-extensio
 
 ## Footnotes
 
-[^1]: This opening takes up the verdict of DĀNA P31, *What You Just Walked Through*, §V "The Seam." That section identified the inter-volume seam between the Gate of Giving and the Gate of the Precepts as already laid in the fifth great vow of the *Bhaiṣajyaguru-sūtra* — the line "complete the three-encompassing precepts" (the *Taishō*, vol. 14, No. 0450, p. 405a) — read together with the three-encompassing pairing of the *Bodhisattva-keyūra-sūtra* (No. 1485) and the opening of the śīla-pāramitā chapter of the *Mahāprajñāpāramitā-upadeśa* (No. 1509). That paper only acknowledged the seam; the present paper unfolds it.
+[^1]: This opening takes up the verdict of DĀNA P31, *What You Just Walked Through*, §V "The Seam." That section identified the inter-volume seam between the Gate of Giving and the Gate of the Precepts as already laid in the fifth great vow of the *Bhaiṣajyaguru-sūtra* — the line "complete the three-encompassing precepts" (the *Taishō*, vol. 14, No. T0450, p. 405a) — read together with the three-encompassing pairing of the *Bodhisattva-keyūra-sūtra* (No. T1485) and the opening of the śīla-pāramitā chapter of the *Mahāprajñāpāramitā-upadeśa* (No. T1509). That paper only acknowledged the seam; the present paper unfolds it.
 
-[^2]: The *Bhaiṣajyaguru-vaiḍūryaprabhāsa-pūrvapraṇidhāna-sūtra*, trans. Xuanzang, the fifth great vow; the *Taishō*, vol. 14, No. 0450, p. 405a (the core line "obtain the unbroken precepts, complete the three-encompassing precepts").
+[^2]: The *Bhaiṣajyaguru-vaiḍūryaprabhāsa-pūrvapraṇidhāna-sūtra*, trans. Xuanzang, the fifth great vow; the *Taishō*, vol. 14, No. T0450, p. 405a (the core line "obtain the unbroken precepts, complete the three-encompassing precepts").
 
 [^3]: A character-by-character search of the whole sūtra: "brahmacarya" and "three-encompassing" occur only in the fifth vow; the two graphs for "breaking the precept" do not occur anywhere in the sūtra; every place that touches the marring of the precepts reads "breaking śīla," "transgression," or "violating faith and precept."
 
 [^4]: The architecture of the three-encompassing pure precepts (the precepts of restraint, the precept that embraces wholesome dharmas, the precept that benefits sentient beings) is unfolded in full in another paper of this series; here it is only identified. "Brahmacarya" here names the whole of the pure religious life, not merely the narrow sense of abstention from sexual conduct.
 
-[^5]: The *Bhaiṣajyaguru-pūrvapraṇidhāna-sūtra*, trans. Dharmagupta (Sui, 615), the fifth vow; the *Taishō*, vol. 14, No. 0449, p. 401c.
+[^5]: The *Bhaiṣajyaguru-pūrvapraṇidhāna-sūtra*, trans. Dharmagupta (Sui, 615), the fifth vow; the *Taishō*, vol. 14, No. T0449, p. 401c.
 
-[^6]: The *Sūtra of the Vows of the Seven Bhaiṣajyaguru Buddhas*, trans. Yijing (Tang, 707), the Bhaiṣajyaguru (seventh-buddha) fascicle, the fifth vow; the *Taishō*, vol. 14, No. 0451, p. 413a. This recension replaces "complete the three-encompassing precepts" with "well guard the three karmas," and adds to the recovery mechanism "single-mindedly hold it and with utmost sincerity disclose one's faults." Note that the phrase "the fifth great vow" occurs three times in Yijing's recension; the first two belong to the first and second of the seven minor buddhas, and only the passage at p. 413a is the precept-vow of Bhaiṣajyaguru himself — that is the passage to be cited.
+[^6]: The *Sūtra of the Vows of the Seven Bhaiṣajyaguru Buddhas*, trans. Yijing (Tang, 707), the Bhaiṣajyaguru (seventh-buddha) fascicle, the fifth vow; the *Taishō*, vol. 14, No. T0451, p. 413a. This recension replaces "complete the three-encompassing precepts" with "well guard the three karmas," and adds to the recovery mechanism "single-mindedly hold it and with utmost sincerity disclose one's faults." Note that the phrase "the fifth great vow" occurs three times in Yijing's recension; the first two belong to the first and second of the seven minor buddhas, and only the passage at p. 413a is the precept-vow of Bhaiṣajyaguru himself — that is the passage to be cited.
 
-[^7]: The *Bhaiṣajyaguru-sūtra*, the sixth vow; the *Taishō*, vol. 14, No. 0450, p. 405a. The seventh vow, "all sicknesses removed," follows immediately.
+[^7]: The *Bhaiṣajyaguru-sūtra*, the sixth vow; the *Taishō*, vol. 14, No. T0450, p. 405a. The seventh vow, "all sicknesses removed," follows immediately.
 
 [^8]: Same source, the tenth vow, p. 405b. The reading "bound with rope" carries collation variants across the Palace, Dunhuang, Song, Yuan, and Ming editions.
 
 [^9]: Same source, the eleventh and twelfth vows, p. 405b.
 
-[^10]: The *Traces of the Ancients on the Bhaiṣajyaguru-sūtra*, by Taehyŏn (Silla, 8th c.), the six-paired-gates outline; the *Taishō*, vol. 38, No. 1770, p. 258b–c. "Preserving the precepts" is set in paired apposition with "preserving the body / loosing the bonds / food and clothing" — that is, the ancient commentary already reads the material vows as the support of precept-keeping.
+[^10]: The *Traces of the Ancients on the Bhaiṣajyaguru-sūtra*, by Taehyŏn (Silla, 8th c.), the six-paired-gates outline; the *Taishō*, vol. 38, No. T1770, p. 258b–c. "Preserving the precepts" is set in paired apposition with "preserving the body / loosing the bonds / food and clothing" — that is, the ancient commentary already reads the material vows as the support of precept-keeping.
 
-[^11]: Same source, the passage matching each of the three-encompassing obstructions to the stages of breaking śīla; the *Taishō*, vol. 38, No. 1770, p. 259b.
+[^11]: Same source, the passage matching each of the three-encompassing obstructions to the stages of breaking śīla; the *Taishō*, vol. 38, No. T1770, p. 259b.
 
-[^12]: Taehyŏn, Lingyao, and the *Bhaiṣajyaguru-sūtra* itself all belong to Xuanzang's translation bureau, in which the third of the three-encompassing precepts reads "the precept that benefits sentient beings"; the other paper of this series treating the three-encompassing architecture works from a recension reading "the precept that embraces sentient beings," belonging to Dharmakṣema's bureau (the *Bodhisattvabhūmi*, No. 1581). These are two renderings, in two translation lineages, of one and the same precept (*śīla*), not two precepts. The distinction must be marked when reading across papers; the two must not be mixed within a single passage.
+[^12]: Taehyŏn, Lingyao, and the *Bhaiṣajyaguru-sūtra* itself all belong to Xuanzang's translation bureau, in which the third of the three-encompassing precepts reads "the precept that benefits sentient beings"; the other paper of this series treating the three-encompassing architecture works from a recension reading "the precept that embraces sentient beings," belonging to Dharmakṣema's bureau (the *Bodhisattvabhūmi*, No. T1581). These are two renderings, in two translation lineages, of one and the same precept (*śīla*), not two precepts. The distinction must be marked when reading across papers; the two must not be mixed within a single passage.
 
 [^13]: The two Dunhuang manuscript *Commentaries on the Bhaiṣajyaguru-sūtra* (Nos. 2766 and 2767, the *Taishō* vol. 85, both unattributed) contain throughout no words "three-encompassing" or "unbroken precepts," because the pre-Xuanzang recension they comment on simply has no line "complete the three-encompassing precepts" in its fifth vow. This is a fact of the transmission, not an oversight of the commentators.
 
-[^14]: The *Bhaiṣajyaguru-sūtra*, the passage on the five stages of breaking śīla and the regaining of purity; the *Taishō*, vol. 14, No. 0450, pp. 405c–406a.
+[^14]: The *Bhaiṣajyaguru-sūtra*, the passage on the five stages of breaking śīla and the regaining of purity; the *Taishō*, vol. 14, No. T0450, pp. 405c–406a.
 
-[^15]: The *Direct Explanation of the Bhaiṣajyaguru-sūtra*, by Lingyao (Tiantai, late Ming–early Qing), the two great conditions of regaining purity; the *Manji* (Xuzangjing), vol. 21, No. 0381, p. 610c. In the same place Lingyao reads the fifth vow through the round-teaching three-encompassing pure precepts, taking "unbroken" as one item-precept within the precepts of restraint and "completing the three-encompassing" as the perfected pāramitā of the precept.
+[^15]: The *Direct Explanation of the Bhaiṣajyaguru-sūtra*, by Lingyao (Tiantai, late Ming–early Qing), the two great conditions of regaining purity; the *Manji* (Xuzangjing), vol. 21, No. X0381, p. 610c. In the same place Lingyao reads the fifth vow through the round-teaching three-encompassing pure precepts, taking "unbroken" as one item-precept within the precepts of restraint and "completing the three-encompassing" as the perfected pāramitā of the precept.
 
-[^16]: The *Commentary on the Bhaiṣajyaguru-sūtra* (Dunhuang manuscript), citing Asvabhāva's *Commentary on the Mahāyānasaṃgraha*; the *Taishō*, vol. 85, No. 2767, p. 320c. Reading the regaining of purity through the Yogācāra seed of right hearing-perfuming, this echoes the other paper of this series on precept-substance and the manas; here it is only a pointer, and the six meanings of a seed are not restated.
+[^16]: The *Commentary on the Bhaiṣajyaguru-sūtra* (Dunhuang manuscript), citing Asvabhāva's *Commentary on the Mahāyānasaṃgraha*; the *Taishō*, vol. 85, No. T2767, p. 320c. Reading the regaining of purity through the Yogācāra seed of right hearing-perfuming, this echoes the other paper of this series on precept-substance and the manas; here it is only a pointer, and the six meanings of a seed are not restated.
 
 ---
 
@@ -248,16 +248,16 @@ This chapter marks several limits of the reading, to guard against over-extensio
 
 ### Primary Buddhist Sources
 
-- *Bhaiṣajyaguru-vaiḍūryaprabhāsa-pūrvapraṇidhāna-sūtra* (藥師琉璃光如來本願功德經), trans. Xuanzang; the *Taishō*, vol. 14, No. 0450.
-- *Bhaiṣajyaguru-pūrvapraṇidhāna-sūtra* (藥師如來本願經), trans. Dharmagupta; the *Taishō*, vol. 14, No. 0449.
-- *Sūtra of the Vows of the Seven Bhaiṣajyaguru Buddhas* (藥師琉璃光七佛本願功德經), trans. Yijing; the *Taishō*, vol. 14, No. 0451.
-- *Traces of the Ancients on the Bhaiṣajyaguru-sūtra* (本願藥師經古迹), by Taehyŏn; the *Taishō*, vol. 38, No. 1770.
-- *Commentary on the Bhaiṣajyaguru-sūtra* (藥師經疏, Dunhuang manuscript); the *Taishō*, vol. 85, No. 2766.
-- *Commentary on the Bhaiṣajyaguru-sūtra* (藥師經疏, Dunhuang manuscript); the *Taishō*, vol. 85, No. 2767.
-- *Direct Explanation of the Bhaiṣajyaguru-sūtra* (藥師經直解), by Lingyao; the *Manji* (Xuzangjing), vol. 21, No. 0381.
-- *Bodhisattvabhūmi* (菩薩地持經), trans. Dharmakṣema; the *Taishō*, vol. 30, No. 1581.
-- *Bodhisattva-keyūra-sūtra* (菩薩瓔珞本業經); the *Taishō*, vol. 24, No. 1485.
-- *Mahāprajñāpāramitā-upadeśa* (大智度論), trans. Kumārajīva; the *Taishō*, vol. 25, No. 1509.
+- *Bhaiṣajyaguru-vaiḍūryaprabhāsa-pūrvapraṇidhāna-sūtra* (藥師琉璃光如來本願功德經), trans. Xuanzang; the *Taishō*, vol. 14, No. T0450.
+- *Bhaiṣajyaguru-pūrvapraṇidhāna-sūtra* (藥師如來本願經), trans. Dharmagupta; the *Taishō*, vol. 14, No. T0449.
+- *Sūtra of the Vows of the Seven Bhaiṣajyaguru Buddhas* (藥師琉璃光七佛本願功德經), trans. Yijing; the *Taishō*, vol. 14, No. T0451.
+- *Traces of the Ancients on the Bhaiṣajyaguru-sūtra* (本願藥師經古迹), by Taehyŏn; the *Taishō*, vol. 38, No. T1770.
+- *Commentary on the Bhaiṣajyaguru-sūtra* (藥師經疏, Dunhuang manuscript); the *Taishō*, vol. 85, No. T2766.
+- *Commentary on the Bhaiṣajyaguru-sūtra* (藥師經疏, Dunhuang manuscript); the *Taishō*, vol. 85, No. T2767.
+- *Direct Explanation of the Bhaiṣajyaguru-sūtra* (藥師經直解), by Lingyao; the *Manji* (Xuzangjing), vol. 21, No. X0381.
+- *Bodhisattvabhūmi* (菩薩地持經), trans. Dharmakṣema; the *Taishō*, vol. 30, No. T1581.
+- *Bodhisattva-keyūra-sūtra* (菩薩瓔珞本業經); the *Taishō*, vol. 24, No. T1485.
+- *Mahāprajñāpāramitā-upadeśa* (大智度論), trans. Kumārajīva; the *Taishō*, vol. 25, No. T1509.
 
 All scriptural citations above have been collated against the CBETA Electronic Tripiṭaka.
 
@@ -271,16 +271,16 @@ All scriptural citations above have been collated against the CBETA Electronic T
 
 | Short title | Full title | Author / Translator | *Taishō* / *Manji* |
 |------|------|------|------|
-| Bhaiṣajyaguru-sūtra (Xuanzang) | 藥師琉璃光如來本願功德經 | trans. Xuanzang | *Taishō* vol. 14, No. 0450 |
-| Bhaiṣajyaguru-sūtra (Dharmagupta) | 藥師如來本願經 | trans. Dharmagupta | *Taishō* vol. 14, No. 0449 |
-| Seven-Buddha Bhaiṣajyaguru-sūtra | 藥師琉璃光七佛本願功德經 | trans. Yijing | *Taishō* vol. 14, No. 0451 |
-| Traces of the Ancients | 本願藥師經古迹 | Taehyŏn (Silla) | *Taishō* vol. 38, No. 1770 |
-| Dunhuang Commentary A | 藥師經疏 | Dunhuang ms. (unattributed) | *Taishō* vol. 85, No. 2766 |
-| Dunhuang Commentary B | 藥師經疏 | Dunhuang ms. (unattributed) | *Taishō* vol. 85, No. 2767 |
-| Direct Explanation | 藥師經直解 | Lingyao (Tiantai) | *Manji* vol. 21, No. 0381 |
-| Bodhisattvabhūmi | 菩薩地持經 | trans. Dharmakṣema | *Taishō* vol. 30, No. 1581 |
-| Keyūra-sūtra | 菩薩瓔珞本業經 | — | *Taishō* vol. 24, No. 1485 |
-| Upadeśa | 大智度論 | trans. Kumārajīva | *Taishō* vol. 25, No. 1509 |
+| Bhaiṣajyaguru-sūtra (Xuanzang) | 藥師琉璃光如來本願功德經 | trans. Xuanzang | *Taishō* vol. 14, No. T0450 |
+| Bhaiṣajyaguru-sūtra (Dharmagupta) | 藥師如來本願經 | trans. Dharmagupta | *Taishō* vol. 14, No. T0449 |
+| Seven-Buddha Bhaiṣajyaguru-sūtra | 藥師琉璃光七佛本願功德經 | trans. Yijing | *Taishō* vol. 14, No. T0451 |
+| Traces of the Ancients | 本願藥師經古迹 | Taehyŏn (Silla) | *Taishō* vol. 38, No. T1770 |
+| Dunhuang Commentary A | 藥師經疏 | Dunhuang ms. (unattributed) | *Taishō* vol. 85, No. T2766 |
+| Dunhuang Commentary B | 藥師經疏 | Dunhuang ms. (unattributed) | *Taishō* vol. 85, No. T2767 |
+| Direct Explanation | 藥師經直解 | Lingyao (Tiantai) | *Manji* vol. 21, No. X0381 |
+| Bodhisattvabhūmi | 菩薩地持經 | trans. Dharmakṣema | *Taishō* vol. 30, No. T1581 |
+| Keyūra-sūtra | 菩薩瓔珞本業經 | — | *Taishō* vol. 24, No. T1485 |
+| Upadeśa | 大智度論 | trans. Kumārajīva | *Taishō* vol. 25, No. T1509 |
 
 ---
 

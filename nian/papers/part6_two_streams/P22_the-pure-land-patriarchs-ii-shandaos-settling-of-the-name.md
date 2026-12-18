@@ -260,29 +260,29 @@ The open question left for the reader: if Shandao's act is the *Tang-completed d
 
 [^2]: The textual scope of Shandao's writings is taken from the CBETA Taishō. T1753 *Guan Wuliangshou fojing shu* in four fascicles is the principal work; the auxiliary works are T1979 *Zhuǎnjīng xíngdào yuàn wǎngshēng jìngtǔ fǎshì zàn*, T1980 *Wǎngshēng lǐzàn jié*, T1981 *Yī Guānjīng děng míng bānzhōu sānmèi xíngdào wǎngshēng zàn*, and T1959 *Guānniàn Ēmítuó fó xiānghǎi sānmèi gōngdé fǎmén* (the Taishō compiler-status note "*jí jì*" 集記 attached to certain auxiliaries does not displace the consistent catalog attribution to Shandao).
 
-[^3]: *Guan Wuliangshou fojing shu*, fascicle one, *Xuányì fēn* sixth section, *huì tōng èr-shèng zhǒng bù-shēng yì*; *Taishō* vol. 37, no. 1753.
+[^3]: *Guan Wuliangshou fojing shu*, fascicle one, *Xuányì fēn* sixth section, *huì tōng èr-shèng zhǒng bù-shēng yì*; *Taishō* vol. 37, no. T1753.
 
 [^4]: Same locus as [^3].
 
-[^5]: *Guan Wuliangshou fojing shu*, fascicle one, *Xuányì fēn* fifth section, *dìng wèi fánfū bù wèi shèngrén kēwén*; *Taishō* vol. 37, no. 1753.
+[^5]: *Guan Wuliangshou fojing shu*, fascicle one, *Xuányì fēn* fifth section, *dìng wèi fánfū bù wèi shèngrén kēwén*; *Taishō* vol. 37, no. T1753.
 
-[^6]: *Guan Wuliangshou fojing shu*, fascicle four, *Sànshàn yì*, three-minds section, *deep-mind* paragraph; *Taishō* vol. 37, no. 1753.
+[^6]: *Guan Wuliangshou fojing shu*, fascicle four, *Sànshàn yì*, three-minds section, *deep-mind* paragraph; *Taishō* vol. 37, no. T1753.
 
-[^7]: *Guan Wuliangshou fojing shu*, fascicle four, *Sànshàn yì*, *parable for guarding faith*, *combined-meaning* section; *Taishō* vol. 37, no. 1753.
+[^7]: *Guan Wuliangshou fojing shu*, fascicle four, *Sànshàn yì*, *parable for guarding faith*, *combined-meaning* section; *Taishō* vol. 37, no. T1753.
 
-[^8]: *Wǎngshēng lǐzàn jié*, preface paragraph; *Taishō* vol. 47, no. 1980, T47.0439a23–28. The *eka-vyūha-samādhi* source-text cited within is *Wénshū shīlì suǒshuō móhē bōrě bōluómì jīng* (*Mañjuśrī-prajñāpāramitā-sūtra*), fascicle two; *Taishō* vol. 8, no. 232.
+[^8]: *Wǎngshēng lǐzàn jié*, preface paragraph; *Taishō* vol. 47, no. T1980, T47.0439a23–28. The *eka-vyūha-samādhi* source-text cited within is *Wénshū shīlì suǒshuō móhē bōrě bōluómì jīng* (*Mañjuśrī-prajñāpāramitā-sūtra*), fascicle two; *Taishō* vol. 8, no. T0232.
 
-[^9]: *Guan Wuliangshou fojing shu*, fascicle four, *Sànshàn yì*, *jiù-xíng lì-xìn*, *primary-and-miscellaneous practices* section; *Taishō* vol. 37, no. 1753.
+[^9]: *Guan Wuliangshou fojing shu*, fascicle four, *Sànshàn yì*, *jiù-xíng lì-xìn*, *primary-and-miscellaneous practices* section; *Taishō* vol. 37, no. T1753.
 
-[^10]: *Guan Wuliangshou fojing shu*, fascicle four, *Sànshàn yì*, conclusion of the *thirteen meditative-good contemplations*; *Taishō* vol. 37, no. 1753.
+[^10]: *Guan Wuliangshou fojing shu*, fascicle four, *Sànshàn yì*, conclusion of the *thirteen meditative-good contemplations*; *Taishō* vol. 37, no. T1753.
 
-[^11]: *Guan Wuliangshou fojing shu*, fascicle four, *Sànshàn yì*, *liútōng fēn* closing paragraph; *Taishō* vol. 37, no. 1753.
+[^11]: *Guan Wuliangshou fojing shu*, fascicle four, *Sànshàn yì*, *liútōng fēn* closing paragraph; *Taishō* vol. 37, no. T1753.
 
-[^12]: *Wǎngshēng lùn zhù*, fascicle one, *easy-practice-path* paragraph; *Taishō* vol. 40, no. 1819, T40.0826a28–b10.
+[^12]: *Wǎngshēng lùn zhù*, fascicle one, *easy-practice-path* paragraph; *Taishō* vol. 40, no. T1819, T40.0826a28–b10.
 
-[^13]: *Wǎngshēng lùn zhù*, fascicle one, *ten-recollections* definition; *Taishō* vol. 40, no. 1819, T40.0834c13.
+[^13]: *Wǎngshēng lùn zhù*, fascicle one, *ten-recollections* definition; *Taishō* vol. 40, no. T1819, T40.0834c13.
 
-[^14]: *Ānlè jí*, fascicle one, *time-near-and-time-far inversion* paragraph; *Taishō* vol. 47, no. 1958. The same fascicle establishes the parallel-structure of the seven-fold *niàn-fó* menu (recollection of dharma-body, supernormal-power, wisdom, white-tuft, marks-and-features, original-vow, and name).
+[^14]: *Ānlè jí*, fascicle one, *time-near-and-time-far inversion* paragraph; *Taishō* vol. 47, no. T1958. The same fascicle establishes the parallel-structure of the seven-fold *niàn-fó* menu (recollection of dharma-body, supernormal-power, wisdom, white-tuft, marks-and-features, original-vow, and name).
 
 ---
 
@@ -290,21 +290,21 @@ The open question left for the reader: if Shandao's act is the *Tang-completed d
 
 ### I. Primary Buddhist Sources
 
-- *Fó shuō Guān Wúliàngshòu fó jīng* 佛說觀無量壽佛經, trans. Kālayāśas (畺良耶舍), Liu Song dynasty. *Taishō* vol. 12, no. 365.
-- *Fó shuō Wúliàngshòu jīng* 佛說無量壽經, trans. Saṅghavarman (康僧鎧), Cao Wei dynasty. *Taishō* vol. 12, no. 360.
-- *Fó shuō Ēmítuó jīng* 佛說阿彌陀經, trans. Kumārajīva (Kumārajīva), Yao Qin dynasty. *Taishō* vol. 12, no. 366.
-- *Wénshū shīlì suǒshuō móhē bōrě bōluómì jīng* 文殊師利所說摩訶般若波羅蜜經, trans. Mandrasena (曼陀羅仙), Liang dynasty. *Taishō* vol. 8, no. 232.
+- *Fó shuō Guān Wúliàngshòu fó jīng* 佛說觀無量壽佛經, trans. Kālayāśas (畺良耶舍), Liu Song dynasty. *Taishō* vol. 12, no. T0365.
+- *Fó shuō Wúliàngshòu jīng* 佛說無量壽經, trans. Saṅghavarman (康僧鎧), Cao Wei dynasty. *Taishō* vol. 12, no. T0360.
+- *Fó shuō Ēmítuó jīng* 佛說阿彌陀經, trans. Kumārajīva (Kumārajīva), Yao Qin dynasty. *Taishō* vol. 12, no. T0366.
+- *Wénshū shīlì suǒshuō móhē bōrě bōluómì jīng* 文殊師利所說摩訶般若波羅蜜經, trans. Mandrasena (曼陀羅仙), Liang dynasty. *Taishō* vol. 8, no. T0232.
 
 ### II. Patriarchal Commentaries
 
-- *Guan Wuliangshou fojing shu* 觀無量壽佛經疏, Shandao 善導 (613–681), ca. 660–681 CE. *Taishō* vol. 37, no. 1753.
-- *Wǎngshēng lǐzàn jié* 往生禮讚偈, comp. Shandao 善導. *Taishō* vol. 47, no. 1980.
-- *Zhuǎnjīng xíngdào yuàn wǎngshēng jìngtǔ fǎshì zàn* 轉經行道願往生淨土法事讚, Shandao 善導. *Taishō* vol. 47, no. 1979.
-- *Yī Guānjīng děng míng bānzhōu sānmèi xíngdào wǎngshēng zàn* 依觀經等明般舟三昧行道往生讚, Shandao 善導. *Taishō* vol. 47, no. 1981.
-- *Guānniàn Ēmítuó fó xiānghǎi sānmèi gōngdé fǎmén* 觀念阿彌陀佛相海三昧功德法門, comp. Shandao 善導. *Taishō* vol. 47, no. 1959.
-- *Wǎngshēng lùn zhù* 往生論註, Tanluan 曇鸞 (476–542), ca. 530–542 CE. *Taishō* vol. 40, no. 1819.
-- *Lüè lùn Ānlè jìngtǔ yì* 略論安樂淨土義, Tanluan 曇鸞. *Taishō* vol. 47, no. 1957.
-- *Ānlè jí* 安樂集, Daochuo 道綽 (562–645), ca. 609–645 CE. *Taishō* vol. 47, no. 1958.
+- *Guan Wuliangshou fojing shu* 觀無量壽佛經疏, Shandao 善導 (613–681), ca. 660–681 CE. *Taishō* vol. 37, no. T1753.
+- *Wǎngshēng lǐzàn jié* 往生禮讚偈, comp. Shandao 善導. *Taishō* vol. 47, no. T1980.
+- *Zhuǎnjīng xíngdào yuàn wǎngshēng jìngtǔ fǎshì zàn* 轉經行道願往生淨土法事讚, Shandao 善導. *Taishō* vol. 47, no. T1979.
+- *Yī Guānjīng děng míng bānzhōu sānmèi xíngdào wǎngshēng zàn* 依觀經等明般舟三昧行道往生讚, Shandao 善導. *Taishō* vol. 47, no. T1981.
+- *Guānniàn Ēmítuó fó xiānghǎi sānmèi gōngdé fǎmén* 觀念阿彌陀佛相海三昧功德法門, comp. Shandao 善導. *Taishō* vol. 47, no. T1959.
+- *Wǎngshēng lùn zhù* 往生論註, Tanluan 曇鸞 (476–542), ca. 530–542 CE. *Taishō* vol. 40, no. T1819.
+- *Lüè lùn Ānlè jìngtǔ yì* 略論安樂淨土義, Tanluan 曇鸞. *Taishō* vol. 47, no. T1957.
+- *Ānlè jí* 安樂集, Daochuo 道綽 (562–645), ca. 609–645 CE. *Taishō* vol. 47, no. T1958.
 
 ### III. Modern Scholarship
 

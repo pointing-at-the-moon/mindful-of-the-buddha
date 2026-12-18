@@ -47,7 +47,7 @@ order_in_series: 77
 
 > 然則，受是要期思願，隨是稱願修行。
 > *(Translator's rendering: "And so: receiving is the vow framed in intention; following is the practice that fulfils the vow.")*
-> — Daoxuan, *Xingshichao* (T40, No. 1804, p. 0054b15)
+> — Daoxuan, *Xingshichao* (T40, No. T1804, p. 0054b15)
 
 ---
 
@@ -79,7 +79,7 @@ One line of continuity with the previous paper must be drawn at the outset. P16,
 
 ## II. Textual Foundations: Architecture, the Receiving–Following Spine, and the Doctrinal Classification
 
-This section presents the first-hand textual basis of the *Xingshichao* in three strata, under one citation discipline that governs the whole paper and must be stated before anything else. Everything bearing on the *architecture* of the work, the *receiving–following* spine, and the *four-fold rubric* of the opening chapter comes from Daoxuan's own autograph *Xingshichao* (*Taishō* vol. 40, No. 1804) and may be quoted directly as Daoxuan's words. Everything bearing on the *systematized* formulae of doctrinal classification — the "three-school judgment," the "five senses of partial accord," the "Perfect-Teaching seed" — comes instead from the Song-dynasty *Zichiji* of Yuanzhao (*Taishō* vol. 40, No. 1805), which transmits Daoxuan's *Karman-Commentary* (*Yeshu* / *Jiemoshu*); such material must always carry that byline and may never be quoted as Daoxuan's autograph. §V corrects the common mis-assignment in detail.
+This section presents the first-hand textual basis of the *Xingshichao* in three strata, under one citation discipline that governs the whole paper and must be stated before anything else. Everything bearing on the *architecture* of the work, the *receiving–following* spine, and the *four-fold rubric* of the opening chapter comes from Daoxuan's own autograph *Xingshichao* (*Taishō* vol. 40, No. T1804) and may be quoted directly as Daoxuan's words. Everything bearing on the *systematized* formulae of doctrinal classification — the "three-school judgment," the "five senses of partial accord," the "Perfect-Teaching seed" — comes instead from the Song-dynasty *Zichiji* of Yuanzhao (*Taishō* vol. 40, No. T1805), which transmits Daoxuan's *Karman-Commentary* (*Yeshu* / *Jiemoshu*); such material must always carry that byline and may never be quoted as Daoxuan's autograph. §V corrects the common mis-assignment in detail.
 
 ### II.1 Daoxuan's Self-Declared Three-Fascicle Architecture and the "Cut-and-Supply" Method
 
@@ -153,7 +153,7 @@ What most deserves notice is that Daoxuan's classification is a *measured* argum
 
 ### II.5 The Root-Vinaya Baseline: The "Events" of Receiving Are Complete, but the "Rubric" of Receiving-and-Following Is Not Yet Set
 
-To see what the compendium's architecture *adds*, one must look back at the root text it works from, the *Dharmaguptaka Vinaya* (*Taishō* vol. 22, No. 1428). A descriptive caution must come first: the root code and the *Xingshichao* are two things of *different genre* — the former a code laid down as occasions arose, the latter an operable manual. Their difference is one of genre, *not* a matter of the root being "primitive" or "deficient." The comparison below means only to show that the *organizing principle* of receiving-and-following is Daoxuan's compilation-layer innovation; it does not claim the root code falls short.
+To see what the compendium's architecture *adds*, one must look back at the root text it works from, the *Dharmaguptaka Vinaya* (*Taishō* vol. 22, No. T1428). A descriptive caution must come first: the root code and the *Xingshichao* are two things of *different genre* — the former a code laid down as occasions arose, the latter an operable manual. Their difference is one of genre, *not* a matter of the root being "primitive" or "deficient." The comparison below means only to show that the *organizing principle* of receiving-and-following is Daoxuan's compilation-layer innovation; it does not claim the root code falls short.
 
 The root vinaya's chapter on ordination (受戒揵度) stands at fascicles thirty-one through thirty-five.[^13] Its account of ordination is governed by *event* and *history*: it opens with the forty-odd generations of royal genealogy — not a definition, not a statement of aim; it then narrates the sequence of the four ordination methods, so that the establishment of the formal saṅgha act, for instance, is marked by the diachronic phrase "from this day forward," which carries forward the prior method (ordination by the threefold formula) only to retire it:
 
@@ -229,9 +229,9 @@ One scholarly gap should be stated honestly. There is, to date, no English-langu
 
 A methodological hallmark of this project is to mark, in each paper, the red lines of scope — to forestall over-extension and mis-attribution. This paper touches a byline stratification, a textual emendation, and a division of labor with its neighbors; the traps are unusually many, so each must be corrected in turn.
 
-**❌ The mis-attribution of the byline (the most important).** The gravest hazard is to quote the systematized classificatory formulae — the "three-school judgment," the "five senses of partial accord," the "Perfect-Teaching seed" — directly as Daoxuan's autograph *Xingshichao*. In fact, *Taishō* vol. 40, No. 1804, the *Xingshichao*, is Daoxuan's own composition (its preface signed "composed by the śramaṇa Daoxuan of Chongyi Monastery in the capital"), while No. 1805, the *Sifenlü xingshichao zizhiji*, is the work of Yuanzhao of the Song (its preface signed "composed by the śramaṇa Yuanzhao of Yuhang under the Great Song") — different authors, different eras. The systematic statement of those classificatory formulae is *not* found in Daoxuan's autograph *Xingshichao*; it is found in Yuanzhao's *Zichiji*, transmitting Daoxuan's *Karman-Commentary* (the *Yeshu* / *Jiemoshu*); and Yuanzhao's text self-attributes ("following the three schools of the *Karman-Commentary*," and so on). Therefore any citation of the classificatory formulae must carry the byline "Yuanzhao's *Zichiji*, transmitting Daoxuan's *Karman-Commentary*"; only the architecture and the receiving–following spine may be quoted directly as Daoxuan's *Xingshichao*. A further note: Daoxuan's *Commentary on the Precept-Text* (the *Jieshu* / *Han-zhu jieben shu*) and his *Karman-Commentary* (the *Yeshu*) survive in full as *Manji*-canon texts X0714 (fused with Yuanzhao's *Xingzong ji*) and X0728 (fused with Yuanzhao's *Jiyuan ji*) respectively — *not* as *Taishō* "T" numbers; older references that mis-labeled T1805 as Daoxuan's *Han-zhu jieben shu* are in error, and that mis-assignment (which a previous paper, P11, also propagated) is corrected here and not to be repeated.[^19]
+**❌ The mis-attribution of the byline (the most important).** The gravest hazard is to quote the systematized classificatory formulae — the "three-school judgment," the "five senses of partial accord," the "Perfect-Teaching seed" — directly as Daoxuan's autograph *Xingshichao*. In fact, *Taishō* vol. 40, No. T1804, the *Xingshichao*, is Daoxuan's own composition (its preface signed "composed by the śramaṇa Daoxuan of Chongyi Monastery in the capital"), while No. T1805, the *Sifenlü xingshichao zizhiji*, is the work of Yuanzhao of the Song (its preface signed "composed by the śramaṇa Yuanzhao of Yuhang under the Great Song") — different authors, different eras. The systematic statement of those classificatory formulae is *not* found in Daoxuan's autograph *Xingshichao*; it is found in Yuanzhao's *Zichiji*, transmitting Daoxuan's *Karman-Commentary* (the *Yeshu* / *Jiemoshu*); and Yuanzhao's text self-attributes ("following the three schools of the *Karman-Commentary*," and so on). Therefore any citation of the classificatory formulae must carry the byline "Yuanzhao's *Zichiji*, transmitting Daoxuan's *Karman-Commentary*"; only the architecture and the receiving–following spine may be quoted directly as Daoxuan's *Xingshichao*. A further note: Daoxuan's *Commentary on the Precept-Text* (the *Jieshu* / *Han-zhu jieben shu*) and his *Karman-Commentary* (the *Yeshu*) survive in full as *Manji*-canon texts X0714 (fused with Yuanzhao's *Xingzong ji*) and X0728 (fused with Yuanzhao's *Jiyuan ji*) respectively — *not* as *Taishō* "T" numbers; older references that mis-labeled T1805 as Daoxuan's *Han-zhu jieben shu* are in error, and that mis-assignment (which a previous paper, P11, also propagated) is corrected here and not to be repeated.[^19]
 
-**❌ The wording of the five senses of partial accord.** The fifth of the five senses reads *chénjìng fēi gēn liǎo* (塵境非根了, "sense-objects are cognized by *consciousness*, not by the faculty alone"), *not* *chénjìng fēi gēn jìng* (塵境非根境). The full order and text of the five is: addressing one another as children of the Buddha; dedicating merit to beings to accomplish the Buddha-path; Dravya's wearying of the adept's fruit; relinquishing goods with a state of mind that is not the graspingly calculating kind; and sense-objects cognized by consciousness, not by the faculty alone (Yuanzhao's *Zichiji*, transmitting Daoxuan's *Karman-Commentary*, T40, No. 1805, p. 0220b16–18). This one-character difference bears on the doctrine and must not be treated carelessly.
+**❌ The wording of the five senses of partial accord.** The fifth of the five senses reads *chénjìng fēi gēn liǎo* (塵境非根了, "sense-objects are cognized by *consciousness*, not by the faculty alone"), *not* *chénjìng fēi gēn jìng* (塵境非根境). The full order and text of the five is: addressing one another as children of the Buddha; dedicating merit to beings to accomplish the Buddha-path; Dravya's wearying of the adept's fruit; relinquishing goods with a state of mind that is not the graspingly calculating kind; and sense-objects cognized by consciousness, not by the faculty alone (Yuanzhao's *Zichiji*, transmitting Daoxuan's *Karman-Commentary*, T40, No. T1805, p. 0220b16–18). This one-character difference bears on the doctrine and must not be treated carelessly.
 
 **⚠️ The firewall on the ontology of the substance.** Wherever this paper cites the phrases "received and retained in the mind," "a seed perfumed into the store-consciousness," or "the substance received at the ordination platform," it does so *only* as the structural placement of receiving, or as the label-content of the Perfect-Teaching school in the classification — never to reopen the three-school ontological dispute (material, neither-form-nor-mind, seed). That ontological debate is P16's scene; here it is signaled only by a "(cf. P16)" pointer. The finer Yogācāra mechanics — the six characteristics of seeds, the perfuming of perfumer and perfumed, the afflicted mind (*manas*), the transformation of the basis — belong to P18, and are strictly not dug into here. Where the term "non-acting" (*avijñapti*, 無作) appears in the receiving-following passages, it is taken only as a term for the *persistence* of the substance-received and the following-conduct, and not as a thread into seed-theory.
 
@@ -253,7 +253,7 @@ A methodological hallmark of this project is to mark, in each paper, the red lin
 
 ## Footnotes
 
-[^1]: Daoxuan, *Sifenlü shanfan buque xingshichao* (四分律刪繁補闕行事鈔, *Vinaya Compendium for Conducting Affairs*), preface, of the Tang; *Taishō* vol. 40, No. 1804, p. 0001b11–13. Daoxuan's own declaration of the work's three-fascicle architecture.
+[^1]: Daoxuan, *Sifenlü shanfan buque xingshichao* (四分律刪繁補闕行事鈔, *Vinaya Compendium for Conducting Affairs*), preface, of the Tang; *Taishō* vol. 40, No. T1804, p. 0001b11–13. Daoxuan's own declaration of the work's three-fascicle architecture.
 
 [^2]: Same work, p. 0001a20–24. The phrase "not one book in a hundred" is Daoxuan's diagnosis of his predecessors' deficiency on the side of "manifesting conduct in actual affairs and laying down a track for those who come after."
 
@@ -269,7 +269,7 @@ A methodological hallmark of this project is to mark, in each paper, the red lin
 
 [^8]: Same work, p. 0054b22–28. The functional verdict: receiving is an enabling condition; following reaches the fruit of sagehood "not by the substance-received directly"; "to receive and not follow is worse than not receiving at all."
 
-[^9]: Yuanzhao, *Sifenlü xingshichao zizhiji* (四分律行事鈔資持記, *Notes Upholding the Practice-Commentary*), of the Song; *Taishō* vol. 40, No. 1805, p. 0157b24–c03. The three-school judgment (Realist, Nominalist, Perfect-Teaching). This classificatory formula is Yuanzhao's *Zichiji* transmitting Daoxuan's *Karman-Commentary* (*Yeshu* / *Jiemoshu*), *not* Daoxuan's autograph *Xingshichao*; Yuanzhao's text self-attributes, "following the three schools of the *Karman-Commentary*." "A seed perfumed into the store-consciousness" is taken only as the label-content of the Perfect-Teaching school; for its ontology see P16, for its seed-mechanics see P18.
+[^9]: Yuanzhao, *Sifenlü xingshichao zizhiji* (四分律行事鈔資持記, *Notes Upholding the Practice-Commentary*), of the Song; *Taishō* vol. 40, No. T1805, p. 0157b24–c03. The three-school judgment (Realist, Nominalist, Perfect-Teaching). This classificatory formula is Yuanzhao's *Zichiji* transmitting Daoxuan's *Karman-Commentary* (*Yeshu* / *Jiemoshu*), *not* Daoxuan's autograph *Xingshichao*; Yuanzhao's text self-attributes, "following the three schools of the *Karman-Commentary*." "A seed perfumed into the store-consciousness" is taken only as the label-content of the Perfect-Teaching school; for its ontology see P16, for its seed-mechanics see P18.
 
 [^10]: Same work, p. 0157c03–08. The two tiers, Nominal and Perfect: the *Sifenlü* "falls squarely within the Nominalist school," annexes the Sarvāstivāda below, and ultimately converges on the Perfect Vehicle above. Likewise Yuanzhao's *Zichiji* transmitting Daoxuan's *Karman-Commentary*.
 
@@ -277,7 +277,7 @@ A methodological hallmark of this project is to mark, in each paper, the red lin
 
 [^12]: Same work, p. 0220b18–27. Yuanzhao records Daoxuan's correction, by appeal to old precedent, of Huiguang's ("Master Guang") verdict that "the *Sifenlü* is Mahāyāna" as "too sweeping and diffuse," holding instead that what Daoxuan established is "of partial accord, deeply matching the import of the teaching."
 
-[^13]: *Sifenlü* (四分律, the *Dharmaguptaka Vinaya*), trans. Buddhayaśas and Zhu Fonian of the Later Qin; *Taishō* vol. 22, No. 1428, the chapter on ordination, fascicles 31–35 (from "Chapter on Ordination, Part One" at p. 0779a06 to "the conferral concluded" at p. 0816c04). On the three Tang Vinaya houses and the survival of the Nanshan lineage: the dates and affiliations of the Xiangbu (Fali) and Dongta (Huaisu) houses follow standard reference accounts; only Huaisu's monk- and nun-karman manuals (*Taishō* Nos. 1809 / 1810) and Daoxuan's own bylines are directly text-corroborated here.
+[^13]: *Sifenlü* (四分律, the *Dharmaguptaka Vinaya*), trans. Buddhayaśas and Zhu Fonian of the Later Qin; *Taishō* vol. 22, No. T1428, the chapter on ordination, fascicles 31–35 (from "Chapter on Ordination, Part One" at p. 0779a06 to "the conferral concluded" at p. 0816c04). On the three Tang Vinaya houses and the survival of the Nanshan lineage: the dates and affiliations of the Xiangbu (Fali) and Dongta (Huaisu) houses follow standard reference accounts; only Huaisu's monk- and nun-karman manuals (*Taishō* Nos. 1809 / 1810) and Daoxuan's own bylines are directly text-corroborated here.
 
 [^14]: Same work, p. 0799c13–28. The establishment of the formal saṅgha act, "setting aside the threefold formula," in the diachronic narrative of "from this day forward" carrying a method forward only to retire it.
 
@@ -299,14 +299,14 @@ A methodological hallmark of this project is to mark, in each paper, the red lin
 
 ### Primary Buddhist Sources
 
-- *Sifenlü shanfan buque xingshichao* (四分律刪繁補闕行事鈔, *Vinaya Compendium for Conducting Affairs*); by Daoxuan of the Tang; *Taishō* vol. 40, No. 1804. (Autograph: the three-fascicle architecture, the "cut-and-supply" method, the four-fold rubric of the opening chapter, the building-a-residence receiving–following spine.)
-- *Sifenlü xingshichao zizhiji* (四分律行事鈔資持記, *Zichiji*); by Yuanzhao (Lingzhi, 1048–1116) of the Song; *Taishō* vol. 40, No. 1805. (Transmits Daoxuan's *Karman-Commentary*: the three-school judgment, the five senses of partial accord, the Perfect-Teaching seed formulae; *not* Daoxuan's autograph, and *not* the *Han-zhu jieben shu*.)
-- *Sifenlü biqiu han-zhu jieben* （四分律比丘含注戒本）； compiled by Daoxuan of the Tang; *Taishō* vol. 40, No. 1806.
-- *Sifenlü shanbu suiji jiemo* （四分律刪補隨機羯磨）； compiled by Daoxuan of the Tang; *Taishō* vol. 40, No. 1808.
-- *Sifenlü han-zhu jieben shu xingzong ji* (四分律含注戒本疏行宗記); commentary by Daoxuan of the Tang, sub-commentary by Yuanzhao of the Song; *Manji* canon X39/40, No. 0714. (The true witness to Daoxuan's *Jieshu*, with Yuanzhao's *Xingzong ji*.)
-- *Sifenlü shanbu suiji jiemo shu jiyuan ji* (四分律刪補隨機羯磨疏濟緣記); commentary by Daoxuan of the Tang, sub-commentary by Yuanzhao of the Song; *Manji* canon X41, No. 0728. (The true witness to Daoxuan's *Yeshu* / *Karman-Commentary*; the ultimate basis of the three-school judgment and the five senses of partial accord.)
-- *Sifenlü* （四分律， *Dharmaguptaka Vinaya*); trans. Buddhayaśas and Zhu Fonian of the Later Qin; *Taishō* vol. 22, No. 1428.
-- *Shanjianlü piposha* (善見律毘婆沙; *Taishō* vol. 24, No. 1462; the partial Chinese parallel to the Theravāda *Samantapāsādikā*) — engaged here through paraphrase only, for comparison of genre.
+- *Sifenlü shanfan buque xingshichao* (四分律刪繁補闕行事鈔, *Vinaya Compendium for Conducting Affairs*); by Daoxuan of the Tang; *Taishō* vol. 40, No. T1804. (Autograph: the three-fascicle architecture, the "cut-and-supply" method, the four-fold rubric of the opening chapter, the building-a-residence receiving–following spine.)
+- *Sifenlü xingshichao zizhiji* (四分律行事鈔資持記, *Zichiji*); by Yuanzhao (Lingzhi, 1048–1116) of the Song; *Taishō* vol. 40, No. T1805. (Transmits Daoxuan's *Karman-Commentary*: the three-school judgment, the five senses of partial accord, the Perfect-Teaching seed formulae; *not* Daoxuan's autograph, and *not* the *Han-zhu jieben shu*.)
+- *Sifenlü biqiu han-zhu jieben* （四分律比丘含注戒本）； compiled by Daoxuan of the Tang; *Taishō* vol. 40, No. T1806.
+- *Sifenlü shanbu suiji jiemo* （四分律刪補隨機羯磨）； compiled by Daoxuan of the Tang; *Taishō* vol. 40, No. T1808.
+- *Sifenlü han-zhu jieben shu xingzong ji* (四分律含注戒本疏行宗記); commentary by Daoxuan of the Tang, sub-commentary by Yuanzhao of the Song; *Manji* canon X39/40, No. X0714. (The true witness to Daoxuan's *Jieshu*, with Yuanzhao's *Xingzong ji*.)
+- *Sifenlü shanbu suiji jiemo shu jiyuan ji* (四分律刪補隨機羯磨疏濟緣記); commentary by Daoxuan of the Tang, sub-commentary by Yuanzhao of the Song; *Manji* canon X41, No. X0728. (The true witness to Daoxuan's *Yeshu* / *Karman-Commentary*; the ultimate basis of the three-school judgment and the five senses of partial accord.)
+- *Sifenlü* （四分律， *Dharmaguptaka Vinaya*); trans. Buddhayaśas and Zhu Fonian of the Later Qin; *Taishō* vol. 22, No. T1428.
+- *Shanjianlü piposha* (善見律毘婆沙; *Taishō* vol. 24, No. T1462; the partial Chinese parallel to the Theravāda *Samantapāsādikā*) — engaged here through paraphrase only, for comparison of genre.
 
 ### Modern Scholarship
 
@@ -319,14 +319,14 @@ A methodological hallmark of this project is to mark, in each paper, the red lin
 
 | Short title | Full title | *Taishō* / *Manji* | Author / Translator | Use in this paper |
 |------|------|---------|-----------|---------|
-| *Xingshichao* | 四分律刪繁補闕行事鈔 | T No. 1804 | Daoxuan, Tang | Autograph anchor: three-fascicle architecture, cut-and-supply method, four-fold rubric, building-a-residence receiving–following spine |
-| *Zichiji* | 四分律行事鈔資持記 | T No. 1805 | Yuanzhao, Song | The three-school judgment + five senses of partial accord + Perfect-Teaching seed (transmitting Daoxuan's *Karman-Commentary*) |
-| *Han-zhu jieben* | 四分律比丘含注戒本 | T No. 1806 | Daoxuan, Tang | Daoxuan's precept-text compilation (reference) |
-| *Suiji jiemo* | 四分律刪補隨機羯磨 | T No. 1808 | Daoxuan, Tang | Daoxuan's karman manual (reference) |
-| *Jieshu (Xingzong ji)* | 四分律含注戒本疏行宗記 | X No. 0714 | Daoxuan (Yuanzhao sub-comm.) | True witness to Daoxuan's *Jieshu* |
-| *Yeshu (Jiyuan ji)* | 四分律刪補隨機羯磨疏濟緣記 | X No. 0728 | Daoxuan (Yuanzhao sub-comm.) | True witness to Daoxuan's *Karman-Commentary*; ultimate basis of the classification |
-| *Sifenlü* | 四分律 (sixty fascicles) | T No. 1428 | Buddhayaśas & Zhu Fonian, Later Qin | Root-vinaya baseline: four ordination methods, occasion–legislation–supplement, the ten purposes |
-| *Shanjianlü* | 善見律毘婆沙 | T No. 1462 | (trans. Saṅghabhadra) | Genre-comparison only (paraphrase) |
+| *Xingshichao* | 四分律刪繁補闕行事鈔 | T No. T1804 | Daoxuan, Tang | Autograph anchor: three-fascicle architecture, cut-and-supply method, four-fold rubric, building-a-residence receiving–following spine |
+| *Zichiji* | 四分律行事鈔資持記 | T No. T1805 | Yuanzhao, Song | The three-school judgment + five senses of partial accord + Perfect-Teaching seed (transmitting Daoxuan's *Karman-Commentary*) |
+| *Han-zhu jieben* | 四分律比丘含注戒本 | T No. T1806 | Daoxuan, Tang | Daoxuan's precept-text compilation (reference) |
+| *Suiji jiemo* | 四分律刪補隨機羯磨 | T No. T1808 | Daoxuan, Tang | Daoxuan's karman manual (reference) |
+| *Jieshu (Xingzong ji)* | 四分律含注戒本疏行宗記 | X No. X0714 | Daoxuan (Yuanzhao sub-comm.) | True witness to Daoxuan's *Jieshu* |
+| *Yeshu (Jiyuan ji)* | 四分律刪補隨機羯磨疏濟緣記 | X No. X0728 | Daoxuan (Yuanzhao sub-comm.) | True witness to Daoxuan's *Karman-Commentary*; ultimate basis of the classification |
+| *Sifenlü* | 四分律 (sixty fascicles) | T No. T1428 | Buddhayaśas & Zhu Fonian, Later Qin | Root-vinaya baseline: four ordination methods, occasion–legislation–supplement, the ten purposes |
+| *Shanjianlü* | 善見律毘婆沙 | T No. T1462 | (trans. Saṅghabhadra) | Genre-comparison only (paraphrase) |
 
 ---
 
@@ -345,7 +345,7 @@ A methodological hallmark of this project is to mark, in each paper, the red lin
 ### Cross-paper recurring anchors
 
 - "No Pāli/root precedent for the East-Asian compilation-innovation" (P13 / P14 / P15 / P16 / P17 — here the receiving / following binary as Daoxuan's organizing creation).
-- CBETA-byline verification and plan-correction discipline (P14's prior-use catch on the *Abhidharma-samuccaya-vyākhyā*; P15's 智顗-versus-明曠 commentary byline catch [*Taishō* No. 1811 vs No. 1812]; P16's Daoxuan-≠-material-substance and T1805-is-Yuanzhao catches; **P17 on T1805 = Yuanzhao's *Zichiji* transmitting Daoxuan's *Karman-Commentary*, framework = Daoxuan via X0728**).
+- CBETA-byline verification and plan-correction discipline (P14's prior-use catch on the *Abhidharma-samuccaya-vyākhyā*; P15's 智顗-versus-明曠 commentary byline catch [*Taishō* No. T1811 vs No. T1812]; P16's Daoxuan-≠-material-substance and T1805-is-Yuanzhao catches; **P17 on T1805 = Yuanzhao's *Zichiji* transmitting Daoxuan's *Karman-Commentary*, framework = Daoxuan via X0728**).
 
 ### Cross-volume polyphonic anchors
 

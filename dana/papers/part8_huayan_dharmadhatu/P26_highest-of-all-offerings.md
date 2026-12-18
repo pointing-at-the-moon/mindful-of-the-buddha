@@ -290,27 +290,27 @@ The paper after that (P28) enters the closing of the Chapter on Entry into the D
 
 ### Primary Buddhist Sources
 
-Prajñā, trans. *Mahāvaipulya-buddhāvataṃsaka-sūtra* (forty-fascicle recension), fascicle 38 and fascicle 40, "Chapter of Samantabhadra's Vows of Practice on Entering the Inconceivable Realm of Liberation" (〈入不思議解脫境界普賢行願品〉). *Taishō* vol. 10, No. 293.
+Prajñā, trans. *Mahāvaipulya-buddhāvataṃsaka-sūtra* (forty-fascicle recension), fascicle 38 and fascicle 40, "Chapter of Samantabhadra's Vows of Practice on Entering the Inconceivable Realm of Liberation" (〈入不思議解脫境界普賢行願品〉). *Taishō* vol. 10, No. T0293.
 
-Kumārajīva, trans. *Saddharmapuṇḍarīka-sūtra*, "Chapter on the Original Acts of Bhaiṣajyarāja Bodhisattva" (〈藥王菩薩本事品〉). *Taishō* vol. 9, No. 262. (Cited via *Xingyuanpin shuchao*.)
+Kumārajīva, trans. *Saddharmapuṇḍarīka-sūtra*, "Chapter on the Original Acts of Bhaiṣajyarāja Bodhisattva" (〈藥王菩薩本事品〉). *Taishō* vol. 9, No. T0262. (Cited via *Xingyuanpin shuchao*.)
 
-Kumārajīva, trans. *Vimalakīrti-nirdeśa-sūtra*, "Bodhisattvas Chapter" (〈菩薩品〉), the dharma-giving assembly of Sudatta. *Taishō* vol. 14, No. 475. (Cited via *Xingyuanpin shuchao*.)
+Kumārajīva, trans. *Vimalakīrti-nirdeśa-sūtra*, "Bodhisattvas Chapter" (〈菩薩品〉), the dharma-giving assembly of Sudatta. *Taishō* vol. 14, No. T0475. (Cited via *Xingyuanpin shuchao*.)
 
-Kumārajīva, trans. *Mahāprajñāpāramitā-sūtra* (大品般若), "Chapter on the Four Means of Embracing" (〈四攝品〉). *Taishō* vol. 8, No. 223.
+Kumārajīva, trans. *Mahāprajñāpāramitā-sūtra* (大品般若), "Chapter on the Four Means of Embracing" (〈四攝品〉). *Taishō* vol. 8, No. T0223.
 
-Kumārajīva, trans. *Vajracchedikā-prajñāpāramitā-sūtra* (*Diamond Sūtra*). *Taishō* vol. 8, No. 235.
+Kumārajīva, trans. *Vajracchedikā-prajñāpāramitā-sūtra* (*Diamond Sūtra*). *Taishō* vol. 8, No. T0235.
 
-Mandrasena, trans. *Mañjuśrīparipṛcchā-prajñāpāramitā-sūtra* (文殊師利所說摩訶般若波羅蜜經). *Taishō* vol. 8, No. 232.
+Mandrasena, trans. *Mañjuśrīparipṛcchā-prajñāpāramitā-sūtra* (文殊師利所說摩訶般若波羅蜜經). *Taishō* vol. 8, No. T0232.
 
-Nāgārjuna (attrib.), trans. Kumārajīva. *Mahāprajñāpāramitā-upadeśa* (*Dazhidulun* 大智度論), fascicles 11, 33, and 49. *Taishō* vol. 25, No. 1509.
+Nāgārjuna (attrib.), trans. Kumārajīva. *Mahāprajñāpāramitā-upadeśa* (*Dazhidulun* 大智度論), fascicles 11, 33, and 49. *Taishō* vol. 25, No. T1509.
 
-Zongbao, comp. *Platform Sūtra of the Sixth Patriarch's Dharma-Jewel* (六祖大師法寶壇經). *Taishō* vol. 48, No. 2008.
+Zongbao, comp. *Platform Sūtra of the Sixth Patriarch's Dharma-Jewel* (六祖大師法寶壇經). *Taishō* vol. 48, No. T2008.
 
-Zongmi. *Chanyuan zhuquanji duxu* 禪源諸詮集都序 (*Preface to the Collected Writings on the Sources of Chan*), fascicle 1a. *Taishō* vol. 48, No. 2015.
+Zongmi. *Chanyuan zhuquanji duxu* 禪源諸詮集都序 (*Preface to the Collected Writings on the Sources of Chan*), fascicle 1a. *Taishō* vol. 48, No. T2015.
 
-Chengguan. *Xingyuanpin shu* 華嚴經行願品疏 (*Commentary on the Chapter of Samantabhadra's Vows of Practice*), fascicles 9–10. *Manji 續藏* vol. 5, No. 227.
+Chengguan. *Xingyuanpin shu* 華嚴經行願品疏 (*Commentary on the Chapter of Samantabhadra's Vows of Practice*), fascicles 9–10. *Manji 續藏* vol. 5, No. X0227.
 
-Chengguan (separate-circulating commentary) and Zongmi (subcommentary). *Xingyuanpin shuchao* 華嚴經行願品疏鈔 (*Subcommentary on the Chapter of Samantabhadra's Vows of Practice*), fascicles 3–4. *Manji 續藏* vol. 5, No. 229.
+Chengguan (separate-circulating commentary) and Zongmi (subcommentary). *Xingyuanpin shuchao* 華嚴經行願品疏鈔 (*Subcommentary on the Chapter of Samantabhadra's Vows of Practice*), fascicles 3–4. *Manji 續藏* vol. 5, No. X0229.
 
 ### Modern Scholarship
 

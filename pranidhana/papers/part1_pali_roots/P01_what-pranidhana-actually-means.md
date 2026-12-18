@@ -159,21 +159,21 @@ But its structure is transactional: place the order, await delivery — the whol
 
 ## Footnotes
 
-[^1]: *Ekottarāgama* (《增一阿含經》), fascicle 38, *Chapter on Mǎxuè Deva's Questions on the Eight Paths* (馬血天子問八政品第四十三), translated by Gautama Saṃghadeva (Eastern Jin), Taishō Tripiṭaka vol. 2, no. 0125, p. 758b. This is a first-person aspiration from a past causal ground; *Buddha of Lamplight* (燈光佛) is a variant rendering of Dīpaṃkara (the Chinese tradition also preserves 定光, 錠光, 提和竭羅). The complete primal-vow narrative is treated in a dedicated chapter of this volume (P02); here only the phrase *gave rise to this vow* is taken, to establish the arousing-sense of the vow.
+[^1]: *Ekottarāgama* (《增一阿含經》), fascicle 38, *Chapter on Mǎxuè Deva's Questions on the Eight Paths* (馬血天子問八政品第四十三), translated by Gautama Saṃghadeva (Eastern Jin), Taishō Tripiṭaka vol. 2, no. T0125, p. 758b. This is a first-person aspiration from a past causal ground; *Buddha of Lamplight* (燈光佛) is a variant rendering of Dīpaṃkara (the Chinese tradition also preserves 定光, 錠光, 提和竭羅). The complete primal-vow narrative is treated in a dedicated chapter of this volume (P02); here only the phrase *gave rise to this vow* is taken, to establish the arousing-sense of the vow.
 
-[^2]: *Mahāprajñāpāramitā-śāstra* (《大智度論》), composed by Nāgārjuna, translated by Kumārajīva (Later Qin), Taishō Tripiṭaka vol. 25, no. 1509, p. 411b (*binding the mind to the wish: may I become a Buddha*); see also the treatise's gloss *at the moment the mind is first aroused, one vows: may I become a Buddha*. This chapter takes its constitutive reading — *the vow founds the identity of a bodhisattva*.
+[^2]: *Mahāprajñāpāramitā-śāstra* (《大智度論》), composed by Nāgārjuna, translated by Kumārajīva (Later Qin), Taishō Tripiṭaka vol. 25, no. T1509, p. 411b (*binding the mind to the wish: may I become a Buddha*); see also the treatise's gloss *at the moment the mind is first aroused, one vows: may I become a Buddha*. This chapter takes its constitutive reading — *the vow founds the identity of a bodhisattva*.
 
-[^3]: *Upāsaka-śīla-sūtra* (《優婆塞戒經》), fascicle 7, *Chapter on the Five Precepts* (五戒品第二十二), translated by Dharmakṣema (Northern Liang), Taishō Tripiṭaka vol. 24, no. 1488, p. 1070a. This chapter cites it only for the receiving-and-holding, decisive-undertaking sense of *making the undertaking / receiving from another*, and does not address the institution or ritual of precept-reception.
+[^3]: *Upāsaka-śīla-sūtra* (《優婆塞戒經》), fascicle 7, *Chapter on the Five Precepts* (五戒品第二十二), translated by Dharmakṣema (Northern Liang), Taishō Tripiṭaka vol. 24, no. T1488, p. 1070a. This chapter cites it only for the receiving-and-holding, decisive-undertaking sense of *making the undertaking / receiving from another*, and does not address the institution or ritual of precept-reception.
 
-[^4]: *Mahāprajñāpāramitā-śāstra* (《大智度論》), *Chapter on Transference through Sympathetic Joy*, Taishō Tripiṭaka vol. 25, no. 1509, pp. 487c–488a. *What can be given is its fruit … the substance of the good cannot be given to another* is the limiting clause for transference as *re-direction of an aim rather than transfer of a thing*.
+[^4]: *Mahāprajñāpāramitā-śāstra* (《大智度論》), *Chapter on Transference through Sympathetic Joy*, Taishō Tripiṭaka vol. 25, no. T1509, pp. 487c–488a. *What can be given is its fruit … the substance of the good cannot be given to another* is the limiting clause for transference as *re-direction of an aim rather than transfer of a thing*.
 
-[^5]: *Avataṃsaka-sūtra* (《大方廣佛華嚴經》, 80-fascicle recension), fascicle 23, *Chapter on the Ten Transferences*, translated by Śikṣānanda (Tang), Taishō Tripiṭaka vol. 10, no. 0279, p. 126b. The *is not called transference / is called transference* criterion turns on whether the object of intention extends to all beings; the rendering here is a summary of that sense. The full doctrine of transference is treated in a later chapter of this volume (P15, *Transference*).
+[^5]: *Avataṃsaka-sūtra* (《大方廣佛華嚴經》, 80-fascicle recension), fascicle 23, *Chapter on the Ten Transferences*, translated by Śikṣānanda (Tang), Taishō Tripiṭaka vol. 10, no. T0279, p. 126b. The *is not called transference / is called transference* criterion turns on whether the object of intention extends to all beings; the rendering here is a summary of that sense. The full doctrine of transference is treated in a later chapter of this volume (P15, *Transference*).
 
-[^6]: *Saṃyuktāgama* (《雜阿含經》), fascicle 21, discourse 561, translated by Guṇabhadra (Liu Song), Taishō Tripiṭaka vol. 2, no. 0099, p. 147a. The discourse distinguishes wholesome desire (*chanda*), which rests on reaching its object, from craving (*taṇhā*), whose nature is the perpetuation of the self. The mental-factor mechanism of wholesome desire and craving is treated in a dedicated chapter of this volume (P04); this chapter takes only the boundary.
+[^6]: *Saṃyuktāgama* (《雜阿含經》), fascicle 21, discourse 561, translated by Guṇabhadra (Liu Song), Taishō Tripiṭaka vol. 2, no. T0099, p. 147a. The discourse distinguishes wholesome desire (*chanda*), which rests on reaching its object, from craving (*taṇhā*), whose nature is the perpetuation of the self. The mental-factor mechanism of wholesome desire and craving is treated in a dedicated chapter of this volume (P04); this chapter takes only the boundary.
 
 [^7]: Pāli parallels (reference level, not cited inline): Sumedha's primal vow appears in the *Buddhavaṃsa* IIA, *Sumedha-kathā* (PTS edition); the self-cessation of wholesome desire on reaching its object appears in *Saṃyutta Nikāya* 51.15, *Uṇṇābha Sutta* (S v 271); the sense of *samādāna* as *self-reception, receiving-and-holding* appears in the *Pali-English Dictionary*, s.v. *samādāna* / *sīlasamādāna*. The volume's banner *from Pāli Roots* is true with respect to the root of the *concept* of the vow, and is not a claim to a verbatim Pāli base text; this source policy was declared at the head of the volume.
 
-[^8]: *Larger Sukhāvatīvyūha* (《佛說無量壽經》), upper fascicle, translated by Saṃghavarman (Cao Wei), Taishō Tripiṭaka vol. 12, no. 0360. The *primal vow* (*pūrva-praṇidhāna*) names a root vow-power across past ages, distinct from the ordinary act of *arising a vow*; the full doctrine of vow-power and other-power is treated in the chapters of this volume on Amitābha's primal vow (Part V).
+[^8]: *Larger Sukhāvatīvyūha* (《佛說無量壽經》), upper fascicle, translated by Saṃghavarman (Cao Wei), Taishō Tripiṭaka vol. 12, no. T0360. The *primal vow* (*pūrva-praṇidhāna*) names a root vow-power across past ages, distinct from the ordinary act of *arising a vow*; the full doctrine of vow-power and other-power is treated in the chapters of this volume on Amitābha's primal vow (Part V).
 
 ---
 
@@ -181,12 +181,12 @@ But its structure is transactional: place the order, await delivery — the whol
 
 ### I. Primary Buddhist Sources
 
-- *Ekottarāgama* (《增一阿含經》). Translated by Gautama Saṃghadeva, Eastern Jin. Taishō Tripiṭaka vol. 2, no. 0125.
-- *Saṃyuktāgama* (《雜阿含經》). Translated by Guṇabhadra, Liu Song. Taishō Tripiṭaka vol. 2, no. 0099.
-- *Mahāprajñāpāramitā-śāstra* (《大智度論》). Composed by Nāgārjuna, translated by Kumārajīva, Later Qin. Taishō Tripiṭaka vol. 25, no. 1509.
-- *Upāsaka-śīla-sūtra* (《優婆塞戒經》). Translated by Dharmakṣema, Northern Liang. Taishō Tripiṭaka vol. 24, no. 1488.
-- *Avataṃsaka-sūtra* (《大方廣佛華嚴經》, 80-fascicle recension). Translated by Śikṣānanda, Tang. Taishō Tripiṭaka vol. 10, no. 0279.
-- *Larger Sukhāvatīvyūha* (《佛說無量壽經》). Translated by Saṃghavarman, Cao Wei. Taishō Tripiṭaka vol. 12, no. 0360.
+- *Ekottarāgama* (《增一阿含經》). Translated by Gautama Saṃghadeva, Eastern Jin. Taishō Tripiṭaka vol. 2, no. T0125.
+- *Saṃyuktāgama* (《雜阿含經》). Translated by Guṇabhadra, Liu Song. Taishō Tripiṭaka vol. 2, no. T0099.
+- *Mahāprajñāpāramitā-śāstra* (《大智度論》). Composed by Nāgārjuna, translated by Kumārajīva, Later Qin. Taishō Tripiṭaka vol. 25, no. T1509.
+- *Upāsaka-śīla-sūtra* (《優婆塞戒經》). Translated by Dharmakṣema, Northern Liang. Taishō Tripiṭaka vol. 24, no. T1488.
+- *Avataṃsaka-sūtra* (《大方廣佛華嚴經》, 80-fascicle recension). Translated by Śikṣānanda, Tang. Taishō Tripiṭaka vol. 10, no. T0279.
+- *Larger Sukhāvatīvyūha* (《佛說無量壽經》). Translated by Saṃghavarman, Cao Wei. Taishō Tripiṭaka vol. 12, no. T0360.
 
 ### II. Modern Scholarship
 

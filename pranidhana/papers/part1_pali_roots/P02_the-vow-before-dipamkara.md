@@ -177,12 +177,12 @@ From a point of departure like this, what kind of road will be walked? This road
 
 ## Footnotes
 
-[^1]: *Sūtra on Past and Present Causes and Effects* (過去現在因果經), fasc. 1, trans. Guṇabhadra (Liu-Song), Taishō vol. 3, No. 189. In a sustained biographical hand this sūtra preserves the complete scene of Sumedha (Megha, 儒童) vowing, spreading his hair, and receiving the prediction before the Buddha Puguang (Dīpaṃkara); it is the narrative spine of this paper.
+[^1]: *Sūtra on Past and Present Causes and Effects* (過去現在因果經), fasc. 1, trans. Guṇabhadra (Liu-Song), Taishō vol. 3, No. T0189. In a sustained biographical hand this sūtra preserves the complete scene of Sumedha (Megha, 儒童) vowing, spreading his hair, and receiving the prediction before the Buddha Puguang (Dīpaṃkara); it is the narrative spine of this paper.
 [^2]: Same sūtra, p. 622a (T03n0189, p0622a09). Sumedha's first-person vow at the moment of offering: "In order to accomplish all-knowledge, and to liberate the immeasurable suffering beings."
 [^3]: Same sūtra, p. 622b (p0622b23). The act of spreading the hair over the mud.
 [^4]: Same sūtra, p. 622b (p0622b11). The Tathāgata Puguang's prediction.
-[^5]: *Ekottarāgama* (增一阿含經), fasc. 38, *Chapter on Mǎxuè Deva's Questions on the Eight Paths* no. 43, trans. Gautama Saṃghadeva (Eastern Jin), Taishō vol. 2, No. 125, p. 758b (p0758b12). "Buddha of Lamplight" (燈光佛) is this sūtra's alternate rendering of Dīpaṃkara; the *Āgama*'s early, structurally identical vow-utterance is taken in §II as witness to the older stratum.
-[^6]: *Mahāprajñāpāramitā-śāstra* (大智度論), fasc. 4, attrib. Nāgārjuna, trans. Kumārajīva (Later Qin), Taishō vol. 25, No. 1509, p. 87a (p0087a16). The śāstra-layer narration of the hair-spreading and prediction.
+[^5]: *Ekottarāgama* (增一阿含經), fasc. 38, *Chapter on Mǎxuè Deva's Questions on the Eight Paths* no. 43, trans. Gautama Saṃghadeva (Eastern Jin), Taishō vol. 2, No. T0125, p. 758b (p0758b12). "Buddha of Lamplight" (燈光佛) is this sūtra's alternate rendering of Dīpaṃkara; the *Āgama*'s early, structurally identical vow-utterance is taken in §II as witness to the older stratum.
+[^6]: *Mahāprajñāpāramitā-śāstra* (大智度論), fasc. 4, attrib. Nāgārjuna, trans. Kumārajīva (Later Qin), Taishō vol. 25, No. T1509, p. 87a (p0087a16). The śāstra-layer narration of the hair-spreading and prediction.
 [^7]: *Mahāprajñāpāramitā-śāstra*, fasc. 74, p. 579c (p0579c25): "Scattering five stalks of flower over the Buddha and spreading his hair upon the ground, he received from the Buddha the prediction of *avaivartika*." The prediction = the sealing of *avaivartika* (non-regression). The lotus count here reads "five stalks," differing from fasc. 4's "seven stalks of blue lotus" as the record of differing transmissions; each is kept to its own wording, the two not reconciled.
 [^8]: *Mahāprajñāpāramitā-śāstra*, fasc. 4, p. 86a (p0086b08), verse: "When first the mind is aroused and the vow is made to become a Buddha, one has already passed beyond all the worlds and is worthy to receive the worlds' offerings."
 [^9]: *Mahāprajñāpāramitā-śāstra*, fasc. 4, the passage on the division of the three incalculable aeons. The author marks the turning of the bodhisattva's stage by "the mind knows it will surely become a Buddha but the mouth does not yet declare it" (second incalculable aeon) → "the mouth utters of itself: I shall become a Buddha in a future age" (third incalculable aeon).
@@ -202,11 +202,11 @@ From a point of departure like this, what kind of road will be walked? This road
 ## References
 
 **I. Primary Buddhist Sources**
-- *Sūtra on Past and Present Causes and Effects*, trans. Guṇabhadra, Taishō Shinshū Daizōkyō vol. 3, No. 189.
-- *Mahāprajñāpāramitā-śāstra*, attrib. Nāgārjuna, trans. Kumārajīva, Taishō Shinshū Daizōkyō vol. 25, No. 1509.
-- *Ekottarāgama*, trans. Gautama Saṃghadeva, Taishō Shinshū Daizōkyō vol. 2, No. 125.
-- *Sūtra of the Collection of the Six Perfections*, trans. Kang Senghui, Taishō Shinshū Daizōkyō vol. 3, No. 152.
-- *Vajracchedikā-prajñāpāramitā-sūtra*, trans. Kumārajīva, Taishō Shinshū Daizōkyō vol. 8, No. 235.
+- *Sūtra on Past and Present Causes and Effects*, trans. Guṇabhadra, Taishō Shinshū Daizōkyō vol. 3, No. T0189.
+- *Mahāprajñāpāramitā-śāstra*, attrib. Nāgārjuna, trans. Kumārajīva, Taishō Shinshū Daizōkyō vol. 25, No. T1509.
+- *Ekottarāgama*, trans. Gautama Saṃghadeva, Taishō Shinshū Daizōkyō vol. 2, No. T0125.
+- *Sūtra of the Collection of the Six Perfections*, trans. Kang Senghui, Taishō Shinshū Daizōkyō vol. 3, No. T0152.
+- *Vajracchedikā-prajñāpāramitā-sūtra*, trans. Kumārajīva, Taishō Shinshū Daizōkyō vol. 8, No. T0235.
 - Pāli: *Buddhavaṃsa* IIA (Sumedha-kathā), PTS edition (reference).
 
 **II. Modern Works**

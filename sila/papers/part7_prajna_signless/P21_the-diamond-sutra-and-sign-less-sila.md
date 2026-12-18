@@ -99,7 +99,7 @@ This shows that the *Diamond Sūtra*'s silence is **selective**. A text that app
 
 Where, then, is the precept treated, which is "not treated here"?
 
-The clue lies in the Taishō canon's cataloguing note on the *Diamond Sūtra*. The *Vajracchedikā-prajñāpāramitā-sūtra* is numbered No. 235 in the canon, with the note that it corresponds to the ninth assembly of No. 220[^3] — that is, the *Diamond Sūtra* is itself the **ninth assembly** of the *Mahāprajñāpāramitā Sūtra* (T0220). One and the same great Prajñā scripture is silent on the precept in its ninth assembly (the division to which the *Diamond Sūtra* corresponds), yet in its **first division** gives the perfection of pure precepts a sustained and systematic sign-less treatment.
+The clue lies in the Taishō canon's cataloguing note on the *Diamond Sūtra*. The *Vajracchedikā-prajñāpāramitā-sūtra* is numbered No. T0235 in the canon, with the note that it corresponds to the ninth assembly of No. T0220[^3] — that is, the *Diamond Sūtra* is itself the **ninth assembly** of the *Mahāprajñāpāramitā Sūtra* (T0220). One and the same great Prajñā scripture is silent on the precept in its ninth assembly (the division to which the *Diamond Sūtra* corresponds), yet in its **first division** gives the perfection of pure precepts a sustained and systematic sign-less treatment.
 
 This fact gives the paper's central claim its firmest textual ground: the silence and the full treatment belong, it turns out, to one and the same scripture. The assembly silent on the precept and the first division voluble on the precept are two portions of a division of labor *within* the structure of one *Mahāprajñāpāramitā*, not an interpretive frame imposed on the text from outside.
 
@@ -237,7 +237,7 @@ Where this paper argues to "keeping and breaking empty by nature" and "not raisi
 
 [^2]: Ibid., p. 750b12–b22. This passage shows the *Diamond Sūtra* running the three-phrase formula and "departure from every mark," "give rise to a mind that abides nowhere," upon the perfection and upon patience — set in contrast with its silence on the precept. (Note: the Sanskrit name of King Kali, in the non-Chinese cataloguing marginalia, appears to carry an OCR corruption; this paper uses only the Chinese "歌利王" and supplies no reconstructed Sanskrit.)
 
-[^3]: The Taishō canon notes, under No. 235, its correspondence to the ninth assembly of No. 220. The *Diamond Sūtra* is the ninth assembly of the *Mahāprajñāpāramitā Sūtra*.
+[^3]: The Taishō canon notes, under No. T0235, its correspondence to the ninth assembly of No. T0220. The *Diamond Sūtra* is the ninth assembly of the *Mahāprajñāpāramitā Sūtra*.
 
 [^4]: "One and the same corpus" is said with respect to the Prajñāpāramitā lineage and the Taishō cataloguing; this version of the *Diamond Sūtra* is Kumārajīva's, the first division of the *Mahāprajñāpāramitā* is Xuanzang's (660–663), and the two belong to different translation-strata, not to a single act of translation.
 

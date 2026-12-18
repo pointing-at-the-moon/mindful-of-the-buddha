@@ -168,27 +168,27 @@ With this, Part II of the volume—the aspiration and wholesome desire of the Ā
 
 [^p04]: See the previous paper in this series, *Chanda, Not Taṇhā* (Part II · P04). That paper argued that the will on which aspiration rests is wholesome desire (*chanda*) and not craving (*taṇhā*), the difference lying in direction rather than in intensity; it is the groundwork for the present paper's "spectrum of direction."
 
-[^1]: *Madhyamāgama*, fascicle 26, *Discourse on Wishes* (no. 105), Taishō vol. 1, No. 26, pp. 595c–596b. The Pāli parallel is the *Ākaṅkheyya Sutta* (MN 6), cited at PTS reference-level only.
+[^1]: *Madhyamāgama*, fascicle 26, *Discourse on Wishes* (no. 105), Taishō vol. 1, No. T0026, pp. 595c–596b. The Pāli parallel is the *Ākaṅkheyya Sutta* (MN 6), cited at PTS reference-level only.
 
-[^2]: *Madhyamāgama*, fascicle 43, *Discourse on the Aspiration-Conditioned* (no. 168), Taishō vol. 1, No. 26, p. 700c. The Pāli parallel is the *Saṅkhārupapatti Sutta* (MN 120); on the divergence of the two recensions, see §V.
+[^2]: *Madhyamāgama*, fascicle 43, *Discourse on the Aspiration-Conditioned* (no. 168), Taishō vol. 1, No. T0026, p. 700c. The Pāli parallel is the *Saṅkhārupapatti Sutta* (MN 120); on the divergence of the two recensions, see §V.
 
 [^3]: Same discourse, p. 701b. "The cessation of perception-and-feeling" is *saññāvedayita-nirodha*; "the limit of suffering" denotes the ultimate edge of suffering, that is, the highest and final point.
 
-[^4]: *Ekottarāgama*, fascicle 16, the chapter on the three concentrations (the empty, the signless, the undirected), Taishō vol. 2, No. 125, p. 630b. "The undirected" corresponds to Pāli *appaṇihita*.
+[^4]: *Ekottarāgama*, fascicle 16, the chapter on the three concentrations (the empty, the signless, the undirected), Taishō vol. 2, No. T0125, p. 630b. "The undirected" corresponds to Pāli *appaṇihita*.
 
-[^5]: *Saṃyuktāgama*, fascicle 3, discourse no. 64, Taishō vol. 2, No. 99, p. 15c.
+[^5]: *Saṃyuktāgama*, fascicle 3, discourse no. 64, Taishō vol. 2, No. T0099, p. 15c.
 
-[^6]: *Ekottarāgama*, fascicle 37, chapter on the eight difficulties, Taishō vol. 2, No. 125, p. 755b (giving while seeking [final] extinction rather than rebirth among the gods, and so moving gradually toward extinction).
+[^6]: *Ekottarāgama*, fascicle 37, chapter on the eight difficulties, Taishō vol. 2, No. T0125, p. 755b (giving while seeking [final] extinction rather than rebirth among the gods, and so moving gradually toward extinction).
 
-[^7]: *Saṃyuktāgama*, fascicle 30, discourse no. 842, Taishō vol. 2, No. 99, p. 215b (the Buddha transposing an outsider's "seeking rebirth in the Brahmā world" into inclining "toward nibbāna" by way of the noble eightfold path).
+[^7]: *Saṃyuktāgama*, fascicle 30, discourse no. 842, Taishō vol. 2, No. T0099, p. 215b (the Buddha transposing an outsider's "seeking rebirth in the Brahmā world" into inclining "toward nibbāna" by way of the noble eightfold path).
 
-[^8]: *Saṃyuktāgama*, fascicle 3, discourse no. 80 (the *Discourse on the Noble Seal of the Dharma*), Taishō vol. 2, No. 99, pp. 20a–b. This "nothingness" denotes one of the three doors of liberation, sharing a name but differing in fact from the formless realm's "base of nothingness" (*ākiñcaññāyatana*).
+[^8]: *Saṃyuktāgama*, fascicle 3, discourse no. 80 (the *Discourse on the Noble Seal of the Dharma*), Taishō vol. 2, No. T0099, pp. 20a–b. This "nothingness" denotes one of the three doors of liberation, sharing a name but differing in fact from the formless realm's "base of nothingness" (*ākiñcaññāyatana*).
 
-[^9]: *Mahāprajñāpāramitā-śāstra*, fascicles 49 and 20, Taishō vol. 25, No. 1509, pp. 406b, 207c. "The uncommitted" is the Prajñāpāramitā treatises' rendering of the third door of liberation; it denotes the same *appaṇihita* as the Āgamas' "the undirected / nothingness," without being word-for-word identical.
+[^9]: *Mahāprajñāpāramitā-śāstra*, fascicles 49 and 20, Taishō vol. 25, No. T1509, pp. 406b, 207c. "The uncommitted" is the Prajñāpāramitā treatises' rendering of the third door of liberation; it denotes the same *appaṇihita* as the Āgamas' "the undirected / nothingness," without being word-for-word identical.
 
-[^10]: *Mahāprajñāpāramitā-śāstra*, fascicle 30, Taishō vol. 25, No. 1509, p. 283a.
+[^10]: *Mahāprajñāpāramitā-śāstra*, fascicle 30, Taishō vol. 25, No. T1509, p. 283a.
 
-[^11]: *Mahāprajñāpāramitā-śāstra*, fascicle 76, Taishō vol. 25, No. 1509, p. 594b. That the bodhisattva, "though practicing emptiness, does not realize [its] verification," held back by the great-compassionate mind of the original vow, belongs in its meditative-attainment face to a dedicated treatment elsewhere and is not restated here.
+[^11]: *Mahāprajñāpāramitā-śāstra*, fascicle 76, Taishō vol. 25, No. T1509, p. 594b. That the bodhisattva, "though practicing emptiness, does not realize [its] verification," held back by the great-compassionate mind of the original vow, belongs in its meditative-attainment face to a dedicated treatment elsewhere and is not restated here.
 
 ---
 
@@ -196,10 +196,10 @@ With this, Part II of the volume—the aspiration and wholesome desire of the Ā
 
 ### I. Primary Buddhist Sources
 
-- *Saṃyuktāgama*, translated by Guṇabhadra (Liu Song), Taishō vol. 2, No. 99.
-- *Madhyamāgama*, translated by Gautama Saṅghadeva (Eastern Jin), Taishō vol. 1, No. 26.
-- *Ekottarāgama*, translated by Gautama Saṅghadeva (Eastern Jin), Taishō vol. 2, No. 125.
-- *Mahāprajñāpāramitā-śāstra*, attributed to Nāgārjuna, translated by Kumārajīva (Later Qin), Taishō vol. 25, No. 1509.
+- *Saṃyuktāgama*, translated by Guṇabhadra (Liu Song), Taishō vol. 2, No. T0099.
+- *Madhyamāgama*, translated by Gautama Saṅghadeva (Eastern Jin), Taishō vol. 1, No. T0026.
+- *Ekottarāgama*, translated by Gautama Saṅghadeva (Eastern Jin), Taishō vol. 2, No. T0125.
+- *Mahāprajñāpāramitā-śāstra*, attributed to Nāgārjuna, translated by Kumārajīva (Later Qin), Taishō vol. 25, No. T1509.
 - Pāli parallels (reference only, no text reproduced): *Majjhima Nikāya*—*Ākaṅkheyya Sutta* (MN 6), *Saṅkhārupapatti Sutta* (MN 120); the loci for the three doors of liberation (*suññata / animitta / appaṇihita*).
 
 ### II. Modern Scholarship
@@ -211,10 +211,10 @@ With this, Part II of the volume—the aspiration and wholesome desire of the Ā
 
 | Short title | Full title | Taishō / PTS no. | Author / Translator |
 |------|------|-----------|----------|
-| Saṃyuktāgama | Saṃyuktāgama | T02 No. 99 | Guṇabhadra |
-| Madhyamāgama | Madhyamāgama | T01 No. 26 | Gautama Saṅghadeva |
-| Ekottarāgama | Ekottarāgama | T02 No. 125 | Gautama Saṅghadeva |
-| Mahāprajñāpāramitā-śāstra | Mahāprajñāpāramitā-śāstra | T25 No. 1509 | Nāgārjuna / Kumārajīva |
+| Saṃyuktāgama | Saṃyuktāgama | T02 No. T0099 | Guṇabhadra |
+| Madhyamāgama | Madhyamāgama | T01 No. T0026 | Gautama Saṅghadeva |
+| Ekottarāgama | Ekottarāgama | T02 No. T0125 | Gautama Saṅghadeva |
+| Mahāprajñāpāramitā-śāstra | Mahāprajñāpāramitā-śāstra | T25 No. T1509 | Nāgārjuna / Kumārajīva |
 | MN 6 | Ākaṅkheyya Sutta | M I 33 (PTS) | — |
 | MN 120 | Saṅkhārupapatti Sutta | M iii 99 (PTS) | — |
 

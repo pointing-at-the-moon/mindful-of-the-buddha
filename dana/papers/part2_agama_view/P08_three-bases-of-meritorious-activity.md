@@ -305,10 +305,10 @@ Giving being the entrance to the three bases, how does the institutionalized fie
 
 | Short form | Full name | Taishō / PTS reference | Translator / Author |
 |---|---|---|---|
-| *Dīrghāgama* | 《長阿含經》 | T 01 No. 0001 | Buddhayaśas and Zhu Fonian (Later Qin) |
-| *Madhyamāgama* | 《中阿含經》 | T 01 No. 0026 | Gautama Saṅghadeva (Eastern Jin) |
-| *Saṃyuktāgama* | 《雜阿含經》 | T 02 No. 0099 | Guṇabhadra (Liu-Song) |
-| *Ekottarikāgama* | 《增壹阿含經》 | T 02 No. 0125 | Gautama Saṅghadeva (Eastern Jin) |
+| *Dīrghāgama* | 《長阿含經》 | T 01 No. T0001 | Buddhayaśas and Zhu Fonian (Later Qin) |
+| *Madhyamāgama* | 《中阿含經》 | T 01 No. T0026 | Gautama Saṅghadeva (Eastern Jin) |
+| *Saṃyuktāgama* | 《雜阿含經》 | T 02 No. T0099 | Guṇabhadra (Liu-Song) |
+| *Ekottarikāgama* | 《增壹阿含經》 | T 02 No. T0125 | Gautama Saṅghadeva (Eastern Jin) |
 
 
 ---

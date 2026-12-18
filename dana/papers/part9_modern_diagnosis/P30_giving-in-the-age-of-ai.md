@@ -280,7 +280,7 @@ The four conditions are a doctrinal architecture, not an ultimate metaphysics; t
 
 [^10]: *Mahāprajñāpāramitā-śāstra*, fascicle 24, exegesis of the Ten Powers in the Initial Chapter, T1509, vol. 25, p. 0238b24–b26. The text reads 「勝百歲行力」 (surpasses a hundred years of sustained action); the later *Lebang wenlei* (T1969A, compiled by Zongxiao, 1200 CE) substitutes 願力 (vow-power) for 行力 (action-power) — a Pure Land paraphrase, not the source wording. The present paper cites only the *Mahāprajñāpāramitā-śāstra*'s own text.
 
-[^11]: *Mahāparinirvāṇa-sūtra*, northern recension, fascicle 19, "Pure Conduct" chapter, T374, vol. 12, p. 0480a01–a02. Translated by Dharmakṣema. The full canonical wording 「常以衣食供養恭敬一切眾生」 preserves 常 (constantly) and 恭敬 (reverently); secondary paraphrases that drop these characters are not transmitted here.
+[^11]: *Mahāparinirvāṇa-sūtra*, northern recension, fascicle 19, "Pure Conduct" chapter, T0374, vol. 12, p. 0480a01–a02. Translated by Dharmakṣema. The full canonical wording 「常以衣食供養恭敬一切眾生」 preserves 常 (constantly) and 恭敬 (reverently); secondary paraphrases that drop these characters are not transmitted here.
 
 [^12]: *Abhidharmakośa-bhāṣya*, fascicle 18, "Chapter on Karma" 4.6, T1558, vol. 29.
 
@@ -298,9 +298,9 @@ The four conditions are a doctrinal architecture, not an ultimate metaphysics; t
 
 [^19]: *Mahāprajñāpāramitā-śāstra*, fascicle 61, exegesis of "Rejoicing and Dedication," T1509, vol. 25.
 
-[^20]: *Saddharmapuṇḍarīka-sūtra*, chapter 18, "Rejoicing Merit," fascicle 6, T262, vol. 9. Translated by Kumārajīva. The present paper cross-references a single sentence; the primary treatment belongs to P21 of the present series.
+[^20]: *Saddharmapuṇḍarīka-sūtra*, chapter 18, "Rejoicing Merit," fascicle 6, T0262, vol. 9. Translated by Kumārajīva. The present paper cross-references a single sentence; the primary treatment belongs to P21 of the present series.
 
-[^21]: *Buddhāvataṃsaka-sūtra* (the forty-fascicle recension), "Practice and Vows of Samantabhadra," fifth great vow, fascicle 40, T293, vol. 10. Translated by Prajñā. The present paper cross-references a single sentence; the primary treatment belongs to P25 / P26 of the present series.
+[^21]: *Buddhāvataṃsaka-sūtra* (the forty-fascicle recension), "Practice and Vows of Samantabhadra," fifth great vow, fascicle 40, T0293, vol. 10. Translated by Prajñā. The present paper cross-references a single sentence; the primary treatment belongs to P25 / P26 of the present series.
 
 [^22]: *Yogācārabhūmi-śāstra*, fascicle 45, "Bodhisattva-bhūmi," T1579, vol. 30.
 
@@ -316,11 +316,11 @@ Saṃghadeva, trans. *Madhyama-āgama* (*Zhong ahan jing*). T26, vol. 1. Transla
 
 Guṇabhadra, trans. *Saṃyukta-āgama* (*Za ahan jing*). T99, vol. 2. Translated in the Liu Song Yuanjia era.
 
-Kumārajīva, trans. *Saddharmapuṇḍarīka-sūtra* (*Miaofa lianhua jing*). T262, vol. 9. Translated in the Later Qin, Hongshi 8 (406 CE).
+Kumārajīva, trans. *Saddharmapuṇḍarīka-sūtra* (*Miaofa lianhua jing*). T0262, vol. 9. Translated in the Later Qin, Hongshi 8 (406 CE).
 
-Prajñā, trans. *Buddhāvataṃsaka-sūtra*, forty-fascicle recension, "Practice and Vows of Samantabhadra." T293, vol. 10. Translated in the Tang Zhenyuan era.
+Prajñā, trans. *Buddhāvataṃsaka-sūtra*, forty-fascicle recension, "Practice and Vows of Samantabhadra." T0293, vol. 10. Translated in the Tang Zhenyuan era.
 
-Dharmakṣema, trans. *Mahāparinirvāṇa-sūtra*, northern recension. T374, vol. 12. Translated in the Northern Liang.
+Dharmakṣema, trans. *Mahāparinirvāṇa-sūtra*, northern recension. T0374, vol. 12. Translated in the Northern Liang.
 
 Kumārajīva, trans. (attrib. Nāgārjuna). *Mahāprajñāpāramitā-śāstra* (*Dazhidu lun*). T1509, vol. 25. Translated in the Later Qin, Hongshi 4–8 (402–406 CE).
 

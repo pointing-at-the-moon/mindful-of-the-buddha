@@ -178,15 +178,15 @@ The structural significance of this passage lies exactly in this: it moves the *
 
 [^p06]: For the six pāramitās as the summa of the "gate of deeds," and their juxtaposition with the "gate of vows," see this series' *Pāramitā — The Vow as a Vehicle to the Far Shore* (Part III · P06) and the papers of the giving (dāna) volume; the present paper takes only its structural position over against the four vows and does not rehearse the content of the six pāramitās.
 
-[^1]: *Commentary on the Diamond Prajñā* (*Jin'gang banruo shu*), by Jizang, Taishō vol. 33, No. 1699, fascicle two, p. 102b–c (T33n1699_p0102b28–c04).
+[^1]: *Commentary on the Diamond Prajñā* (*Jin'gang banruo shu*), by Jizang, Taishō vol. 33, No. T1699, fascicle two, p. 102b–c (T33n1699_p0102b28–c04).
 
-[^1a]: *Shi chan boluomi cidi famen* (*Sequential Dharma-Gates of the Perfection of Dhyāna*), spoken by Zhiyi, recorded by Fashen, revised by Guanding, Taishō vol. 46, No. 1916, fascicle one, p. 476b (T46n1916_p0476b14–22). The same passage goes on to cite the *Yingluo jing*, pairing crossing-over with the truth of suffering, release with origin, settling with path, and realization with cessation.
+[^1a]: *Shi chan boluomi cidi famen* (*Sequential Dharma-Gates of the Perfection of Dhyāna*), spoken by Zhiyi, recorded by Fashen, revised by Guanding, Taishō vol. 46, No. T1916, fascicle one, p. 476b (T46n1916_p0476b14–22). The same passage goes on to cite the *Yingluo jing*, pairing crossing-over with the truth of suffering, release with origin, settling with path, and realization with cessation.
 
-[^2]: *Tiantai Sijiao Yi* (*Digest of the Fourfold Teaching of Tiantai*), recorded by the Korean monk Chegwan, Taishō vol. 46, No. 1931, p. 777b. The work is a systematized digest of the Tiantai doctrine of the five periods and eight teachings, a faithful redaction of Zhiyi's teaching but not from Zhiyi's own hand; when cited it is described as "a digest of Tiantai teaching (recorded by Chegwan)."
+[^2]: *Tiantai Sijiao Yi* (*Digest of the Fourfold Teaching of Tiantai*), recorded by the Korean monk Chegwan, Taishō vol. 46, No. T1931, p. 777b. The work is a systematized digest of the Tiantai doctrine of the five periods and eight teachings, a faithful redaction of Zhiyi's teaching but not from Zhiyi's own hand; when cited it is described as "a digest of Tiantai teaching (recorded by Chegwan)."
 
 [^3]: The non-dual structure of vow and deed in "deeds come to fill the vow" is only signposted here; its unfolding (how deeds fill the vow, how the vow steers deeds, down to the sense of unbroken continuity thought after thought without weariness) belongs to the papers on Samantabhadra's vows-and-conduct in the volume's later parts.
 
-[^4]: *Mohe Zhiguan*, spoken by Zhiyi, recorded by Guanding, Taishō vol. 46, No. 1911, fascicle five, p. 56a. The *Mohe Zhiguan*, spoken by Zhiyi and taken down by his disciple Guanding, is unlike the *Digest* (a later redaction): it is a first-hand text of Tiantai's doctrine of cessation-and-contemplation.
+[^4]: *Mohe Zhiguan*, spoken by Zhiyi, recorded by Guanding, Taishō vol. 46, No. T1911, fascicle five, p. 56a. The *Mohe Zhiguan*, spoken by Zhiyi and taken down by his disciple Guanding, is unlike the *Digest* (a later redaction): it is a first-hand text of Tiantai's doctrine of cessation-and-contemplation.
 
 [^5]: Ibid., fascicle five, p. 56a. The wording of the citation — "afflictions are without *number*; I vow to sever them," "dharma-gates are measureless; I vow to *know* them" (number / know) — differs slightly from the current form ("inexhaustible," "I vow to study them"); here the original wording of the *Mohe Zhiguan* is followed (see the correction in Section V). Note also: a little later on the same page (p. 56a) there are lines such as "I vow to deliver beings empty as space" and "within the no-existent I yet seek it," arguing on the side of the "actionless" and "emptiness" — another face of the four vows (their incompletability and actionlessness), not taken up by this paper and reserved for dedicated treatment in the next.
 
@@ -194,7 +194,7 @@ The structural significance of this passage lies exactly in this: it moves the *
 
 [^p_sila]: The correspondence of the four vows to the Three Pure Precepts (restraining-conduct, gathering-the-good, gathering-beings) is argued on the side of the precept-essence of the bodhisattva precepts; see this series' precept volume, *The Four Vows and the Threefold Pure Precepts — How a Vow Is Gathered into Precept* (SĪLA · P12). That paper's concern is the precept side, on a different axis from this paper's concern with "the active voice of the Four Truths."
 
-[^7]: *Platform Sūtra of the Sixth Patriarch* (Zongbao recension), Taishō vol. 48, No. 2008, fascicle one, p. 354a. The "sentient beings" of the citation refer to the wrong views, delusion, falsehood, deceit, the unwholesome, jealousy, and malice within one's own mind, not the sentient beings outside the body; "each delivers itself by its own nature" means delivering, by the right, awakening, wisdom, and good of one's own nature, the wrong, delusion, folly, and evil of one's own mind. When citing the *Platform Sūtra*'s four vows, this internalized sense of "the sentient beings of one's own mind" must be carried along, and not conflated with Tiantai's outward four vows "upon the object of the truth of suffering."
+[^7]: *Platform Sūtra of the Sixth Patriarch* (Zongbao recension), Taishō vol. 48, No. T2008, fascicle one, p. 354a. The "sentient beings" of the citation refer to the wrong views, delusion, falsehood, deceit, the unwholesome, jealousy, and malice within one's own mind, not the sentient beings outside the body; "each delivers itself by its own nature" means delivering, by the right, awakening, wisdom, and good of one's own nature, the wrong, delusion, folly, and evil of one's own mind. When citing the *Platform Sūtra*'s four vows, this internalized sense of "the sentient beings of one's own mind" must be carried along, and not conflated with Tiantai's outward four vows "upon the object of the truth of suffering."
 
 [^8]: The question of "incompletability" left by this paper — "an object that is numberless / inexhaustible dooms the vow never to be fulfilled; is this in the end a flaw in the vow or the criterion of the vow?" — is the theme of the next paper, *The Vow That Cannot Be Finished — "Numberless" Is a Structure, Not a Target* (Part IV · P10); this paper only sets the signpost and raises the question.
 
@@ -204,11 +204,11 @@ The structural significance of this passage lies exactly in this: it moves the *
 
 ### I. Primary Buddhist Sources
 
-- *Jin'gang banruo shu* (*Commentary on the Diamond Prajñā*), by Jizang, Taishō vol. 33, No. 1699.
-- *Mohe Zhiguan*, spoken by Zhiyi, recorded by Guanding, Taishō vol. 46, No. 1911.
-- *Shi chan boluomi cidi famen* (*Sequential Dharma-Gates of the Perfection of Dhyāna*), spoken by Zhiyi, recorded by Fashen, revised by Guanding, Taishō vol. 46, No. 1916.
-- *Tiantai Sijiao Yi* (*Digest of the Fourfold Teaching of Tiantai*), recorded by the Korean monk Chegwan, Taishō vol. 46, No. 1931.
-- *Liuzu dashi fabao tan jing* (*Platform Sūtra of the Sixth Patriarch*, Zongbao recension), Taishō vol. 48, No. 2008.
+- *Jin'gang banruo shu* (*Commentary on the Diamond Prajñā*), by Jizang, Taishō vol. 33, No. T1699.
+- *Mohe Zhiguan*, spoken by Zhiyi, recorded by Guanding, Taishō vol. 46, No. T1911.
+- *Shi chan boluomi cidi famen* (*Sequential Dharma-Gates of the Perfection of Dhyāna*), spoken by Zhiyi, recorded by Fashen, revised by Guanding, Taishō vol. 46, No. T1916.
+- *Tiantai Sijiao Yi* (*Digest of the Fourfold Teaching of Tiantai*), recorded by the Korean monk Chegwan, Taishō vol. 46, No. T1931.
+- *Liuzu dashi fabao tan jing* (*Platform Sūtra of the Sixth Patriarch*, Zongbao recension), Taishō vol. 48, No. T2008.
 
 ### II. Modern Scholarship
 

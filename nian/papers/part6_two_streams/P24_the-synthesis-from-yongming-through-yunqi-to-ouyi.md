@@ -221,7 +221,7 @@ The open question of the present paper, in single-line form: *Yongming gave the 
 
 ## Notes
 
-[^1]: T2017 *Wànshàn tóngguī jí*, fascicle one, opening doctrinal statement, T48.0958a23–28. CBETA Taishō vol. 48, no. 2017. The phrase *lǐ-shì wú-ài* (理事無閡) here functions as the architectural axiom of the entire work.
+[^1]: T2017 *Wànshàn tóngguī jí*, fascicle one, opening doctrinal statement, T48.0958a23–28. CBETA Taishō vol. 48, no. T2017. The phrase *lǐ-shì wú-ài* (理事無閡) here functions as the architectural axiom of the entire work.
 
 [^2]: T2017, fascicle one, T48.0964a05–09. The passage is the most explicit textual statement of Yongming's binary-refusal at origin — *zhōng-bù qǔ-dìng yī-mén* (終不取定一門, "never settles for any single gate exclusively").
 
@@ -231,13 +231,13 @@ The open question of the present paper, in single-line form: *Yongming gave the 
 
 [^5]: T2017, fascicle three, T48.0968c12–15. The *dìng-xīn / zhuān-xīn* (定心／專心) dyad is the prototype of Yunqi's *shì yī-xīn / lǐ yī-xīn*.
 
-[^6]: T2016 *Zōngjìng lù*, fascicle one, *establish-the-mind-as-the-source* opening, T48.0417a. CBETA Taishō vol. 48, no. 2016. The Bodhidharma-line transmission framing situates the entire work within the Chan-doctrinal genre.
+[^6]: T2016 *Zōngjìng lù*, fascicle one, *establish-the-mind-as-the-source* opening, T48.0417a. CBETA Taishō vol. 48, no. T2016. The Bodhidharma-line transmission framing situates the entire work within the Chan-doctrinal genre.
 
 [^7]: T2016, fascicle sixteen, T48.0502b16. The *clearly recollect-the-buddha-following-the-mind* (*míng suí-xīn niànfó* 明隨心念佛) phrasing is one of several places where Yongming's *Zōngjìng lù* establishes name-recitation as a Chan-doctrinal operation.
 
 [^8]: T2016, fascicle sixty-three, T48.0506a12–25. The *jiàn-cì fāngbiàn* (漸次方便) gradation is the proximate source of Yunqi's later fourfold *niànfó* compression treated in P23 §III.
 
-[^9]: X22n0424 *Āmítuó-jīng shūchāo*, fascicle three. Yunqi Zhuhong's *shì-chí / lǐ-chí* couplet: *yì-niàn wú-jiān, shì wèi shì-chí; tǐ-jiū wú-jiān, shì wèi lǐ-chí* (憶念無間，是謂事持；體究無間，是謂理持). CBETA *Wàn xùzàng* vol. 22, no. 424.
+[^9]: X22n0424 *Āmítuó-jīng shūchāo*, fascicle three. Yunqi Zhuhong's *shì-chí / lǐ-chí* couplet: *yì-niàn wú-jiān, shì wèi shì-chí; tǐ-jiū wú-jiān, shì wèi lǐ-chí* (憶念無間，是謂事持；體究無間，是謂理持). CBETA *Wàn xùzàng* vol. 22, no. X0424.
 
 [^10]: X22n0424, fascicle three. The *shì yī-xīn / lǐ yī-xīn* expansion: *cǐ lǐ-yī-xīn, zhèng líng-zhī zì-xìng… chán-zhě, jìng-tǔ zhī chán; jìng-tǔ-zhě, chán zhī jìng-tǔ yě* (此理一心，正靈知自性……禪者，淨土之禪；淨土者，禪之淨土也).
 
@@ -245,7 +245,7 @@ The open question of the present paper, in single-line form: *Yongming gave the 
 
 [^12]: X22n0424, fascicle three. Yunqi's explicit citation of Zhongfeng Mingben as the source of the *Chan-of-Pure-Land, Pure-Land-of-Chan* equation.
 
-[^13]: X22n0430 *Āmítuó-jīng yàojiě*, fascicle one, X22.0827c08–11. Ouyi Zhixu's *xìn-yuàn-chí-míng* (信願持名) program. CBETA *Wàn xùzàng* vol. 22, no. 430. Citations are restricted to Ouyi's own *jiě* (觧) layer; the Qing-dynasty *chāo* (鈔) sub-commentary by Damo (達默) is excluded except where explicitly flagged.
+[^13]: X22n0430 *Āmítuó-jīng yàojiě*, fascicle one, X22.0827c08–11. Ouyi Zhixu's *xìn-yuàn-chí-míng* (信願持名) program. CBETA *Wàn xùzàng* vol. 22, no. X0430. Citations are restricted to Ouyi's own *jiě* (觧) layer; the Qing-dynasty *chāo* (鈔) sub-commentary by Damo (達默) is excluded except where explicitly flagged.
 
 [^14]: X22n0430, fascicle one, X22.0828a02–06. *Xìn-zì zhě: xìn wǒ xiàn-qián yī-niàn zhī xīn… zì-xīn běn-jù jí-lè* (信自者：信我現前一念之心……自心本具極樂).
 
@@ -255,9 +255,9 @@ The open question of the present paper, in single-line form: *Yongming gave the 
 
 [^17]: X22n0430, fascicle four, X22.0873a06–09. Ouyi's lineage attribution: *wéi Mǎ-míng, Lóng-shù, Zhì-zhě, Yǒng-míng zhī liú, chè-dǐ dān-hè dé-qù* (唯馬鳴、龍樹、智者、永明之流，徹底擔荷得去).
 
-[^18]: X74n1464 *Sānshí xìniàn fóshì*, fascicle one, second period. *Shì xīn shì fó jiāng xīn niàn, niàn dào xīn-kōng fó yì wàng* (是心是佛將心念，念到心空佛亦忘). CBETA *Wàn xùzàng* vol. 74, no. 1464. Attribution: the work's CBETA TEI byline reads *Song Yongming Yanshou*, but the work's internal *jhead* attributes it to *Yuan Zhongfeng Guoshi*; this paper follows the internal-attribution and modern-scholarship consensus for Zhongfeng Mingben (1263–1323) as the actual author. See §V Caution Two.
+[^18]: X74n1464 *Sānshí xìniàn fóshì*, fascicle one, second period. *Shì xīn shì fó jiāng xīn niàn, niàn dào xīn-kōng fó yì wàng* (是心是佛將心念，念到心空佛亦忘). CBETA *Wàn xùzàng* vol. 74, no. X1464. Attribution: the work's CBETA TEI byline reads *Song Yongming Yanshou*, but the work's internal *jhead* attributes it to *Yuan Zhongfeng Guoshi*; this paper follows the internal-attribution and modern-scholarship consensus for Zhongfeng Mingben (1263–1323) as the actual author. See §V Caution Two.
 
-[^19]: X73n1456 *Hānshān lǎorén mèng yóu jí*, fascicle nine, *Shì niànfó cān-chán qiè-yào* (示念佛參禪切要), X73.0521c19–c24. Hanshan's attribution of *the buddha-recollection inquiry-into-truth case* to Yongming Yanshou. CBETA *Wàn xùzàng* vol. 73, no. 1456.
+[^19]: X73n1456 *Hānshān lǎorén mèng yóu jí*, fascicle nine, *Shì niànfó cān-chán qiè-yào* (示念佛參禪切要), X73.0521c19–c24. Hanshan's attribution of *the buddha-recollection inquiry-into-truth case* to Yongming Yanshou. CBETA *Wàn xùzàng* vol. 73, no. X1456.
 
 [^20]: X73n1456, fascicle ten, *Shì Huì-jìng-xīn chán-rén* (示慧鏡心禪人), X73.0522a04 ff. The bidirectional declaration: *niànfó jíshì cān-chán, cān-chán nǎi shēng jìngtǔ. Cǐ shì gǔ-jīn wèi-jué zhī yí. Cǐ shuō pò-jìn* (念佛即是參禪，參禪乃生淨土。此是古今未決之疑。此說破盡).
 
@@ -267,12 +267,12 @@ The open question of the present paper, in single-line form: *Yongming gave the 
 
 ### I. Primary Buddhist Sources
 
-- T2017 *Wànshàn tóngguī jí* (萬善同歸集). Yongming Yanshou (永明延壽, 904–975). 3 fascicles. CBETA Taishō vol. 48, no. 2017.
-- T2016 *Zōngjìng lù* (宗鏡錄). Yongming Yanshou. 100 fascicles. CBETA Taishō vol. 48, no. 2016.
-- X22n0424 *Āmítuó-jīng shūchāo* (阿彌陀經疏鈔). Yunqi Zhuhong (雲棲祩宏, 1535–1615). 4 fascicles. CBETA *Wàn xùzàng* vol. 22, no. 424.
-- X22n0430 *Āmítuó-jīng yàojiě* (阿彌陀經要解). Ouyi Zhixu (蕅益智旭, 1599–1655) [*jiě* 觧]; Damo (達默) [*chāo* 鈔, Qing dynasty]. CBETA *Wàn xùzàng* vol. 22, no. 430. The present paper restricts citation to the Ouyi *jiě* layer.
-- X74n1464 *Sānshí xìniàn fóshì* (三時繫念佛事). Attributed in CBETA TEI metadata to Yongming Yanshou; on the basis of internal *jhead* attribution and modern scholarly consensus, the work is by Zhongfeng Mingben (中峰明本, 1263–1323). CBETA *Wàn xùzàng* vol. 74, no. 1464. See §V Caution Two.
-- X73n1456 *Hānshān lǎorén mèng yóu jí* (憨山老人夢遊集). Hanshan Deqing (憨山德清, 1546–1623); compiled by his attendant Fushan (福善, *rì-lù* 日錄) and disciple Tongjiong (通炯, *biān-jí* 編輯). 55 fascicles. CBETA *Wàn xùzàng* vol. 73, no. 1456.
+- T2017 *Wànshàn tóngguī jí* (萬善同歸集). Yongming Yanshou (永明延壽, 904–975). 3 fascicles. CBETA Taishō vol. 48, no. T2017.
+- T2016 *Zōngjìng lù* (宗鏡錄). Yongming Yanshou. 100 fascicles. CBETA Taishō vol. 48, no. T2016.
+- X22n0424 *Āmítuó-jīng shūchāo* (阿彌陀經疏鈔). Yunqi Zhuhong (雲棲祩宏, 1535–1615). 4 fascicles. CBETA *Wàn xùzàng* vol. 22, no. X0424.
+- X22n0430 *Āmítuó-jīng yàojiě* (阿彌陀經要解). Ouyi Zhixu (蕅益智旭, 1599–1655) [*jiě* 觧]; Damo (達默) [*chāo* 鈔, Qing dynasty]. CBETA *Wàn xùzàng* vol. 22, no. X0430. The present paper restricts citation to the Ouyi *jiě* layer.
+- X74n1464 *Sānshí xìniàn fóshì* (三時繫念佛事). Attributed in CBETA TEI metadata to Yongming Yanshou; on the basis of internal *jhead* attribution and modern scholarly consensus, the work is by Zhongfeng Mingben (中峰明本, 1263–1323). CBETA *Wàn xùzàng* vol. 74, no. X1464. See §V Caution Two.
+- X73n1456 *Hānshān lǎorén mèng yóu jí* (憨山老人夢遊集). Hanshan Deqing (憨山德清, 1546–1623); compiled by his attendant Fushan (福善, *rì-lù* 日錄) and disciple Tongjiong (通炯, *biān-jí* 編輯). 55 fascicles. CBETA *Wàn xùzàng* vol. 73, no. X1456.
 - T1753 *Guānjīng sì-tiē shū* (觀經四帖疏). Shandao (善導, 613–681). Cross-reference to P22.
 - T1911 *Móhē zhǐguān* (摩訶止觀). Zhiyi (智顗, 538–597), recorded by Guanding (灌頂, 561–632). Cross-reference to P23.
 - T1962 *Wǔ-fāngbiàn niànfó-mén* (五方便念佛門). Attributed Zhiyi. Cross-reference to P23.

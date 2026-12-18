@@ -161,53 +161,53 @@ Ride dhyāna without dwelling in dhyāna.
 
 ## Notes
 
-[^1]: The sūtra-lemma quoted at the head of the chapter on the perfection of dhyāna, *Mahāprajñāpāramitā-śāstra*, fascicle 17, Taishō vol. 25, No. 1509, p. 180b. The base text used here is Kumārajīva's translation (Later Qin, Hongshi era, c. 405–406), public domain.
+[^1]: The sūtra-lemma quoted at the head of the chapter on the perfection of dhyāna, *Mahāprajñāpāramitā-śāstra*, fascicle 17, Taishō vol. 25, No. T1509, p. 180b. The base text used here is Kumārajīva's translation (Later Qin, Hongshi era, c. 405–406), public domain.
 
 [^2]: The ladder-structure of the four dhyānas, the four immeasurables, and the four formless attainments has been treated in detail in the Abhidharma chapters of this volume (on the ladder of the four dhyānas, on the jhāna-factors, on the forty meditation-objects) and is not restated here.
 
-[^3]: *Sūtra of the Collection of the Six Perfections*, fascicle 1 (the prefatory ordering of the six) and fascicle 7 (the Chapter on the Perfection of Dhyāna, fifth), tr. Kang Senghui of the Wu (c. 251), Taishō vol. 3, No. 152.
+[^3]: *Sūtra of the Collection of the Six Perfections*, fascicle 1 (the prefatory ordering of the six) and fascicle 7 (the Chapter on the Perfection of Dhyāna, fifth), tr. Kang Senghui of the Wu (c. 251), Taishō vol. 3, No. T0152.
 
-[^4]: The verse on the perfection of dhyāna in the introductory section of the *Ekottarika-āgama*, Taishō vol. 2, No. 125, p. 550a.
+[^4]: The verse on the perfection of dhyāna in the introductory section of the *Ekottarika-āgama*, Taishō vol. 2, No. T0125, p. 550a.
 
-[^5]: *Ekottarika-āgama*, fascicle 19, Maitreya and the Buddha on the six perfections, Taishō vol. 2, No. 125, p. 645b. "Crossing-over of dhyāna" (translation-by-sense) and "the six perfections" (transliteration) appearing together in the same text is the fingerprint of a term in transition.
+[^5]: *Ekottarika-āgama*, fascicle 19, Maitreya and the Buddha on the six perfections, Taishō vol. 2, No. T0125, p. 645b. "Crossing-over of dhyāna" (translation-by-sense) and "the six perfections" (transliteration) appearing together in the same text is the fingerprint of a term in transition.
 
-[^6]: *Mahāprajñāpāramitā-śāstra*, fascicle 17, "reject the five [objects], dispel the five [hindrances], practise the five factors," Taishō vol. 25, No. 1509, p. 181a. (Note: in the transmitted text, glosses such as "the five dusts" and "the five hindrances" are interlinear collation-notes, not Kumārajīva's main text.)
+[^6]: *Mahāprajñāpāramitā-śāstra*, fascicle 17, "reject the five [objects], dispel the five [hindrances], practise the five factors," Taishō vol. 25, No. T1509, p. 181a. (Note: in the transmitted text, glosses such as "the five dusts" and "the five hindrances" are interlinear collation-notes, not Kumārajīva's main text.)
 
 [^7]: Ibid., the simile of the five sense-desires as honey smeared on a knife-blade, p. 181a.
 
-[^8]: *Mahāprajñāpāramitā-śāstra*, fascicle 17, the five factors (desire, effort, mindfulness, skilful discernment, one-pointedness) yielding the five jhāna-factors and so the first dhyāna, Taishō vol. 25, No. 1509, p. 185a. Here "mindfulness" names calling to mind the bliss of the first dhyāna and knowing the impurity of the desire-realm; "one-pointedness" names constantly binding the mind to its object so it does not scatter — both in the jhāna-factor sense, not the mindfulness of the fourfold establishment.
+[^8]: *Mahāprajñāpāramitā-śāstra*, fascicle 17, the five factors (desire, effort, mindfulness, skilful discernment, one-pointedness) yielding the five jhāna-factors and so the first dhyāna, Taishō vol. 25, No. T1509, p. 185a. Here "mindfulness" names calling to mind the bliss of the first dhyāna and knowing the impurity of the desire-realm; "one-pointedness" names constantly binding the mind to its object so it does not scatter — both in the jhāna-factor sense, not the mindfulness of the fourfold establishment.
 
-[^9]: *Mahāprajñāpāramitā-śāstra*, fascicle 17, the two definitions of the perfection of dhyāna, Taishō vol. 25, No. 1509, p. 187c.
+[^9]: *Mahāprajñāpāramitā-śāstra*, fascicle 17, the two definitions of the perfection of dhyāna, Taishō vol. 25, No. T1509, p. 187c.
 
 [^10]: Ibid., not adhering to the savour as grounded in knowing the true nature of dharmas, p. 188a.
 
-[^11]: *Mahāprajñāpāramitā-śāstra*, fascicle 17, the objection-and-answer "the arhat and pratyekabuddha both do not adhere to the savour — why do they not attain the perfection of dhyāna," Taishō vol. 25, No. 1509, p. 188a.
+[^11]: *Mahāprajñāpāramitā-śāstra*, fascicle 17, the objection-and-answer "the arhat and pratyekabuddha both do not adhere to the savour — why do they not attain the perfection of dhyāna," Taishō vol. 25, No. T1509, p. 188a.
 
 [^12]: Ibid., the three-voice comparison of the three diseases of non-Buddhist dhyāna / the thin compassion of disciple dhyāna / the bodhisattva dhyāna that does not forget beings, p. 188a.
 
-[^13]: *Mahāprajñāpāramitā-śāstra*, fascicle 38, the gods of the form-realm who delight in and adhere to the savour of dhyāna and so do not come down, and whose wisdom grows dull through adhering to the savour, Taishō vol. 25, No. 1509, p. 337a.
+[^13]: *Mahāprajñāpāramitā-śāstra*, fascicle 38, the gods of the form-realm who delight in and adhere to the savour of dhyāna and so do not come down, and whose wisdom grows dull through adhering to the savour, Taishō vol. 25, No. T1509, p. 337a.
 
-[^14]: *Mahāprajñāpāramitā-śāstra*, fascicle 17, the doctrinal cautionary instance of Udraka-Rāmaputra's falling through an adhering mind, Taishō vol. 25, No. 1509, p. 189a. This is a negative doctrinal mirror the text carries of itself, not an image drawn for the sake of killing.
+[^14]: *Mahāprajñāpāramitā-śāstra*, fascicle 17, the doctrinal cautionary instance of Udraka-Rāmaputra's falling through an adhering mind, Taishō vol. 25, No. T1509, p. 189a. This is a negative doctrinal mirror the text carries of itself, not an image drawn for the sake of killing.
 
-[^15]: *Mahāprajñāpāramitā-śāstra*, fascicle 17, "because distraction and absorption are of one mark, this is called the perfection of dhyāna," Taishō vol. 25, No. 1509, p. 189b.
+[^15]: *Mahāprajñāpāramitā-śāstra*, fascicle 17, "because distraction and absorption are of one mark, this is called the perfection of dhyāna," Taishō vol. 25, No. T1509, p. 189b.
 
-[^16]: Ibid., "the absorption and its factors are of one mark; entering the absorption with nothing to depend on — this is the perfection of dhyāna," Taishō vol. 25, No. 1509, p. 189b. This is the chapter's signature — prajñā emptying the jhāna-factors along with the rest, distinct from the perfection of giving (the three things unfindable) and the perfection of moral discipline.
+[^16]: Ibid., "the absorption and its factors are of one mark; entering the absorption with nothing to depend on — this is the perfection of dhyāna," Taishō vol. 25, No. T1509, p. 189b. This is the chapter's signature — prajñā emptying the jhāna-factors along with the rest, distinct from the perfection of giving (the three things unfindable) and the perfection of moral discipline.
 
-[^17]: *Mahāprajñāpāramitā-śāstra*, fascicle 17, "others gain only the name 'dhyāna,' not the perfection," Taishō vol. 25, No. 1509, p. 188b.
+[^17]: *Mahāprajñāpāramitā-śāstra*, fascicle 17, "others gain only the name 'dhyāna,' not the perfection," Taishō vol. 25, No. T1509, p. 188b.
 
 [^18]: Same as [^1], the chapter-head sūtra-sentence, p. 180b.
 
-[^19]: *Mahāprajñāpāramitā-śāstra*, fascicle 17, the chapter-end re-citation "because it is undistracted and unsavoured, it is called the perfection of dhyāna … as the Buddha told Śāriputra," Taishō vol. 25, No. 1509, p. 189c. The sūtra-sentence it draws on is found in the *Larger Prajñāpāramitā* (*Mahāprajñāpāramitā-sūtra*): "abiding in the perfection of dhyāna, purifying the path of omniscience, ultimate emptiness, because it is undistracted and unsavoured" (tr. Kumārajīva, Taishō vol. 8, No. 223, p. 229a).
+[^19]: *Mahāprajñāpāramitā-śāstra*, fascicle 17, the chapter-end re-citation "because it is undistracted and unsavoured, it is called the perfection of dhyāna … as the Buddha told Śāriputra," Taishō vol. 25, No. T1509, p. 189c. The sūtra-sentence it draws on is found in the *Larger Prajñāpāramitā* (*Mahāprajñāpāramitā-sūtra*): "abiding in the perfection of dhyāna, purifying the path of omniscience, ultimate emptiness, because it is undistracted and unsavoured" (tr. Kumārajīva, Taishō vol. 8, No. T0223, p. 229a).
 
-[^20]: *Mahāprajñāpāramitā-śāstra*, fascicle 17, the simile of the asura's lute that sounds of itself with no one to play it, Taishō vol. 25, No. 1509, p. 188c.
+[^20]: *Mahāprajñāpāramitā-śāstra*, fascicle 17, the simile of the asura's lute that sounds of itself with no one to play it, Taishō vol. 25, No. T1509, p. 188c.
 
-[^21]: *Mahāprajñāpāramitā-śāstra*, fascicle 17, self-citing the method of sitting in meditation from the *Vimalakīrti-nirdeśa* (毘摩羅鞊, Kumārajīva's fifth-century transliteration), Taishō vol. 25, No. 1509, p. 188a. Vimalakīrti's sitting in meditation and the single-practice samādhi have their own dedicated treatment in the part of this volume on prajñā and concentration; here only the facet corresponding to "entered without being dwelt in" is drawn.
+[^21]: *Mahāprajñāpāramitā-śāstra*, fascicle 17, self-citing the method of sitting in meditation from the *Vimalakīrti-nirdeśa* (毘摩羅鞊, Kumārajīva's fifth-century transliteration), Taishō vol. 25, No. T1509, p. 188a. Vimalakīrti's sitting in meditation and the single-practice samādhi have their own dedicated treatment in the part of this volume on prajñā and concentration; here only the facet corresponding to "entered without being dwelt in" is drawn.
 
-[^22]: *Mahāprajñāpāramitā-śāstra*, fascicle 38, the sūtra cited in the genealogy of four bodhisattvas, "by the power of skilful means, not reborn by dhyāna," Taishō vol. 25, No. 1509, p. 337c.
+[^22]: *Mahāprajñāpāramitā-śāstra*, fascicle 38, the sūtra cited in the genealogy of four bodhisattvas, "by the power of skilful means, not reborn by dhyāna," Taishō vol. 25, No. T1509, p. 337c.
 
-[^23]: *Mahāprajñāpāramitā-śāstra*, fascicle 38, the fourth bodhisattva's "if I were reborn by dhyāna, I could not benefit beings widely," Taishō vol. 25, No. 1509, p. 339b.
+[^23]: *Mahāprajñāpāramitā-śāstra*, fascicle 38, the fourth bodhisattva's "if I were reborn by dhyāna, I could not benefit beings widely," Taishō vol. 25, No. T1509, p. 339b.
 
-[^24]: *Mahāprajñāpāramitā-śāstra*, fascicle 45 (commentary on the Chapter on the Great Adornment), "depending on nothing among all dharmas, and not being reborn by dhyāna … this is the perfection of wisdom when practising the perfection of dhyāna," Taishō vol. 25, No. 1509, p. 386c.
+[^24]: *Mahāprajñāpāramitā-śāstra*, fascicle 45 (commentary on the Chapter on the Great Adornment), "depending on nothing among all dharmas, and not being reborn by dhyāna … this is the perfection of wisdom when practising the perfection of dhyāna," Taishō vol. 25, No. T1509, p. 386c.
 
 [^25]: The linear teleology of moral-discipline → non-remorse → gladness → tranquillity → bliss → concentration → knowing-and-seeing as things really are, see *Aṅguttara Nikāya* 11.1 (AN 11.1, *Aṅguttara Nikāya* vol. V, PTS edition). Cited here as a traditional comparison, by paraphrase, not quoted verbatim.
 
@@ -217,11 +217,11 @@ Ride dhyāna without dwelling in dhyāna.
 
 ### Primary Buddhist Sources (Taishō)
 
-- *Mahāprajñāpāramitā-śāstra* (《大智度論》), composed by Nāgārjuna (ascribed), tr. Kumārajīva (Later Qin, Hongshi era, c. 405–406), Taishō vol. 25, No. 1509.
-- *Sūtra of the Collection of the Six Perfections* (《六度集經》), tr. Kang Senghui of the Wu (c. 251), Taishō vol. 3, No. 152.
-- *Ekottarika-āgama* (《增壹阿含經》), tr. Gautama Saṅghadeva (Eastern Jin), Taishō vol. 2, No. 125.
-- *Larger Prajñāpāramitā* (《摩訶般若波羅蜜經》), tr. Kumārajīva, Taishō vol. 8, No. 223.
-- *Vimalakīrti-nirdeśa* (《維摩詰所說經》), tr. Kumārajīva, Taishō vol. 14, No. 475. (Cited in this chapter as self-quoted within the *Mahāprajñāpāramitā-śāstra*, fascicle 17, not as an independent citation.)
+- *Mahāprajñāpāramitā-śāstra* (《大智度論》), composed by Nāgārjuna (ascribed), tr. Kumārajīva (Later Qin, Hongshi era, c. 405–406), Taishō vol. 25, No. T1509.
+- *Sūtra of the Collection of the Six Perfections* (《六度集經》), tr. Kang Senghui of the Wu (c. 251), Taishō vol. 3, No. T0152.
+- *Ekottarika-āgama* (《增壹阿含經》), tr. Gautama Saṅghadeva (Eastern Jin), Taishō vol. 2, No. T0125.
+- *Larger Prajñāpāramitā* (《摩訶般若波羅蜜經》), tr. Kumārajīva, Taishō vol. 8, No. T0223.
+- *Vimalakīrti-nirdeśa* (《維摩詰所說經》), tr. Kumārajīva, Taishō vol. 14, No. T0475. (Cited in this chapter as self-quoted within the *Mahāprajñāpāramitā-śāstra*, fascicle 17, not as an independent citation.)
 
 ### Pāli Parallel (CC0)
 

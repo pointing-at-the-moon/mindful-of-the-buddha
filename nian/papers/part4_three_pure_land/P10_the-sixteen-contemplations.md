@@ -489,23 +489,23 @@ The question is not answered within P10's scope. The convergence-differentiation
 
 **Chinese Translations (Taishō Tripiṭaka)**
 
-- *Sūtra on the Contemplation of Amitāyus Buddha* (*Guān wúliàng shòu fó jīng* 觀無量壽佛經), translated by Kālayaśas of the Liu-Song. Taishō vol. 12, no. 365. **Primary source** of this paper (the sixteen contemplations).
-- *Sūtra on the Ocean-Samādhi of Buddha-Contemplation* (*Guān fó sānmèi hǎi jīng* 觀佛三昧海經), translated by Buddhabhadra of the Eastern Jin. Taishō vol. 15, no. 643. **Primary source** of this paper (direct upstream of T0365).
-- *Sūtra on the Practice Method of Contemplating Samantabhadra Bodhisattva* (*Guān Pǔxián púsà xíngfǎ jīng* 觀普賢菩薩行法經), translated by Dharmamitra of the Liu-Song. Taishō vol. 9, no. 277. **Primary source** of this paper (contemporary parallel).
-- *Commentary on the Sūtra on the Contemplation of Amitāyus* (*Guān jīng sì-tiē shū* 觀經四帖疏), compiled by Shandao of the Tang, four fascicles. Taishō vol. 37, no. 1753. **Primary source** of this paper (structural tools).
-- *Commentary on the Sūtra on the Contemplation of Amitāyus* (*Guān wúliàng shòu fó jīng shū* 觀無量壽佛經疏), spoken by Zhiyi. Taishō vol. 37, no. 1750. **Primary source** of this paper (intra-Buddhist commentarial lens).
-- *Mahāyāna Calming-and-Contemplation* (*Móhē zhǐguān* 摩訶止觀), spoken by Zhiyi, recorded by Guanding. Taishō vol. 46, no. 1911. **Primary source** of this paper (four *samādhi*s).
-- *Five Expedient Gates of Buddha-Recollection* (*Wǔ fāngbiàn niànfó mén* 五方便念佛門), attributed to Zhiyi. Taishō vol. 47, no. 1962. Cited in §V for philological clarification.
-- *Sūtra of Immeasurable Life* (*Wúliàngshòu jīng* 無量壽經), traditionally attributed to Saṅghavarman. Taishō vol. 12, no. 360. Primary source of P09; background citation in §I and §VI of this paper.
-- *Shorter Sukhāvatīvyūha Sūtra* (*Ā-mí-tuó jīng* 阿彌陀經), translated by Kumārajīva of the Later Qin. Taishō vol. 12, no. 366. Primary source of P11; touched on in §VI.
-- *Pratyutpanna-samādhi Sūtra* (*Bān-zhōu sān-mèi jīng* 般舟三昧經), translated by Lokakṣema of the Later Han. Taishō vol. 13, no. 418. Primary source of P06; background citation in §2.5 and §IV.
-- *Upadeśa on the Sūtra of Immeasurable Life* (*Wúliàngshòu jīng yōu-pó-tí-shè* 無量壽經優波提舍), composed by Vasubandhu, translated by Bodhiruci. Taishō vol. 26, no. 1524. Primary source of P09; background citation in §IV.
+- *Sūtra on the Contemplation of Amitāyus Buddha* (*Guān wúliàng shòu fó jīng* 觀無量壽佛經), translated by Kālayaśas of the Liu-Song. Taishō vol. 12, no. T0365. **Primary source** of this paper (the sixteen contemplations).
+- *Sūtra on the Ocean-Samādhi of Buddha-Contemplation* (*Guān fó sānmèi hǎi jīng* 觀佛三昧海經), translated by Buddhabhadra of the Eastern Jin. Taishō vol. 15, no. T0643. **Primary source** of this paper (direct upstream of T0365).
+- *Sūtra on the Practice Method of Contemplating Samantabhadra Bodhisattva* (*Guān Pǔxián púsà xíngfǎ jīng* 觀普賢菩薩行法經), translated by Dharmamitra of the Liu-Song. Taishō vol. 9, no. T0277. **Primary source** of this paper (contemporary parallel).
+- *Commentary on the Sūtra on the Contemplation of Amitāyus* (*Guān jīng sì-tiē shū* 觀經四帖疏), compiled by Shandao of the Tang, four fascicles. Taishō vol. 37, no. T1753. **Primary source** of this paper (structural tools).
+- *Commentary on the Sūtra on the Contemplation of Amitāyus* (*Guān wúliàng shòu fó jīng shū* 觀無量壽佛經疏), spoken by Zhiyi. Taishō vol. 37, no. T1750. **Primary source** of this paper (intra-Buddhist commentarial lens).
+- *Mahāyāna Calming-and-Contemplation* (*Móhē zhǐguān* 摩訶止觀), spoken by Zhiyi, recorded by Guanding. Taishō vol. 46, no. T1911. **Primary source** of this paper (four *samādhi*s).
+- *Five Expedient Gates of Buddha-Recollection* (*Wǔ fāngbiàn niànfó mén* 五方便念佛門), attributed to Zhiyi. Taishō vol. 47, no. T1962. Cited in §V for philological clarification.
+- *Sūtra of Immeasurable Life* (*Wúliàngshòu jīng* 無量壽經), traditionally attributed to Saṅghavarman. Taishō vol. 12, no. T0360. Primary source of P09; background citation in §I and §VI of this paper.
+- *Shorter Sukhāvatīvyūha Sūtra* (*Ā-mí-tuó jīng* 阿彌陀經), translated by Kumārajīva of the Later Qin. Taishō vol. 12, no. T0366. Primary source of P11; touched on in §VI.
+- *Pratyutpanna-samādhi Sūtra* (*Bān-zhōu sān-mèi jīng* 般舟三昧經), translated by Lokakṣema of the Later Han. Taishō vol. 13, no. T0418. Primary source of P06; background citation in §2.5 and §IV.
+- *Upadeśa on the Sūtra of Immeasurable Life* (*Wúliàngshòu jīng yōu-pó-tí-shè* 無量壽經優波提舍), composed by Vasubandhu, translated by Bodhiruci. Taishō vol. 26, no. T1524. Primary source of P09; background citation in §IV.
 
 ### II. Patriarchal Commentaries
 
-1. Shandao (善導, 613–681). *Guān-jīng sì-tiē shū* 觀經四帖疏 (*Commentary on the Sūtra on the Contemplation of Amitāyus*, Four-Fascicle Commentary), compiled by Shandao of the Tang, four fascicles. Taishō vol. 37, no. 1753. **Primary source** of this paper (structural tools).
-2. Zhiyi (智顗, 538–597, spoken), Guanding (灌頂, 594–632, recorded). *Guān wúliàng shòu fó jīng shū* 觀無量壽佛經疏 (*Commentary on the Sūtra on the Contemplation of Amitāyus*), spoken by Zhiyi. Taishō vol. 37, no. 1750. **Primary source** of this paper (intra-Buddhist commentarial lens).
-3. Zhiyi (智顗, 538–597, spoken), Guanding (灌頂, 594–632, recorded). *Móhē zhǐguān* 摩訶止觀 (*Mahāyāna Calming-and-Contemplation*), spoken by Zhiyi, recorded by Guanding. Taishō vol. 46, no. 1911. **Primary source** of this paper (four *samādhi*s).
+1. Shandao (善導, 613–681). *Guān-jīng sì-tiē shū* 觀經四帖疏 (*Commentary on the Sūtra on the Contemplation of Amitāyus*, Four-Fascicle Commentary), compiled by Shandao of the Tang, four fascicles. Taishō vol. 37, no. T1753. **Primary source** of this paper (structural tools).
+2. Zhiyi (智顗, 538–597, spoken), Guanding (灌頂, 594–632, recorded). *Guān wúliàng shòu fó jīng shū* 觀無量壽佛經疏 (*Commentary on the Sūtra on the Contemplation of Amitāyus*), spoken by Zhiyi. Taishō vol. 37, no. T1750. **Primary source** of this paper (intra-Buddhist commentarial lens).
+3. Zhiyi (智顗, 538–597, spoken), Guanding (灌頂, 594–632, recorded). *Móhē zhǐguān* 摩訶止觀 (*Mahāyāna Calming-and-Contemplation*), spoken by Zhiyi, recorded by Guanding. Taishō vol. 46, no. T1911. **Primary source** of this paper (four *samādhi*s).
 
 ### III. Modern Scholarship
 
@@ -516,17 +516,17 @@ The question is not answered within P10's scope. The convergence-differentiation
 
 | Abbr. | Full Title | Reference | Translator / Author | Date |
 |---|---|---|---|---|
-| T0360 | *Sūtra of Immeasurable Life* | Taishō vol. 12, no. 360 | traditionally attributed to Saṅghavarman | Liu-Song (attribution disputed) |
-| T0365 | *Sūtra on the Contemplation of Amitāyus* | Taishō vol. 12, no. 365 | Kālayaśas | Liu-Song Yuanjia, ca. 424–442 CE |
-| T0366 | *Shorter Sukhāvatīvyūha Sūtra* | Taishō vol. 12, no. 366 | Kumārajīva | Later Qin, 402 CE |
-| T0418 | *Pratyutpanna-samādhi Sūtra* | Taishō vol. 13, no. 418 | Lokakṣema | Later Han, 179 CE |
-| T0643 | *Sūtra on the Ocean-Samādhi of Buddha-Contemplation* | Taishō vol. 15, no. 643 | Buddhabhadra | Eastern Jin, ca. 418–422 CE |
-| T0277 | *Sūtra on the Practice Method of Contemplating Samantabhadra Bodhisattva* | Taishō vol. 9, no. 277 | Dharmamitra | Liu-Song Yuanjia, ca. 424–442 CE |
-| T1524 | *Upadeśa on the Sūtra of Immeasurable Life* | Taishō vol. 26, no. 1524 | Vasubandhu; tr. Bodhiruci | Northern Wei, sixth century |
-| T1750 | *Commentary on the Sūtra on the Contemplation of Amitāyus* | Taishō vol. 37, no. 1750 | Zhiyi | Sui |
-| T1753 | *Commentary on the Sūtra on the Contemplation of Amitāyus* (*Four-Fascicle Commentary*) | Taishō vol. 37, no. 1753 | Shandao | Early Tang |
-| T1911 | *Mahāyāna Calming-and-Contemplation* | Taishō vol. 46, no. 1911 | Zhiyi, rec. Guanding | Sui |
-| T1962 | *Five Expedient Gates of Buddha-Recollection* | Taishō vol. 47, no. 1962 | attributed to Zhiyi (authorship disputed) | crystallized between Sui and Tang |
+| T0360 | *Sūtra of Immeasurable Life* | Taishō vol. 12, no. T0360 | traditionally attributed to Saṅghavarman | Liu-Song (attribution disputed) |
+| T0365 | *Sūtra on the Contemplation of Amitāyus* | Taishō vol. 12, no. T0365 | Kālayaśas | Liu-Song Yuanjia, ca. 424–442 CE |
+| T0366 | *Shorter Sukhāvatīvyūha Sūtra* | Taishō vol. 12, no. T0366 | Kumārajīva | Later Qin, 402 CE |
+| T0418 | *Pratyutpanna-samādhi Sūtra* | Taishō vol. 13, no. T0418 | Lokakṣema | Later Han, 179 CE |
+| T0643 | *Sūtra on the Ocean-Samādhi of Buddha-Contemplation* | Taishō vol. 15, no. T0643 | Buddhabhadra | Eastern Jin, ca. 418–422 CE |
+| T0277 | *Sūtra on the Practice Method of Contemplating Samantabhadra Bodhisattva* | Taishō vol. 9, no. T0277 | Dharmamitra | Liu-Song Yuanjia, ca. 424–442 CE |
+| T1524 | *Upadeśa on the Sūtra of Immeasurable Life* | Taishō vol. 26, no. T1524 | Vasubandhu; tr. Bodhiruci | Northern Wei, sixth century |
+| T1750 | *Commentary on the Sūtra on the Contemplation of Amitāyus* | Taishō vol. 37, no. T1750 | Zhiyi | Sui |
+| T1753 | *Commentary on the Sūtra on the Contemplation of Amitāyus* (*Four-Fascicle Commentary*) | Taishō vol. 37, no. T1753 | Shandao | Early Tang |
+| T1911 | *Mahāyāna Calming-and-Contemplation* | Taishō vol. 46, no. T1911 | Zhiyi, rec. Guanding | Sui |
+| T1962 | *Five Expedient Gates of Buddha-Recollection* | Taishō vol. 47, no. T1962 | attributed to Zhiyi (authorship disputed) | crystallized between Sui and Tang |
 
 ### V. Cross-Reference to Series Papers
 

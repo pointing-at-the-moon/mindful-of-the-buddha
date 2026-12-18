@@ -132,7 +132,7 @@ Part VI closes here.
 
 ## Notes
 
-[^1]: *Account* prefacing the *Repentance Rite of the Compassionate Ritual Arena* (*Cibei daochang chanfa*) — Consort Chi, condemned to a serpent's body for harem-jealousy, lays herself bare before the emperor and begs one work of merit for her deliverance — Taishō vol. 45, No. 1909, T45n1909_p0922b22 ff.
+[^1]: *Account* prefacing the *Repentance Rite of the Compassionate Ritual Arena* (*Cibei daochang chanfa*) — Consort Chi, condemned to a serpent's body for harem-jealousy, lays herself bare before the emperor and begs one work of merit for her deliverance — Taishō vol. 45, No. T1909, T45n1909_p0922b22 ff.
 [^2]: ibid. — Zhigong's reply, "nothing will serve but to pay homage to the Buddhas and to wash it clean by sincere repentance," and "he gathered the words of the Buddhas, struck out the idle phrases, and made it into a rite of repentance," T45n1909_p0922c08; the serpent "by the merit His Majesty had made was reborn in the Trāyastriṃśa Heaven," T45n1909_p0922c13.
 [^3]: ibid., "On Repentance," the third chapter — "in the ordinary person it is called bondage, in the sage release; bondage is the evil arisen from the three actions, release the good that is without obstruction" — T45n1909_p0926b17.
 [^4]: ibid., *Account* — admitting it stands "several hundred years" after the Liang, near T45n1909_p0922c18; the present ten-fascicle version expanded by later hands. The Taishō attribution reads "compiled by the great dharma-masters of Liang"; the assembly by Emperor Wu for Consort Chi is traditional legend, not sober history.
@@ -147,10 +147,10 @@ Part VI closes here.
 
 | Title | Dynasty · Author/Compiler | Source |
 |------|-----------|------|
-| Repentance Rite of the Compassionate Ritual Arena (Liang Emperor's Jeweled Repentance) | Liang · attributed to the great dharma-masters of Liang (present ten-fascicle version expanded by later hands) | Taishō vol. 45, No. 1909 (T45n1909) |
+| Repentance Rite of the Compassionate Ritual Arena (Liang Emperor's Jeweled Repentance) | Liang · attributed to the great dharma-masters of Liang (present ten-fascicle version expanded by later hands) | Taishō vol. 45, No. T1909 (T45n1909) |
 | The Birth of Purgatory | Jacques Le Goff | (Western comparison — purgatory, treasury of merit, suffrages) |
 
-> This paper's textual citations are concentrated in the *Repentance Rite of the Compassionate Ritual Arena* alone. The *Lotus Samādhi Repentance Rite* (No. 1941, Sui · Zhiyi) is named in the body as the contrasting inward pole — the deep-dive of the previous paper — and is not separately re-cited here.
+> This paper's textual citations are concentrated in the *Repentance Rite of the Compassionate Ritual Arena* alone. The *Lotus Samādhi Repentance Rite* (No. T1941, Sui · Zhiyi) is named in the body as the contrasting inward pole — the deep-dive of the previous paper — and is not separately re-cited here.
 
 ## Series Cross-References
 
@@ -167,5 +167,5 @@ Part VI closes here.
 *Paper:* KSAMA-P14 · *The Liang Emperor's Jeweled Repentance* · **KṢAMĀ · Part VI · Chinese Repentance Liturgy · #3 · the ceremonial rite and the far edge of delivering the dead · closing Part VI**
 *Author:* 釋慧鏡 (Shi Huijing) · *Project:* Waken · *Series:* The Six Practice Gates (六行門) · KṢAMĀ · Part VI · #3 · closing Part VI
 *License:* CC BY-NC-SA 4.0
-*CBETA collation:* Citations from the *Repentance Rite of the Compassionate Ritual Arena* (No. 1909, Liang; present ten-fascicle version expanded by later hands) verified against the CBETA Electronic Tripiṭaka edition.
+*CBETA collation:* Citations from the *Repentance Rite of the Compassionate Ritual Arena* (No. T1909, Liang; present ten-fascicle version expanded by later hands) verified against the CBETA Electronic Tripiṭaka edition.
 *Repository:* https://github.com/pointing-at-the-moon/six-practice-gates

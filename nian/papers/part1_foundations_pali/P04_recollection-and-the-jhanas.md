@@ -303,7 +303,7 @@ The next paper, P05, checks the uses of *niàn* in T0784, the *Sūtra in Forty-T
 
 [^5]: The first-*jhāna* stock formula appears most typically in MN 27 *Cūḷa-hatthipadopama-sutta*, MN 36 *Mahāsaccaka-sutta*, and DN 2 *Sāmaññaphala-sutta*. *Savitakkaṃ savicāraṃ vivekajaṃ pītisukhaṃ paṭhamaṃ jhānaṃ* is the standard expression.
 
-[^6]: *Mahāprajñāpāramitā-śāstra* (*Dà zhìdù lùn*) scroll 21, *Shì chū pǐn zhōng bā bèi shě yì* 釋初品中八背捨義 ("Exposition of the Eight Releases in the First Chapter"), attributed to Nāgārjuna, translated by Kumārajīva, *Taishō Tripiṭaka* vol. 25, No. 1509. The four-*dhyāna* stratification language appears in this scroll.
+[^6]: *Mahāprajñāpāramitā-śāstra* (*Dà zhìdù lùn*) scroll 21, *Shì chū pǐn zhōng bā bèi shě yì* 釋初品中八背捨義 ("Exposition of the Eight Releases in the First Chapter"), attributed to Nāgārjuna, translated by Kumārajīva, *Taishō Tripiṭaka* vol. 25, No. T1509. The four-*dhyāna* stratification language appears in this scroll.
 
 [^7]: *Visuddhimagga* VII.1 *Buddhānussati-niddesa*, PTS Vism 197–212, Rhys Davids 1920–21 PTS edition. The GRETIL digital edition used for this paper is licensed CC BY-SA 4.0; its share-alike clause conflicts with this book's CC BY-NC-SA 4.0, so all *Visuddhimagga* content is referenced through paraphrase, not through direct Pāli quotation.
 
@@ -315,7 +315,7 @@ The next paper, P05, checks the uses of *niàn* in T0784, the *Sūtra in Forty-T
 
 [^11]: *Dà zhìdù lùn* scroll 7, *Shì chū pǐn zhōng fótǔ yuàn shì lùn dì shísān* 釋初品中佛土願釋論第十三 ("Exposition of the Buddha-Land Vow in the First Chapter, Part Thirteen"). Per [^6]. The passage "*niànfó sānmèi* is the *samādhi* in which the Buddhas of the ten directions and three times are ever seen with the mind's eye, as though face to face" appears in this scroll.
 
-[^12]: *Ekottara Āgama*, scroll 2, *Guǎngyǎn pǐn* 廣演品 ("Chapter on Expansive Discourses"), third section, translated by Saṃghadeva, *Taishō Tripiṭaka* vol. 2, No. 0125. This scroll lists the ten recollections in full; the list corresponds exactly to the *Visuddhimagga*'s ten *anussati*.
+[^12]: *Ekottara Āgama*, scroll 2, *Guǎngyǎn pǐn* 廣演品 ("Chapter on Expansive Discourses"), third section, translated by Saṃghadeva, *Taishō Tripiṭaka* vol. 2, No. T0125. This scroll lists the ten recollections in full; the list corresponds exactly to the *Visuddhimagga*'s ten *anussati*.
 
 [^13]: *Anussarati* as a verb derives from the root *anu-√smṛ*, meaning "to remember following after." Its *manasikāra* function brings the object into awareness (corresponding to *vitakka*); its *anu-* prefix of following-along sustains awareness on the object (corresponding to *vicāra*). Thus *anussarati* as an operation already contains two of the five *jhāna*-factors. For an extended analysis of the term see Piatigorsky, *The Buddhist Philosophy of Thought*, chapter 3.
 
@@ -349,7 +349,7 @@ The next paper, P05, checks the uses of *niàn* in T0784, the *Sūtra in Forty-T
 
 - *Visuddhimagga* (《清淨道論》), Buddhaghosa, chapter VII (*Cha-anussati-niddesa*, covering VII.1–VII.7), PTS Vism 197–228. Rhys Davids 1920–21 PTS edition; GRETIL digital text (CC BY-SA 4.0).
 - *Visuddhimagga* VIII.8 *Upasamānussati-niddesa*, PTS Vism 293–294.
-- *Mahāprajñāpāramitā-śāstra* (《大智度論》), attributed to Nāgārjuna, translated by Kumārajīva, *Taishō Tripiṭaka* vol. 25, No. 1509. This paper draws principally on scroll 7 (the *niànfó sānmèi* passage), scroll 21 (*bā bèi shě yì* 八背捨義), and scroll 22 (*bā niàn yì* 八念義).
+- *Mahāprajñāpāramitā-śāstra* (《大智度論》), attributed to Nāgārjuna, translated by Kumārajīva, *Taishō Tripiṭaka* vol. 25, No. T1509. This paper draws principally on scroll 7 (the *niànfó sānmèi* passage), scroll 21 (*bā bèi shě yì* 八背捨義), and scroll 22 (*bā niàn yì* 八念義).
 
 ### III. Sūtra & Śāstra Index
 
@@ -361,16 +361,16 @@ The next paper, P05, checks the uses of *niàn* in T0784, the *Sūtra in Forty-T
 | **Pāli Sutta** | MN 10 *Satipaṭṭhāna Sutta* | MN I.55 (PTS) | sati structural baseline |
 | **Pāli Sutta** | DN 22 *Mahā-satipaṭṭhāna Sutta* | DN II.290 (PTS) | sati structural baseline |
 | **Pāli Sutta** | MN 27 *Cūḷa-hatthipadopama Sutta* | MN I.162 (PTS) | first-jhāna formula |
-| **Chinese Āgama** | 《雜阿含經》 | T2, No. 99 | AN parallel corpus |
-| **Chinese Āgama** | 《中阿含經》 | T1, No. 26 | MN parallel corpus |
-| **Chinese Āgama** | 《增壹阿含經》 | T2, No. 125 | AN parallel corpus |
-| **Early Chinese** | 《四十二章經》 | T17, No. 784 | P05 context |
-| **Early Chinese** | 《般舟三昧經》 | T13, No. 418 | Part III main treatment |
-| **Early Chinese** | 《坐禪三昧經》 | T15, No. 614 | Part V main treatment |
-| **Early Chinese** | 《觀佛三昧海經》 | T15, No. 643 | Part V main treatment |
-| **Indian Śāstra** | 《大智度論》卷 7, 21, 22 | T25, No. 1509 | *buddhānussati* / *anusmṛti* |
+| **Chinese Āgama** | 《雜阿含經》 | T2, No. T0099 | AN parallel corpus |
+| **Chinese Āgama** | 《中阿含經》 | T1, No. T0026 | MN parallel corpus |
+| **Chinese Āgama** | 《增壹阿含經》 | T2, No. T0125 | AN parallel corpus |
+| **Early Chinese** | 《四十二章經》 | T17, No. T0784 | P05 context |
+| **Early Chinese** | 《般舟三昧經》 | T13, No. T0418 | Part III main treatment |
+| **Early Chinese** | 《坐禪三昧經》 | T15, No. T0614 | Part V main treatment |
+| **Early Chinese** | 《觀佛三昧海經》 | T15, No. T0643 | Part V main treatment |
+| **Indian Śāstra** | 《大智度論》卷 7, 21, 22 | T25, No. T1509 | *buddhānussati* / *anusmṛti* |
 | **Indian Śāstra** | Buddhaghosa, *Visuddhimagga* VII | PTS pp. 197–228 | six recollections commentary |
-| **Yogācāra** | 《瑜伽師地論·聲聞地》 | T30, No. 1579 | *smṛti* / *anusmṛti* taxonomy |
+| **Yogācāra** | 《瑜伽師地論·聲聞地》 | T30, No. T1579 | *smṛti* / *anusmṛti* taxonomy |
 | **Abhidharma** | 《阿毘達磨俱舍論》卷十 | T29, No. 1559 | *smṛti* in 75 dharma list |
 
 ### IV. Modern Scholarship

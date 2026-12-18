@@ -225,35 +225,35 @@ The highest rung still keeps outside the door (Part VII); how these practice-for
 
 ## Footnotes
 
-[^1]: *Explaining the Stages of the Perfection of Dhyāna* (釋禪波羅蜜次第法門), fascicle 2, expounded by the Sui master Zhiyi, on the pairing of the three repentances with the three trainings: "procedural repentance buttresses the discipline of morality / sign-contemplating repentance buttresses the dharma of concentration / non-arising-contemplating repentance buttresses the dharma of wisdom." Taishō vol. 46, no. 1916, p. 485b.
+[^1]: *Explaining the Stages of the Perfection of Dhyāna* (釋禪波羅蜜次第法門), fascicle 2, expounded by the Sui master Zhiyi, on the pairing of the three repentances with the three trainings: "procedural repentance buttresses the discipline of morality / sign-contemplating repentance buttresses the dharma of concentration / non-arising-contemplating repentance buttresses the dharma of wisdom." Taishō vol. 46, no. T1916, p. 485b.
 
-[^2]: Ibid., no. 1916, p. 485c (0485c18–c27). Zhiyi's own text reads "sign-contemplating repentance."
+[^2]: Ibid., no. T1916, p. 485c (0485c18–c27). Zhiyi's own text reads "sign-contemplating repentance."
 
-[^3]: Zhili (Song), *Essentials of Cultivating Repentance* (修懺要旨), collected in the *Records of the Teaching and Practice of the Venerable of Siming*, Taishō vol. 46, no. 1937, p. 868b (0868b25).
+[^3]: Zhili (Song), *Essentials of Cultivating Repentance* (修懺要旨), collected in the *Records of the Teaching and Practice of the Venerable of Siming*, Taishō vol. 46, no. T1937, p. 868b (0868b25).
 
-[^4]: "Sign-based repentance" is the later common name. Zhili's *Essentials of Cultivating Repentance* (no. 1937) and his *Notes on the Words and Phrases of the Suvarṇaprabhāsa Sūtra* (no. 1785, Taishō vol. 39) both read "sign-based repentance"; the Vinaya master Yuanzhao, in his *Zichi ji* (四分律行事鈔資持記), calls it "the sign-based repentance of the Northern teaching," Taishō vol. 40, no. 1805, p. 365c (0365c09). The *Zichi ji* is attributed to Yuanzhao of the Song, not to Daoxuan; an earlier part has corrected this mis-attribution.
+[^4]: "Sign-based repentance" is the later common name. Zhili's *Essentials of Cultivating Repentance* (no. T1937) and his *Notes on the Words and Phrases of the Suvarṇaprabhāsa Sūtra* (no. 1785, Taishō vol. 39) both read "sign-based repentance"; the Vinaya master Yuanzhao, in his *Zichi ji* (四分律行事鈔資持記), calls it "the sign-based repentance of the Northern teaching," Taishō vol. 40, no. T1805, p. 365c (0365c09). The *Zichi ji* is attributed to Yuanzhao of the Song, not to Daoxuan; an earlier part has corrected this mis-attribution.
 
-[^5]: *Brahmā's Net Sūtra* (梵網經), trans. (attrib.) Kumārajīva, Later Qin, Taishō vol. 24, no. 1484, p. 1008c (1008c17).
+[^5]: *Brahmā's Net Sūtra* (梵網經), trans. (attrib.) Kumārajīva, Later Qin, Taishō vol. 24, no. T1484, p. 1008c (1008c17).
 
-[^6]: The textual home of "seeing an auspicious sign" is not single: *Brahmā's Net* (no. 1484) gives a Buddha stroking the crown, the sight of light and flowers; the *Divining Sūtra* (no. 0839) gives the pure sign and "not a good sign"; Zhiyi (no. 1916) gives "the four kinds of signs"; Zhili's *Notes on the Suvarṇaprabhāsa* (no. 1785, p. 60c, 0060c11) gives the twelve dream-kings of the Vaipulya and Ākāśagarbha's voice-proclaiming and arm-sealing. Each is sourced to its own text.
+[^6]: The textual home of "seeing an auspicious sign" is not single: *Brahmā's Net* (no. T1484) gives a Buddha stroking the crown, the sight of light and flowers; the *Divining Sūtra* (no. T0839) gives the pure sign and "not a good sign"; Zhiyi (no. T1916) gives "the four kinds of signs"; Zhili's *Notes on the Suvarṇaprabhāsa* (no. 1785, p. 60c, 0060c11) gives the twelve dream-kings of the Vaipulya and Ākāśagarbha's voice-proclaiming and arm-sealing. Each is sourced to its own text.
 
-[^7]: Zhiyi, *Explaining the Stages of the Perfection of Dhyāna*, fascicle 2, no. 1916, pp. 485c–486a (0485c29–0486a03).
+[^7]: Zhiyi, *Explaining the Stages of the Perfection of Dhyāna*, fascicle 2, no. T1916, pp. 485c–486a (0485c29–0486a03).
 
-[^8]: Ibid., no. 1916, p. 486a (0486a14).
+[^8]: Ibid., no. T1916, p. 486a (0486a14).
 
-[^9]: Ibid., no. 1916, p. 486a (0486a04–a08).
+[^9]: Ibid., no. T1916, p. 486a (0486a04–a08).
 
-[^10]: *Sūtra on Divining the Requital of Good and Evil Actions* (占察善惡業報經), trans. (attrib.) Bodhidīpa, Taishō vol. 17, no. 0839, p. 904b (0904b13). Its lot-casting operations for seeking a sign (the three throws of the wooden blocks, etc.) belong to the practice-operation and are not relayed here.
+[^10]: *Sūtra on Divining the Requital of Good and Evil Actions* (占察善惡業報經), trans. (attrib.) Bodhidīpa, Taishō vol. 17, no. T0839, p. 904b (0904b13). Its lot-casting operations for seeking a sign (the three throws of the wooden blocks, etc.) belong to the practice-operation and are not relayed here.
 
-[^11]: Zhiyi, *Explaining the Stages of the Perfection of Dhyāna*, fascicle 2, no. 1916, p. 486a (0486a10–a13).
+[^11]: Zhiyi, *Explaining the Stages of the Perfection of Dhyāna*, fascicle 2, no. T1916, p. 486a (0486a10–a13).
 
-[^12]: Ibid., no. 1916, p. 486c (0486c08–c11).
+[^12]: Ibid., no. T1916, p. 486c (0486c08–c11).
 
-[^13]: The "*Mahāyāna treatise*" Zhiyi names here is the *Mahāprajñāpāramitā-śāstra* (大智度論, Taishō vol. 25, no. 1509), composed by Nāgārjuna and translated by Kumārajīva — not the *Śāstra Explaining the Mahāyāna* (釋摩訶衍論, no. 1668).
+[^13]: The "*Mahāyāna treatise*" Zhiyi names here is the *Mahāprajñāpāramitā-śāstra* (大智度論, Taishō vol. 25, no. T1509), composed by Nāgārjuna and translated by Kumārajīva — not the *Śāstra Explaining the Mahāyāna* (釋摩訶衍論, no. T1668).
 
-[^14]: Yuanzhao (Song), *Zichi ji* (四分律行事鈔資持記), no. 1805, p. 175a (0175a19–a24). The "four-phrase analysis of repenting an offence"; the first two phrases are taken here.
+[^14]: Yuanzhao (Song), *Zichi ji* (四分律行事鈔資持記), no. T1805, p. 175a (0175a19–a24). The "four-phrase analysis of repenting an offence"; the first two phrases are taken here.
 
-[^15]: Zhili (Song), *Essentials of Cultivating Repentance*, no. 1937, p. 868b (0868b28).
+[^15]: Zhili (Song), *Essentials of Cultivating Repentance*, no. T1937, p. 868b (0868b28).
 
 [^16]: Zhili (Song), *Notes on the Words and Phrases of the Suvarṇaprabhāsa Sūtra* (金光明經文句記), Taishō vol. 39, no. 1785, p. 60c (0060c11). The operations of its practice-forms — the Vaipulya rite's seeking the dream-kings, Ākāśagarbha's arm-sealing, and the rest — belong to the scope of Part VI's Chinese repentance liturgies in this volume-part; this paper names them only and does not teach the method.
 

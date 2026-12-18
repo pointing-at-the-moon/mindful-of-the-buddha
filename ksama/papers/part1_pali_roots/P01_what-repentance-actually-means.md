@@ -220,33 +220,33 @@ To end, a line of the Vinaya for the paper's signboard: **to disclose is ease; t
 
 [^1]: The assassin's repentance and the three-beat receiving: *Theravāda Vinaya, Cūḷavagga* VII (the assassin episode), Pali Text Society edition Vin ii 180. The Pāli three beats read *accayaṁ accayato disvā / yathādhammaṁ paṭikaroti / āyatiṁ saṁvaraṁ āpajjati = vuddhi ariyassa vinaye* ("having seen the transgression as a transgression, he makes amends according to the Dhamma and undertakes restraint for the future = growth in the discipline of the noble ones"). The English rendering follows the sense, not a word-for-word translation.
 
-[^2]: *Madhyama Āgama* (《中阿含經》), fascicle 4, *Pāṭaliya-sūtra* (Karma-correspondence chapter), Taishō Tripiṭaka vol. 1, no. 0026. This three-beat — *seeing the offense and disclosing it, guarding against doing it again, nourishing the noble Dhamma* — is isomorphic with the Pāli three-beat of footnote [^1] and may be taken as its Chinese prototype.
+[^2]: *Madhyama Āgama* (《中阿含經》), fascicle 4, *Pāṭaliya-sūtra* (Karma-correspondence chapter), Taishō Tripiṭaka vol. 1, no. T0026. This three-beat — *seeing the offense and disclosing it, guarding against doing it again, nourishing the noble Dhamma* — is isomorphic with the Pāli three-beat of footnote [^1] and may be taken as its Chinese prototype.
 
-[^3]: The *receiving* side: *Madhyama Āgama* (《中阿含經》), fascicle 5 (Śāriputra-correspondence chapter), Taishō Tripiṭaka vol. 1, no. 0026.
+[^3]: The *receiving* side: *Madhyama Āgama* (《中阿含經》), fascicle 5 (Śāriputra-correspondence chapter), Taishō Tripiṭaka vol. 1, no. T0026.
 
 [^4]: Ānanda's fivefold disclosure: *Theravāda Vinaya, Cūḷavagga* XI (the council of five hundred), Pali Text Society edition Vin ii 288. The wording is *Nāhaṁ taṁ dukkaṭaṁ passāmi, api cāyasmantānaṁ saddhāya desemi taṁ dukkaṭan ti* ("I do not see this *dukkaṭa*; yet out of faith in the venerable ones, I disclose it"), said five times. English rendering by sense.
 
-[^5]: *Uddhacca-kukkucca* as the fourth hindrance: the *Satipaṭṭhāna* family (Pāli MN 10 / DN 22), where *uddhacca-kukkucca* is listed among the five hindrances as an object to be *abandoned* in *samatha-vipassanā*. Chinese parallels appear in the awakening-factor and hindrance discourses of the *Saṃyukta Āgama* (《雜阿含經》), Taishō Tripiṭaka vol. 2, no. 0099, fascicle 26.
+[^5]: *Uddhacca-kukkucca* as the fourth hindrance: the *Satipaṭṭhāna* family (Pāli MN 10 / DN 22), where *uddhacca-kukkucca* is listed among the five hindrances as an object to be *abandoned* in *samatha-vipassanā*. Chinese parallels appear in the awakening-factor and hindrance discourses of the *Saṃyukta Āgama* (《雜阿含經》), Taishō Tripiṭaka vol. 2, no. T0099, fascicle 26.
 
-[^6]: The disclosure formula: *Dharmaguptaka Vinaya* (《四分律》), fascicle 36 (Precept-recitation section), Taishō Tripiṭaka vol. 22, no. 1428.
+[^6]: The disclosure formula: *Dharmaguptaka Vinaya* (《四分律》), fascicle 36 (Precept-recitation section), Taishō Tripiṭaka vol. 22, no. T1428.
 
-[^7]: The purity-ladder: the "cleared by disclosure" status of *pāṭidesanīya* appears in the *Dharmaguptaka Bhikṣu Prātimokṣa* (《四分律比丘戒本》), fascicle 1, Taishō Tripiṭaka vol. 22, no. 1429; the six-night *parivāsa* of *saṅghādisesa* and the twenty-monk *abbhāna* act appear in the *Dharmaguptaka Vinaya* (《四分律》), fascicle 45, Taishō Tripiṭaka vol. 22, no. 1428.
+[^7]: The purity-ladder: the "cleared by disclosure" status of *pāṭidesanīya* appears in the *Dharmaguptaka Bhikṣu Prātimokṣa* (《四分律比丘戒本》), fascicle 1, Taishō Tripiṭaka vol. 22, no. T1429; the six-night *parivāsa* of *saṅghādisesa* and the twenty-monk *abbhāna* act appear in the *Dharmaguptaka Vinaya* (《四分律》), fascicle 45, Taishō Tripiṭaka vol. 22, no. T1428.
 
-[^8]: The *uposatha* purity-checkpoint and the Vinaya's self-gloss: *Dharmaguptaka Bhikṣu Prātimokṣa* (《四分律比丘戒本》), fascicle 1, no. 1429 (= *Dharmaguptaka Vinaya* fascicle 35, no. 1428). The Vinaya's self-gloss holds that an unrepented offense obstructs the first through fourth *jhāna*, the three *samādhi*-gates (emptiness, signlessness, wishlessness), and the fruits from stream-entry to *arahant*-ship; this "emptiness, signlessness, wishlessness" refers to the three *samādhis* as fruits of purity, within the phenomenal-repentance context, and is *not* the "emptiness" of noumenal repentance — the reader should not conflate them.
+[^8]: The *uposatha* purity-checkpoint and the Vinaya's self-gloss: *Dharmaguptaka Bhikṣu Prātimokṣa* (《四分律比丘戒本》), fascicle 1, no. T1429 (= *Dharmaguptaka Vinaya* fascicle 35, no. T1428). The Vinaya's self-gloss holds that an unrepented offense obstructs the first through fourth *jhāna*, the three *samādhi*-gates (emptiness, signlessness, wishlessness), and the fruits from stream-entry to *arahant*-ship; this "emptiness, signlessness, wishlessness" refers to the three *samādhis* as fruits of purity, within the phenomenal-repentance context, and is *not* the "emptiness" of noumenal repentance — the reader should not conflate them.
 
-[^9]: *Pavāraṇā*: the mutual correction by the three things *seen, heard, suspected*, and the statement that *pavāraṇā is itself the recitation of the precepts*, appear in the *Dharmaguptaka Vinaya* (《四分律》), fascicles 37 and 38, Taishō Tripiṭaka vol. 22, no. 1428.
+[^9]: *Pavāraṇā*: the mutual correction by the three things *seen, heard, suspected*, and the statement that *pavāraṇā is itself the recitation of the precepts*, appear in the *Dharmaguptaka Vinaya* (《四分律》), fascicles 37 and 38, Taishō Tripiṭaka vol. 22, no. T1428.
 
-[^10]: The lending and proxy-conveyance of purity: the whole-Saṅgha-offended case of seeking purity from a *visiting bhikkhu* appears in the *Dharmaguptaka Vinaya* (《四分律》), fascicle 36; the proxy-conveyance of "consent and purity" (說欲及清淨) appears in the *Dharmaguptaka Bhikṣu Prātimokṣa* (《四分律比丘戒本》), fascicle 1 (no. 1429).
+[^10]: The lending and proxy-conveyance of purity: the whole-Saṅgha-offended case of seeking purity from a *visiting bhikkhu* appears in the *Dharmaguptaka Vinaya* (《四分律》), fascicle 36; the proxy-conveyance of "consent and purity" (說欲及清淨) appears in the *Dharmaguptaka Bhikṣu Prātimokṣa* (《四分律比丘戒本》), fascicle 1 (no. T1429).
 
-[^11]: The "knowing for oneself, seeing for oneself, repenting → future arising of the restraint-precepts" fixed formula, three witnesses: *Saṃyukta Āgama* (《雜阿含經》), fascicles 21, 30, and 41, Taishō Tripiṭaka vol. 2, no. 0099.
+[^11]: The "knowing for oneself, seeing for oneself, repenting → future arising of the restraint-precepts" fixed formula, three witnesses: *Saṃyukta Āgama* (《雜阿含經》), fascicles 21, 30, and 41, Taishō Tripiṭaka vol. 2, no. T0099.
 
-[^12]: The law of burning (the poisonous direction of remorse): *Saṃyukta Āgama* (《雜阿含經》), fascicle 47, Taishō Tripiṭaka vol. 2, no. 0099.
+[^12]: The law of burning (the poisonous direction of remorse): *Saṃyukta Āgama* (《雜阿含經》), fascicle 47, Taishō Tripiṭaka vol. 2, no. T0099.
 
-[^13]: King Ajātaśatru's repentance — "transgressions reduced, the grave fault drawn out," while the *ānantarya* deed still obstructs: the *Sāmaññaphala* family; for the *Dīrgha Āgama* version see Taishō Tripiṭaka vol. 1, no. 0001, fascicle 17.
+[^13]: King Ajātaśatru's repentance — "transgressions reduced, the grave fault drawn out," while the *ānantarya* deed still obstructs: the *Sāmaññaphala* family; for the *Dīrgha Āgama* version see Taishō Tripiṭaka vol. 1, no. T0001, fascicle 17.
 
-[^14]: "Drawing out the very root of the offense": *Ekottarika Āgama* (《增一阿含經》), fascicle 5, Taishō Tripiṭaka vol. 2, no. 0125. This "drawing out the root of the offense" draws out the *root of recurrence* (the behavioral level), not an ontological cancellation of the offense.
+[^14]: "Drawing out the very root of the offense": *Ekottarika Āgama* (《增一阿含經》), fascicle 5, Taishō Tripiṭaka vol. 2, no. T0125. This "drawing out the root of the offense" draws out the *root of recurrence* (the behavioral level), not an ontological cancellation of the offense.
 
-[^15]: Disclosing with one's own mouth, and the samādhi of presence: *Samantabhadra Contemplation Sūtra* (《觀普賢菩薩行法經》), fascicle 1, Taishō Tripiṭaka vol. 9, no. 0277. Immediately after this passage the sūtra enters the deepest layer of contemplation (the face on which it meets *prajñā*), which belongs to the domain of a dedicated chapter in a later volume and is not cited here.
+[^15]: Disclosing with one's own mouth, and the samādhi of presence: *Samantabhadra Contemplation Sūtra* (《觀普賢菩薩行法經》), fascicle 1, Taishō Tripiṭaka vol. 9, no. T0277. Immediately after this passage the sūtra enters the deepest layer of contemplation (the face on which it meets *prajñā*), which belongs to the domain of a dedicated chapter in a later volume and is not cited here.
 
 ---
 
@@ -257,18 +257,18 @@ To end, a line of the Vinaya for the paper's signboard: **to disclose is ease; t
 | *Theravāda Vinaya, Cūḷavagga* VII | Vin ii 180 | — | 懺 = the three-beat receiving (§2.1) |
 | *Theravāda Vinaya, Cūḷavagga* XI | Vin ii 288 | — | disclosure ≠ remorse (Ānanda's fivefold disclosure, §2.2) |
 | *Satipaṭṭhāna* family (MN 10 / DN 22) | — | — | *uddhacca-kukkucca* as hindrance (§2.3, §V) |
-| *Madhyama Āgama* fasc. 4, *Pāṭaliya-sūtra* | Karma-correspondence chapter | vol. 1 No. 0026 | the Dhamma-conformable three-beat (§2.1, §III) |
-| *Madhyama Āgama* fasc. 5 | Śāriputra-correspondence chapter | vol. 1 No. 0026 | the receiving side (§2.1) |
-| *Saṃyukta Āgama* fasc. 21 / 30 / 41 | future arising of restraint-precepts | vol. 2 No. 0099 | the formative formula of phenomenal repentance (§III) |
-| *Saṃyukta Āgama* fasc. 47 | the law of burning | vol. 2 No. 0099 | the poisonous direction of remorse (§V) |
-| *Saṃyukta Āgama* fasc. 26 | *uddhacca-kukkucca* hindrance | vol. 2 No. 0099 | remorse = a hindrance (§2.3) |
-| *Dharmaguptaka Vinaya* fasc. 35 / 36 | disclosure formula · *uposatha* | vol. 22 No. 1428 | the Saṅgha's purification machinery (§III) |
-| *Dharmaguptaka Vinaya* fasc. 37 / 38 | *pavāraṇā* | vol. 22 No. 1428 | *pavāraṇā* as mutual correction (§3.3) |
-| *Dharmaguptaka Vinaya* fasc. 45 | *saṅghādisesa abbhāna* act | vol. 22 No. 1428 | the upper bound of the purity-ladder (§3.2) |
-| *Dharmaguptaka Bhikṣu Prātimokṣa* fasc. 1 | *uposatha* · *pāṭidesanīya* · consent-and-purity | vol. 22 No. 1429 | checkpoints and the conveyance of purity (§3.3, §3.4) |
-| *Dīrgha Āgama, Sāmaññaphala* fasc. 17 | King Ajātaśatru's repentance | vol. 1 No. 0001 | the ceiling of phenomenal repentance (§V) |
-| *Ekottarika Āgama* fasc. 5 | verse on repenting a grave offense | vol. 2 No. 0125 | drawing out the root of the offense (§V) |
-| *Samantabhadra Contemplation Sūtra* fasc. 1 | disclosing with one's own mouth · samādhi of presence | vol. 9 No. 0277 | Mahāyāna phenomenal repentance (§VI) |
+| *Madhyama Āgama* fasc. 4, *Pāṭaliya-sūtra* | Karma-correspondence chapter | vol. 1 No. T0026 | the Dhamma-conformable three-beat (§2.1, §III) |
+| *Madhyama Āgama* fasc. 5 | Śāriputra-correspondence chapter | vol. 1 No. T0026 | the receiving side (§2.1) |
+| *Saṃyukta Āgama* fasc. 21 / 30 / 41 | future arising of restraint-precepts | vol. 2 No. T0099 | the formative formula of phenomenal repentance (§III) |
+| *Saṃyukta Āgama* fasc. 47 | the law of burning | vol. 2 No. T0099 | the poisonous direction of remorse (§V) |
+| *Saṃyukta Āgama* fasc. 26 | *uddhacca-kukkucca* hindrance | vol. 2 No. T0099 | remorse = a hindrance (§2.3) |
+| *Dharmaguptaka Vinaya* fasc. 35 / 36 | disclosure formula · *uposatha* | vol. 22 No. T1428 | the Saṅgha's purification machinery (§III) |
+| *Dharmaguptaka Vinaya* fasc. 37 / 38 | *pavāraṇā* | vol. 22 No. T1428 | *pavāraṇā* as mutual correction (§3.3) |
+| *Dharmaguptaka Vinaya* fasc. 45 | *saṅghādisesa abbhāna* act | vol. 22 No. T1428 | the upper bound of the purity-ladder (§3.2) |
+| *Dharmaguptaka Bhikṣu Prātimokṣa* fasc. 1 | *uposatha* · *pāṭidesanīya* · consent-and-purity | vol. 22 No. T1429 | checkpoints and the conveyance of purity (§3.3, §3.4) |
+| *Dīrgha Āgama, Sāmaññaphala* fasc. 17 | King Ajātaśatru's repentance | vol. 1 No. T0001 | the ceiling of phenomenal repentance (§V) |
+| *Ekottarika Āgama* fasc. 5 | verse on repenting a grave offense | vol. 2 No. T0125 | drawing out the root of the offense (§V) |
+| *Samantabhadra Contemplation Sūtra* fasc. 1 | disclosing with one's own mouth · samādhi of presence | vol. 9 No. T0277 | Mahāyāna phenomenal repentance (§VI) |
 
 ---
 

@@ -168,15 +168,15 @@ This section marks off the four readings most likely to slip astray — using �
 
 [^p14b]: This volume's paper on Samantabhadra's vows of conduct (Part VI) took Paul Ricœur's analysis of keeping faith and self-constancy as a mirror, correcting the misreading that "fidelity is the strenuous keeping of one's promise." The angle taken from Marcel in the present paper (presence, rather than the tension of holding fast) is explicitly distinguished from it, and advances one layer further — to "even the present subject is unarisen."
 
-[^1]: *Mahāprajñāpāramitā-śāstra* (*Dà zhìdù lùn*), fascicle 39; Taishō vol. 25, no. 1509, p. 343b. Attributed to Nāgārjuna; translated by Kumārajīva, Later Qin. The citation is taken for the clasping of "the patience of non-arising is to abide in the stage of non-regression"; elisions are marked with ellipses.
+[^1]: *Mahāprajñāpāramitā-śāstra* (*Dà zhìdù lùn*), fascicle 39; Taishō vol. 25, no. T1509, p. 343b. Attributed to Nāgārjuna; translated by Kumārajīva, Later Qin. The citation is taken for the clasping of "the patience of non-arising is to abide in the stage of non-regression"; elisions are marked with ellipses.
 
-[^2]: *Avataṃsaka Sūtra* (the eighty-fascicle recension, *Dàfāngguǎng fó huáyán jīng*), fascicle 38, "Ten Grounds" chapter, the Eighth, the Immovable Ground; Taishō vol. 10, no. 279, p. 199a. Translated by Śikṣānanda, Tang.
+[^2]: *Avataṃsaka Sūtra* (the eighty-fascicle recension, *Dàfāngguǎng fó huáyán jīng*), fascicle 38, "Ten Grounds" chapter, the Eighth, the Immovable Ground; Taishō vol. 10, no. T0279, p. 199a. Translated by Śikṣānanda, Tang.
 
-[^3]: *Avataṃsaka Sūtra*, fascicle 38, "Ten Grounds" chapter, the Eighth, the Immovable Ground; Taishō vol. 10, no. 279, p. 200c.
+[^3]: *Avataṃsaka Sūtra*, fascicle 38, "Ten Grounds" chapter, the Eighth, the Immovable Ground; Taishō vol. 10, no. T0279, p. 200c.
 
 [^4]: Ibid., p. 199a. "Relinquishing all effortful activity and attaining the dharma of effortlessness" describes the Eighth-Ground bodhisattva as proceeding spontaneously, without contrived strain — answering to this paper's thesis that immovability is not the summit of effort but the falling away of effort.
 
-[^5]: *Daśabhūmika-vibhāṣā* (*Shízhù pípóshā lùn*), fascicle 5, "Easy Practice" chapter; Taishō vol. 26, no. 1521. Attributed to Nāgārjuna; translated by Kumārajīva, Later Qin. The present paper takes only the structural fact that the non-regressing stage functions as a key coordinate of the bodhisattva path, and does not take its doctrine of "attaining non-regression through other-power along the easy path" as a premise of the present argument.
+[^5]: *Daśabhūmika-vibhāṣā* (*Shízhù pípóshā lùn*), fascicle 5, "Easy Practice" chapter; Taishō vol. 26, no. T1521. Attributed to Nāgārjuna; translated by Kumārajīva, Later Qin. The present paper takes only the structural fact that the non-regressing stage functions as a key coordinate of the bodhisattva path, and does not take its doctrine of "attaining non-regression through other-power along the easy path" as a premise of the present argument.
 
 ---
 
@@ -184,9 +184,9 @@ This section marks off the four readings most likely to slip astray — using �
 
 ### 1. Primary Buddhist Sources
 
-- *Mahāprajñāpāramitā-śāstra* (*Dà zhìdù lùn*). Attributed to Nāgārjuna; translated by Kumārajīva (Later Qin). Taishō vol. 25, no. 1509.
-- *Avataṃsaka Sūtra* (*Dàfāngguǎng fó huáyán jīng*, the eighty-fascicle recension). Translated by Śikṣānanda (Tang). Taishō vol. 10, no. 279.
-- *Daśabhūmika-vibhāṣā* (*Shízhù pípóshā lùn*). Attributed to Nāgārjuna; translated by Kumārajīva (Later Qin). Taishō vol. 26, no. 1521.
+- *Mahāprajñāpāramitā-śāstra* (*Dà zhìdù lùn*). Attributed to Nāgārjuna; translated by Kumārajīva (Later Qin). Taishō vol. 25, no. T1509.
+- *Avataṃsaka Sūtra* (*Dàfāngguǎng fó huáyán jīng*, the eighty-fascicle recension). Translated by Śikṣānanda (Tang). Taishō vol. 10, no. T0279.
+- *Daśabhūmika-vibhāṣā* (*Shízhù pípóshā lùn*). Attributed to Nāgārjuna; translated by Kumārajīva (Later Qin). Taishō vol. 26, no. T1521.
 - Sanskrit terms (for reference only; no Sanskrit text is embedded): the patience of non-arising (*anutpattika-dharma-kṣānti*), non-regression / *avaivartika*, the Immovable Ground (*acalā bhūmi*).
 
 ### 2. Modern Scholarship

@@ -398,13 +398,13 @@ T1509 consistently uses "檀" rather than "施" throughout. This is Kumārajīva
 
 ### I. Primary Sources
 
-*Dà zhìdù lùn* 《大智度論》， composed by Nāgārjuna, translated by Kumārajīva, Later Qin, ca. 404–406 CE, Taishō vol. 25, no. 1509.
-*Mahāyāna-sūtrālaṃkāra* 《大乘莊嚴經論》， by Asaṅga, translated by Prabhākaramitra, Tang, Taishō vol. 31, no. 1604.
-*Liù dù jí jīng* 《六度集經》， translated by Kāng Sēnghuì, Wu, ca. 251 CE, Taishō vol. 3, no. 152.
-*Mahāprajñāpāramitā-sūtra* 《大般若經》， translated by Xuanzang, Tang, ca. 660–663 CE, Taishō vols. 5–7, no. 220 (T0220, *juan* 571 = "T0220e").
-*Dazhangfu Lun* 《大丈夫論》， by the bodhisattva Devala, translated by Daotai, Northern Liang, Taishō vol. 30, no. 1577 (T1577).
-*Mahāyāna-saṃgraha* 《攝大乘論》， by Asaṅga, translated by Buddhaśānta, Taishō vol. 31, no. 1592 (T1592).
-*Yogācārabhūmi-śāstra* 《瑜伽師地論》， spoken by Maitreya and translated by Xuanzang, Tang, Taishō vol. 30, no. 1579.
+*Dà zhìdù lùn* 《大智度論》， composed by Nāgārjuna, translated by Kumārajīva, Later Qin, ca. 404–406 CE, Taishō vol. 25, no. T1509.
+*Mahāyāna-sūtrālaṃkāra* 《大乘莊嚴經論》， by Asaṅga, translated by Prabhākaramitra, Tang, Taishō vol. 31, no. T1604.
+*Liù dù jí jīng* 《六度集經》， translated by Kāng Sēnghuì, Wu, ca. 251 CE, Taishō vol. 3, no. T0152.
+*Mahāprajñāpāramitā-sūtra* 《大般若經》， translated by Xuanzang, Tang, ca. 660–663 CE, Taishō vols. 5–7, no. T0220 (T0220, *juan* 571 = "T0220e").
+*Dazhangfu Lun* 《大丈夫論》， by the bodhisattva Devala, translated by Daotai, Northern Liang, Taishō vol. 30, no. T1577 (T1577).
+*Mahāyāna-saṃgraha* 《攝大乘論》， by Asaṅga, translated by Buddhaśānta, Taishō vol. 31, no. T1592 (T1592).
+*Yogācārabhūmi-śāstra* 《瑜伽師地論》， spoken by Maitreya and translated by Xuanzang, Tang, Taishō vol. 30, no. T1579.
 
 ### II. Modern Scholarship
 
@@ -420,13 +420,13 @@ Lamotte, Étienne. *Le Traité de la Grande Vertu de Sagesse de Nāgārjuna (Mah
 
 | Abbrev. | Full Title | Taishō | Author / Translator |
 |---|---|---|---|
-| *Dà zhìdù lùn* | 《大智度論》 *juan* 11–12, 60 | T25 no. 1509 | Nāgārjuna / Kumārajīva |
-| *Mahāyāna-sūtrālaṃkāra* | 《大乘莊嚴經論》 *juan* 8 | T31 no. 1604 | Asaṅga / Prabhākaramitra |
-| *Liù dù jí* | 《六度集經》 | T03 no. 152 | Kāng Sēnghuì |
-| *Mahāprajñāpāramitā-sūtra* | 《大般若經》 *juan* 571 | T05–07 no. 220 | Xuanzang |
-| *Dazhangfu Lun* | 《大丈夫論》 | T30 no. 1577 | Devala, tr. Daotai |
-| *Mahāyāna-saṃgraha* | 《攝大乘論》 | T31 no. 1592 | Asaṅga / Xuanzang |
-| *Yújiā shīdì lùn* | 《瑜伽師地論》 | T30 no. 1579 | Xuanzang |
+| *Dà zhìdù lùn* | 《大智度論》 *juan* 11–12, 60 | T25 no. T1509 | Nāgārjuna / Kumārajīva |
+| *Mahāyāna-sūtrālaṃkāra* | 《大乘莊嚴經論》 *juan* 8 | T31 no. T1604 | Asaṅga / Prabhākaramitra |
+| *Liù dù jí* | 《六度集經》 | T03 no. T0152 | Kāng Sēnghuì |
+| *Mahāprajñāpāramitā-sūtra* | 《大般若經》 *juan* 571 | T05–07 no. T0220 | Xuanzang |
+| *Dazhangfu Lun* | 《大丈夫論》 | T30 no. T1577 | Devala, tr. Daotai |
+| *Mahāyāna-saṃgraha* | 《攝大乘論》 | T31 no. T1592 | Asaṅga / Xuanzang |
+| *Yújiā shīdì lùn* | 《瑜伽師地論》 | T30 no. T1579 | Xuanzang |
 
 ---
 

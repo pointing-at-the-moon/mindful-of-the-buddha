@@ -216,11 +216,11 @@ The vocabulary cleared, the three axes located, the four misreadings set aside. 
 
 [^1]: Buddhaghosa, *Visuddhimagga* I, *Sīla-niddesa*. PTS edition pp. 5–17. All references to the *Visuddhimagga* in this paper observe a paraphrase-only discipline, to keep this volume's CC BY-NC-SA license in clean separation from the GRETIL CC-BY-SA Pāli edition (share-alike incompatibility) and from Ñāṇamoli's copyrighted English translation. Short attributed renderings of Buddhaghosa's positions follow the standard four-question and four-mark schemata as presented in the *Sīla-niddesa*.
 
-[^2]: *Dīrgha Āgama* (《長阿含經》), fascicle 17, *Lohicca-sūtra* Chinese parallel (parallel to DN 12 *Lohicca-sutta*), translated by Buddhayaśas and Zhu Fonian (Later Qin), Taishō Tripiṭaka vol. 1, no. 0001. The fourfold analysis of *jiè* (賢聖戒 / 律戒 / 儀戒 / 時戒) appears in the context of the discourse's response to the brahmin Lohicca.
+[^2]: *Dīrgha Āgama* (《長阿含經》), fascicle 17, *Lohicca-sūtra* Chinese parallel (parallel to DN 12 *Lohicca-sutta*), translated by Buddhayaśas and Zhu Fonian (Later Qin), Taishō Tripiṭaka vol. 1, no. T0001. The fourfold analysis of *jiè* (賢聖戒 / 律戒 / 儀戒 / 時戒) appears in the context of the discourse's response to the brahmin Lohicca.
 
-[^3]: *Dīrgha Āgama* (《長阿含經》), fascicle 13 (*Ambaṭṭha-sūtra* Chinese parallel, parallel to DN 3) and fascicle 14 (*Brahmajāla-sūtra* Chinese parallel, parallel to DN 1), translated by Buddhayaśas and Zhu Fonian, Taishō Tripiṭaka vol. 1, no. 0001. The threefold *sīla* framework (*cūḷa-sīla* / *majjhima-sīla* / *mahā-sīla*) appears in both parallels with the characteristic refrain marking the boundaries of each list.
+[^3]: *Dīrgha Āgama* (《長阿含經》), fascicle 13 (*Ambaṭṭha-sūtra* Chinese parallel, parallel to DN 3) and fascicle 14 (*Brahmajāla-sūtra* Chinese parallel, parallel to DN 1), translated by Buddhayaśas and Zhu Fonian, Taishō Tripiṭaka vol. 1, no. T0001. The threefold *sīla* framework (*cūḷa-sīla* / *majjhima-sīla* / *mahā-sīla*) appears in both parallels with the characteristic refrain marking the boundaries of each list.
 
-[^4]: AN 11.1 *Kimatthiyasutta*, *Aṅguttara Nikāya*. PTS edition v.1. Chinese parallel: *Madhyama Āgama* (《中阿含經》), fascicle 10, sūtra 42 (《何義經》), translated by Saṃghadeva (Eastern Jin), Taishō Tripiṭaka vol. 1, no. 0026.
+[^4]: AN 11.1 *Kimatthiyasutta*, *Aṅguttara Nikāya*. PTS edition v.1. Chinese parallel: *Madhyama Āgama* (《中阿含經》), fascicle 10, sūtra 42 (《何義經》), translated by Saṃghadeva (Eastern Jin), Taishō Tripiṭaka vol. 1, no. T0026.
 
 [^5]: Sujato, Bhikkhu, trans. *Aṅguttara Nikāya* 11.1 *What's the Goal?*, SuttaCentral CC0 edition (Mahāsaṅgīti Tipiṭaka Buddhavasse 2500).
 
@@ -254,10 +254,10 @@ The vocabulary cleared, the three axes located, the four misreadings set aside. 
 
 #### Chinese Canonical Translations
 
-- *Dīrgha Āgama* (《長阿含經》). Translated by Buddhayaśas and Zhu Fonian, Later Qin. Taishō Tripiṭaka vol. 1, no. 0001.
-- *Madhyama Āgama* (《中阿含經》). Translated by Saṃghadeva, Eastern Jin. Taishō Tripiṭaka vol. 1, no. 0026.
-- *Dharmaguptaka Vinaya* (《四分律》). Translated by Buddhayaśas and Zhu Fonian, Later Qin. Taishō Tripiṭaka vol. 22, no. 1428.
-- *Dharmaguptaka Bhikṣu Prātimokṣa* (《四分比丘戒本》). Translated by Buddhayaśas, Later Qin. Taishō Tripiṭaka vol. 22, no. 1429.
+- *Dīrgha Āgama* (《長阿含經》). Translated by Buddhayaśas and Zhu Fonian, Later Qin. Taishō Tripiṭaka vol. 1, no. T0001.
+- *Madhyama Āgama* (《中阿含經》). Translated by Saṃghadeva, Eastern Jin. Taishō Tripiṭaka vol. 1, no. T0026.
+- *Dharmaguptaka Vinaya* (《四分律》). Translated by Buddhayaśas and Zhu Fonian, Later Qin. Taishō Tripiṭaka vol. 22, no. T1428.
+- *Dharmaguptaka Bhikṣu Prātimokṣa* (《四分比丘戒本》). Translated by Buddhayaśas, Later Qin. Taishō Tripiṭaka vol. 22, no. T1429.
 
 ### II. Modern Scholarship
 
@@ -275,10 +275,10 @@ The vocabulary cleared, the three axes located, the four misreadings set aside. 
 | DN | *Dīgha Nikāya* | PTS edition | — |
 | Vin | *Vinaya-piṭaka* | PTS edition | — |
 | Vism | *Visuddhimagga* | PTS edition | Buddhaghosa |
-| Cháng Āhán | *Dīrgha Āgama* | T 01 No. 0001 | Buddhayaśas & Zhu Fonian (Later Qin) |
-| Zhōng Āhán | *Madhyama Āgama* | T 01 No. 0026 | Saṃghadeva (E. Jin) |
-| Sìfēn Lǜ | *Dharmaguptaka Vinaya* | T 22 No. 1428 | Buddhayaśas & Zhu Fonian (Later Qin) |
-| Sìfēn Jièběn | *Dharmaguptaka Bhikṣu Prātimokṣa* | T 22 No. 1429 | Buddhayaśas (Later Qin) |
+| Cháng Āhán | *Dīrgha Āgama* | T 01 No. T0001 | Buddhayaśas & Zhu Fonian (Later Qin) |
+| Zhōng Āhán | *Madhyama Āgama* | T 01 No. T0026 | Saṃghadeva (E. Jin) |
+| Sìfēn Lǜ | *Dharmaguptaka Vinaya* | T 22 No. T1428 | Buddhayaśas & Zhu Fonian (Later Qin) |
+| Sìfēn Jièběn | *Dharmaguptaka Bhikṣu Prātimokṣa* | T 22 No. T1429 | Buddhayaśas (Later Qin) |
 
 ---
 

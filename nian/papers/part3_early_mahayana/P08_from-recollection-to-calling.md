@@ -445,13 +445,13 @@ This warning continues the Kripke-Lewis dialogue structure of P07 §IV and the T
 
 **Chinese canonical translations (*Taishō Tripiṭaka*)**
 
-- *Fó shuō wúliàng qīngjìng píngděng jué jīng* 佛說無量清淨平等覺經, traditionally attributed to Lokakṣema (attribution contested), *Taishō* vol. 12, no. 361, four fascicles. **Primary source of §2.2.**
-- *Wúliàng shòu jīng* 無量壽經 (*Larger Sukhāvatīvyūha*), traditionally attributed to Saṅghavarman of the Cao-Wei (attribution contested, more likely late 4th–early 5th c.), *Taishō* vol. 12, no. 360. **Primary source of §2.3.**
-- *Guān wúliàng shòu jīng* 觀無量壽佛經 (*Contemplation Sūtra*), translated by Kālayaśas, Liu-Song. *Taishō* vol. 12, no. 365. **Primary source of §2.4.**
-- *Āmítuó jīng* 阿彌陀經 (*Shorter Sukhāvatīvyūha*), translated by Kumārajīva, Later Qin. *Taishō* vol. 12, no. 366. Background citation in §2.1 (the third access-verb *zhíchí*, reserved for P11).
-- *Guān wúliàng shòu jīng shū* 觀無量壽佛經疏 (*Commentary on the Contemplation Sūtra*, *Guānjīng sìtiè shū* 觀經四帖疏), by Shandao of the Tang. *Taishō* vol. 37, no. 1753. **Primary source of §2.5 (canonical definition of 正定業).**
-- *Mañjuśrī Prajñā Sūtra* (*Wénshū shīlì suǒ shuō mókē bōrě bōluómì jīng* 文殊師利所說摩訶般若波羅蜜經), translated by Mandrasena, Liang. *Taishō* vol. 8, no. 232. Cross-sectarian witness in §2.6 and §3.5 (One-Practice Samādhi).
-- *Pratyutpanna-samādhi Sūtra* (*Bānzhōu sānmèi jīng* 般舟三昧經, three-fascicle version), translated by Lokakṣema, Later Han (179 CE). *Taishō* vol. 13, no. 418. P06 primary; cited in §I and §3.1 as the access-verb evolutionary starting point.
+- *Fó shuō wúliàng qīngjìng píngděng jué jīng* 佛說無量清淨平等覺經, traditionally attributed to Lokakṣema (attribution contested), *Taishō* vol. 12, no. T0361, four fascicles. **Primary source of §2.2.**
+- *Wúliàng shòu jīng* 無量壽經 (*Larger Sukhāvatīvyūha*), traditionally attributed to Saṅghavarman of the Cao-Wei (attribution contested, more likely late 4th–early 5th c.), *Taishō* vol. 12, no. T0360. **Primary source of §2.3.**
+- *Guān wúliàng shòu jīng* 觀無量壽佛經 (*Contemplation Sūtra*), translated by Kālayaśas, Liu-Song. *Taishō* vol. 12, no. T0365. **Primary source of §2.4.**
+- *Āmítuó jīng* 阿彌陀經 (*Shorter Sukhāvatīvyūha*), translated by Kumārajīva, Later Qin. *Taishō* vol. 12, no. T0366. Background citation in §2.1 (the third access-verb *zhíchí*, reserved for P11).
+- *Guān wúliàng shòu jīng shū* 觀無量壽佛經疏 (*Commentary on the Contemplation Sūtra*, *Guānjīng sìtiè shū* 觀經四帖疏), by Shandao of the Tang. *Taishō* vol. 37, no. T1753. **Primary source of §2.5 (canonical definition of 正定業).**
+- *Mañjuśrī Prajñā Sūtra* (*Wénshū shīlì suǒ shuō mókē bōrě bōluómì jīng* 文殊師利所說摩訶般若波羅蜜經), translated by Mandrasena, Liang. *Taishō* vol. 8, no. T0232. Cross-sectarian witness in §2.6 and §3.5 (One-Practice Samādhi).
+- *Pratyutpanna-samādhi Sūtra* (*Bānzhōu sānmèi jīng* 般舟三昧經, three-fascicle version), translated by Lokakṣema, Later Han (179 CE). *Taishō* vol. 13, no. T0418. P06 primary; cited in §I and §3.1 as the access-verb evolutionary starting point.
 
 **Pāli canonical sources (inherited baseline from Part I)**
 
@@ -470,14 +470,14 @@ This warning continues the Kripke-Lewis dialogue structure of P07 §IV and the T
 
 | Abbr. | Full title | Catalogue no. | Translator / Author | Use in this paper |
 |---|---|---|---|---|
-| T0361 | *Fó shuō wúliàng qīngjìng píngděng jué jīng* | *Taishō* T12 No. 361 | Lokakṣema, Later Han (attribution contested) | **Primary source 1** (§2.2, "hearing the name" as access-verb) |
-| T0360 | *Wúliàng shòu jīng* (*Larger Sukhāvatīvyūha*) | *Taishō* T12 No. 360 | Trad. Saṅghavarman, Cao-Wei (contested) | **Primary source 2** (§2.3, "even ten recollections" as semantic joint) |
-| T0365 | *Guān wúliàng shòu jīng* (*Contemplation Sūtra*) | *Taishō* T12 No. 365 | Kālayaśas, Liu-Song | **Primary source 3** (§2.4, lowest-grade rebirths and the emergence of *chēng*) |
-| T1753 | *Guānjīng sìtiè shū* (*Commentary on the Contemplation Sūtra*) | *Taishō* T37 No. 1753 | Shandao, Tang (613–681) | **Primary source 4** (§2.5, canonical definition of 正定業 as coupling-at-terminus) |
-| T0232 | *Mañjuśrī Prajñā Sūtra* | *Taishō* T8 No. 232 | Mandrasena, Liang | §2.6 / §3.5 cross-sectarian witness (One-Practice Samādhi) |
-| T0366 | *Āmítuó jīng* (*Shorter Sukhāvatīvyūha*) | *Taishō* T12 No. 366 | Kumārajīva, Later Qin | §2.1 background (full treatment reserved for P11) |
-| T0418 | *Pratyutpanna-samādhi Sūtra* (three-fascicle) | *Taishō* T13 No. 418 | Lokakṣema, Later Han (179 CE) | §I and §3.1 access-verb baseline (P06 primary) |
-| T0362 | *Fó shuō Āmítuó sānyé sānfó sàlóu fó tán guòdù réndào jīng* | *Taishō* T12 No. 362 | Zhi Qian, Wu | P07 §2.4 recension witness; not directly cited here |
+| T0361 | *Fó shuō wúliàng qīngjìng píngděng jué jīng* | *Taishō* T12 No. T0361 | Lokakṣema, Later Han (attribution contested) | **Primary source 1** (§2.2, "hearing the name" as access-verb) |
+| T0360 | *Wúliàng shòu jīng* (*Larger Sukhāvatīvyūha*) | *Taishō* T12 No. T0360 | Trad. Saṅghavarman, Cao-Wei (contested) | **Primary source 2** (§2.3, "even ten recollections" as semantic joint) |
+| T0365 | *Guān wúliàng shòu jīng* (*Contemplation Sūtra*) | *Taishō* T12 No. T0365 | Kālayaśas, Liu-Song | **Primary source 3** (§2.4, lowest-grade rebirths and the emergence of *chēng*) |
+| T1753 | *Guānjīng sìtiè shū* (*Commentary on the Contemplation Sūtra*) | *Taishō* T37 No. T1753 | Shandao, Tang (613–681) | **Primary source 4** (§2.5, canonical definition of 正定業 as coupling-at-terminus) |
+| T0232 | *Mañjuśrī Prajñā Sūtra* | *Taishō* T8 No. T0232 | Mandrasena, Liang | §2.6 / §3.5 cross-sectarian witness (One-Practice Samādhi) |
+| T0366 | *Āmítuó jīng* (*Shorter Sukhāvatīvyūha*) | *Taishō* T12 No. T0366 | Kumārajīva, Later Qin | §2.1 background (full treatment reserved for P11) |
+| T0418 | *Pratyutpanna-samādhi Sūtra* (three-fascicle) | *Taishō* T13 No. T0418 | Lokakṣema, Later Han (179 CE) | §I and §3.1 access-verb baseline (P06 primary) |
+| T0362 | *Fó shuō Āmítuó sānyé sānfó sàlóu fó tán guòdù réndào jīng* | *Taishō* T12 No. T0362 | Zhi Qian, Wu | P07 §2.4 recension witness; not directly cited here |
 
 ---
 

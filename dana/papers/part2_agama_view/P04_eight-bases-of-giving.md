@@ -260,11 +260,11 @@ Both axes together serve the *cāgānussati* established in P03 — a *dāna* ev
 
 [^1]: AN 8.31 *Paṭhamadānasutta*, *Aṅguttara Nikāya*. PTS edition iv.236. The sūtra is the Buddha's exposition on eight kinds of giving to the assembly of mendicants; it opens with the short framing clause "Aṭṭhimāni, bhikkhave, dānāni. Katamāni aṭṭha?" that directly enumerates the eight motivations, and closes with "Imāni kho, bhikkhave, aṭṭha dānānī'ti." The Buddha gives no explicit ordering language (no "higher / lower" or "purer / less pure" vocabulary); the structural ordering of the eight must be read by the reader from the internal structure of the spectrum. The Pāli citation follows the Mahāsaṅgīti Tipiṭaka Buddhavasse 2500 edition as hosted on SuttaCentral. Bhikkhu Sujato's English translation is CC0-licensed.
 
-[^2]: *Ekottara Āgama* (增一阿含經) *juan* 37, "Chapter on the Eight Difficulties" (〈八難品第四十二之二〉), sūtra 9; translated by Gautama Saṅghadeva (東晉瞿曇僧伽提婆), Eastern Jin dynasty. Taishō vol. 2, No. 0125. The sūtra's format is a four-segment structure — "mendicants request the teaching — Buddha answers — *gāthā* — concluding exhortation" — and is structurally distinct from AN 8.31's two-segment format of "enumeration — conclusion": the Chinese text adds the *gāthā* segment and the explicit soteriological closing "they obtain the jewel of the deathless and gradually come to extinction," placing "the most excellent giving" more clearly on a nirvāṇa-directed trajectory than the AN. This is an independent doctrinal overlay developed within the Chinese Āgama tradition, not a translation of the Pāli.
+[^2]: *Ekottara Āgama* (增一阿含經) *juan* 37, "Chapter on the Eight Difficulties" (〈八難品第四十二之二〉), sūtra 9; translated by Gautama Saṅghadeva (東晉瞿曇僧伽提婆), Eastern Jin dynasty. Taishō vol. 2, No. T0125. The sūtra's format is a four-segment structure — "mendicants request the teaching — Buddha answers — *gāthā* — concluding exhortation" — and is structurally distinct from AN 8.31's two-segment format of "enumeration — conclusion": the Chinese text adds the *gāthā* segment and the explicit soteriological closing "they obtain the jewel of the deathless and gradually come to extinction," placing "the most excellent giving" more clearly on a nirvāṇa-directed trajectory than the AN. This is an independent doctrinal overlay developed within the Chinese Āgama tradition, not a translation of the Pāli.
 
 [^3]: AN 8.32 *Dutiyadānasutta*, *Aṅguttara Nikāya*. PTS edition iv.237. A four-line *gāthā*, not an eight-item parallel to AN 8.31. The *saddhā* and *hiri* named in the *gāthā* belong to the *devatānussati* pentad (faith / virtue / learning / letting-go / wisdom), not to the eight motivations of AN 8.31. Attribution discipline: this paper cites AN 8.32 strictly marked as a "supplementary *gāthā*," and does not call it a parallel to AN 8.31. This discipline is detailed in §2.1 Group 3.
 
-[^5]: *Ekottara Āgama* (增一阿含經) *juan* 37, "Chapter on the Eight Difficulties" (〈八難品第四十二之二〉), sūtra 8 (the segment with Elder Anāthapiṇḍika's "eight positions of giving"); translated by Gautama Saṅghadeva (東晉瞿曇僧伽提婆), Eastern Jin dynasty. Taishō vol. 2, No. 0125. Placed next to sūtra 9's quality-axis eight-bases within the same *juan*, together constituting T0125's juxtaposition of an eight-fold multi-axial analysis of *dāna* in a single *juan* — position axis (sūtra 8) + quality axis (sūtra 9). This paper uses it only as a structural observation and does not enter it into the main argument; the extension from the position axis to the recipient axis is treated by P05.
+[^5]: *Ekottara Āgama* (增一阿含經) *juan* 37, "Chapter on the Eight Difficulties" (〈八難品第四十二之二〉), sūtra 8 (the segment with Elder Anāthapiṇḍika's "eight positions of giving"); translated by Gautama Saṅghadeva (東晉瞿曇僧伽提婆), Eastern Jin dynasty. Taishō vol. 2, No. T0125. Placed next to sūtra 9's quality-axis eight-bases within the same *juan*, together constituting T0125's juxtaposition of an eight-fold multi-axial analysis of *dāna* in a single *juan* — position axis (sūtra 8) + quality axis (sūtra 9). This paper uses it only as a structural observation and does not enter it into the main argument; the extension from the position axis to the recipient axis is treated by P05.
 
 [^6]: AN 8.36 *Puññakiriyavatthusutta*, *Aṅguttara Nikāya*. PTS edition iv.241. The sūtra lists three kinds of *puññakiriyavatthu* (bases of meritorious action): *dānamayaṁ* / *sīlamayaṁ* / *bhāvanāmayaṁ*, calibrated by three intensities (*parittaṁ* / *mattaso* / *adhimattaṁ*), without performing any subclassification on *dāna*'s internal content. It serves as the canonical basis for §2.2's dual-axis container and §3.3's three-dimensional orthogonal matrix.
 
@@ -288,8 +288,8 @@ Both axes together serve the *cāgānussati* established in P03 — a *dāna* ev
 
 #### Chinese Canonical Translations
 
-- *Saṃyukta Āgama* （雜阿含經）， trans. Guṇabhadra （劉宋求那跋陀羅）. Taishō vol. 2, No. 0099.
-- *Ekottara Āgama* （增一阿含經）， trans. Gautama Saṅghadeva （東晉瞿曇僧伽提婆）. Taishō vol. 2, No. 0125.
+- *Saṃyukta Āgama* （雜阿含經）， trans. Guṇabhadra （劉宋求那跋陀羅）. Taishō vol. 2, No. T0099.
+- *Ekottara Āgama* （增一阿含經）， trans. Gautama Saṅghadeva （東晉瞿曇僧伽提婆）. Taishō vol. 2, No. T0125.
 
 ### 2. Commentarial Literature
 
@@ -308,8 +308,8 @@ Both axes together serve the *cāgānussati* established in P03 — a *dāna* ev
 | Abbreviation | Full Name | Taishō / PTS | Translator / Author |
 |------|------|-----------------|------------|
 | AN | *Aṅguttara Nikāya* | PTS edition | — |
-| 雜阿含經 | *Saṃyukta Āgama* | T 02 No. 0099 | Guṇabhadra (劉宋求那跋陀羅) |
-| 增一阿含經 | *Ekottara Āgama* | T 02 No. 0125 | Gautama Saṅghadeva (東晉瞿曇僧伽提婆) |
+| 雜阿含經 | *Saṃyukta Āgama* | T 02 No. T0099 | Guṇabhadra (劉宋求那跋陀羅) |
+| 增一阿含經 | *Ekottara Āgama* | T 02 No. T0125 | Gautama Saṅghadeva (東晉瞿曇僧伽提婆) |
 
 ---
 

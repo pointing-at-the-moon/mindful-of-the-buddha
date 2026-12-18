@@ -179,26 +179,26 @@ With this, the shape of the genre may be counted as set. The chapters that follo
 
 ## Notes
 
-[^1]: *Sūtra of Golden Light*, Chapter on Repentance — tr. Dharmakṣema (Northern Liang), No. 663（T16n0663, 336b10）.
-[^2]: *Lotus Samādhi Repentance Rite* (*Fahua sanmei chanyi*) — Sui · Zhiyi, No. 1941（T46n1941, 950a16–20, the ten stages）.
+[^1]: *Sūtra of Golden Light*, Chapter on Repentance — tr. Dharmakṣema (Northern Liang), No. T0663（T16n0663, 336b10）.
+[^2]: *Lotus Samādhi Repentance Rite* (*Fahua sanmei chanyi*) — Sui · Zhiyi, No. T1941（T46n1941, 950a16–20, the ten stages）.
 [^3]: ibid. (exhortation, T46n1941, 949b13).
 [^4]: ibid. (seventh-stage heading, T46n1941, 952a27).
-[^5]: *Great Calming and Contemplation* (*Mohe zhiguan*), fasc. 7b — Sui · Zhiyi, recorded by Guanding, No. 1911（T46n1911, 98a13）.
+[^5]: *Great Calming and Contemplation* (*Mohe zhiguan*), fasc. 7b — Sui · Zhiyi, recorded by Guanding, No. T1911（T46n1911, 98a13）.
 [^6]: ibid. (T46n1911, 98a13, the "mobilizing body and speech to aid the mental act … adding the fivefold repentance" passage).
-[^7]: *Guoqing bailu*, Golden Light Repentance Rite §5 — Sui · Guanding, comp., No. 1934（T46n1934, 796a04）.
-[^8]: *Rite of the Great Compassion Dhāraṇī of the Thousand-Hand-Eye* (Great Compassion Repentance) — Song · Siming Zhili, comp., No. 1950（T46n1950, 973a06）.
-[^9]: *Repentance Rite of the Sanctuary of Compassion* (Liang Emperor's Jeweled Repentance), Preface, No. 1909（T45n1909, 922b19）. The Taishō ascribes it to "the great masters of the Liang"; the "Emperor Wu compiled it for Empress Chi" account is in the Preface, a traditional legend; the extant ten-fascicle text was expanded in later (Tang–Song) redaction.
+[^7]: *Guoqing bailu*, Golden Light Repentance Rite §5 — Sui · Guanding, comp., No. T1934（T46n1934, 796a04）.
+[^8]: *Rite of the Great Compassion Dhāraṇī of the Thousand-Hand-Eye* (Great Compassion Repentance) — Song · Siming Zhili, comp., No. T1950（T46n1950, 973a06）.
+[^9]: *Repentance Rite of the Sanctuary of Compassion* (Liang Emperor's Jeweled Repentance), Preface, No. T1909（T45n1909, 922b19）. The Taishō ascribes it to "the great masters of the Liang"; the "Emperor Wu compiled it for Empress Chi" account is in the Preface, a traditional legend; the extant ten-fascicle text was expanded in later (Tang–Song) redaction.
 
 ## Index of Scriptures and Treatises
 
 | Title | Dynasty · Author/Translator | Source |
 |------|-----------|------|
-| Lotus Samādhi Repentance Rite | Sui · Zhiyi | Taishō vol. 46, No. 1941（T46n1941）|
-| Great Calming and Contemplation (fasc. 7b) | Sui · Zhiyi, rec. Guanding | Taishō vol. 46, No. 1911（T46n1911）|
-| Guoqing bailu (Golden Light Repentance Rite §5) | Sui · Guanding, comp. | Taishō vol. 46, No. 1934（T46n1934）|
-| Sūtra of Golden Light (Chapter on Repentance) | N. Liang · Dharmakṣema, tr. | Taishō vol. 16, No. 663（T16n0663）|
-| Rite of the Great Compassion Dhāraṇī (Great Compassion Repentance) | Song · Siming Zhili, comp. | Taishō vol. 46, No. 1950（T46n1950）|
-| Repentance Rite of the Sanctuary of Compassion (Liang Emperor's Repentance) | Liang · great masters of the Liang, comp. | Taishō vol. 45, No. 1909（T45n1909）|
+| Lotus Samādhi Repentance Rite | Sui · Zhiyi | Taishō vol. 46, No. T1941（T46n1941）|
+| Great Calming and Contemplation (fasc. 7b) | Sui · Zhiyi, rec. Guanding | Taishō vol. 46, No. T1911（T46n1911）|
+| Guoqing bailu (Golden Light Repentance Rite §5) | Sui · Guanding, comp. | Taishō vol. 46, No. T1934（T46n1934）|
+| Sūtra of Golden Light (Chapter on Repentance) | N. Liang · Dharmakṣema, tr. | Taishō vol. 16, No. T0663（T16n0663）|
+| Rite of the Great Compassion Dhāraṇī (Great Compassion Repentance) | Song · Siming Zhili, comp. | Taishō vol. 46, No. T1950（T46n1950）|
+| Repentance Rite of the Sanctuary of Compassion (Liang Emperor's Repentance) | Liang · great masters of the Liang, comp. | Taishō vol. 45, No. T1909（T45n1909）|
 
 ## Series Cross-References
 

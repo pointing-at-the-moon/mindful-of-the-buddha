@@ -188,13 +188,13 @@ How, then, does the vow become not merely a single initiation but a conduct cont
 
 ## Notes
 
-[^p11]: See the previous paper in this series, *Vow-Power as the Architecture of a Pure Land* (PRAṆIDHĀNA-P11). The fulfilment passage—"The Bodhisattva Dharmākara has now become a buddha and dwells in the West … ten aeons have elapsed since his awakening"—is found in the *Larger Sukhāvatīvyūha* (*Foshuo wuliangshou jing*), fascicle one, Taishō vol. 12, No. 360, p. 270a. The present paper's tense-judgment that "the vow entrusted-to is already accomplished" rests on this.
+[^p11]: See the previous paper in this series, *Vow-Power as the Architecture of a Pure Land* (PRAṆIDHĀNA-P11). The fulfilment passage—"The Bodhisattva Dharmākara has now become a buddha and dwells in the West … ten aeons have elapsed since his awakening"—is found in the *Larger Sukhāvatīvyūha* (*Foshuo wuliangshou jing*), fascicle one, Taishō vol. 12, No. T0360, p. 270a. The present paper's tense-judgment that "the vow entrusted-to is already accomplished" rests on this.
 
-[^1]: *Commentary on the Treatise on Rebirth* (*Wangsheng lun zhu*), fascicle two, Tanluan's commentary, Taishō vol. 40, No. 1819, p. 844a. Original: "It is because of the original vow-power. How so? Were it not for the Buddha's power, the Forty-Eight Vows would be set up in vain. Here we take precisely the three vows to verify the import." The doctrinal placement of "other-power as a dominant condition" (same page, 844a) belongs to the dedicated study of the dominant-condition mechanism and is not re-cited here (see note 5).
+[^1]: *Commentary on the Treatise on Rebirth* (*Wangsheng lun zhu*), fascicle two, Tanluan's commentary, Taishō vol. 40, No. T1819, p. 844a. Original: "It is because of the original vow-power. How so? Were it not for the Buddha's power, the Forty-Eight Vows would be set up in vain. Here we take precisely the three vows to verify the import." The doctrinal placement of "other-power as a dominant condition" (same page, 844a) belongs to the dedicated study of the dominant-condition mechanism and is not re-cited here (see note 5).
 
-[^2]: Ibid., *Commentary on the Treatise on Rebirth*, fascicle two, Taishō vol. 40, No. 1819, p. 844a. Original: "How foolish! Let later students, hearing that other-power can be ridden, give rise to faith, and not confine themselves to their own portion."
+[^2]: Ibid., *Commentary on the Treatise on Rebirth*, fascicle two, Taishō vol. 40, No. T1819, p. 844a. Original: "How foolish! Let later students, hearing that other-power can be ridden, give rise to faith, and not confine themselves to their own portion."
 
-[^3]: *Treatise on Rebirth* (*Wuliangshou jing youpotishe yuansheng jie*, the *Wangsheng lun*), composed by Vasubandhu, translated by Bodhiruci of the Northern Wei, Taishō vol. 26, No. 1524, p. 231b. Original: "What is making the vow? To constantly make the vow with the mind, single-mindedly and wholly intent, to be reborn at last in the Land of Peace and Bliss—for one wishes to cultivate *śamatha* in accordance with reality." This is the third of the five gates of mindfulness (worship, praise, making the vow, contemplation, dedication). The mechanism of the fifth, the gate of dedication, belongs to the dedicated study within the part on Samantabhadra's vows of conduct and is not unfolded here.
+[^3]: *Treatise on Rebirth* (*Wuliangshou jing youpotishe yuansheng jie*, the *Wangsheng lun*), composed by Vasubandhu, translated by Bodhiruci of the Northern Wei, Taishō vol. 26, No. T1524, p. 231b. Original: "What is making the vow? To constantly make the vow with the mind, single-mindedly and wholly intent, to be reborn at last in the Land of Peace and Bliss—for one wishes to cultivate *śamatha* in accordance with reality." This is the third of the five gates of mindfulness (worship, praise, making the vow, contemplation, dedication). The mechanism of the fifth, the gate of dedication, belongs to the dedicated study within the part on Samantabhadra's vows of conduct and is not unfolded here.
 
 [^4]: Baier, Annette. "Trust and Antitrust." *Ethics* 96, no. 2 (1986): 231–260. On trust as "accepted vulnerability" (a reliance on another's competence and goodwill that bears the risk of being let down). The present paper borrows its *form* of entrusting and, on the single point that "the vow entrusted-to is already accomplished," presses back to the "alignment" (rather than vulnerability) character of other-power's faithful entrusting.
 
@@ -206,7 +206,7 @@ How, then, does the vow become not merely a single initiation but a conduct cont
 
 [^8]: Shandao's faith-structure of the ordinary person's entry into the recompense-land and the twofold deep faith of being and Dharma is treated in the dedicated study in the volume on mindful recollection (NIAN). The present paper takes only its "giving and receiving of the vow" side as background; its doctrinal classification and its verb-analysis of load-bearing recitation are not restated.
 
-[^9]: *Commentary on the Treatise on Rebirth*, fascicle one, Tanluan's commentary, Taishō vol. 40, No. 1819, p. 836a. Original: "As for the returning aspect: having been born in that land … one returns into the dense forest of birth-and-death, teaching all beings to turn together toward the Buddha way." The full mechanism of the two aspects of dedication (the going aspect and the returning aspect) belongs to the dedicated study within the part on Samantabhadra's vows of conduct (the tenth great vow, "universal dedication"); the present paper takes only the returning aspect's non-terminal face, "other-power does not terminate in one's own deliverance."
+[^9]: *Commentary on the Treatise on Rebirth*, fascicle one, Tanluan's commentary, Taishō vol. 40, No. T1819, p. 836a. Original: "As for the returning aspect: having been born in that land … one returns into the dense forest of birth-and-death, teaching all beings to turn together toward the Buddha way." The full mechanism of the two aspects of dedication (the going aspect and the returning aspect) belongs to the dedicated study within the part on Samantabhadra's vows of conduct (the tenth great vow, "universal dedication"); the present paper takes only the returning aspect's non-terminal face, "other-power does not terminate in one's own deliverance."
 
 ---
 
@@ -214,9 +214,9 @@ How, then, does the vow become not merely a single initiation but a conduct cont
 
 ### I. Primary Buddhist Sources 佛教原典
 
-- *Foshuo wuliangshou jing* (Larger *Sukhāvatīvyūha*), trans. Saṃghavarman (Kang Sengkai), Cao Wei dynasty, Taishō vol. 12, No. 360.
-- *Wuliangshou jing youpotishe yuansheng jie* (the *Treatise on Rebirth*, *Wangsheng lun*), composed by Bodhisattva Vasubandhu, trans. Bodhiruci, Northern Wei, Taishō vol. 26, No. 1524.
-- *Wuliangshou jing youpotishe yuansheng jie zhu* (the *Commentary on the Treatise on Rebirth*, *Wangsheng lun zhu*), commentary by Tanluan, Taishō vol. 40, No. 1819.
+- *Foshuo wuliangshou jing* (Larger *Sukhāvatīvyūha*), trans. Saṃghavarman (Kang Sengkai), Cao Wei dynasty, Taishō vol. 12, No. T0360.
+- *Wuliangshou jing youpotishe yuansheng jie* (the *Treatise on Rebirth*, *Wangsheng lun*), composed by Bodhisattva Vasubandhu, trans. Bodhiruci, Northern Wei, Taishō vol. 26, No. T1524.
+- *Wuliangshou jing youpotishe yuansheng jie zhu* (the *Commentary on the Treatise on Rebirth*, *Wangsheng lun zhu*), commentary by Tanluan, Taishō vol. 40, No. T1819.
 
 ### II. Modern Scholarship 現代學術著作
 

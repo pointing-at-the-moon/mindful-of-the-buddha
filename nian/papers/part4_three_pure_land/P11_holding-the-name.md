@@ -335,7 +335,7 @@ From T0366's "holding the name, one mind, undistracted" to T0945's "gathering in
 
 [^1]: Shi Huijing, "The Forty-Eight Vows: Dharmākara's Vow-System as a Designed Architecture," §3.3, on the floor-structure of Vow Eighteen; and "The Sixteen Contemplations: A Designed Cognitive-Visual Architecture," §3.3, on the ten-recollection name-invocation of the lower-grade lower-birth as the architectural floor. Both are included in *Six Practice Gates, Volume 1 — Mindful of the Buddha: From Early Buddhist Recollection to the Flower Ornament Vision* (2026), Part IV.
 
-[^2]: *Fóshuō Āmítuó Jīng* 佛說阿彌陀經, translated by Kumārajīva in Later Qin, *Taishō* vol. 12, No. 366 (T12.0346c11–0348b10).
+[^2]: *Fóshuō Āmítuó Jīng* 佛說阿彌陀經, translated by Kumārajīva in Later Qin, *Taishō* vol. 12, No. T0366 (T12.0346c11–0348b10).
 
 [^3]: Ibid., T12.0346c15–19: "Together with a great *bhikṣu* assembly of twelve hundred and fifty, all great *arhats*… along with bodhisattvas-*mahāsattva*s — Mañjuśrī Dharma-Prince, Ajita Bodhisattva, Gandhahastin Bodhisattva, Nityodyukta Bodhisattva — together with such great bodhisattvas…" (translation mine).
 
@@ -349,9 +349,9 @@ From T0366's "holding the name, one mind, undistracted" to T0945's "gathering in
 
 [^8]: T0366 was translated by Kumārajīva in Later Qin, Hongshi 4 (402 CE); see *Chū sānzàng jíjì* 出三藏記集, Fascicle 2, and *Gāosēng zhuàn* 高僧傳, Fascicle 2. T0365 was translated by Kālayaśas in the Liu-Song Yuanjia period (424–442 CE); see *Chū sānzàng jíjì*, Fascicle 2. T0360 is traditionally ascribed to Saṃghavarman in Cao-Wei, Jiaping 4 (252 CE), but modern scholarship has established that its actual translation-completion date should be placed between the Eastern Jin and the Liu-Song, and the translator's identity is disputed (see Fujita Kōtatsu, *Jōdo sanbukyō no kenkyū* 浄土三部経の研究, et al.).
 
-[^9]: *Chēngzàn jìngtǔ fó shèshòu jīng* 稱讚淨土佛攝受經, translated by Xuanzang of Tang, *Taishō* vol. 12, No. 367 (T12.0348b22–0351b22). The six-point comparison is based on full-text verification between T0366 and T0367. Sanskrit comparison consults F. Max Müller, *Sukhāvatīvyūha: Description of Sukhāvatī, the Land of Bliss* (Oxford: Clarendon, 1894); and Luis O. Gómez, *The Land of Bliss: The Paradise of the Buddha of Measureless Light* (Honolulu: University of Hawai'i Press, 1996), the *Smaller Sukhāvatīvyūha* edited text.
+[^9]: *Chēngzàn jìngtǔ fó shèshòu jīng* 稱讚淨土佛攝受經, translated by Xuanzang of Tang, *Taishō* vol. 12, No. T0367 (T12.0348b22–0351b22). The six-point comparison is based on full-text verification between T0366 and T0367. Sanskrit comparison consults F. Max Müller, *Sukhāvatīvyūha: Description of Sukhāvatī, the Land of Bliss* (Oxford: Clarendon, 1894); and Luis O. Gómez, *The Land of Bliss: The Paradise of the Buddha of Measureless Light* (Honolulu: University of Hawai'i Press, 1996), the *Smaller Sukhāvatīvyūha* edited text.
 
-[^10]: *Fóshuō Āmítuó Jīng Shūchāo* 佛說阿彌陀經疏鈔, composed by Yunqi Zhuhong of Ming, *Manji zokuzōkyō* 卍續藏 vol. 22, No. 424 (X22.0605a03–0683a24). Zhuhong (1535–1615); the *Commentary and Notes* was completed in Wanli 23 (1595).
+[^10]: *Fóshuō Āmítuó Jīng Shūchāo* 佛說阿彌陀經疏鈔, composed by Yunqi Zhuhong of Ming, *Manji zokuzōkyō* 卍續藏 vol. 22, No. X0424 (X22.0605a03–0683a24). Zhuhong (1535–1615); the *Commentary and Notes* was completed in Wanli 23 (1595).
 
 [^11]: X0424, Fascicle 3, X22.0646a11–12 (translation mine).
 
@@ -361,7 +361,7 @@ From T0366's "holding the name, one mind, undistracted" to T0945's "gathering in
 
 [^14]: X0424, Fascicle 1, "Opening the Chapters and Explaining the Text," Zhuhong states explicitly that the ten gates "condensed form five, unfolded form ten," corresponding to Tiantai's five-fold profound meaning; "Teaching-Class Subsumption" classifies T0366 as "the sudden teaching that in part takes in the perfect teaching."
 
-[^15]: *Fóshuō Āmítuó Jīng Yàojiě* 佛說阿彌陀經要解, explicated by Ouyi Zhixu of Ming, *Taishō* vol. 37, No. 1762 (T37.0363c14–0375a07). Zhixu (1599–1655); the *Essential Explanation* was completed in Qing, Shunzhi 4 (1647), at Zhixu's age of forty-nine.
+[^15]: *Fóshuō Āmítuó Jīng Yàojiě* 佛說阿彌陀經要解, explicated by Ouyi Zhixu of Ming, *Taishō* vol. 37, No. T1762 (T37.0363c14–0375a07). Zhixu (1599–1655); the *Essential Explanation* was completed in Qing, Shunzhi 4 (1647), at Zhixu's age of forty-nine.
 
 [^16]: T1762, T37.0364b24–0364c18, the six-faiths passage (translation mine).
 

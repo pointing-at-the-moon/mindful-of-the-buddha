@@ -394,7 +394,7 @@ Part V, across its eight papers — P12 (the *Śūraṃgama* on "gathering the s
 
 [^1]: T0232 *Wénshū shīlì suǒ shuō móhē bōrěbōluómì jīng* 文殊師利所說摩訶般若波羅蜜經 (translated by Mandrasena, two fascicles) and T0233 *Wénshū shīlì suǒ shuō bōrěbōluómì jīng* 文殊師利所說般若波羅蜜經 (translated by Saṃghavarman, one fascicle) belong to the same Prajñā-family textual system, both edited into volume 8 of the current CBETA edition. For study of the Sanskrit stratum behind the two translations, see Conze, *The Perfection of Wisdom Literature* (1973); Lamotte, *Le Traité de la Grande Vertu de Sagesse* (1944–80).
 
-[^2]: T0232, fascicle two, CBETA vol. 8, No. 232, 731a. Scripture: "The *dharmadhātu* of one mark, binding one's conditioning to the *dharmadhātu*, is called one-practice samādhi."
+[^2]: T0232, fascicle two, CBETA vol. 8, No. T0232, 731a. Scripture: "The *dharmadhātu* of one mark, binding one's conditioning to the *dharmadhātu*, is called one-practice samādhi."
 
 [^3]: Ibid., 731a. Scripture: "If a good son or good daughter wishes to enter one-practice samādhi, they ought first to hear the *prajñāpāramitā* and to practice as it teaches; only then can they enter one-practice samādhi."
 
@@ -412,7 +412,7 @@ Part V, across its eight papers — P12 (the *Śūraṃgama* on "gathering the s
 
 [^10]: Ibid., 731c. The *maṇi*-polishing simile and sun-illumination simile.
 
-[^11]: T0233 *Wénshū shīlì suǒ shuō bōrěbōluómì jīng* 文殊師利所說般若波羅蜜經, CBETA vol. 8, No. 233; individual-passage line-numbers cited below.
+[^11]: T0233 *Wénshū shīlì suǒ shuō bōrěbōluómì jīng* 文殊師利所說般若波羅蜜經, CBETA vol. 8, No. T0233; individual-passage line-numbers cited below.
 
 [^12]: T0233, 732b. Scripture: "Have you entered the not-thinkable samādhi? ... I myself am the not-thinkable. I do not see that there is any mind capable of being thought."
 
@@ -424,7 +424,7 @@ Part V, across its eight papers — P12 (the *Śūraṃgama* on "gathering the s
 
 [^16]: T0233, 733a. Gold-ingot-hammering simile for non-retrogressive wisdom.
 
-[^17]: T2837 *Léngqié shīzī jì* 楞伽師資記, compiled by Jìngjué, fascicle one, Daoxin section, CBETA vol. 85, No. 2837, 1286c–1287a. Declaration of the East Mountain Teaching's twin foundations.
+[^17]: T2837 *Léngqié shīzī jì* 楞伽師資記, compiled by Jìngjué, fascicle one, Daoxin section, CBETA vol. 85, No. T2837, 1286c–1287a. Declaration of the East Mountain Teaching's twin foundations.
 
 [^18]: T2837 *Léngqié shīzī jì* base text, 1286c24–1287a01; compare T0232, 0731a26–b04. At the point after 是名一行三昧, T2837 witness 甲 adds 「若善男子善女人欲入一行三昧當先聞般若波羅蜜如說修學然後能一行三昧」 and deletes 便 from 隨佛方便所. Witness 甲 still lacks 入 in T0232's 然後能入一行三昧. The body therefore prints the base text and T0232 separately and does not merge apparatus readings into either witness.
 
@@ -432,27 +432,27 @@ Part V, across its eight papers — P12 (the *Śūraṃgama* on "gathering the s
 
 [^20]: Ibid., 1290a. Shenxiu-Wu Zetian court dialogue passage: "Relying on the *Mañjuśrī's Discourse Prajñā Sūtra*'s one-practice samādhi."
 
-[^21]: T2008 *Liùzǔ dàshī fǎbǎo tánjīng* 六祖大師法寶壇經, *Determination and Wisdom* chapter, CBETA vol. 48, No. 2008, 352c.
+[^21]: T2008 *Liùzǔ dàshī fǎbǎo tánjīng* 六祖大師法寶壇經, *Determination and Wisdom* chapter, CBETA vol. 48, No. T2008, 352c.
 
 [^22]: Ibid., 352c–353a. Huineng criticizes those who take "constantly sitting motionless" as "the condition that obstructs the Way," and invokes the *Vimalakīrti* rebuke of Śāriputra's meditation-sitting.
 
 [^23]: Ibid., *Final Instructions* chapter, 362a. "If at all places, walking, standing, sitting, lying down, purely the single straight mind, unmoving ritual-field, truly a Pure Land — this is called one-practice samādhi."
 
-[^24]: T2076 *Jǐngdé chuándēng lù* 景德傳燈錄, fascicle five, Huineng chapter, CBETA vol. 51, No. 2076, 236a. Song-dynasty historiographical transcription of the *Final Instructions* version.
+[^24]: T2076 *Jǐngdé chuándēng lù* 景德傳燈錄, fascicle five, Huineng chapter, CBETA vol. 51, No. T2076, 236a. Song-dynasty historiographical transcription of the *Final Instructions* version.
 
-[^25]: T1911 *Móhē zhǐguān* 摩訶止觀, spoken by Zhiyi and recorded by Guanding (*Guàndǐng* 灌頂), fascicle two, CBETA vol. 46, No. 1911, 11a. "First, constant sitting: this comes from the *Mañjuśrī's Discourse* and *Mañjuśrī's Question* — the two Prajñā sūtras — and is named one-practice samādhi."
+[^25]: T1911 *Móhē zhǐguān* 摩訶止觀, spoken by Zhiyi and recorded by Guanding (*Guàndǐng* 灌頂), fascicle two, CBETA vol. 46, No. T1911, 11a. "First, constant sitting: this comes from the *Mañjuśrī's Discourse* and *Mañjuśrī's Question* — the two Prajñā sūtras — and is named one-practice samādhi."
 
 [^26]: Ibid., 11a–14a. Tiantai unfolding of the six-layer method of constant-sitting samādhi.
 
-[^27]: T1753 *Guānjīng Sìtiè Shū* 觀經四帖疏 (*Guan-jing Commentary in Four Fascicles*, compiled by Shandao, four fascicles), CBETA vol. 37, No. 1753. A full-text scan across the four fascicles registers no corresponding citation for any of the four terms "one-practice samādhi," "*Mañjuśrī Prajñā*," "binding the mind to one buddha," or "solely invoking the name." The sole occurrence of "Mañjuśrī" is in fascicle 2, within the section "separately highlighting Mañjuśrī's lofty virtue," a semantic reference within the nine-grade section of the *Guan-jing*, not a citation of the *Mañjuśrī Prajñā*.
+[^27]: T1753 *Guānjīng Sìtiè Shū* 觀經四帖疏 (*Guan-jing Commentary in Four Fascicles*, compiled by Shandao, four fascicles), CBETA vol. 37, No. T1753. A full-text scan across the four fascicles registers no corresponding citation for any of the four terms "one-practice samādhi," "*Mañjuśrī Prajñā*," "binding the mind to one buddha," or "solely invoking the name." The sole occurrence of "Mañjuśrī" is in fascicle 2, within the section "separately highlighting Mañjuśrī's lofty virtue," a semantic reference within the nine-grade section of the *Guan-jing*, not a citation of the *Mañjuśrī Prajñā*.
 
-[^28]: T1959 *Guānniàn Ēmítuófó Xiānghǎi Sānmèi Gōngdé Fǎmén* 觀念阿彌陀佛相海三昧功德法門 (compiled by Shandao), CBETA vol. 47, No. 1959, 24a. Shandao cites T0232 and re-glosses: "This is the Buddhas' co-substantial great-compassion sustaining-power, enabling seeing. This is indeed the contributory condition (*adhipati-pratyaya*) for an ordinary being's buddha-seeing samādhi."
+[^28]: T1959 *Guānniàn Ēmítuófó Xiānghǎi Sānmèi Gōngdé Fǎmén* 觀念阿彌陀佛相海三昧功德法門 (compiled by Shandao), CBETA vol. 47, No. T1959, 24a. Shandao cites T0232 and re-glosses: "This is the Buddhas' co-substantial great-compassion sustaining-power, enabling seeing. This is indeed the contributory condition (*adhipati-pratyaya*) for an ordinary being's buddha-seeing samādhi."
 
-[^29]: T1958 *Ānlè Jí* 安樂集 (compiled by Daochuo), fascicle two, CBETA vol. 47, No. 1958, 15a. "The first two clarify the one-aspect samādhi. The subsequent six, based on conditioned marks, clarify *buddhānusmṛti-samādhi*."
+[^29]: T1958 *Ānlè Jí* 安樂集 (compiled by Daochuo), fascicle two, CBETA vol. 47, No. T1958, 15a. "The first two clarify the one-aspect samādhi. The subsequent six, based on conditioned marks, clarify *buddhānusmṛti-samādhi*."
 
 [^30]: Ibid., 14c21–29. Daochuo's abridged citation of the T0232 one-practice samādhi passage as the second pillar; wording and order differ slightly from the sūtra.
 
-[^31]: T2017 *Wànshàn Tóngguī Jí* 萬善同歸集 (compiled by Yongming Yanshou, three fascicles), CBETA vol. 48, No. 2017. The compound "one-practice samādhi" occurs only once in the whole work, at 962b25, in the upper fascicle.
+[^31]: T2017 *Wànshàn Tóngguī Jí* 萬善同歸集 (compiled by Yongming Yanshou, three fascicles), CBETA vol. 48, No. T2017. The compound "one-practice samādhi" occurs only once in the whole work, at 962b25, in the upper fascicle.
 
 [^32]: Ibid., upper fascicle, 962b. Yongming's abridged citation of T0232 (T08.731a21–b) as polemical closure.
 

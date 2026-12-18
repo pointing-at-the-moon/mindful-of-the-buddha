@@ -334,27 +334,27 @@ This cycle's completion is not an endpoint but a new beginning. The core questio
 
 ## Footnotes
 
-[^1]: *Mahāprajñāpāramitā Sūtra* (大般若波羅蜜多經), fascicle 528, 妙相品第二十八之一, Xuanzang trans., *Tripiṭaka of the Great Tang* (大正藏), vol. 7, No. 0220; CBETA T07n0220c. Quote verified against CBETA: T07n0220c · T07p0709b04–15
+[^1]: *Mahāprajñāpāramitā Sūtra* (大般若波羅蜜多經), fascicle 528, 妙相品第二十八之一, Xuanzang trans., *Tripiṭaka of the Great Tang* (大正藏), vol. 7, No. T0220; CBETA T07n0220c. Quote verified against CBETA: T07n0220c · T07p0709b04–15
 
 [^2]: Ibid. Within fascicle 528's "妙相品," six consecutive paragraphs address the six pāramitās in turn. The dāna paragraph gives the cumulative sequence in full; the following paragraphs return to giving with "既行施已." This bounded six-paragraph structure is the textual evidence used here; it is not asserted as the skeleton of every pāramitā chapter in the 600-fascicle work.
 
 [^3]: Direct XML locus: T05n0220a, fascicle 48, T05p0268c27. T05n0220a contains the first division (fascicles 1–200). In T07n0220c, the second division runs through fascicles 401–478 and the third through 479–537. The qualitative recurrence claim is source-verifiable; no numerical corpus total is asserted here because the former counting contract is not present in the repository.
 
-[^4]: *Mahāprajñāpāramitā Sūtra*, fascicle 3, Xuanzang trans., *大正藏* vol. 5, No. 0220; CBETA T05n0220a. Verified against CBETA XML (T05n0220a, fascicle 003)
+[^4]: *Mahāprajñāpāramitā Sūtra*, fascicle 3, Xuanzang trans., *大正藏* vol. 5, No. T0220; CBETA T05n0220a. Verified against CBETA XML (T05n0220a, fascicle 003)
 
-[^5]: *Mahāprajñāpāramitā Sūtra*, fascicle 48, Xuanzang trans., *大正藏* vol. 5, No. 0220; CBETA T05n0220a; *Mahāprajñāpāramitā-śāstra* (大智度論), fascicle 12, Nāgārjuna, Kumārajīva trans., *大正藏* vol. 25, No. T1509. Original terminology is "三輪清淨" (CBETA T05n0220a) and "三事不可得" (T1509), not the later fixed term "三輪體空."
+[^5]: *Mahāprajñāpāramitā Sūtra*, fascicle 48, Xuanzang trans., *大正藏* vol. 5, No. T0220; CBETA T05n0220a; *Mahāprajñāpāramitā-śāstra* (大智度論), fascicle 12, Nāgārjuna, Kumārajīva trans., *大正藏* vol. 25, No. T1509. Original terminology is "三輪清淨" (CBETA T05n0220a) and "三事不可得" (T1509), not the later fixed term "三輪體空."
 
-[^6]: *Mahāprajñāpāramitā Sūtra*, fascicle 44, Xuanzang trans., *大正藏* vol. 5, No. 0220; CBETA T05n0220a. Verified against CBETA XML (T05n0220a, fascicle 044)
+[^6]: *Mahāprajñāpāramitā Sūtra*, fascicle 44, Xuanzang trans., *大正藏* vol. 5, No. T0220; CBETA T05n0220a. Verified against CBETA XML (T05n0220a, fascicle 044)
 
 [^7]: Cf. Lamotte, Étienne. *Le traité de la grande vertu de sagesse parfaite* (MMB, vol. II). Paris: Éditions du CYC, 1944. The dichotomy framework of merit group vs. wisdom group.
 
-[^8]: *Mahāprajñāpāramitā Sūtra*, fascicle 48, Xuanzang trans., *大正藏* vol. 5, No. 0220; CBETA T05n0220a. "三輪清淨" not "三輪體空" — the latter term was fixed only in later commentarial literature (Zhiyi's *Mohe Zhiguan* 摩訶止觀, fasc. 7, citing the *Larger Prajñāpāramitā*, still reads "giver, recipient, and gift are unobtainable"; the word 三輪 does not occur in that work).
+[^8]: *Mahāprajñāpāramitā Sūtra*, fascicle 48, Xuanzang trans., *大正藏* vol. 5, No. T0220; CBETA T05n0220a. "三輪清淨" not "三輪體空" — the latter term was fixed only in later commentarial literature (Zhiyi's *Mohe Zhiguan* 摩訶止觀, fasc. 7, citing the *Larger Prajñāpāramitā*, still reads "giver, recipient, and gift are unobtainable"; the word 三輪 does not occur in that work).
 
 [^9]: *Mahāprajñāpāramitā-śāstra*, fascicle 12, Nāgārjuna, Kumārajīva trans., *大正藏* vol. 25, No. T1509. Original: "財、施、受者，三事不可得。"
 
-[^10]: *Mahāprajñāpāramitā Sūtra*, fascicles 162–165, 真正布施波羅蜜多品, Xuanzang trans., *大正藏* vol. 5, No. 0220; CBETA T05n0220a, T05p0871a08–T05p0891c01. Counting the exact string "應修布施波羅蜜多" within each `<cb:juan>` boundary in the raw XML gives 16, 18, 23, and 11 occurrences respectively, totaling 68.
+[^10]: *Mahāprajñāpāramitā Sūtra*, fascicles 162–165, 真正布施波羅蜜多品, Xuanzang trans., *大正藏* vol. 5, No. T0220; CBETA T05n0220a, T05p0871a08–T05p0891c01. Counting the exact string "應修布施波羅蜜多" within each `<cb:juan>` boundary in the raw XML gives 16, 18, 23, and 11 occurrences respectively, totaling 68.
 
-[^11]: *Mahāprajñāpāramitā Sūtra*, fascicle 581, Xuanzang trans., *大正藏* vol. 7, No. 0220; CBETA T07n0220j, T07p1004b11–T07p1008a06. The raw XML contains 15 occurrences of the exact string "應如是修行布施"; 13 of these include "皆應".
+[^11]: *Mahāprajñāpāramitā Sūtra*, fascicle 581, Xuanzang trans., *大正藏* vol. 7, No. T0220; CBETA T07n0220j, T07p1004b11–T07p1008a06. The raw XML contains 15 occurrences of the exact string "應如是修行布施"; 13 of these include "皆應".
 
 [^12]: *Mahāprajñāpāramitā-śāstra*, fascicle 34, Nāgārjuna, Kumārajīva trans., *大正藏* vol. 25, No. T1509. Verified against CBETA: T25n1509 · T25p0314b13–16
 
@@ -415,8 +415,8 @@ This cycle's completion is not an endpoint but a new beginning. The core questio
 ### I. Primary Buddhist Sources
 
 - *Mahāprajñāpāramitā Sūtra* (大般若波羅蜜多經), Xuanzang trans.: CBETA T05n0220a contains the first division, fascicles 1–200; the CBETA T07n0220c–o shard family contains fascicles 401–600. This paper uses T07n0220c's second division, fascicles 401–478, and third division, fascicles 479–537.
-- *Mahāprajñāpāramitā Sūtra*, fascicle 528, 妙相品, Xuanzang trans., *大正藏* vol. 7, No. 0220; CBETA T07n0220c
-- *Mahāprajñāpāramitā Sūtra*, fascicles 162–165, 真正布施波羅蜜多品, Xuanzang trans., *大正藏* vol. 5, No. 0220; CBETA T05n0220a
+- *Mahāprajñāpāramitā Sūtra*, fascicle 528, 妙相品, Xuanzang trans., *大正藏* vol. 7, No. T0220; CBETA T07n0220c
+- *Mahāprajñāpāramitā Sūtra*, fascicles 162–165, 真正布施波羅蜜多品, Xuanzang trans., *大正藏* vol. 5, No. T0220; CBETA T05n0220a
 - *Mahāprajñāpāramitā-śāstra* (大智度論), Nāgārjuna, Kumārajīva trans., *大正藏* vol. 25, No. T1509
 - *Prajñāpāramitā-hṛdaya-sūtra-nidāna-vyākhyā-bhāṣyālaṅkāra* (般若波羅蜜多心經略疏), Fazang, *大正藏* vol. 33, No. T1712
 - *Prajñāpāramitā-hṛdaya-sūtra-nidāna-sphuṭa-vyākhyā-laṅkāra-sambandha* (般若心經略疏連珠記), Shihui, *大正藏* vol. 33, No. T1713

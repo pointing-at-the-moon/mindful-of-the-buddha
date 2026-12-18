@@ -162,19 +162,19 @@ This section flags three readings into which it is easiest to slip (marking doct
 
 ## Footnotes
 
-[^1]: *Mahāprajñāpāramitā-śāstra*, fascicle 7: "Question: if one makes no vow, does one then gain no merit? Answer: one does gain it, but not as when there is a vow; the vow helps merit, keeps in constant mind what is being done, and merit grows." Composed by Nāgārjuna, translated by Kumārajīva (Later Qin), Taishō vol. 25, No. 1509, p. 108c.
+[^1]: *Mahāprajñāpāramitā-śāstra*, fascicle 7: "Question: if one makes no vow, does one then gain no merit? Answer: one does gain it, but not as when there is a vow; the vow helps merit, keeps in constant mind what is being done, and merit grows." Composed by Nāgārjuna, translated by Kumārajīva (Later Qin), Taishō vol. 25, No. T1509, p. 108c.
 
-[^2]: *Mahāprajñāpāramitā-śāstra*, fascicle 7: "Merit done without a vow sets up no aim; the vow is what steers and guides, and so something can be accomplished. It is like the melting of gold: it takes whatever form the craftsman gives it, for the gold of itself is fixed to nothing." (The Chinese 摽 is the same as 標, "to set up as a target.") Taishō vol. 25, No. 1509, p. 108b.
+[^2]: *Mahāprajñāpāramitā-śāstra*, fascicle 7: "Merit done without a vow sets up no aim; the vow is what steers and guides, and so something can be accomplished. It is like the melting of gold: it takes whatever form the craftsman gives it, for the gold of itself is fixed to nothing." (The Chinese 摽 is the same as 標, "to set up as a target.") Taishō vol. 25, No. T1509, p. 108b.
 
-[^3]: *Mahāprajñāpāramitā-śāstra*, fascicle 7: "The adorning of a buddha-world is a vast undertaking, and merit acting alone cannot accomplish it; vow-power is required. It is like the strength of an ox, which can indeed pull the cart, but needs a driver if it is to arrive somewhere. So too with the vow that purifies a world: merit is like the ox, the vow like the driver." Taishō vol. 25, No. 1509, p. 108b.
+[^3]: *Mahāprajñāpāramitā-śāstra*, fascicle 7: "The adorning of a buddha-world is a vast undertaking, and merit acting alone cannot accomplish it; vow-power is required. It is like the strength of an ox, which can indeed pull the cart, but needs a driver if it is to arrive somewhere. So too with the vow that purifies a world: merit is like the ox, the vow like the driver." Taishō vol. 25, No. T1509, p. 108b.
 
-[^4]: *Mahāprajñāpāramitā-śāstra*, fascicle 7: "…all these are gained by the power of the vow…. Therefore know: by the vow one receives the surpassing fruit." Taishō vol. 25, No. 1509, p. 108b.
+[^4]: *Mahāprajñāpāramitā-śāstra*, fascicle 7: "…all these are gained by the power of the vow…. Therefore know: by the vow one receives the surpassing fruit." Taishō vol. 25, No. T1509, p. 108b.
 
-[^5]: *Mahāprajñāpāramitā-śāstra*, fascicle 42: "If he knows in this way, he should cease; because the manifold merits are not yet complete he does not cease, and by great compassion and the power of the original vow he does not cease." Taishō vol. 25, No. 1509, p. 369b.
+[^5]: *Mahāprajñāpāramitā-śāstra*, fascicle 42: "If he knows in this way, he should cease; because the manifold merits are not yet complete he does not cease, and by great compassion and the power of the original vow he does not cease." Taishō vol. 25, No. T1509, p. 369b.
 
-[^6]: *Mahāprajñāpāramitā-śāstra*, fascicle 16: "Though he knows the true mark of dharmas to be unconditioned and actionless, because by the original vow and great compassion he wishes to liberate beings, within the actionless, by the power of effort, he liberates all." Taishō vol. 25, No. 1509, p. 175a.
+[^6]: *Mahāprajñāpāramitā-śāstra*, fascicle 16: "Though he knows the true mark of dharmas to be unconditioned and actionless, because by the original vow and great compassion he wishes to liberate beings, within the actionless, by the power of effort, he liberates all." Taishō vol. 25, No. T1509, p. 175a.
 
-[^7]: Same as note 1. *Mahāprajñāpāramitā-śāstra*, fascicle 7: "the vow helps merit, keeps in constant mind what is being done, and merit grows." Taishō vol. 25, No. 1509, p. 108c.
+[^7]: Same as note 1. *Mahāprajñāpāramitā-śāstra*, fascicle 7: "the vow helps merit, keeps in constant mind what is being done, and merit grows." Taishō vol. 25, No. T1509, p. 108c.
 
 [^p06]: See the earlier paper in this part of the series, *The Vow as the Eighth Perfection* (Part III · P06). That paper argued that the vow passes the threefold *pāramitā* test of the *Yogācārabhūmi* and so deserves the name of perfection rather than being a mere appendage to the first six, and read *pāramitā* as "going to the far shore" (not "completion"), laying the ground in *standing* for the present paper's "power of the vow."
 
@@ -186,7 +186,7 @@ This section flags three readings into which it is easiest to slip (marking doct
 
 ### I. Primary Buddhist Sources
 
-- *Mahāprajñāpāramitā-śāstra*, attributed to Nāgārjuna, translated by Kumārajīva (Later Qin), Taishō vol. 25, No. 1509.
+- *Mahāprajñāpāramitā-śāstra*, attributed to Nāgārjuna, translated by Kumārajīva (Later Qin), Taishō vol. 25, No. T1509.
 
 ### II. Modern Scholarship
 

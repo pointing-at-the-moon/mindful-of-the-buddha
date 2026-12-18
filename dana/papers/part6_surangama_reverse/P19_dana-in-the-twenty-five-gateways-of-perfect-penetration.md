@@ -400,8 +400,8 @@ For practitioners, this means that every meditation entry-point is a gift to bei
 
 ### I. Primary Buddhist Sources
 
-- *Śūraṅgama Sūtra* （大佛頂如來密因修證了義諸菩薩萬行首楞嚴經）， trans. Pramiti, *Taishō Tripiṭaka* vol. 19, No. 0945.
-- *Mahāprajñāpāramitā-śāstra* （大智度論）， by Nāgārjuna, trans. Kumārajīva, *Taishō Tripiṭaka* vol. 25, No. 1509.
+- *Śūraṅgama Sūtra* （大佛頂如來密因修證了義諸菩薩萬行首楞嚴經）， trans. Pramiti, *Taishō Tripiṭaka* vol. 19, No. T0945.
+- *Mahāprajñāpāramitā-śāstra* （大智度論）， by Nāgārjuna, trans. Kumārajīva, *Taishō Tripiṭaka* vol. 25, No. T1509.
 - Zhenjian, *Lengyan Jing Zhengmai Shu* （楞嚴經正脈疏）， Ming dynasty, *Wanxin Zuan Dazang Jing* vol. 57, No. X0275.
 
 ### II. Modern Scholarship

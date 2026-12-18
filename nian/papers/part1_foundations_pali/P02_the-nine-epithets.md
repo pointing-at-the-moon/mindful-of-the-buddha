@@ -464,9 +464,9 @@ A distant foreshadowing left here: the access/absorption boundary repeatedly not
 - Buddhaghosa. *Visuddhimagga*. Pali Text Society edition (Rhys Davids, 1920–21); GRETIL digital text (CC-BY-SA 4.0, used for paraphrase only in this paper).
 
 **Chinese Canon (*Taishō Tripiṭaka*)**
-- *Saṃyukta Āgama* (《雜阿含經》). T02 No. 99. Translated by Guṇabhadra (求那跋陀羅), Liu Song dynasty.
-- *Ekottara Āgama* (《增壹阿含經》). T02 No. 125. Translated by Saṃghadeva (僧伽提婆), Eastern Jin dynasty.
-- *Dà zhìdù lùn* / *Mahāprajñāpāramitāśāstra* (《大智度論》). T25 No. 1509. Attributed to Nāgārjuna; translated by Kumārajīva (Kumārajīva), Later Qin dynasty.
+- *Saṃyukta Āgama* (《雜阿含經》). T02 No. T0099. Translated by Guṇabhadra (求那跋陀羅), Liu Song dynasty.
+- *Ekottara Āgama* (《增壹阿含經》). T02 No. T0125. Translated by Saṃghadeva (僧伽提婆), Eastern Jin dynasty.
+- *Dà zhìdù lùn* / *Mahāprajñāpāramitāśāstra* (《大智度論》). T25 No. T1509. Attributed to Nāgārjuna; translated by Kumārajīva (Kumārajīva), Later Qin dynasty.
 
 ### II. Patriarchal Commentaries
 
@@ -495,13 +495,13 @@ A distant foreshadowing left here: the access/absorption boundary repeatedly not
 | AN 11.11 | *Paṭhama-Mahānāma Sutta* (《摩訶男經一》) | PTS AN v 328 | (canonical) |
 | AN 11.12 | *Dutiya-Mahānāma Sutta* (《摩訶男經二》) | PTS AN v 332 | (canonical) |
 | SN 11.3 | *Dhajagga Sutta* (《幢頂經》) | PTS SN i 218 | (canonical) |
-| SĀ 930 | 《雜阿含經》卷三十三第 930 經 | T02 No. 99 | Guṇabhadra (求那跋陀羅) |
-| SĀ 931 | 《雜阿含經》卷三十三第 931 經 | T02 No. 99 | Guṇabhadra (求那跋陀羅) |
-| SĀ 932–933 | 《雜阿含經》卷三十三第 932–933 經 | T02 No. 99 | Guṇabhadra (求那跋陀羅) |
-| EĀ | 《增壹阿含經》卷二〈廣演品〉 | T02 No. 125 | Saṃghadeva (僧伽提婆) |
+| SĀ 930 | 《雜阿含經》卷三十三第 930 經 | T02 No. T0099 | Guṇabhadra (求那跋陀羅) |
+| SĀ 931 | 《雜阿含經》卷三十三第 931 經 | T02 No. T0099 | Guṇabhadra (求那跋陀羅) |
+| SĀ 932–933 | 《雜阿含經》卷三十三第 932–933 經 | T02 No. T0099 | Guṇabhadra (求那跋陀羅) |
+| EĀ | 《增壹阿含經》卷二〈廣演品〉 | T02 No. T0125 | Saṃghadeva (僧伽提婆) |
 | *Vism* VII.1 | *Buddhānussati-niddesa* (《佛隨念論》) | PTS *Vism* 197–212 | Buddhaghosa |
-| *DZDL* 21–22 | 《大智度論》卷二十一—二十二〈釋初品中八念義〉 | T25 No. 1509 | Nāgārjuna (attrib.) / Kumārajīva trans. |
-| *DZDL* 24 | 《大智度論》卷二十四(念佛三昧段) | T25 No. 1509 | Nāgārjuna (attrib.) / Kumārajīva trans. |
+| *DZDL* 21–22 | 《大智度論》卷二十一—二十二〈釋初品中八念義〉 | T25 No. T1509 | Nāgārjuna (attrib.) / Kumārajīva trans. |
+| *DZDL* 24 | 《大智度論》卷二十四(念佛三昧段) | T25 No. T1509 | Nāgārjuna (attrib.) / Kumārajīva trans. |
 
 
 ---

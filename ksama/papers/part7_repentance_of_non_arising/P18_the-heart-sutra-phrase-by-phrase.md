@@ -165,45 +165,45 @@ The map, phrase by phrase, is now laid down. A *Heart Sūtra* of barely two hund
 
 [^4]: The opening paper of this part already announced, head-on, the thesis "repentance is the Heart Sūtra's emptiness" (the grand reveal) and the account of "five additions and one subtraction." This paper does not re-copy that announcement, but takes it up by way of phrase-by-phrase convergence and the argument for "where repentance and prajñā meet."
 
-[^5]: *Heart of the Prajñāpāramitā Sūtra*, trans. Xuanzang, Tang. Taishō vol. 8, No. 251, p. 848b (T08n0251_p0848c09–10).
+[^5]: *Heart of the Prajñāpāramitā Sūtra*, trans. Xuanzang, Tang. Taishō vol. 8, No. T0251, p. 848b (T08n0251_p0848c09–10).
 
-[^6]: Ibid. (T08n0251_p0848c06–07). Xuanzang's is the short recension, without the prologue and epilogue sections; its body is the main exposition. The line "crossed beyond all suffering and distress" is present in both Xuanzang's text and Kumārajīva's (No. 250); the broader Sanskrit recension differs somewhat in structure, but no variant-study is pursued here.
+[^6]: Ibid. (T08n0251_p0848c06–07). Xuanzang's is the short recension, without the prologue and epilogue sections; its body is the main exposition. The line "crossed beyond all suffering and distress" is present in both Xuanzang's text and Kumārajīva's (No. T0250); the broader Sanskrit recension differs somewhat in structure, but no variant-study is pursued here.
 
 [^7]: The gate of recollection is the first of the Six Practice Gates, treated in a separate volume of this series; only the single verb "to see" is taken here as a neighbour, without restating the gate of recollection in full.
 
 [^8]: For the seam between the gate of giving and the gate of repentance (the bridge giving → repentance → the precepts), see the relevant papers of the foregoing part of this volume. Its gist: giving carried to its extreme is "losing the self," and only the self once lost can a fault be disclosed lawfully.
 
-[^9]: *Heart Sūtra*, Taishō vol. 8, No. 251, p. 848b (T08n0251_p0848c07–09).
+[^9]: *Heart Sūtra*, Taishō vol. 8, No. T0251, p. 848b (T08n0251_p0848c07–09).
 
 [^10]: Same locus as note 5.
 
 [^11]: The mapping of the Six Practice Gates onto the *Heart Sūtra*'s "five verbs and one emptiness" (seeing / crossing / emptiness / no / ultimate / attainment, set against recollection / giving / repentance / the precepts / concentration / vow) is this series' own reading; see the master plan of the whole work. Only the point that the "emptiness" answering to repentance falls on this section of the sūtra is marked here; the other five gates each take a single neighbouring sentence, and the six-gate synopsis is not opened out.
 
-[^12]: *Sūtra on the Contemplation of the Practice of Samantabhadra*, trans. attrib. Dharmamitra (Tanwumiduo), Liu Song; the XML byline reads 宋元嘉年曇無蜜多於楊州譯, while the translator and place of composition remain debated in scholarship. Taishō vol. 9, No. 277, p. 392c (T09n0277_p0392c24).
+[^12]: *Sūtra on the Contemplation of the Practice of Samantabhadra*, trans. attrib. Dharmamitra (Tanwumiduo), Liu Song; the XML byline reads 宋元嘉年曇無蜜多於楊州譯, while the translator and place of composition remain debated in scholarship. Taishō vol. 9, No. T0277, p. 392c (T09n0277_p0392c24).
 
-[^13]: *Stages of the Perfection of Dhyāna* (*Shi chan boluomi cidi famen*), expounded by Zhiyi, Sui. Taishō vol. 46, No. 1916, p. 486b (T46n1916_p0486b10).
+[^13]: *Stages of the Perfection of Dhyāna* (*Shi chan boluomi cidi famen*), expounded by Zhiyi, Sui. Taishō vol. 46, No. T1916, p. 486b (T46n1916_p0486b10).
 
 [^14]: This is the paper's chief addition over the opening paper of the part: that paper announced the thesis; this paper aligns the texts, phrase for phrase (the Heart Sūtra's "neither arising nor ceasing" ↔ the *Samantabhadra Contemplation Sūtra*'s "transgression and merit have no owner" ↔ the *Stages of the Perfection of Dhyāna*'s "contemplating that transgression does not arise," three sources pointing at one thing).
 
 [^15]: This is one of the Middle-Way corrections: the repentance of non-arising sees that transgression has no *own-nature*, not that transgression has no *causation*. "Neither apprehending transgression nor non-transgression" is a double negation — setting up neither a reified transgression nor a reified "innocence" to lean upon. This continues the distinctions drawn in the earlier papers of this volume ("lessening is not erasure," "the aggravation of grave transgression is not innocence").
 
-[^16]: *Heart Sūtra*, Taishō vol. 8, No. 251, p. 848b (T08n0251_p0848c10–12).
+[^16]: *Heart Sūtra*, Taishō vol. 8, No. T0251, p. 848b (T08n0251_p0848c10–12).
 
 [^17]: The previous paper of this part walked the faculties one by one — eye, ear, nose, tongue, body, mind — each disclosing and dissolving into "contemplating the real mark of all dharmas"; this paper draws them shut at the *Heart Sūtra*'s line "no eye, ear, nose, tongue, body, or mind," gathered as "in emptiness no six faculties." The previous paper walked six gates; this paper closes them in one line.
 
-[^18]: *Heart Sūtra*, Taishō vol. 8, No. 251, p. 848b (T08n0251_p0848c13).
+[^18]: *Heart Sūtra*, Taishō vol. 8, No. T0251, p. 848b (T08n0251_p0848c13).
 
 [^19]: *Prasajya* negation is a Madhyamaka term for pure negation — the negating of own-nature without positing, beyond the negation, some further affirmative entity. The "no" of "no knowledge, and no attainment" negates "an existent wisdom to be relied on, an existent attainment to be grasped"; it does not say that practice and realization are abolished.
 
-[^20]: *Heart Sūtra*, Taishō vol. 8, No. 251, pp. 848b–c (T08n0251_p0848c13–19).
+[^20]: *Heart Sūtra*, Taishō vol. 8, No. T0251, pp. 848b–c (T08n0251_p0848c13–19).
 
-[^21]: The image "the sun of wisdom melts the frost and dew" is from the real-mark repentance verse of the *Samantabhadra Contemplation Sūtra*: "sit upright and contemplate the real mark; the host of transgressions are like frost and dew; the sun of wisdom can dissolve them" (Taishō vol. 9, No. 277, p. 393b, T09n0277_p0393b10), a principal citation of the opening paper of this part; only one line is echoed here, not the full verse. Frost and dew were never solid, and so the sun can melt them — exactly the figure for transgression having no own-nature, and so being able to be seen through.
+[^21]: The image "the sun of wisdom melts the frost and dew" is from the real-mark repentance verse of the *Samantabhadra Contemplation Sūtra*: "sit upright and contemplate the real mark; the host of transgressions are like frost and dew; the sun of wisdom can dissolve them" (Taishō vol. 9, No. T0277, p. 393b, T09n0277_p0393b10), a principal citation of the opening paper of this part; only one line is echoed here, not the full verse. Frost and dew were never solid, and so the sun can melt them — exactly the figure for transgression having no own-nature, and so being able to be seen through.
 
 [^22]: The three mirrors of §V are confined to comparison of conceptual structure, with no praise or blame of any tradition. Apophatic theology's negation finally points toward a transcendent divine ground beyond being (God beyond being); the *Heart Sūtra*'s "nothing to attain" empties even that ground ("neither apprehending transgression nor non-transgression," a double negation), and is not a negation in service of some higher reality.
 
 [^23]: This mirror may be set aside. *Unio mystica* is union with a higher being; prajñā's seeing of emptiness is union with no being at all (neither increase nor decrease, nothing to attain). The "losing the self" of the repentance of non-arising is not a merging into a great Self but the seeing that there was never a self to merge. Vimalakīrti's double negation — transgression "neither within, nor without, nor in between" — may be cross-referenced here (see the paper on Vimalakīrti in this volume).
 
-[^24]: *Heart Sūtra*, Taishō vol. 8, No. 251, pp. 848b–c (T08n0251_p0848c15–19).
+[^24]: *Heart Sūtra*, Taishō vol. 8, No. T0251, pp. 848b–c (T08n0251_p0848c15–19).
 
 [^25]: The quiescent sense of "ultimate nirvāṇa" belongs to the concentration volume (SAMĀDHI); the phrase-by-phrase placement of "attain anuttarā-samyak-saṃbodhi" belongs to the sealing volume of the gate of vow. This paper sets only forward-looking signposts at these two heights, digging at neither and drawing neither forward.
 
@@ -217,10 +217,10 @@ The map, phrase by phrase, is now laid down. A *Heart Sūtra* of barely two hund
 
 | Short title | Full title | Reference | Translator / Compiler | Use |
 |-------------|-----------|-----------|------------------------|-----|
-| Heart Sūtra | Heart of the Prajñāpāramitā Sūtra | Taishō vol. 8, No. 251 | trans. Xuanzang, Tang | primary source · walked phrase by phrase, pp. 848b–c |
-| Stages of the Perfection of Dhyāna | Shi chan boluomi cidi famen | Taishō vol. 46, No. 1916 | expounded by Zhiyi, Sui | contemplating that transgression does not arise, p. 486b |
-| Samantabhadra Contemplation Sūtra | Sūtra on the Contemplation of the Practice of Samantabhadra | Taishō vol. 9, No. 277 | trans. attrib. Dharmamitra (Tanwumiduo), Liu Song (the XML byline reads 宋元嘉年曇無蜜多於楊州譯; translator and provenance remain debated in scholarship, and the work is cited here according to that byline) | transgression and merit have no owner · repentance without the mark of transgression, p. 392c; real-mark repentance verse, p. 393b |
-| Vimalakīrti Sūtra | Vimalakīrti-nirdeśa | Taishō vol. 14, No. 475 | trans. Kumārajīva, Yao Qin | transgression has no own-being (cross-reference) |
+| Heart Sūtra | Heart of the Prajñāpāramitā Sūtra | Taishō vol. 8, No. T0251 | trans. Xuanzang, Tang | primary source · walked phrase by phrase, pp. 848b–c |
+| Stages of the Perfection of Dhyāna | Shi chan boluomi cidi famen | Taishō vol. 46, No. T1916 | expounded by Zhiyi, Sui | contemplating that transgression does not arise, p. 486b |
+| Samantabhadra Contemplation Sūtra | Sūtra on the Contemplation of the Practice of Samantabhadra | Taishō vol. 9, No. T0277 | trans. attrib. Dharmamitra (Tanwumiduo), Liu Song (the XML byline reads 宋元嘉年曇無蜜多於楊州譯; translator and provenance remain debated in scholarship, and the work is cited here according to that byline) | transgression and merit have no owner · repentance without the mark of transgression, p. 392c; real-mark repentance verse, p. 393b |
+| Vimalakīrti Sūtra | Vimalakīrti-nirdeśa | Taishō vol. 14, No. T0475 | trans. Kumārajīva, Yao Qin | transgression has no own-being (cross-reference) |
 
 ## Series Cross-References
 
@@ -238,5 +238,5 @@ The map, phrase by phrase, is now laid down. A *Heart Sūtra* of barely two hund
 *Paper:* KSAMA-P18 · *The Heart Sūtra, Phrase by Phrase* · **KṢAMĀ · Part VII · #4 · phrase-by-phrase convergence · where repentance and prajñā meet · the volume's doctrinal summit**
 *Author:* 釋慧鏡 (Shi Huijing) · *Project:* Waken · *Series:* The Six Practice Gates (六行門) · KṢAMĀ · Part VII · #4
 *License:* CC BY-NC-SA 4.0
-*CBETA collation:* Citations from the *Heart Sūtra* (No. 251), the *Samantabhadra Contemplation Sūtra* (No. 277), and the *Stages of the Perfection of Dhyāna* (No. 1916), verified against the CBETA Electronic Tripiṭaka edition.
+*CBETA collation:* Citations from the *Heart Sūtra* (No. T0251), the *Samantabhadra Contemplation Sūtra* (No. T0277), and the *Stages of the Perfection of Dhyāna* (No. T1916), verified against the CBETA Electronic Tripiṭaka edition.
 *Repository:* https://github.com/pointing-at-the-moon/six-practice-gates

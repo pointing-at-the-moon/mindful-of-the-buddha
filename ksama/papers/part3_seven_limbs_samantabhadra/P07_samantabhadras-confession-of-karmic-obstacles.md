@@ -131,21 +131,21 @@ This section gathers the boundaries scattered through the paper into a few expli
 
 ## Footnotes
 
-[^1]: *Samantabhadra-caryā-praṇidhāna-rāja* (普賢菩薩行願讚), tr. Amoghavajra, Tang; *Taishō* vol. 10, No. 297 (T10n0297, p0880a23-a24). Amoghavajra here reads 「陳說」 ("declare," ≈ disclosure, *deśanā*), readable against Prajña's 「懺悔」 ("confess"); the confession of both renderings is perfective, and neither carries an "inexhaustibility" clause.
+[^1]: *Samantabhadra-caryā-praṇidhāna-rāja* (普賢菩薩行願讚), tr. Amoghavajra, Tang; *Taishō* vol. 10, No. T0297 (T10n0297, p0880a23-a24). Amoghavajra here reads 「陳說」 ("declare," ≈ disclosure, *deśanā*), readable against Prajña's 「懺悔」 ("confess"); the confession of both renderings is perfective, and neither carries an "inexhaustibility" clause.
 
-[^2]: *Mahāvaipulya-buddhāvataṃsaka-sūtra* (forty-fascicle *Avataṃsaka*, "Chapter of Entering the Inconceivable Liberation-Realm of Samantabhadra's Conduct and Vows"), fascicle 40, tr. Prajña, Tang; *Taishō* vol. 10, No. 293 (T10n0293, p0847a16-a17). Reprise-gāthā. Note: the Taishō base text reads 「貪**恚**癡」, the Ming edition 「貪**瞋**癡」 (collation note app 0847001); the form in common recitation is the Ming reading. The base text's 「貪恚癡」 is recorded here as it stands, the variant preserved.
+[^2]: *Mahāvaipulya-buddhāvataṃsaka-sūtra* (forty-fascicle *Avataṃsaka*, "Chapter of Entering the Inconceivable Liberation-Realm of Samantabhadra's Conduct and Vows"), fascicle 40, tr. Prajña, Tang; *Taishō* vol. 10, No. T0293 (T10n0293, p0847a16-a17). Reprise-gāthā. Note: the Taishō base text reads 「貪**恚**癡」, the Ming edition 「貪**瞋**癡」 (collation note app 0847001); the form in common recitation is the Ming reading. The base text's 「貪恚癡」 is recorded here as it stands, the variant preserved.
 
-[^3]: *Mahāvaipulya-buddhāvataṃsaka-sūtra* (forty-fascicle *Avataṃsaka*, "Chapter of Samantabhadra's Conduct and Vows"), fascicle 40, tr. Prajña, Tang; *Taishō* vol. 10, No. 293 (T10n0293, p0845a19-a28). Fascicle 40 is the final fascicle of the whole sūtra, and the sole fascicle to contain the long prose of the Ten Great Vows. The base text strings commas; the quotation is recorded as it stands.
+[^3]: *Mahāvaipulya-buddhāvataṃsaka-sūtra* (forty-fascicle *Avataṃsaka*, "Chapter of Samantabhadra's Conduct and Vows"), fascicle 40, tr. Prajña, Tang; *Taishō* vol. 10, No. T0293 (T10n0293, p0845a19-a28). Fascicle 40 is the final fascicle of the whole sūtra, and the sole fascicle to contain the long prose of the Ten Great Vows. The base text strings commas; the quotation is recorded as it stands.
 
 [^4]: Same as above; the heading 「四者、懺悔業障」 ("the fourth: confessing-and-repenting the karmic obstacle") at p0844b26 (Ten-Great-Vows heading, p0844b24-b28); the long-prose opening 「言懺除業障者」 ("as for confessing-and-removing the karmic obstacle") at p0845a19. The two characters 悔 and 除 both appear in the same fascicle, the same vow, both in Prajña's rendering — not a scribal error.
 
 [^5]: Same as above, p0845a19-a25. The three-poison *cause*, the three-karma *manifestation*, the evil-deed *effect* (a20-21); the bodily-form counterfactual simile (a21-22); the pure three karmas, the before-whom, earnest-minded confession (a22-23); henceforth not committing it again, abiding ever in pure precepts (a23-24).
 
-[^6]: *Subcommentary on the Bhadracarī Chapter, Separately Circulated* (華嚴經行願品別行疏鈔), Zongmi's subcommentary on the commentary, Tang; *Xuzangjing* (卍續藏) vol. 5, No. 229 (X05n0229, p0269a18-b09). The four similes traced to the *Daśabhūmika-sūtra*'s ten inexhaustible realms, gathered into four, and the account of "beings opened into karma and afflictions."
+[^6]: *Subcommentary on the Bhadracarī Chapter, Separately Circulated* (華嚴經行願品別行疏鈔), Zongmi's subcommentary on the commentary, Tang; *Xuzangjing* (卍續藏) vol. 5, No. X0229 (X05n0229, p0269a18-b09). The four similes traced to the *Daśabhūmika-sūtra*'s ten inexhaustible realms, gathered into four, and the account of "beings opened into karma and afflictions."
 
-[^7]: *Commentary on the Bhadracarī Chapter* (華嚴經行願品疏), expounded by Chengguan, Tang; *Xuzangjing* (卍續藏) vol. 5, No. 227 (X05n0227, p0193b05-b12). "The general conclusion of inexhaustibility," "within beings, karma-and-affliction is opened, yielding the four," "the nine gates below: their inexhaustibility is the like of this." The full inexhaustibility-sense is placed up front at the first vow (homage).
+[^7]: *Commentary on the Bhadracarī Chapter* (華嚴經行願品疏), expounded by Chengguan, Tang; *Xuzangjing* (卍續藏) vol. 5, No. X0227 (X05n0227, p0193b05-b12). "The general conclusion of inexhaustibility," "within beings, karma-and-affliction is opened, yielding the four," "the nine gates below: their inexhaustibility is the like of this." The full inexhaustibility-sense is placed up front at the first vow (homage).
 
-[^8]: *Subcommentary on the Bhadracarī Chapter, Separately Circulated* (華嚴經行願品別行疏鈔), Zongmi's subcommentary, Tang; *Xuzangjing* (卍續藏) vol. 5, No. 229 (X05n0229, p0269b18-b24). "If not by the power of Samantabhadra's contemplative practice, how could it be unbroken moment after moment … as for the nine gates below …"
+[^8]: *Subcommentary on the Bhadracarī Chapter, Separately Circulated* (華嚴經行願品別行疏鈔), Zongmi's subcommentary, Tang; *Xuzangjing* (卍續藏) vol. 5, No. X0229 (X05n0229, p0269b18-b24). "If not by the power of Samantabhadra's contemplative practice, how could it be unbroken moment after moment … as for the nine gates below …"
 
 [^9]: Same as above, p0282a17-a22. "The merit of a single moment of confession is equal in measure to the karma made through measureless eons," and the dark-room lamp simile. Note: the dark-room simile is Zongmi citing and restating the *Abhidharma-mahāvibhāṣā-śāstra* (大毘婆沙論), not the scripture itself.
 
@@ -154,7 +154,7 @@ This section gathers the boundaries scattered through the paper into a few expli
 [^11]: For infinite responsibility, see Emmanuel Levinas, *Totalité et Infini* (responsibility that deepens the more it is met); for "repetition," see Søren Kierkegaard, *Repetition*; for the immortality postulate and the endless asymptotic progress toward the highest good, see Immanuel Kant, *Kritik der praktischen Vernunft* (Critique of Practical Reason), the "immortality of the soul" section of the Dialectic. All mirrors of contrast for §IV.
 
 
-[^13]: *Subcommentary on the Bhadracarī Chapter, Separately Circulated* (華嚴經行願品別行疏鈔), Zongmi's subcommentary, Tang; *Xuzangjing* (卍續藏) vol. 5, No. 229 (X05n0229, p0281a21-b02). "As for the saying that it contains what is not complete: it omits the contemplation of sin's emptiness and the arousing of bodhicitta, these two … emptiness-of-nature is the substance of dependent arising, and conduct-and-vows must be a dependent arising without self-nature; therefore this scripture does not separately signpost it."
+[^13]: *Subcommentary on the Bhadracarī Chapter, Separately Circulated* (華嚴經行願品別行疏鈔), Zongmi's subcommentary, Tang; *Xuzangjing* (卍續藏) vol. 5, No. X0229 (X05n0229, p0281a21-b02). "As for the saying that it contains what is not complete: it omits the contemplation of sin's emptiness and the arousing of bodhicitta, these two … emptiness-of-nature is the substance of dependent arising, and conduct-and-vows must be a dependent arising without self-nature; therefore this scripture does not separately signpost it."
 
 ---
 
@@ -162,10 +162,10 @@ This section gathers the boundaries scattered through the paper into a few expli
 
 ### I. Primary Buddhist Sources
 
-- *Mahāvaipulya-buddhāvataṃsaka-sūtra* (forty-fascicle *Avataṃsaka*, "Chapter of Entering the Inconceivable Liberation-Realm of Samantabhadra's Conduct and Vows"), tr. Prajña, Tang; *Taishō* vol. 10, No. 293.
-- *Samantabhadra-caryā-praṇidhāna-rāja* (普賢菩薩行願讚), tr. Amoghavajra, Tang; *Taishō* vol. 10, No. 297.
-- *Commentary on the Bhadracarī Chapter* (華嚴經行願品疏), expounded by Chengguan (Qingliang, 4th Huayan patriarch); *Xuzangjing* (卍續藏) vol. 5, No. 227.
-- *Subcommentary on the Bhadracarī Chapter, Separately Circulated* (華嚴經行願品別行疏鈔), Chengguan's separately-circulated commentary, Zongmi's (Guifeng, 5th Huayan patriarch) subcommentary; *Xuzangjing* (卍續藏) vol. 5, No. 229.
+- *Mahāvaipulya-buddhāvataṃsaka-sūtra* (forty-fascicle *Avataṃsaka*, "Chapter of Entering the Inconceivable Liberation-Realm of Samantabhadra's Conduct and Vows"), tr. Prajña, Tang; *Taishō* vol. 10, No. T0293.
+- *Samantabhadra-caryā-praṇidhāna-rāja* (普賢菩薩行願讚), tr. Amoghavajra, Tang; *Taishō* vol. 10, No. T0297.
+- *Commentary on the Bhadracarī Chapter* (華嚴經行願品疏), expounded by Chengguan (Qingliang, 4th Huayan patriarch); *Xuzangjing* (卍續藏) vol. 5, No. X0227.
+- *Subcommentary on the Bhadracarī Chapter, Separately Circulated* (華嚴經行願品別行疏鈔), Chengguan's separately-circulated commentary, Zongmi's (Guifeng, 5th Huayan patriarch) subcommentary; *Xuzangjing* (卍續藏) vol. 5, No. X0229.
 - *Daśabhūmika-sūtra* (十地經), the ten inexhaustible realms (cited via Zongmi; the source-sūtra not separately cited).
 - *Abhidharma-mahāvibhāṣā-śāstra* (大毘婆沙論), the simile of the merit of a single moment of confession (restated by Zongmi; the source-treatise not separately cited).
 

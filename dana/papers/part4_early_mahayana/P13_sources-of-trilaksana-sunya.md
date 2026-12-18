@@ -324,9 +324,9 @@ This paper hands off to P14: how does T1604's "three-wheel purification" further
 
 ### Primary Sources
 
-- T0220e = *Da bōre boluomiduo jing* 《大般若波羅蜜多經》 (6th Division, fasc. 567–571), T05–07 no. 220, trans. Xuanzang
-- T1509 = *Dà zhìdù lùn* 《大智度論》 juan 11–12, T25 no. 1509, Nāgārjuna / Kumārajīva
-- T1604 = *Dà chéng zhuāngyán jīng lùn* 《大乘莊嚴經論》 juan 7–8, T31 no. 1604, Asaṅga / Prabhākaramitra
+- T0220e = *Da bōre boluomiduo jing* 《大般若波羅蜜多經》 (6th Division, fasc. 567–571), T05–07 no. T0220, trans. Xuanzang
+- T1509 = *Dà zhìdù lùn* 《大智度論》 juan 11–12, T25 no. T1509, Nāgārjuna / Kumārajīva
+- T1604 = *Dà chéng zhuāngyán jīng lùn* 《大乘莊嚴經論》 juan 7–8, T31 no. T1604, Asaṅga / Prabhākaramitra
 - T0152 = *Liù dù jí jīng* 《六度集經》, Kāng Sēnghuì
 
 ### Secondary Sources
