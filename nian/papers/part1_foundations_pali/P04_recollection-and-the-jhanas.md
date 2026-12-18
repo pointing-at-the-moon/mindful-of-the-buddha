@@ -19,7 +19,7 @@ canonical_source:
   - "T15n0643"
   - "T17n0784"
   - "T25n1509"
-  - "T29n1559"
+  - "T29n1558"
   - "T30n1579"
   - "AN11.11"
   - "AN11.12"
@@ -371,7 +371,7 @@ The next paper, P05, checks the uses of *niàn* in T0784, the *Sūtra in Forty-T
 | **Indian Śāstra** | 《大智度論》卷 7, 21, 22 | T25, No. T1509 | *buddhānussati* / *anusmṛti* |
 | **Indian Śāstra** | Buddhaghosa, *Visuddhimagga* VII | PTS pp. 197–228 | six recollections commentary |
 | **Yogācāra** | 《瑜伽師地論·聲聞地》 | T30, No. T1579 | *smṛti* / *anusmṛti* taxonomy |
-| **Abhidharma** | 《阿毘達磨俱舍論》卷十 | T29, No. 1559 | *smṛti* in 75 dharma list |
+| **Abhidharma** | 《阿毘達磨俱舍論》卷四 | T29, No. T1558 | *smṛti* in 75 dharma list |
 
 ### IV. Modern Scholarship
 

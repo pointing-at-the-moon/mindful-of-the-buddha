@@ -11,6 +11,7 @@ part_number: 7
 date: "2026-06-02"
 version: "1.0"
 canonical_source:
+  - "T08n0250"
   - "T08n0251"
   - "T09n0277"
   - "T14n0475"

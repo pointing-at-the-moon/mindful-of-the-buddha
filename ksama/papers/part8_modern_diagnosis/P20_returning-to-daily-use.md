@@ -13,6 +13,7 @@ version: "1.0"
 canonical_source:
   - "T26n1521"
   - "T32n1666"
+  - "T32n1668"
 license: "CC BY-NC-SA 4.0"
 ---
 

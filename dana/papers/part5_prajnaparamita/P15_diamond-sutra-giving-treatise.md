@@ -50,7 +50,7 @@ license: "CC BY-NC-SA 4.0"
 
 This paper examines the *Vajracchedikā-prajñāpāramitā* (T0235, Kumārajīva's *Diamond Sūtra*) on the reconfiguration of dāna-pāramitā through the paradox of "non-abiding giving" (無住施) and "empty merit" (福德性空). Using CBETA XML as ground truth and systematic full-text searches across the cited prajñāpāramitā, Yogācāra, and madhyamaka corpora -- with parallel comparison against Xuanzang's *Mahāprajñāpāramitā-sūtra* (Taishō no. T0220; CBETA T05n0220a), Vasubandhu's *Vajracchedikā-śāstra* (T1511), and six Chinese translations -- I argue that T0235's "non-abiding giving" is not a negative negation of giving but the epistemic condition of giving itself. The merit paradox ("because merit is empty, the Tathāgata says great merit is gained") employs a truncated *X is-not X* triad (missing the third step "is named") to prevent grasping at emptiness itself. A philological finding: T0235 contains zero instances of the term "three wheels empty" (三輪體空) -- a later scholastic summary -- so the text's own vocabulary is "non-grasping at marks" (不住相). The core finding: non-abiding giving is not a utilitarian merit-accumulation strategy but the genuine expression of dharma-empty; when the giver grasps at no marks, merit shifts from limited saṃvṛti-causality to unlimited nirvāṇa-oriented causality.
 
-**Keywords:** non-abiding giving, empty merit, truncated triad, three-wheel emptiness, Vajracchedikā, Mahāprajñāpāramitā-śāstra, Madhyāntavibhāga-ūṇatīkā, merit paradox, Kumārajīva, prajñāpāramitā
+**Keywords:** non-abiding giving, empty merit, truncated triad, three-wheel emptiness, Vajracchedikā, Mahāprajñāpāramitā-śāstra, Mahāyānasaṃgraha-bhāṣya, merit paradox, Kumārajīva, prajñāpāramitā
 
 ---
 
@@ -438,9 +438,9 @@ T0235 closes with "not grasping marks, thus and so immovable" -- this is the con
 10. *Vajracchedikā-prajñāpāramitā-śāstra*, by the Bodhisattva Vasubandhu, translated by Bodhiruci, *Taishō Tripiṭaka* Vol. 25, No. T1511.
 11. *Jingangxian lun* 《金剛仙論》, composed by Vasubandhu, explained by Master Jin'gangxian, and translated by Bodhiruci, *Taishō Tripiṭaka* Vol. 25, No. T1512.
 12. *Mahāyānasaṃgraha-bhāṣya*, commentary by Vasubandhu, translated by Xuanzang, *Taishō Tripiṭaka* Vol. 31, No. T1597.
-13. *Madhyāntavibhāga-bhāṣya*, by Vasubandhu, translated by Xuanzang, *Taishō Tripiṭaka* Vol. 31, No. 1595.
+13. *Mahāyānasaṃgraha-bhāṣya*, by Vasubandhu, translated by Paramārtha, *Taishō Tripiṭaka* Vol. 31, No. T1595.
 14. *Yogācārabhūmi-śāstra*, translated by Xuanzang, *Taishō Tripiṭaka* Vol. 30, No. T1579.
-15. *Mahāyānāntaravibhāga*, by Vasubandhu, translated by Paramārtha, *Taishō Tripiṭaka* Vol. 31, No. 1594.
+15. *Mahāyānasaṃgraha*, by Asaṅga, translated by Xuanzang, *Taishō Tripiṭaka* Vol. 31, No. T1594.
 16. *Mahāyānasaṃgraha*, by Asaṅga, translated by Paramārtha, *Taishō Tripiṭaka* Vol. 31, No. T1592.
 17. *Avataṃsaka-sūtra*, translated by Śikṣānanda, *Taishō Tripiṭaka* Vol. 10, No. T0279.
 

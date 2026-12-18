@@ -18,6 +18,8 @@ canonical_source:
   - "T31n1594"
   - "T40n1804"
   - "T40n1805"
+  - "T40n1811"
+  - "T40n1812"
   - "X41n0728"
 license: CC BY-NC-SA 4.0
 series: Six Practice Gates

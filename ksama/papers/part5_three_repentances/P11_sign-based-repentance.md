@@ -16,6 +16,7 @@ canonical_source:
   - "T25n1509"
   - "T32n1668"
   - "T39n1785"
+  - "T39n1786"
   - "T40n1805"
   - "T46n1916"
   - "T46n1937"
@@ -175,7 +176,7 @@ On the Tiantai side, Zhili gives the cleanest summary of the whole:
 
 "Performed in one and the same time" — the three repentances are not a matter of finishing one before changing to the next, but run **simultaneously**, layer pervading layer. "Better to lack in the earlier than to fall short in the later" establishes the weighting upward: the higher one goes, the less it may be lacked — "non-arising is most essential; sign-taking is still lenient." But note: this speaks of **weight**, not of **supersession**. The weight differs, yet every layer is still present. The higher grade does not abolish the lower — this is exactly the boundary-stone the preceding paper set (the three repentances *buttress*, they aid and add; the later rung does not void the earlier; climbing the rungs is not dismantling them), here made firm in Zhili's own text.
 
-Last, sign-based repentance has not itself yet broken free of the "phenomenal." In his *Notes on the Suvarṇaprabhāsa*, Zhili names several of its practice-forms:
+Last, sign-based repentance has not itself yet broken free of the "phenomenal." In his *Words and Phrases of the Suvarṇaprabhāsa Sūtra*, Zhiyi names several of its practice-forms:
 
 > 取相懺者，如方等求十二夢王，菩薩戒見華光摩頂，虛空藏中唱聲印臂，相起罪滅。雖不正明作法，兼得事用也。[^16]
 
@@ -231,11 +232,11 @@ The highest rung still keeps outside the door (Part VII); how these practice-for
 
 [^3]: Zhili (Song), *Essentials of Cultivating Repentance* (修懺要旨), collected in the *Records of the Teaching and Practice of the Venerable of Siming*, Taishō vol. 46, no. T1937, p. 868b (0868b25).
 
-[^4]: "Sign-based repentance" is the later common name. Zhili's *Essentials of Cultivating Repentance* (no. T1937) and his *Notes on the Words and Phrases of the Suvarṇaprabhāsa Sūtra* (no. 1785, Taishō vol. 39) both read "sign-based repentance"; the Vinaya master Yuanzhao, in his *Zichi ji* (四分律行事鈔資持記), calls it "the sign-based repentance of the Northern teaching," Taishō vol. 40, no. T1805, p. 365c (0365c09). The *Zichi ji* is attributed to Yuanzhao of the Song, not to Daoxuan; an earlier part has corrected this mis-attribution.
+[^4]: "Sign-based repentance" is the later common name. Zhili's *Essentials of Cultivating Repentance* (no. T1937) and his *Notes on the Words and Phrases of the Suvarṇaprabhāsa Sūtra* (no. T1786, Taishō vol. 39) both read "sign-based repentance"; the Vinaya master Yuanzhao, in his *Zichi ji* (四分律行事鈔資持記), calls it "the sign-based repentance of the Northern teaching," Taishō vol. 40, no. T1805, p. 365c (0365c09). The *Zichi ji* is attributed to Yuanzhao of the Song, not to Daoxuan; an earlier part has corrected this mis-attribution.
 
 [^5]: *Brahmā's Net Sūtra* (梵網經), trans. (attrib.) Kumārajīva, Later Qin, Taishō vol. 24, no. T1484, p. 1008c (1008c17).
 
-[^6]: The textual home of "seeing an auspicious sign" is not single: *Brahmā's Net* (no. T1484) gives a Buddha stroking the crown, the sight of light and flowers; the *Divining Sūtra* (no. T0839) gives the pure sign and "not a good sign"; Zhiyi (no. T1916) gives "the four kinds of signs"; Zhili's *Notes on the Suvarṇaprabhāsa* (no. 1785, p. 60c, 0060c11) gives the twelve dream-kings of the Vaipulya and Ākāśagarbha's voice-proclaiming and arm-sealing. Each is sourced to its own text.
+[^6]: The textual home of "seeing an auspicious sign" is not single: *Brahmā's Net* (no. T1484) gives a Buddha stroking the crown, the sight of light and flowers; the *Divining Sūtra* (no. T0839) gives the pure sign and "not a good sign"; Zhiyi (no. T1916) gives "the four kinds of signs"; Zhiyi's *Words and Phrases of the Suvarṇaprabhāsa Sūtra* (no. T1785, p. 60c, 0060c11) gives the twelve dream-kings of the Vaipulya and Ākāśagarbha's voice-proclaiming and arm-sealing. Each is sourced to its own text.
 
 [^7]: Zhiyi, *Explaining the Stages of the Perfection of Dhyāna*, fascicle 2, no. T1916, pp. 485c–486a (0485c29–0486a03).
 
@@ -255,12 +256,12 @@ The highest rung still keeps outside the door (Part VII); how these practice-for
 
 [^15]: Zhili (Song), *Essentials of Cultivating Repentance*, no. T1937, p. 868b (0868b28).
 
-[^16]: Zhili (Song), *Notes on the Words and Phrases of the Suvarṇaprabhāsa Sūtra* (金光明經文句記), Taishō vol. 39, no. 1785, p. 60c (0060c11). The operations of its practice-forms — the Vaipulya rite's seeking the dream-kings, Ākāśagarbha's arm-sealing, and the rest — belong to the scope of Part VI's Chinese repentance liturgies in this volume-part; this paper names them only and does not teach the method.
+[^16]: Zhiyi (Sui; recorded by Guanding), *Words and Phrases of the Suvarṇaprabhāsa Sūtra* (金光明經文句), Taishō vol. 39, no. T1785, p. 60c (0060c11). The operations of its practice-forms — the Vaipulya rite's seeking the dream-kings, Ākāśagarbha's arm-sealing, and the rest — belong to the scope of Part VI's Chinese repentance liturgies in this volume-part; this paper names them only and does not teach the method.
 
 ---
 
 *Paper:* KSAMA-P11 · *Sign-Based Repentance* · **KṢAMĀ · Part V · The Three Repentances · #2 · the middle rung · sealing Part V**
 *Author:* 釋慧鏡 (Shi Huijing) · *Project:* Waken · *Series:* The Six Practice Gates (六行門) · KṢAMĀ · Part V · #2 · sealing Part V
 *License:* CC BY-NC-SA 4.0
-*CBETA collation:* Citations from Zhiyi's *Shi chan boluomi cidi famen* (T1916), Zhili's *Xiuchan yaozhi* (T1937), the *Sūtra on Divining the Requital of Good and Evil Actions* (T0839), the *Brahmā's Net Sūtra* (T1484), the *Mahāprajñāpāramitā-śāstra* (T1509), the *Shi moheyan lun* (T1668), Yuanzhao's *Zichi ji* (T1805), and the *Jin guangming jing wenju ji* (T1785) verified against the CBETA Electronic Tripiṭaka 2024 edition.
+*CBETA collation:* Citations from Zhiyi's *Shi chan boluomi cidi famen* (T1916), Zhili's *Xiuchan yaozhi* (T1937), the *Sūtra on Divining the Requital of Good and Evil Actions* (T0839), the *Brahmā's Net Sūtra* (T1484), the *Mahāprajñāpāramitā-śāstra* (T1509), the *Shi moheyan lun* (T1668), Yuanzhao's *Zichi ji* (T1805), Zhiyi's *Jin guangming jing wenju* (T1785), and Zhili's *Jin guangming jing wenju ji* (T1786) verified against the CBETA Electronic Tripiṭaka 2024 edition.
 *Repository:* https://github.com/pointing-at-the-moon/six-practice-gates
