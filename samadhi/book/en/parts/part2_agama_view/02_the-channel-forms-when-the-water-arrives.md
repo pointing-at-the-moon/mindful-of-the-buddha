@@ -16,7 +16,7 @@ Sixth is not only an order in the list; it is, even more, an order of arising. T
 
 Rapture gives rise to the tranquility of body and mind; tranquility, cultivated to fullness, leaves body and mind at ease; "body and mind being at ease, one gains concentration"—ease gives rise to concentration. On this chain, concentration is the second-to-last fruit. It is not a first cause the practitioner grits out of nothing; it grows out of the ease before it, and that ease has itself grown up out of tranquility, out of rapture, out of the investigation and energy further back still—all the way along.
 
-### Need Not Intend: The Sequence Unfolds by Natural Law
+### Should Not Think: The Sequence Unfolds by Natural Law
 
 And this chain can be traced still further back. The *Heyi-jing* (*Discourse on What Is the Purpose*) of the *Madhyama Āgama* begins from the keeping of the precepts and presses all the way to concentration:
 
