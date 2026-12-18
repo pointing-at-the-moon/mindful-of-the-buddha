@@ -112,7 +112,7 @@ Two findings concerning attribution are also recorded here, and the whole book a
 | 1.1 The Precept Carries Three Things | *Heyi-jing* (Madhyamāgama, T0026 fascicle 10); AN 11.1 (PTS AN v.1); the Dīgha Nikāya sīla-aggregate suttas and AN 4.14 on restraint; Visuddhimagga, chapter I (by paraphrase); Four-Part Vinaya T1428 (the casuistic character of the Vinaya) |
 | 1.2 The Fourth Factor of Entering the Stream | Saṃyuktāgama, fascicle 33 (T0099; the dispute of Saḷha and Mahānāma); SN 55.21–40, the stream-entry collection (PTS SN v); AN 5.32 |
 | 1.3 Recollecting the Precepts You Have Kept | AN 6.10 and 11.11–12, the recollection suttas; SN 55.21; Saṃyuktāgama T0099; Visuddhimagga, chapter VII (by paraphrase) |
-| 1.4 When the Precept Is Pure, Concentration Comes of Itself | AN 11.1 (no need to will "let me be without regret"—this is the nature of things); MN 10 / DN 22, the establishments of mindfulness; SN 48.9–10; MN 44; AN 4.41, 5.27 |
+| 1.4 When the Precept Is Pure, Concentration Comes of Itself | AN 11.2 (no need to will "let me be without regret"—this is the nature of things); MN 10 / DN 22, the establishments of mindfulness; SN 48.9–10; MN 44; AN 4.41, 5.27 |
 
 ### Part Two · The Precept in the Āgamas
 
@@ -167,7 +167,7 @@ Two findings concerning attribution are also recorded here, and the whole book a
 
 | Chapter | Principal sources |
 |----|---------|
-| 8.1 Sand Cannot Be Steamed into Rice | *Śūraṅgama Sūtra* T0945, fascicle 6 (the three trainings free of outflows; the four pure and clear instructions), fascicle 7 (pure as ice and frost); *Heyi-jing* (Madhyamāgama, T0026 fascicle 10; this is the nature of things); AN 11.1; Zixuan's *Shoulengyan yishu zhujing* T1799; Zhenjian's *Zhengmai shu* X0275 |
+| 8.1 Sand Cannot Be Steamed into Rice | *Śūraṅgama Sūtra* T0945, fascicle 6 (the three trainings free of outflows; the four pure and clear instructions), fascicle 7 (pure as ice and frost); *Heyi-jing* (Madhyamāgama, T0026 fascicle 10) and the next discourse, the *Busi-jing* (this is the nature of things); AN 11.1, 11.2; Zixuan's *Shoulengyan yishu zhujing* T1799; Zhenjian's *Zhengmai shu* X0275 |
 | 8.2 The Precept Is Also a Gate | *Śūraṅgama Sūtra* T0945, fascicles 5–6 (the Twenty-Five Gateways of Perfect Penetration: the Mahākāśyapa, Upāli, and Ucchuṣma sections; in truth no superior or inferior, no before or after; returning to the source, the nature is not two) |
 | 8.3 To Abide In, Not to Keep Away From | *Lotus Sūtra* T0262, fascicle 5, the Peaceful Practices chapter (the sphere of action; the sphere of intimacy; one is able to preach in peace); Daoxuan's *Xingshichao* T1804, the division on upholding and transgression (precept-by-restraint; precept-by-action; offense-by-omission); Zhiyi's *Fahua wenju* T1718 (the precept gate as an aid to contemplation) |
 | 8.4 One Precept, Held to the Buddha-Ground | *Avataṃsaka Sūtra*, eighty-fascicle T0279, fascicles 34–35, Ten Grounds chapter (precept-keeping predominating, the rest according to capacity and measure; the nature-precept; the four fruits of the superior-grade ten wholesome courses of action); sixty-fascicle T0278; *Shizhu jing* T0286; Vasubandhu's *Daśabhūmika-sūtra-śāstra* T1522 (the two purities and the three kinds of precepts; refining gold with alum); Samantabhadra Practice-Vows chapter T0293 |
