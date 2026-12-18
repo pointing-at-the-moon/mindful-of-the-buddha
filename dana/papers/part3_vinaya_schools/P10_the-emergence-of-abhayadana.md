@@ -265,55 +265,55 @@ If *abhayadāna* is the third slot of the triad, how is the triad restructured b
 
 ## Footnotes
 
-[^1]: *Mūlasarvāstivāda-vinaya* (*Gēnběn shuō yíqiè yǒubù pí-nài-yē* 《根本說一切有部毘奈耶》), *juan* 28, translated by Yijing (義淨), Tang dynasty, Taishō vol. 23, no. 1442, p. 0780b14–16. The scene in which the unbelieving householder questions a bystander; the pursuer negates, in the interrogative mood, the *vihāra*'s social-idiomatic status as a sanctuary from pursuit.
+[^1]: *Mūlasarvāstivāda-vinaya* (*Gēnběn shuō yíqiè yǒubù pí-nài-yē* 《根本說一切有部毘奈耶》), *juan* 28, translated by Yijing (義淨), Tang dynasty, Taishō vol. 23, no. T1442, p. 0780b14–16. The scene in which the unbelieving householder questions a bystander; the pursuer negates, in the interrogative mood, the *vihāra*'s social-idiomatic status as a sanctuary from pursuit.
 
 [^2]: Same *vinaya*, *juan* 28 (p. 780b16–19, "one man reports to his friend") and *juan* 38 (p. 835b–c, within the prophecy-of-future-Buddhas formula invoking "the Fearlessness-Giving Tathāgata"). The three occurrences share the same rhetorical structure.
 
-[^3]: *Dà zhìdù lùn* 《大智度論》, *juan* 14, "Explanation of the Remainder of the *Śīla-pāramitā* Section" (釋初品中尸羅波羅蜜義之餘), composed by Nāgārjuna, translated by Kumārajīva, Later Qin, Taishō vol. 25, no. 1509, p. 163b04–14.
+[^3]: *Dà zhìdù lùn* 《大智度論》, *juan* 14, "Explanation of the Remainder of the *Śīla-pāramitā* Section" (釋初品中尸羅波羅蜜義之餘), composed by Nāgārjuna, translated by Kumārajīva, Later Qin, Taishō vol. 25, no. T1509, p. 163b04–14.
 
 [^4]: AN 9.20 *Velāmasutta*, PTS AN iv 393; Bhikkhu Sujato's English translation, CC0, at SuttaCentral *an9.20*. The ascending-series passage contains the explicit ranking *sikkhāpadāni samādiyati* higher than *saraṇagamana*.
 
-[^5]: *Zēngyī āhán jīng* 《增一阿含經》, *juan* 20, the *Bhadrika* section of the *Śrāvaka* chapter 〈聲聞品〉〈跋提長者〉, translated by Gautama Saṅghadeva, Eastern Jin, Taishō vol. 2, no. 125, p. 648a06–19. The nearest Chinese parallel to AN 8.39 *Abhisaṇḍasutta*, PTS AN iv 245.
+[^5]: *Zēngyī āhán jīng* 《增一阿含經》, *juan* 20, the *Bhadrika* section of the *Śrāvaka* chapter 〈聲聞品〉〈跋提長者〉, translated by Gautama Saṅghadeva, Eastern Jin, Taishō vol. 2, no. T0125, p. 648a06–19. The nearest Chinese parallel to AN 8.39 *Abhisaṇḍasutta*, PTS AN iv 245.
 
-[^6]: *Zá āhán jīng* 《雜阿含經》, *juan* 30, sūtra 845, translated by Guṇabhadra, Liu-Song, Taishō vol. 2, no. 99, p. 215c; dual-track parallel with SN 12.41 *Pañcaverabhaya* and AN 10.92 *Verasutta*.
+[^6]: *Zá āhán jīng* 《雜阿含經》, *juan* 30, sūtra 845, translated by Guṇabhadra, Liu-Song, Taishō vol. 2, no. T0099, p. 215c; dual-track parallel with SN 12.41 *Pañcaverabhaya* and AN 10.92 *Verasutta*.
 
-[^7]: *Zá āhán jīng* 《雜阿含經》, *juan* 37, sūtra 1044, Taishō vol. 2, no. 99, p. 273b; Chinese parallel to SN 55.7 *Veḷudvāreyyā*, PTS SN v 352. The *attupanāyika dhamma-pariyāya* (method of applying the case to oneself) is unfolded here as a first-person reflexive formula spanning seven precepts.
+[^7]: *Zá āhán jīng* 《雜阿含經》, *juan* 37, sūtra 1044, Taishō vol. 2, no. T0099, p. 273b; Chinese parallel to SN 55.7 *Veḷudvāreyyā*, PTS SN v 352. The *attupanāyika dhamma-pariyāya* (method of applying the case to oneself) is unfolded here as a first-person reflexive formula spanning seven precepts.
 
 [^8]: The closing formula "these seven are called the noble precepts" (*如是七種，名為聖戒*) demonstrates explicitly that the Sarvāstivāda recension classifies these as precepts, not as gifts. This closing phrase is textual evidence that the Sarvāstivāda Chinese stratum does *not* perform the "precept-as-gift" lexicalizing move.
 
-[^9]: *Zá āhán jīng* 《雜阿含經》, *juan* 37, sūtra 1039, the *Cunda-sūtra* (*Chúntuó xiūduōluō* 《淳陀修多羅》), Taishō vol. 2, no. 99, p. 271c; corresponds to the standard Pāli five-precept pericope *nihita-daṇḍa nihita-sattha … sabbapāṇabhūta-hitānukampī* (fourfold non-harming and compassionate unfolding), attested in hundreds of places across the AN and DN.
+[^9]: *Zá āhán jīng* 《雜阿含經》, *juan* 37, sūtra 1039, the *Cunda-sūtra* (*Chúntuó xiūduōluō* 《淳陀修多羅》), Taishō vol. 2, no. T0099, p. 271c; corresponds to the standard Pāli five-precept pericope *nihita-daṇḍa nihita-sattha … sabbapāṇabhūta-hitānukampī* (fourfold non-harming and compassionate unfolding), attested in hundreds of places across the AN and DN.
 
 [^10]: For the structural comparison of the rain-retreat origin-narratives across the four Chinese *vinaya*s, see Bhikkhu Anālayo, *Comparative Studies in the Ekottarika-āgama* (2016) on comparative *vinaya* research. The four-vinaya pattern of "minor wording variants, full structural identity" meets the standard criterion for a pre-schismatic common ancestor.
 
-[^11]: *Sìfēn lǜ* 《四分律》, *juan* 37, *Vassūpanāyikakkhandhaka* (〈安居揵度〉), translated by Buddhayaśas and Zhu Fonian, Later Qin, Taishō vol. 22, no. 1428, p. 830a–b.
+[^11]: *Sìfēn lǜ* 《四分律》, *juan* 37, *Vassūpanāyikakkhandhaka* (〈安居揵度〉), translated by Buddhayaśas and Zhu Fonian, Later Qin, Taishō vol. 22, no. T1428, p. 830a–b.
 
-[^12]: *Shísòng lǜ* 《十誦律》， *juan* 24, 〈七法中安居法〉， translated by Puṇyatrāta, Kumārajīva, and Dharmaruci, Later Qin, Taishō vol. 23, no. 1435, p. 173c–174a.
+[^12]: *Shísòng lǜ* 《十誦律》， *juan* 24, 〈七法中安居法〉， translated by Puṇyatrāta, Kumārajīva, and Dharmaruci, Later Qin, Taishō vol. 23, no. T1435, p. 173c–174a.
 
-[^13]: *Mísāsèbù hé xī wǔfēn lǜ* 《彌沙塞部和醯五分律》, *juan* 19, 〈安居法〉, translated by Buddhajīva and Daosheng, Liu-Song, Taishō vol. 22, no. 1421, p. 129a. The most direct of the four Chinese *vinaya*s in connecting the rain-retreat to compassion.
+[^13]: *Mísāsèbù hé xī wǔfēn lǜ* 《彌沙塞部和醯五分律》, *juan* 19, 〈安居法〉, translated by Buddhajīva and Daosheng, Liu-Song, Taishō vol. 22, no. T1421, p. 129a. The most direct of the four Chinese *vinaya*s in connecting the rain-retreat to compassion.
 
-[^14]: *Móhē sēngqí lǜ* 《摩訶僧祇律》, *juan* 27, translated by Buddhabhadra and Faxian, Eastern Jin, Taishō vol. 22, no. 1425, p. 450c. The "ninety-six kinds of wanderers" line provides the most concentrated of the four *vinaya*s' animal-heterodox analogies.
+[^14]: *Móhē sēngqí lǜ* 《摩訶僧祇律》, *juan* 27, translated by Buddhabhadra and Faxian, Eastern Jin, Taishō vol. 22, no. T1425, p. 450c. The "ninety-six kinds of wanderers" line provides the most concentrated of the four *vinaya*s' animal-heterodox analogies.
 
-[^15]: *Mūlasarvāstivāda-vinaya*, *juan* 30, "The Training Rule on Water-with-Living-Creatures" 〈用蟲水學處〉 rule 19, Taishō vol. 23, no. 1442, p. 789b. In this *vinaya*'s internal organization, the compassion-rationale of the rain-retreat has been redistributed into the neighbouring "water-with-living-creatures" training rule — an editorial reorganization rather than a deletion.
+[^15]: *Mūlasarvāstivāda-vinaya*, *juan* 30, "The Training Rule on Water-with-Living-Creatures" 〈用蟲水學處〉 rule 19, Taishō vol. 23, no. T1442, p. 789b. In this *vinaya*'s internal organization, the compassion-rationale of the rain-retreat has been redistributed into the neighbouring "water-with-living-creatures" training rule — an editorial reorganization rather than a deletion.
 
-[^16]: *Sìfēn lǜ* 《四分律》, *juan* 2, *Pārājika* 3, Taishō vol. 22, no. 1428, p. 575c–576a; the five Chinese *vinaya*s converge on this rule, with the Vesālī episode of sixty bhikkhus' mis-directed foulness-meditation included. T1425 *juan* 4 preserves the fullest narrative of "Migalaṇḍika the mendicant and Māra's instigation" (p. 254b11 ff.).
+[^16]: *Sìfēn lǜ* 《四分律》, *juan* 2, *Pārājika* 3, Taishō vol. 22, no. T1428, p. 575c–576a; the five Chinese *vinaya*s converge on this rule, with the Vesālī episode of sixty bhikkhus' mis-directed foulness-meditation included. T1425 *juan* 4 preserves the fullest narrative of "Migalaṇḍika the mendicant and Māra's instigation" (p. 254b11 ff.).
 
-[^17]: *Sìfēn lǜ*, *juan* 16, *pācittiya* 61, the rule against taking animal life, Taishō vol. 22, no. 1428, p. 677a–b; *Shísòng lǜ*, *juan* 16, the Kāḷudāyī-shoots-birds origin, Taishō vol. 23, no. 1435, p. 115a–c.
+[^17]: *Sìfēn lǜ*, *juan* 16, *pācittiya* 61, the rule against taking animal life, Taishō vol. 22, no. T1428, p. 677a–b; *Shísòng lǜ*, *juan* 16, the Kāḷudāyī-shoots-birds origin, Taishō vol. 23, no. T1435, p. 115a–c.
 
-[^18]: *Shísòng lǜ*, *juan* 11, Taishō vol. 23, no. 1435, p. 77a–b (the Chanda passage); *Mūlasarvāstivāda-vinaya*, *juan* 30, Taishō vol. 23, no. 1442, p. 789b (the Chandaka passage). The preservation of the same jātaka-protagonist in two sectarian *vinaya* transmissions is a rare piece of cross-school philological evidence.
+[^18]: *Shísòng lǜ*, *juan* 11, Taishō vol. 23, no. T1435, p. 77a–b (the Chanda passage); *Mūlasarvāstivāda-vinaya*, *juan* 30, Taishō vol. 23, no. T1442, p. 789b (the Chandaka passage). The preservation of the same jātaka-protagonist in two sectarian *vinaya* transmissions is a rare piece of cross-school philological evidence.
 
-[^19]: *Shísòng lǜ*, *juan* 44, *Bhikkhunī-vastu*, Taishō vol. 23, no. 1435, p. 318c29–319a01; the **sole** passage in the main body of any of the five Chinese *vinaya*s that directly enumerates *wúwèi-shī* 無畏施 as a category-term, in the context of jātaka-narrative conventional coordinate-listing, not as a rule-body term.
+[^19]: *Shísòng lǜ*, *juan* 44, *Bhikkhunī-vastu*, Taishō vol. 23, no. T1435, p. 318c29–319a01; the **sole** passage in the main body of any of the five Chinese *vinaya*s that directly enumerates *wúwèi-shī* 無畏施 as a category-term, in the context of jātaka-narrative conventional coordinate-listing, not as a rule-body term.
 
-[^20]: *Zhōng āhán jīng* 《中阿含經》, *juan* 47, *Gautamī-sūtra* (MĀ 180), translated by Gautama Saṅghadeva, Eastern Jin, Taishō vol. 1, no. 26, p. 721c–722b; Chinese parallel to MN 142 *Dakkhiṇāvibhaṅgasutta*, PTS MN iii 253.
+[^20]: *Zhōng āhán jīng* 《中阿含經》, *juan* 47, *Gautamī-sūtra* (MĀ 180), translated by Gautama Saṅghadeva, Eastern Jin, Taishō vol. 1, no. T0026, p. 721c–722b; Chinese parallel to MN 142 *Dakkhiṇāvibhaṅgasutta*, PTS MN iii 253.
 
-[^21]: *Liù dù jí jīng* 《六度集經》, translated by Kāng Sēnghuì, Wu, Taishō vol. 3, no. 152. Across all eight fascicles, the strings *wúwèi-shī* 無畏施 and *shī-wúwèi* 施無畏 yield zero hits; all the giving-narratives are categorized under the single chapter 〈布施度無極章〉. This "substance-full, name-absent" misalignment is the paper's most precise philological surface.
+[^21]: *Liù dù jí jīng* 《六度集經》, translated by Kāng Sēnghuì, Wu, Taishō vol. 3, no. T0152. Across all eight fascicles, the strings *wúwèi-shī* 無畏施 and *shī-wúwèi* 施無畏 yield zero hits; all the giving-narratives are categorized under the single chapter 〈布施度無極章〉. This "substance-full, name-absent" misalignment is the paper's most precise philological surface.
 
-[^22]: *Zá āhán jīng* 《雜阿含經》, *juan* 40, sūtra 1115, Taishō vol. 2, no. 99, p. 294c19 (verse at 295a22); corresponds to SN 11.9 *Isayo Araññakā*. The alternate recension T0100 *juan* 3 also preserves the same verse (Taishō vol. 2, no. 100, p. 388b).
+[^22]: *Zá āhán jīng* 《雜阿含經》, *juan* 40, sūtra 1115, Taishō vol. 2, no. T0099, p. 294c19 (verse at 295a22); corresponds to SN 11.9 *Isayo Araññakā*. The alternate recension T0100 *juan* 3 also preserves the same verse (Taishō vol. 2, no. T0100, p. 388b).
 
-[^23]: *Dà zhìdù lùn*, *juan* 14, Taishō vol. 25, no. 1509, p. 163b04–14. The first systematic appearance of the three-gift triad in the Chinese commentarial tradition; its placement in the *śīla-pāramitā* chapter rather than the *dāna-pāramitā* chapter is the core philological anchor for §3.3.
+[^23]: *Dà zhìdù lùn*, *juan* 14, Taishō vol. 25, no. T1509, p. 163b04–14. The first systematic appearance of the three-gift triad in the Chinese commentarial tradition; its placement in the *śīla-pāramitā* chapter rather than the *dāna-pāramitā* chapter is the core philological anchor for §3.3.
 
-[^24]: *Dà zhìdù lùn*, *juan* 11 〈釋初品中檀波羅蜜〉 and *juan* 12 continuing, Taishō vol. 25, no. 1509, p. 144c09; the body of the *dāna-pāramitā* chapter operates on the two-gift schema (material + Dharma), with the Nikāya inheritance "among the two gifts, the gift of Dharma is superior."
+[^24]: *Dà zhìdù lùn*, *juan* 11 〈釋初品中檀波羅蜜〉 and *juan* 12 continuing, Taishō vol. 25, no. T1509, p. 144c09; the body of the *dāna-pāramitā* chapter operates on the two-gift schema (material + Dharma), with the Nikāya inheritance "among the two gifts, the gift of Dharma is superior."
 
-[^25]: *Yōupósāi jiè jīng* 《優婆塞戒經》, *juan* 4, Chapter 19 〈雜品〉, translated by Dharmakṣema, Northern Liang, Taishō vol. 24, no. 1488, p. 1054b28–c14. The ordering is Dharma → fearlessness → material, differing from T1509's material → Dharma → fearlessness; its gloss of *abhayadāna* externalizes (worldly rescue from terrors) rather than internalizes (precept-derived non-harming, T1509's gloss). This independent difference indicates dual-track crystallization, not single-source translation.
+[^25]: *Yōupósāi jiè jīng* 《優婆塞戒經》, *juan* 4, Chapter 19 〈雜品〉, translated by Dharmakṣema, Northern Liang, Taishō vol. 24, no. T1488, p. 1054b28–c14. The ordering is Dharma → fearlessness → material, differing from T1509's material → Dharma → fearlessness; its gloss of *abhayadāna* externalizes (worldly rescue from terrors) rather than internalizes (precept-derived non-harming, T1509's gloss). This independent difference indicates dual-track crystallization, not single-source translation.
 
 [^26]: The computational logic of MN 142 / T0026 *juan* 47: the tier of the fruit of the gift equals the purity of the giver's *cetanā* multiplied by the dignity of the recipient; both variables are recipient-side, and the content of the gift is not a variable. This structure is the core argumentative anchor for §3.1.
 
@@ -321,15 +321,15 @@ If *abhayadāna* is the third slot of the triad, how is the triad restructured b
 
 [^28]: 〈布施度無極章〉 is the first chapter of the entire eight-fascicle *Liù dù jí jīng* corpus; all giving-narratives (including gifts of life, gifts of rescue from danger, gifts of wife and children, etc.) are gathered into this one chapter, without sub-classification.
 
-[^29]: *Dà zhìdù lùn*, *juan* 11, Taishō vol. 25, no. 1509, p. 144c09. The Buddha-saying here cited is the Nikāya register preserved in AN 9.20 *Velāmasutta*'s ascending-series passage.
+[^29]: *Dà zhìdù lùn*, *juan* 11, Taishō vol. 25, no. T1509, p. 144c09. The Buddha-saying here cited is the Nikāya register preserved in AN 9.20 *Velāmasutta*'s ascending-series passage.
 
-[^30]: *Dà zhìdù lùn*, *juan* 82, "Mutual Inclusion of the Six Pāramitās" 〈釋六度相攝品〉, Taishō vol. 25, no. 1509, p. 632c06–08. The triad here is retroactively absorbed into the definition of *dāna-pāramitā*; this marks the end-point of T1509's own internal developmental arc.
+[^30]: *Dà zhìdù lùn*, *juan* 82, "Mutual Inclusion of the Six Pāramitās" 〈釋六度相攝品〉, Taishō vol. 25, no. T1509, p. 632c06–08. The triad here is retroactively absorbed into the definition of *dāna-pāramitā*; this marks the end-point of T1509's own internal developmental arc.
 
-[^31]: *Zá āhán jīng*, *juan* 31, sūtra 874, Taishō vol. 2, no. 99, p. 220c19 (quotation at 221a08); the recitational appendix here sets "the five precepts" and "faith, precept, giving, hearing, and wisdom" as two *parallel* schemas — a Sarvāstivāda-Chinese editorial trace of "precept is not a kind of giving."
+[^31]: *Zá āhán jīng*, *juan* 31, sūtra 874, Taishō vol. 2, no. T0099, p. 220c19 (quotation at 221a08); the recitational appendix here sets "the five precepts" and "faith, precept, giving, hearing, and wisdom" as two *parallel* schemas — a Sarvāstivāda-Chinese editorial trace of "precept is not a kind of giving."
 
 [^32]: Saul Kripke, *Wittgenstein on Rules and Private Language* (Cambridge, MA: Harvard University Press, 1982); the opposing reading is G. P. Baker and P. M. S. Hacker, *Wittgenstein: Rules, Grammar, and Necessity* (Oxford: Blackwell, 1985). The paper does not enter this dispute and takes up only the generic structural analogy of "practice preceding articulation."
 
-[^33]: *Zá bǎozàng jīng* 《雜寶藏經》, *juan* 6, "The Causal Conditions of the Seven Kinds of Giving" 〈七種施因緣〉, translated by Jíjiāyè 吉迦夜 and Tányào 曇曜, Yuan-Wei, Taishō vol. 4, no. 203, p. 479a–b. The seven gifts' organizing principle is non-expenditure of material resources; they stand orthogonal to *abhayadāna* on the classificatory axis.
+[^33]: *Zá bǎozàng jīng* 《雜寶藏經》, *juan* 6, "The Causal Conditions of the Seven Kinds of Giving" 〈七種施因緣〉, translated by Jíjiāyè 吉迦夜 and Tányào 曇曜, Yuan-Wei, Taishō vol. 4, no. T0203, p. 479a–b. The seven gifts' organizing principle is non-expenditure of material resources; they stand orthogonal to *abhayadāna* on the classificatory axis.
 
 ---
 
@@ -349,20 +349,20 @@ If *abhayadāna* is the third slot of the triad, how is the triad restructured b
 
 **Chinese Tripiṭaka (Taishō; CBETA critical edition)**
 
-*Dīrgha-āgama* 《長阿含經》， translated by Buddhayaśas and Zhu Fonian, Eastern Jin, ca. 413 CE, Taishō vol. 1, no. 1.
-*Madhyama-āgama* 《中阿含經》， translated by Gautama Saṅghadeva, Eastern Jin, ca. 398 CE, Taishō vol. 1, no. 26.
-*Saṃyukta-āgama* 《雜阿含經》， translated by Guṇabhadra, Liu-Song, ca. 435–443 CE, Taishō vol. 2, no. 99.
-*Saṃyukta-āgama* (alternate recension) 《別譯雜阿含經》， translator unknown (Qin-dynasty register), Taishō vol. 2, no. 100.
-*Ekottara-āgama* 《增一阿含經》， translated by Gautama Saṅghadeva, Eastern Jin, ca. 398 CE, Taishō vol. 2, no. 125.
-*Liù dù jí jīng* 《六度集經》， translated by Kāng Sēnghuì, Wu, ca. 251 CE, Taishō vol. 3, no. 152.
-*Zá bǎozàng jīng* 《雜寶藏經》， translated by Jíjiāyè and Tányào, Yuan-Wei, ca. 472 CE, Taishō vol. 4, no. 203.
-*Mahīśāsaka-vinaya* 《彌沙塞部和醯五分律》， translated by Buddhajīva and Daosheng, Liu-Song, ca. 423 CE, Taishō vol. 22, no. 1421.
-*Mahāsāṃghika-vinaya* 《摩訶僧祇律》， translated by Buddhabhadra and Faxian, Eastern Jin, ca. 418 CE, Taishō vol. 22, no. 1425.
-*Dharmaguptaka-vinaya* 《四分律》， translated by Buddhayaśas and Zhu Fonian, Later Qin, ca. 410–412 CE, Taishō vol. 22, no. 1428.
-*Sarvāstivāda-vinaya* 《十誦律》, translated by Puṇyatrāta, Kumārajīva, and Dharmaruci, Later Qin, ca. 404–409 CE, Taishō vol. 23, no. 1435.
-*Mūlasarvāstivāda-vinaya* 《根本說一切有部毘奈耶》, translated by Yijing, Tang, ca. 703 CE (transmitted source belonging to the pre-schismatic common-ancestor stratum), Taishō vol. 23, no. 1442.
-*Upāsaka-śīla-sūtra* 《優婆塞戒經》， translated by Dharmakṣema, Northern Liang, ca. 421–433 CE, Taishō vol. 24, no. 1488.
-*Dà zhìdù lùn* 《大智度論》， composed by Nāgārjuna, translated by Kumārajīva, Later Qin, ca. 404–406 CE, Taishō vol. 25, no. 1509.
+*Dīrgha-āgama* 《長阿含經》， translated by Buddhayaśas and Zhu Fonian, Eastern Jin, ca. 413 CE, Taishō vol. 1, no. T0001.
+*Madhyama-āgama* 《中阿含經》， translated by Gautama Saṅghadeva, Eastern Jin, ca. 398 CE, Taishō vol. 1, no. T0026.
+*Saṃyukta-āgama* 《雜阿含經》， translated by Guṇabhadra, Liu-Song, ca. 435–443 CE, Taishō vol. 2, no. T0099.
+*Saṃyukta-āgama* (alternate recension) 《別譯雜阿含經》， translator unknown (Qin-dynasty register), Taishō vol. 2, no. T0100.
+*Ekottara-āgama* 《增一阿含經》， translated by Gautama Saṅghadeva, Eastern Jin, ca. 398 CE, Taishō vol. 2, no. T0125.
+*Liù dù jí jīng* 《六度集經》， translated by Kāng Sēnghuì, Wu, ca. 251 CE, Taishō vol. 3, no. T0152.
+*Zá bǎozàng jīng* 《雜寶藏經》， translated by Jíjiāyè and Tányào, Yuan-Wei, ca. 472 CE, Taishō vol. 4, no. T0203.
+*Mahīśāsaka-vinaya* 《彌沙塞部和醯五分律》， translated by Buddhajīva and Daosheng, Liu-Song, ca. 423 CE, Taishō vol. 22, no. T1421.
+*Mahāsāṃghika-vinaya* 《摩訶僧祇律》， translated by Buddhabhadra and Faxian, Eastern Jin, ca. 418 CE, Taishō vol. 22, no. T1425.
+*Dharmaguptaka-vinaya* 《四分律》， translated by Buddhayaśas and Zhu Fonian, Later Qin, ca. 410–412 CE, Taishō vol. 22, no. T1428.
+*Sarvāstivāda-vinaya* 《十誦律》, translated by Puṇyatrāta, Kumārajīva, and Dharmaruci, Later Qin, ca. 404–409 CE, Taishō vol. 23, no. T1435.
+*Mūlasarvāstivāda-vinaya* 《根本說一切有部毘奈耶》, translated by Yijing, Tang, ca. 703 CE (transmitted source belonging to the pre-schismatic common-ancestor stratum), Taishō vol. 23, no. T1442.
+*Upāsaka-śīla-sūtra* 《優婆塞戒經》， translated by Dharmakṣema, Northern Liang, ca. 421–433 CE, Taishō vol. 24, no. T1488.
+*Dà zhìdù lùn* 《大智度論》， composed by Nāgārjuna, translated by Kumārajīva, Later Qin, ca. 404–406 CE, Taishō vol. 25, no. T1509.
 
 ### II. Modern Scholarship
 
@@ -388,20 +388,20 @@ Wittgenstein, Ludwig. *Philosophische Untersuchungen / Philosophical Investigati
 
 | Abbrev. | Full title | Taishō | Author / Translator |
 |---|---|---|---|
-| *Dīrghāgama* | *Cháng āhán jīng* 《長阿含經》 | T01, no. 1 | Buddhayaśas and Zhu Fonian |
-| *Madhyamāgama* / *Gautamī-sūtra* | *Zhōng āhán jīng* 《中阿含經》, *juan* 47 | T01, no. 26 | Gautama Saṅghadeva |
-| *Saṃyuktāgama* / SĀ 845, 874, 1039, 1044, 1115 | *Zá āhán jīng* 《雜阿含經》 | T02, no. 99 | Guṇabhadra |
-| Alt. *Saṃyuktāgama* | *Biéyì zá āhán jīng* 《別譯雜阿含經》 | T02, no. 100 | unknown |
-| *Ekottarāgama* / *Bhadrika* chapter | *Zēngyī āhán jīng* 《增一阿含經》, *juan* 20 | T02, no. 125 | Gautama Saṅghadeva |
-| *Liù dù jí* | *Liù dù jí jīng* 《六度集經》 | T03, no. 152 | Kāng Sēnghuì |
-| *Zá bǎozàng* | *Zá bǎozàng jīng* 《雜寶藏經》 | T04, no. 203 | Jíjiāyè and Tányào |
-| *Mahīśāsaka-vinaya* | *Wǔfēn lǜ* 《彌沙塞部和醯五分律》 | T22, no. 1421 | Buddhajīva and Daosheng |
-| *Mahāsāṃghika-vinaya* | *Sēngqí lǜ* 《摩訶僧祇律》 | T22, no. 1425 | Buddhabhadra and Faxian |
-| *Dharmaguptaka-vinaya* | *Sìfēn lǜ* 《四分律》 | T22, no. 1428 | Buddhayaśas and Zhu Fonian |
-| *Sarvāstivāda-vinaya* | *Shísòng lǜ* 《十誦律》 | T23, no. 1435 | Puṇyatrāta, Kumārajīva, Dharmaruci |
-| *Mūlasarvāstivāda-vinaya* | 《根本說一切有部毘奈耶》 | T23, no. 1442 | Yijing |
-| *Upāsaka-śīla-sūtra* | 《優婆塞戒經》 | T24, no. 1488 | Dharmakṣema |
-| *Dà zhìdù lùn* | 《大智度論》 | T25, no. 1509 | Nāgārjuna / Kumārajīva |
+| *Dīrghāgama* | *Cháng āhán jīng* 《長阿含經》 | T01, no. T0001 | Buddhayaśas and Zhu Fonian |
+| *Madhyamāgama* / *Gautamī-sūtra* | *Zhōng āhán jīng* 《中阿含經》, *juan* 47 | T01, no. T0026 | Gautama Saṅghadeva |
+| *Saṃyuktāgama* / SĀ 845, 874, 1039, 1044, 1115 | *Zá āhán jīng* 《雜阿含經》 | T02, no. T0099 | Guṇabhadra |
+| Alt. *Saṃyuktāgama* | *Biéyì zá āhán jīng* 《別譯雜阿含經》 | T02, no. T0100 | unknown |
+| *Ekottarāgama* / *Bhadrika* chapter | *Zēngyī āhán jīng* 《增一阿含經》, *juan* 20 | T02, no. T0125 | Gautama Saṅghadeva |
+| *Liù dù jí* | *Liù dù jí jīng* 《六度集經》 | T03, no. T0152 | Kāng Sēnghuì |
+| *Zá bǎozàng* | *Zá bǎozàng jīng* 《雜寶藏經》 | T04, no. T0203 | Jíjiāyè and Tányào |
+| *Mahīśāsaka-vinaya* | *Wǔfēn lǜ* 《彌沙塞部和醯五分律》 | T22, no. T1421 | Buddhajīva and Daosheng |
+| *Mahāsāṃghika-vinaya* | *Sēngqí lǜ* 《摩訶僧祇律》 | T22, no. T1425 | Buddhabhadra and Faxian |
+| *Dharmaguptaka-vinaya* | *Sìfēn lǜ* 《四分律》 | T22, no. T1428 | Buddhayaśas and Zhu Fonian |
+| *Sarvāstivāda-vinaya* | *Shísòng lǜ* 《十誦律》 | T23, no. T1435 | Puṇyatrāta, Kumārajīva, Dharmaruci |
+| *Mūlasarvāstivāda-vinaya* | 《根本說一切有部毘奈耶》 | T23, no. T1442 | Yijing |
+| *Upāsaka-śīla-sūtra* | 《優婆塞戒經》 | T24, no. T1488 | Dharmakṣema |
+| *Dà zhìdù lùn* | 《大智度論》 | T25, no. T1509 | Nāgārjuna / Kumārajīva |
 
 ---
 

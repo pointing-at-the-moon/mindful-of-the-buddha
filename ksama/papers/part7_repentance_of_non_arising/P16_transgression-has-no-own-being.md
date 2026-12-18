@@ -11,8 +11,11 @@ part_number: 7
 date: "2026-06-02"
 version: "1.0"
 canonical_source:
+  - "T08n0251"
+  - "T09n0277"
   - "T14n0475"
   - "T38n1775"
+  - "T46n1916"
 license: "CC BY-NC-SA 4.0"
 ---
 
@@ -171,23 +174,45 @@ The three mirrors together point to one thing: the singularity of Vimalakīrti's
 
 ## Notes
 
-[^1]: *Vimalakīrti-nirdeśa Sūtra* (*Weimojie suoshuo jing*), upper fascicle, "Disciples" chapter — "Upāli, do not compound the transgression of these two monks; extinguish it directly, and do not disturb their minds. Why so? The nature of that transgression is neither within, nor without, nor in between… as the mind is, so is the defilement of transgression, so are all dharmas — none departing from suchness" — Yao Qin · Kumārajīva trans., Taishō vol. 14, No. 475 (CBETA T14n0475, 0541b16). (This locus is cited twice in the body — the rebuke and the "transgression is not in the three places" passage share the one locus.)
+[^1]: *Vimalakīrti-nirdeśa Sūtra* (*Weimojie suoshuo jing*), upper fascicle, "Disciples" chapter — "Upāli, do not compound the transgression of these two monks; extinguish it directly, and do not disturb their minds. Why so? The nature of that transgression is neither within, nor without, nor in between… as the mind is, so is the defilement of transgression, so are all dharmas — none departing from suchness" — Yao Qin · Kumārajīva trans., Taishō vol. 14, No. T0475 (CBETA T14n0475, 0541b16). (This locus is cited twice in the body — the rebuke and the "transgression is not in the three places" passage share the one locus.)
 
-[^2]: *Vimalakīrti-nirdeśa Sūtra*, upper fascicle, "Disciples" chapter — "deluded thought is defilement, no deluded thought is purity; distortion is defilement, no distortion is purity; grasping a self is defilement, not grasping a self is purity" — Taishō vol. 14, No. 475 (CBETA T14n0475, 0541b23).
+[^2]: *Vimalakīrti-nirdeśa Sūtra*, upper fascicle, "Disciples" chapter — "deluded thought is defilement, no deluded thought is purity; distortion is defilement, no distortion is purity; grasping a self is defilement, not grasping a self is purity" — Taishō vol. 14, No. T0475 (CBETA T14n0475, 0541b23).
 
-[^3]: *Vimalakīrti-nirdeśa Sūtra*, upper fascicle, "Disciples" chapter — "all dharmas arise and cease without abiding, like an illusion, like lightning… like a dream, like a flame, like the moon in water, like an image in a mirror, born of deluded thought" — Taishō vol. 14, No. 475 (CBETA T14n0475, 0541b25).
+[^3]: *Vimalakīrti-nirdeśa Sūtra*, upper fascicle, "Disciples" chapter — "all dharmas arise and cease without abiding, like an illusion, like lightning… like a dream, like a flame, like the moon in water, like an image in a mirror, born of deluded thought" — Taishō vol. 14, No. T0475 (CBETA T14n0475, 0541b25).
 
-[^4]: *Vimalakīrti-nirdeśa Sūtra*, upper fascicle, "Disciples" chapter — "one who knows this is called a keeper of the Vinaya; one who knows this is called one who truly understands" — Taishō vol. 14, No. 475 (CBETA T14n0475, 0541b28).
+[^4]: *Vimalakīrti-nirdeśa Sūtra*, upper fascicle, "Disciples" chapter — "one who knows this is called a keeper of the Vinaya; one who knows this is called one who truly understands" — Taishō vol. 14, No. T0475 (CBETA T14n0475, 0541b28).
 
-[^5]: *Vimalakīrti-nirdeśa Sūtra*, upper fascicle, "Disciples" chapter — the two monks' words: "what supreme wisdom! This is beyond Upāli; even the foremost upholder of the Vinaya could not have said it" — Taishō vol. 14, No. 475 (CBETA T14n0475, 0541c01).
+[^5]: *Vimalakīrti-nirdeśa Sūtra*, upper fascicle, "Disciples" chapter — the two monks' words: "what supreme wisdom! This is beyond Upāli; even the foremost upholder of the Vinaya could not have said it" — Taishō vol. 14, No. T0475 (CBETA T14n0475, 0541c01).
 
-[^6]: *Commentary on the Vimalakīrti-nirdeśa* (*Zhu Weimojie jing*), fasc. 3, Kumārajīva comments (什曰) — "one who has broken a precept is constantly in dread; if one fixes the mark of his transgression and presses it further upon him, this may be called disturbing the mind and compounding the transgression. But hearing the real mark, the mind, profound, has nowhere to lodge, and the burden of transgression dissolves of itself" — comp. Sengzhao, Taishō vol. 38, No. 1775 (CBETA T38n1775, 0355b27).
+[^6]: *Commentary on the Vimalakīrti-nirdeśa* (*Zhu Weimojie jing*), fasc. 3, Kumārajīva comments (什曰) — "one who has broken a precept is constantly in dread; if one fixes the mark of his transgression and presses it further upon him, this may be called disturbing the mind and compounding the transgression. But hearing the real mark, the mind, profound, has nowhere to lodge, and the burden of transgression dissolves of itself" — comp. Sengzhao, Taishō vol. 38, No. T1775 (CBETA T38n1775, 0355b27).
 
-[^7]: *Commentary on the Vimalakīrti-nirdeśa*, fasc. 3, Sengzhao comments (肇曰) — "the arising of the burden of transgression is formed by causes and conditions; sought, its real nature is not in the three places… arisen from a concourse of conditions, searched out it is wholly empty" — Taishō vol. 38, No. 1775 (CBETA T38n1775, 0355c09).
+[^7]: *Commentary on the Vimalakīrti-nirdeśa*, fasc. 3, Sengzhao comments (肇曰) — "the arising of the burden of transgression is formed by causes and conditions; sought, its real nature is not in the three places… arisen from a concourse of conditions, searched out it is wholly empty" — Taishō vol. 38, No. T1775 (CBETA T38n1775, 0355c09).
 
-[^8]: *Commentary on the Vimalakīrti-nirdeśa*, fasc. 3, Daosheng comments (生曰) — "sealing delusion is the person's own doing — how should that transgression have any being? One who can realize this no longer binds himself with transgression… to one who has left the realm of transgression, can transgression lay hold?" — Taishō vol. 38, No. 1775 (CBETA T38n1775, 0355c12).
+[^8]: *Commentary on the Vimalakīrti-nirdeśa*, fasc. 3, Daosheng comments (生曰) — "sealing delusion is the person's own doing — how should that transgression have any being? One who can realize this no longer binds himself with transgression… to one who has left the realm of transgression, can transgression lay hold?" — Taishō vol. 38, No. T1775 (CBETA T38n1775, 0355c12).
 
-[^9]: *Vimalakīrti-nirdeśa Sūtra*, upper fascicle, "Disciples" chapter — the two monks "arouse the mind of *anuttarā-samyak-saṃbodhi*, making this vow: may all beings attain this discernment" — Taishō vol. 14, No. 475 (CBETA T14n0475, 0541c04).
+[^9]: *Vimalakīrti-nirdeśa Sūtra*, upper fascicle, "Disciples" chapter — the two monks "arouse the mind of *anuttarā-samyak-saṃbodhi*, making this vow: may all beings attain this discernment" — Taishō vol. 14, No. T0475 (CBETA T14n0475, 0541c04).
+
+---
+
+## References
+
+### I. Primary Buddhist Sources
+
+- *Vimalakīrti-nirdeśa Sūtra* (維摩詰所說經), tr. Kumārajīva (Yao Qin), Taishō vol. 14, No. T0475.
+- *Commentary on the Vimalakīrti-nirdeśa* (注維摩詰經; with the comments of Kumārajīva, Sengzhao, and Zhu Daosheng), compiled by Sengzhao, Taishō vol. 38, No. T1775.
+- *Explaining the Stages of the Perfection of Dhyāna* (釋禪波羅蜜次第法門), spoken by Zhiyi (Sui), Taishō vol. 46, No. T1916. (The ranking of the three repentances; cross-reference.)
+- *Sūtra on the Contemplation of the Bodhisattva Samantabhadra* (觀普賢菩薩行法經), tr. Dharmamitra (Liu Song), Taishō vol. 9, No. T0277. (The six-faculty repentance; developed in a later paper.)
+- *Heart Sūtra* (般若波羅蜜多心經), tr. Xuanzang (Tang), Taishō vol. 8, No. T0251. (All dharmas marked with emptiness; brought into concordance in a later paper.)
+
+### II. Sūtra & Śāstra Index
+
+| Short title | Full title | Taishō No. | Author / Translator |
+|------|------|-----------|---------|
+| *Vimalakīrti Sūtra* | 維摩詰所說經 | No. T0475 (vol. 14) | tr. Kumārajīva (Yao Qin) |
+| *Commentary on the Vimalakīrti* | 注維摩詰經 | No. T1775 (vol. 38) | comp. Sengzhao (comments of Kumārajīva / Sengzhao / Daosheng) |
+| *Stages of the Perfection of Dhyāna* | 釋禪波羅蜜次第法門 | No. T1916 (vol. 46) | spoken by Zhiyi (Sui) |
+| *Samantabhadra Contemplation Sūtra* | 觀普賢菩薩行法經 | No. T0277 (vol. 9) | tr. Dharmamitra (Liu Song) |
+| *Heart Sūtra* | 般若波羅蜜多心經 | No. T0251 (vol. 8) | tr. Xuanzang (Tang) |
 
 ---
 
@@ -205,5 +230,5 @@ The three mirrors together point to one thing: the singularity of Vimalakīrti's
 *Paper:* KSAMA-P16 · *Transgression Has No Own-Being* · **KṢAMĀ · Part VII · #2 · Vimalakīrti rebukes Upāli · the deep-dive of the locus classicus**
 *Author:* 釋慧鏡 (Shi Huijing) · *Project:* Waken · *Series:* The Six Practice Gates (六行門) · KṢAMĀ · Part VII · #2
 *License:* CC BY-NC-SA 4.0
-*CBETA collation:* Citations from the *Vimalakīrti-nirdeśa Sūtra* (No. 475) and its *Commentary* (No. 1775) verified against the CBETA Electronic Tripiṭaka edition.
+*CBETA collation:* Citations from the *Vimalakīrti-nirdeśa Sūtra* (No. T0475) and its *Commentary* (No. T1775) verified against the CBETA Electronic Tripiṭaka edition.
 *Repository:* https://github.com/pointing-at-the-moon/six-practice-gates

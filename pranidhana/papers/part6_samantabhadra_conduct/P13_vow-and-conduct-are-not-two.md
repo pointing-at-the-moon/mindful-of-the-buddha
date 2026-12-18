@@ -154,9 +154,9 @@ As for how this "not-two" vow fills itself full without interruption through tim
 
 ### I. Primary Buddhist Sources
 
-- *Avataṃsaka-sūtra · Chapter on Samantabhadra's Conduct-Vows of Entering the Inconceivable Realm of Liberation*, fascicle 40, trans. Prajñā (Tang), *Taishō* vol. 10, no. 293.
-- Chengguan (Tang), *Commentary on the Conduct-Vow Chapter of the Avataṃsaka-sūtra*, *Xuzangjing* vol. 5, no. 227.
-- Chengguan's separate commentary with Zongmi's accompanying sub-commentary (Tang), *Sub-commentary on the Conduct-Vow Chapter of the Avataṃsaka-sūtra*, *Xuzangjing* vol. 5, no. 229.
+- *Avataṃsaka-sūtra · Chapter on Samantabhadra's Conduct-Vows of Entering the Inconceivable Realm of Liberation*, fascicle 40, trans. Prajñā (Tang), *Taishō* vol. 10, no. T0293.
+- Chengguan (Tang), *Commentary on the Conduct-Vow Chapter of the Avataṃsaka-sūtra*, *Xuzangjing* vol. 5, no. X0227.
+- Chengguan's separate commentary with Zongmi's accompanying sub-commentary (Tang), *Sub-commentary on the Conduct-Vow Chapter of the Avataṃsaka-sūtra*, *Xuzangjing* vol. 5, no. X0229.
 
 ### II. Modern Scholarship
 

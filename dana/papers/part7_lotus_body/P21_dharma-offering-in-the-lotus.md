@@ -396,15 +396,15 @@ The Dharma-Teacher Chapter, the Ever-Disparaging Chapter, and the Bhaiṣajyarā
 
 | Short | Full Name | Taishō | Composer/Translator | Date |
 |-------|-----------|--------|---------------------|------|
-| T0262 | *Saddharmapuṇḍarīka Sūtra* (妙法蓮華經) | vol. 9, No. 262 | Kumārajīva | 406 CE |
-| T0263 | *Zhengfa Hua Jing* (正法華經) | vol. 9, No. 263 | Dharmarakṣa (竺法護) | 286 CE |
-| T0264 | *Tianpin Miaofa Lianhua Jing* (添品妙法蓮華經) | vol. 9, No. 264 | Jñānagupta + Dharmagupta | 601 CE |
-| T0293 | *Buddhāvataṃsaka-nāma-mahāvaipulya-sūtra* (大方廣佛華嚴經) | vol. 10, No. 293 | Prajñā (罽賓三藏般若) | 798 CE |
-| T1509 | *Mahāprajñāpāramitā-śāstra* (大智度論) | vol. 25, No. 1509 | Nāgārjuna, trans. Kumārajīva | 405 CE |
-| T1716 | *Miaofa Lianhua Jing Xuan yi* (妙法蓮華經玄義) | vol. 33, No. 1716 | Zhiyi | pre-597 CE |
-| T1718 | *Miaofa Lianhua Jing Wenju* (妙法蓮華經文句) | vol. 34, No. 1718 | Zhiyi | pre-597 CE |
-| T1719 | *Miaofa Lianhua Jing Wenju Ji* (妙法蓮華經文句記) | vol. 34, No. 1719 | Zhanran | 711–782 CE |
-| T1721 | *Fahua Yishu* (法華義疏) | vol. 34, No. 1721 | Jizang | 549–623 CE |
+| T0262 | *Saddharmapuṇḍarīka Sūtra* (妙法蓮華經) | vol. 9, No. T0262 | Kumārajīva | 406 CE |
+| T0263 | *Zhengfa Hua Jing* (正法華經) | vol. 9, No. T0263 | Dharmarakṣa (竺法護) | 286 CE |
+| T0264 | *Tianpin Miaofa Lianhua Jing* (添品妙法蓮華經) | vol. 9, No. T0264 | Jñānagupta + Dharmagupta | 601 CE |
+| T0293 | *Buddhāvataṃsaka-nāma-mahāvaipulya-sūtra* (大方廣佛華嚴經) | vol. 10, No. T0293 | Prajñā (罽賓三藏般若) | 798 CE |
+| T1509 | *Mahāprajñāpāramitā-śāstra* (大智度論) | vol. 25, No. T1509 | Nāgārjuna, trans. Kumārajīva | 405 CE |
+| T1716 | *Miaofa Lianhua Jing Xuan yi* (妙法蓮華經玄義) | vol. 33, No. T1716 | Zhiyi | pre-597 CE |
+| T1718 | *Miaofa Lianhua Jing Wenju* (妙法蓮華經文句) | vol. 34, No. T1718 | Zhiyi | pre-597 CE |
+| T1719 | *Miaofa Lianhua Jing Wenju Ji* (妙法蓮華經文句記) | vol. 34, No. T1719 | Zhanran | 711–782 CE |
+| T1721 | *Fahua Yishu* (法華義疏) | vol. 34, No. T1721 | Jizang | 549–623 CE |
 
 ---
 

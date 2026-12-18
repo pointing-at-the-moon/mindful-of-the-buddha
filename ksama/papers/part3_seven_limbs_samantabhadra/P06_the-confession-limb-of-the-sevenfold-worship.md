@@ -298,37 +298,37 @@ As for the face of principle-repentance — the fault as empty by nature, the re
 
 ## Notes
 
-[^1]: *Samantabhadra-caryā-praṇidhāna-rāja* (普賢菩薩行願讚), tr. Amoghavajra, Tang; Taishō vol. 10, No. 297 (T10n0297, 880a23–24).
+[^1]: *Samantabhadra-caryā-praṇidhāna-rāja* (普賢菩薩行願讚), tr. Amoghavajra, Tang; Taishō vol. 10, No. T0297 (T10n0297, 880a23–24).
 
-[^2]: *Avataṃsaka-sūtra* (大方廣佛華嚴經, the forty-fascicle *Gaṇḍavyūha*, "Chapter of Samantabhadra's Conduct and Vows"), fascicle 40, tr. Prajña, Tang; Taishō vol. 10, No. 293 (T10n0293, 847a16–17; the variant in 「恚」 noted in the apparatus).
+[^2]: *Avataṃsaka-sūtra* (大方廣佛華嚴經, the forty-fascicle *Gaṇḍavyūha*, "Chapter of Samantabhadra's Conduct and Vows"), fascicle 40, tr. Prajña, Tang; Taishō vol. 10, No. T0293 (T10n0293, 847a16–17; the variant in 「恚」 noted in the apparatus).
 
-[^3]: *Samantabhadra-caryā-praṇidhāna-rāja* (普賢菩薩行願讚), tr. Amoghavajra, Tang; Taishō vol. 10, No. 297 (T10n0297, 880b02–03).
+[^3]: *Samantabhadra-caryā-praṇidhāna-rāja* (普賢菩薩行願讚), tr. Amoghavajra, Tang; Taishō vol. 10, No. T0297 (T10n0297, 880b02–03).
 
-[^4]: *Daśabhāṇavāra prātimokṣa* (十誦比丘波羅提木叉戒本), tr. Kumārajīva, Later Qin; Taishō vol. 23, No. 1436 (T23n1436, 470c27). Dharmaguptaka parallel: *Dharmaguptaka prātimokṣa* (四分僧戒本), Taishō vol. 22, No. 1430 (T22n1430, 1023b23).
+[^4]: *Daśabhāṇavāra prātimokṣa* (十誦比丘波羅提木叉戒本), tr. Kumārajīva, Later Qin; Taishō vol. 23, No. T1436 (T23n1436, 470c27). Dharmaguptaka parallel: *Dharmaguptaka prātimokṣa* (四分僧戒本), Taishō vol. 22, No. T1430 (T22n1430, 1023b23).
 
-[^5]: *Mūlasarvāstivāda-vinaya-kṣudraka-vastu* (根本說一切有部毘奈耶雜事), fascicle 32, tr. Yijing, Tang; Taishō vol. 24, No. 1451 (T24n1451, 364c23).
+[^5]: *Mūlasarvāstivāda-vinaya-kṣudraka-vastu* (根本說一切有部毘奈耶雜事), fascicle 32, tr. Yijing, Tang; Taishō vol. 24, No. T1451 (T24n1451, 364c23).
 
-[^6]: *Mahāprajñāpāramitā-śāstra* (大智度論), fascicle 7, attr. Nāgārjuna, tr. Kumārajīva, Later Qin; Taishō vol. 25, No. 1509 (T25n1509, 110a05). The framing words connecting the passage follow the CBETA reading; the core clause 「於十方現在佛前懺悔，願令滅除，不復更作」 is verified.
+[^6]: *Mahāprajñāpāramitā-śāstra* (大智度論), fascicle 7, attr. Nāgārjuna, tr. Kumārajīva, Later Qin; Taishō vol. 25, No. T1509 (T25n1509, 110a05). The framing words connecting the passage follow the CBETA reading; the core clause 「於十方現在佛前懺悔，願令滅除，不復更作」 is verified.
 
-[^7]: *Śikṣāsamuccaya* (大乘集菩薩學論) quoting the *Upāliparipṛcchā* (優波離所問經), composed by Śāntideva, tr. Sūryayaśas (日稱) et al. by imperial decree, Northern Song; Taishō vol. 32, No. 1636 (T32n1636, 108b).
+[^7]: *Śikṣāsamuccaya* (大乘集菩薩學論) quoting the *Upāliparipṛcchā* (優波離所問經), composed by Śāntideva, tr. Sūryayaśas (日稱) et al. by imperial decree, Northern Song; Taishō vol. 32, No. T1636 (T32n1636, 108b).
 
-[^8]: *Śikṣāsamuccaya* (大乘集菩薩學論); Taishō vol. 32, No. 1636 (T32n1636, 109a13–20).
+[^8]: *Śikṣāsamuccaya* (大乘集菩薩學論); Taishō vol. 32, No. T1636 (T32n1636, 109a13–20).
 
-[^9]: *Śikṣāsamuccaya* (大乘集菩薩學論); Taishō vol. 32, No. 1636 (T32n1636, 104a21).
+[^9]: *Śikṣāsamuccaya* (大乘集菩薩學論); Taishō vol. 32, No. T1636 (T32n1636, 104a21).
 
-[^10]: *Śikṣāsamuccaya* (大乘集菩薩學論), "Chapter on Increasing the Force of Power"; Taishō vol. 32, No. 1636 (T32n1636, 130b05–06). Three-heap definition = confession / requesting / rejoicing; offering and dedication are listed separately as "the modes of vast offering and dedication," after the three heaps.
+[^10]: *Śikṣāsamuccaya* (大乘集菩薩學論), "Chapter on Increasing the Force of Power"; Taishō vol. 32, No. T1636 (T32n1636, 130b05–06). Three-heap definition = confession / requesting / rejoicing; offering and dedication are listed separately as "the modes of vast offering and dedication," after the three heaps.
 
-[^11]: *Vinaya-viniścaya-upāliparipṛcchā* (佛說決定毘尼經), Western Jin, catalogue-ascribed to "the Dunhuang Tripiṭaka-master" (translator's own name not given; the Taishō header flags [No. 310(24)] and the work should not be assigned outright to Dharmarakṣa); Taishō vol. 12, No. 325 (T12n0325, 38c17–20). *Mahāratnakūṭa* parallel: "Upāli Assembly, the twenty-fourth" (大寶積經·優波離會第二十四), fascicle 48, comp./tr. Bodhiruci, Tang; Taishō vol. 11, No. 310.
+[^11]: *Vinaya-viniścaya-upāliparipṛcchā* (佛說決定毘尼經), Western Jin, catalogue-ascribed to "the Dunhuang Tripiṭaka-master" (translator's own name not given; the Taishō header flags [No. 310(24)] and the work should not be assigned outright to Dharmarakṣa); Taishō vol. 12, No. T0325 (T12n0325, 38c17–20). *Mahāratnakūṭa* parallel: "Upāli Assembly, the twenty-fourth" (大寶積經·優波離會第二十四), fascicle 48, comp./tr. Bodhiruci, Tang; Taishō vol. 11, No. T0310.
 
-[^12]: *Vinaya-viniścaya-upāliparipṛcchā* (佛說決定毘尼經); Taishō vol. 12, No. 325 (T12n0325, 39a07–16).
+[^12]: *Vinaya-viniścaya-upāliparipṛcchā* (佛說決定毘尼經); Taishō vol. 12, No. T0325 (T12n0325, 39a07–16).
 
-[^13]: *Vinaya-viniścaya-upāliparipṛcchā* (佛說決定毘尼經); Taishō vol. 12, No. 325 (T12n0325, 39a28 / 39b28).
+[^13]: *Vinaya-viniścaya-upāliparipṛcchā* (佛說決定毘尼經); Taishō vol. 12, No. T0325 (T12n0325, 39a28 / 39b28).
 
-[^14]: *Vinaya-viniścaya-upāliparipṛcchā* (佛說決定毘尼經); Taishō vol. 12, No. 325 (T12n0325, 39a24–27). The parallel verse in the *Mahāratnakūṭa* "Upāli Assembly" closes with 「我今歸命禮」.
+[^14]: *Vinaya-viniścaya-upāliparipṛcchā* (佛說決定毘尼經); Taishō vol. 12, No. T0325 (T12n0325, 39a24–27). The parallel verse in the *Mahāratnakūṭa* "Upāli Assembly" closes with 「我今歸命禮」.
 
-[^15]: *Bodhicaryāvatāra* (菩提行經), tr. Devaśāntika (天息災), Northern Song; Taishō vol. 32, No. 1662 (T32n1662, 550a06). The frontispiece falsely ascribes the verse-collection to "the noble Nāgārjuna," whereas the work is Śāntideva's *Bodhicaryāvatāra*; the provenance of the ascription is tangled and warrants a separate note.
+[^15]: *Bodhicaryāvatāra* (菩提行經), tr. Devaśāntika (天息災), Northern Song; Taishō vol. 32, No. T1662 (T32n1662, 550a06). The frontispiece falsely ascribes the verse-collection to "the noble Nāgārjuna," whereas the work is Śāntideva's *Bodhicaryāvatāra*; the provenance of the ascription is tangled and warrants a separate note.
 
-[^16]: *Bodhicaryāvatāra* (菩提行經); Taishō vol. 32, No. 1662 (T32n1662, 547a25).
+[^16]: *Bodhicaryāvatāra* (菩提行經); Taishō vol. 32, No. T1662 (T32n1662, 547a25).
 
 ---
 
@@ -346,16 +346,16 @@ As for the face of principle-repentance — the fault as empty by nature, the re
 
 | Abbrev. | Full title | Taishō / No. | Composer / Translator | Used in |
 |---|---|---|---|---|
-| *Caryā-praṇidhāna-rāja* | 普賢菩薩行願讚 | Taishō vol. 10, No. 297 | tr. Amoghavajra, Tang | §II confession-limb verse + position-recap (the seven-limb backbone) |
-| Forty-fascicle *Avataṃsaka* | 大方廣佛華嚴經（四十卷本·普賢行願品） | Taishō vol. 10, No. 293 | tr. Prajña, Tang | §II parallel verse (陳說 ↔ 懺悔 swap) |
-| *Mahāprajñāpāramitā-śāstra* | 大智度論 | Taishō vol. 25, No. 1509 | attr. Nāgārjuna / tr. Kumārajīva | §III ★ the bridge text (the three events; witness = ten-directions Buddhas) |
-| *Daśabhāṇavāra* prātimokṣa | 十誦比丘波羅提木叉戒本 | Taishō vol. 23, No. 1436 | tr. Kumārajīva | §III the Vinaya disclosure anchor |
-| Dharmaguptaka prātimokṣa | 四分僧戒本 | Taishō vol. 22, No. 1430 | — | §III cross-school parallel |
-| *Kṣudraka-vastu* | 根本說一切有部毘奈耶雜事 | Taishō vol. 24, No. 1451 | tr. Yijing, Tang | §III the face-to-face disclosure formula / witness-slot |
-| *Śikṣāsamuccaya* | 大乘集菩薩學論 | Taishō vol. 32, No. 1636 | comp. Śāntideva / tr. Sūryayaśas et al., N. Song | §IV "confess first" · purify→see-Buddhas→samādhi · concealment-corrodes · three-heap definition |
-| *Bodhicaryāvatāra* | 菩提行經 | Taishō vol. 32, No. 1662 | tr. Devaśāntika, N. Song | §V structurally weak witness — idiom + function only (fore-leader · sixfold cadence) |
-| *Vinaya-viniścaya-upāliparipṛcchā* | 佛說決定毘尼經 | Taishō vol. 12, No. 325 | Western Jin, catalogue-ascribed | §V the 35-Buddha rite (names → disclosure → return-to-purity → telescoped gāthā) |
-| "Upāli Assembly" | 大寶積經·優波離會第二十四 | Taishō vol. 11, No. 310 | comp./tr. Bodhiruci, Tang | §V the 35-Buddha parallel |
+| *Caryā-praṇidhāna-rāja* | 普賢菩薩行願讚 | Taishō vol. 10, No. T0297 | tr. Amoghavajra, Tang | §II confession-limb verse + position-recap (the seven-limb backbone) |
+| Forty-fascicle *Avataṃsaka* | 大方廣佛華嚴經（四十卷本·普賢行願品） | Taishō vol. 10, No. T0293 | tr. Prajña, Tang | §II parallel verse (陳說 ↔ 懺悔 swap) |
+| *Mahāprajñāpāramitā-śāstra* | 大智度論 | Taishō vol. 25, No. T1509 | attr. Nāgārjuna / tr. Kumārajīva | §III ★ the bridge text (the three events; witness = ten-directions Buddhas) |
+| *Daśabhāṇavāra* prātimokṣa | 十誦比丘波羅提木叉戒本 | Taishō vol. 23, No. T1436 | tr. Kumārajīva | §III the Vinaya disclosure anchor |
+| Dharmaguptaka prātimokṣa | 四分僧戒本 | Taishō vol. 22, No. T1430 | — | §III cross-school parallel |
+| *Kṣudraka-vastu* | 根本說一切有部毘奈耶雜事 | Taishō vol. 24, No. T1451 | tr. Yijing, Tang | §III the face-to-face disclosure formula / witness-slot |
+| *Śikṣāsamuccaya* | 大乘集菩薩學論 | Taishō vol. 32, No. T1636 | comp. Śāntideva / tr. Sūryayaśas et al., N. Song | §IV "confess first" · purify→see-Buddhas→samādhi · concealment-corrodes · three-heap definition |
+| *Bodhicaryāvatāra* | 菩提行經 | Taishō vol. 32, No. T1662 | tr. Devaśāntika, N. Song | §V structurally weak witness — idiom + function only (fore-leader · sixfold cadence) |
+| *Vinaya-viniścaya-upāliparipṛcchā* | 佛說決定毘尼經 | Taishō vol. 12, No. T0325 | Western Jin, catalogue-ascribed | §V the 35-Buddha rite (names → disclosure → return-to-purity → telescoped gāthā) |
+| "Upāli Assembly" | 大寶積經·優波離會第二十四 | Taishō vol. 11, No. T0310 | comp./tr. Bodhiruci, Tang | §V the 35-Buddha parallel |
 
 ---
 
@@ -376,6 +376,6 @@ As for the face of principle-repentance — the fault as empty by nature, the re
 *Paper:* KSAMA-P06 · *The Confession Limb of the Sevenfold Worship* · **KṢAMĀ · Part III · The Seven Limbs & Samantabhadra's Repentance of Karmic Obstacles · #1**
 *Author:* 釋慧鏡 (Shi Huijing) · *Project:* Waken · *Series:* The Six Practice Gates (六行門) · KṢAMĀ · Part III · #1
 *License:* CC BY-NC-SA 4.0 — Attribution · NonCommercial · ShareAlike
-*Textual verification:* CBETA Electronic Tripiṭaka (Chinese): *Caryā-praṇidhāna-rāja* No. 297 · forty-fascicle *Avataṃsaka* No. 293 · *Mahāprajñāpāramitā-śāstra* No. 1509 · *Daśabhāṇavāra* prātimokṣa No. 1436 · Dharmaguptaka prātimokṣa No. 1430 · *Kṣudraka-vastu* No. 1451 · *Śikṣāsamuccaya* No. 1636 · *Bodhicaryāvatāra* No. 1662 · *Vinaya-viniścaya-upāliparipṛcchā* No. 325 · *Mahāratnakūṭa* "Upāli Assembly" No. 310. Sanskrit *Śikṣāsamuccaya* / *Bodhicaryāvatāra* = verify-only, not embedded.
+*Textual verification:* CBETA Electronic Tripiṭaka (Chinese): *Caryā-praṇidhāna-rāja* No. T0297 · forty-fascicle *Avataṃsaka* No. T0293 · *Mahāprajñāpāramitā-śāstra* No. T1509 · *Daśabhāṇavāra* prātimokṣa No. T1436 · Dharmaguptaka prātimokṣa No. T1430 · *Kṣudraka-vastu* No. T1451 · *Śikṣāsamuccaya* No. T1636 · *Bodhicaryāvatāra* No. T1662 · *Vinaya-viniścaya-upāliparipṛcchā* No. T0325 · *Mahāratnakūṭa* "Upāli Assembly" No. T0310. Sanskrit *Śikṣāsamuccaya* / *Bodhicaryāvatāra* = verify-only, not embedded.
 *Cross-reference:* Part II probed the *floor* of phenomenal repentance (the gravest karma — it can lessen but not wholly cleanse); P06 sees its *summit* (the sevenfold worship's confession limb) — the same phenomenal repentance, one tested at its limit, one ascended to its peak, both pointing to → Part VII (principle-repentance, 理懺), to which this paper plants a single signpost without stepping past it.
 *Repository:* https://github.com/pointing-at-the-moon/six-practice-gates

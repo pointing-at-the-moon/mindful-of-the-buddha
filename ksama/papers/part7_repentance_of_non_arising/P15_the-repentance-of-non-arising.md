@@ -151,23 +151,23 @@ The sun of wisdom shines once, and the frost and dew are gone of themselves. It 
 
 ## Notes
 
-[^1]: Zhiyi, *Shi chan boluomi cidi famen* (*Explanation of the Sequential Approach to the Dhyāna-pāramitā*), fasc. 2 — "repentance by procedure supports the precepts… repentance by contemplating non-arising supports wisdom, and thereby clarifies repentance" — Sui · Zhiyi (expounded), Taishō vol. 46, No. 1916 (CBETA T46n1916, 0485c01).
+[^1]: Zhiyi, *Shi chan boluomi cidi famen* (*Explanation of the Sequential Approach to the Dhyāna-pāramitā*), fasc. 2 — "repentance by procedure supports the precepts… repentance by contemplating non-arising supports wisdom, and thereby clarifies repentance" — Sui · Zhiyi (expounded), Taishō vol. 46, No. T1916 (CBETA T46n1916, 0485c01).
 
-[^2]: *Shi chan boluomi cidi famen*, fasc. 2 — "know, then, that the deep contemplation of non-arising is named the great repentance, the most honored and most sublime among all repentances… apart from this contemplation, none can be named the great Vaipulya repentance" — Taishō vol. 46, No. 1916 (CBETA T46n1916, 0486b18). This ranking as "most honored and most sublime" is Tiantai's doctrinal-classification stance, not self-evident in the sūtra text; the body has flagged this.
+[^2]: *Shi chan boluomi cidi famen*, fasc. 2 — "know, then, that the deep contemplation of non-arising is named the great repentance, the most honored and most sublime among all repentances… apart from this contemplation, none can be named the great Vaipulya repentance" — Taishō vol. 46, No. T1916 (CBETA T46n1916, 0486b18). This ranking as "most honored and most sublime" is Tiantai's doctrinal-classification stance, not self-evident in the sūtra text; the body has flagged this.
 
-[^3]: *Sūtra on the Contemplation of the Bodhisattva Samantabhadra* (*Guan Puxian pusa xingfa jing*) — "the whole sea of karmic obstruction is born from deluded thought; if you would repent, sit upright and contemplate the real mark. The host of transgressions are like frost and dew; the sun of wisdom can dissolve them. Therefore, with a wholehearted mind, repent the six faculties of feeling" — Song · Dharmamitra (Tanwumiduo) trans., Taishō vol. 9, No. 277 (CBETA T09n0277, 0393b10).
+[^3]: *Sūtra on the Contemplation of the Bodhisattva Samantabhadra* (*Guan Puxian pusa xingfa jing*) — "the whole sea of karmic obstruction is born from deluded thought; if you would repent, sit upright and contemplate the real mark. The host of transgressions are like frost and dew; the sun of wisdom can dissolve them. Therefore, with a wholehearted mind, repent the six faculties of feeling" — Song · Dharmamitra (Tanwumiduo) trans., Taishō vol. 9, No. T0277 (CBETA T09n0277, 0393b10).
 
-[^4]: *Sūtra on the Contemplation of the Bodhisattva Samantabhadra* — "contemplate the mind as no-mind, it arises from inverted thought… my own mind is empty, transgression and merit have no owner… named the repentance free of the mark of transgression" — Taishō vol. 9, No. 277 (CBETA T09n0277, 0392c24).
+[^4]: *Sūtra on the Contemplation of the Bodhisattva Samantabhadra* — "contemplate the mind as no-mind, it arises from inverted thought… my own mind is empty, transgression and merit have no owner… named the repentance free of the mark of transgression" — Taishō vol. 9, No. T0277 (CBETA T09n0277, 0392c24).
 
 [^5]: Variant collation: Zhiyi's *Shi chan boluomi cidi famen* quotes this verse as "born *by* deluded thought" and "with a sincere mind," differing slightly from the *Samantabhadra-contemplation Sūtra*'s own "born *from* deluded thought" and "with a wholehearted mind." The body of this paper quotes the verse in the sūtra's own words; where Zhiyi's citation is reported, it is marked as a citation, and the two must not be conflated.
 
-[^6]: *Vimalakīrti-nirdeśa Sūtra* (*Weimojie suoshuo jing*), upper fascicle, "Disciples" chapter — "the nature of that transgression is neither within, nor without, nor in between… as the mind is, so is the defilement of transgression, so are all dharmas — none departing from suchness" — Yao Qin · Kumārajīva trans., Taishō vol. 14, No. 475 (CBETA T14n0475, 0541b16).
+[^6]: *Vimalakīrti-nirdeśa Sūtra* (*Weimojie suoshuo jing*), upper fascicle, "Disciples" chapter — "the nature of that transgression is neither within, nor without, nor in between… as the mind is, so is the defilement of transgression, so are all dharmas — none departing from suchness" — Yao Qin · Kumārajīva trans., Taishō vol. 14, No. T0475 (CBETA T14n0475, 0541b16).
 
-[^7]: *Shi chan boluomi cidi famen*, fasc. 2 — "neither apprehending transgression nor non-transgression; contemplating that transgression is non-arising shatters all transgression, for all transgressions are rooted in emptiness, ever pure" — Taishō vol. 46, No. 1916 (CBETA T46n1916, 0486b10).
+[^7]: *Shi chan boluomi cidi famen*, fasc. 2 — "neither apprehending transgression nor non-transgression; contemplating that transgression is non-arising shatters all transgression, for all transgressions are rooted in emptiness, ever pure" — Taishō vol. 46, No. T1916 (CBETA T46n1916, 0486b10).
 
-[^8]: *Heart of the Perfection of Wisdom Sūtra* (*Prajñāpāramitā-hṛdaya Sūtra*) — "all dharmas are marked with emptiness: neither arising nor ceasing, neither defiled nor pure, neither increasing nor decreasing" — Tang · Xuanzang trans., Taishō vol. 8, No. 251 (CBETA T08n0251, 0848c08).
+[^8]: *Heart of the Perfection of Wisdom Sūtra* (*Prajñāpāramitā-hṛdaya Sūtra*) — "all dharmas are marked with emptiness: neither arising nor ceasing, neither defiled nor pure, neither increasing nor decreasing" — Tang · Xuanzang trans., Taishō vol. 8, No. T0251 (CBETA T08n0251, 0848c08).
 
-[^9]: *Vimalakīrti-nirdeśa Sūtra*, upper fascicle, "Disciples" chapter — "deluded thought is defilement, no deluded thought is purity… one who knows this is called a keeper of the Vinaya; one who knows this is called one who truly understands" — Taishō vol. 14, No. 475 (CBETA T14n0475, 0541b28).
+[^9]: *Vimalakīrti-nirdeśa Sūtra*, upper fascicle, "Disciples" chapter — "deluded thought is defilement, no deluded thought is purity… one who knows this is called a keeper of the Vinaya; one who knows this is called one who truly understands" — Taishō vol. 14, No. T0475 (CBETA T14n0475, 0541b28).
 
 ---
 
@@ -186,5 +186,5 @@ The sun of wisdom shines once, and the frost and dew are gone of themselves. It 
 *Paper:* KSAMA-P15 · *The Repentance of Non-Arising* · **KṢAMĀ · Part VII · The Repentance of Non-Arising as Emptiness · #1 · the repentance of non-arising, seeing that transgression has no own-being · opening Part VII**
 *Author:* 釋慧鏡 (Shi Huijing) · *Project:* Waken · *Series:* The Six Practice Gates (六行門) · KṢAMĀ · Part VII · #1 · opening Part VII
 *License:* CC BY-NC-SA 4.0
-*CBETA collation:* Citations from the *Shi chan boluomi cidi famen* (No. 1916), the *Sūtra on the Contemplation of the Bodhisattva Samantabhadra* (No. 277), the *Vimalakīrti-nirdeśa Sūtra* (No. 475), and the *Heart Sūtra* (No. 251) verified against the CBETA Electronic Tripiṭaka edition.
+*CBETA collation:* Citations from the *Shi chan boluomi cidi famen* (No. T1916), the *Sūtra on the Contemplation of the Bodhisattva Samantabhadra* (No. T0277), the *Vimalakīrti-nirdeśa Sūtra* (No. T0475), and the *Heart Sūtra* (No. T0251) verified against the CBETA Electronic Tripiṭaka edition.
 *Repository:* https://github.com/pointing-at-the-moon/six-practice-gates

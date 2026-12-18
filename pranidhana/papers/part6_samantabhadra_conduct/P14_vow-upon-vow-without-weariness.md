@@ -178,21 +178,21 @@ Of these three, the first guards against the atomist misreading; the latter two 
 
 ## Notes
 
-[^1]: *Avataṃsaka-sūtra* (*Mahāvaipulya Buddhāvataṃsaka-sūtra*), fasc. 40, "Chapter on Entering the Inconceivable Liberation: Samantabhadra's Conduct-Vow," closing refrain of the vow to revere all Buddhas, Taishō vol. 10, No. 293, p. 844c01–c11. This is the first instance of the "refrain" closing the ten great vows; the nine vows that follow (praising, offering, confession, rejoicing, requesting the turning of the Dharma-wheel, requesting the Buddhas to remain, constantly following the Buddhas in study, accord with beings, universal dedication) each reproduce the same format.
+[^1]: *Avataṃsaka-sūtra* (*Mahāvaipulya Buddhāvataṃsaka-sūtra*), fasc. 40, "Chapter on Entering the Inconceivable Liberation: Samantabhadra's Conduct-Vow," closing refrain of the vow to revere all Buddhas, Taishō vol. 10, No. T0293, p. 844c01–c11. This is the first instance of the "refrain" closing the ten great vows; the nine vows that follow (praising, offering, confession, rejoicing, requesting the turning of the Dharma-wheel, requesting the Buddhas to remain, constantly following the Buddhas in study, accord with beings, universal dedication) each reproduce the same format.
 
-[^2]: Chengguan (Tang), *Commentary on the Conduct-Vow Chapter of the Avataṃsaka-sūtra* (*Separate-Practice Commentary*), Xuzangjing vol. 5, No. 227, p. 193b06, b11. The Xuzangjing (X) is distinct from the Taishō; citations are given as X05n0227 with page and column.
+[^2]: Chengguan (Tang), *Commentary on the Conduct-Vow Chapter of the Avataṃsaka-sūtra* (*Separate-Practice Commentary*), Xuzangjing vol. 5, No. X0227, p. 193b06, b11. The Xuzangjing (X) is distinct from the Taishō; citations are given as X05n0227 with page and column.
 
 [^3]: The gloss "weary means fatigue, satiety means having had enough" is based on Chengguan's *Separate-Practice Commentary* (X05n0227, p. 193b11–12); Zongmi's *Sub-commentary* takes it over and repeats it (X05n0229, p. 269b20). The gloss is attributed to Chengguan (commentary); the question on contemplative power below is attributed to Zongmi (sub-commentary), the two kept distinct.
 
-[^4]: *Avataṃsaka-sūtra*, fasc. 40, vow to praise the Tathāgatas, Taishō vol. 10, No. 293, p. 844c18–c23. "Continuing unbroken to the end of all future time" is a near-synonymous variant of the refrain's standard "continues… without interruption," cited here with its own page and column.
+[^4]: *Avataṃsaka-sūtra*, fasc. 40, vow to praise the Tathāgatas, Taishō vol. 10, No. T0293, p. 844c18–c23. "Continuing unbroken to the end of all future time" is a near-synonymous variant of the refrain's standard "continues… without interruption," cited here with its own page and column.
 
-[^5]: *Avataṃsaka-sūtra*, fasc. 39, passage on the ten perfections of wisdom, Taishō vol. 10, No. 293, p. 840b07–b20.
+[^5]: *Avataṃsaka-sūtra*, fasc. 39, passage on the ten perfections of wisdom, Taishō vol. 10, No. T0293, p. 840b07–b20.
 
 [^6]: The text's heading reads "ten perfections of wisdom" while in fact enumerating eleven clauses, the last — "the perfection of the wisdom that in thought-moment after thought-moment makes Samantabhadra's wisdom-conduct appear fully present" — counted separately. This paper quotes as the text enumerates and does not alter the number.
 
-[^7]: *Avataṃsaka-sūtra*, fasc. 40, royal verses of Samantabhadra's vow, Taishō vol. 10, No. 293, p. 847b22 ("to the end of all future aeons, never wearying"), p. 847c23 ("practicing without tiring through oceans of aeons"), p. 848a02 ("through future aeons forever untiring").
+[^7]: *Avataṃsaka-sūtra*, fasc. 40, royal verses of Samantabhadra's vow, Taishō vol. 10, No. T0293, p. 847b22 ("to the end of all future aeons, never wearying"), p. 847c23 ("practicing without tiring through oceans of aeons"), p. 848a02 ("through future aeons forever untiring").
 
-[^8]: Chengguan's *Separate-Practice Commentary* with Zongmi's accompanying *Sub-commentary*, *Sub-commentary on the Separate-Practice Commentary of the Conduct-Vow Chapter*, Xuzangjing vol. 5, No. 229, p. 269b18–b24. "[Commentary]" marks Chengguan's separate-practice commentary, "[Sub-commentary]" marks Zongmi's sub-commentary; the question "without the power of Samantabhadra's contemplative practice, how could thought-moment after thought-moment go unbroken?" is Zongmi's own development in the sub-commentary.
+[^8]: Chengguan's *Separate-Practice Commentary* with Zongmi's accompanying *Sub-commentary*, *Sub-commentary on the Separate-Practice Commentary of the Conduct-Vow Chapter*, Xuzangjing vol. 5, No. X0229, p. 269b18–b24. "[Commentary]" marks Chengguan's separate-practice commentary, "[Sub-commentary]" marks Zongmi's sub-commentary; the question "without the power of Samantabhadra's contemplative practice, how could thought-moment after thought-moment go unbroken?" is Zongmi's own development in the sub-commentary.
 
 ---
 
@@ -200,9 +200,9 @@ Of these three, the first guards against the atomist misreading; the latter two 
 
 ### I. Primary Buddhist Sources
 
-- *Mahāvaipulya Buddhāvataṃsaka-sūtra*, "Chapter on Entering the Inconceivable Liberation: Samantabhadra's Conduct-Vow," fascicles 39–40, trans. Prajñā (Tang), Taishō vol. 10, No. 293.
-- Chengguan (Tang), *Commentary on the Conduct-Vow Chapter of the Avataṃsaka-sūtra* (*Separate-Practice Commentary*), Xuzangjing vol. 5, No. 227.
-- Chengguan's *Separate-Practice Commentary* with Zongmi's accompanying *Sub-commentary*, *Sub-commentary on the Separate-Practice Commentary of the Conduct-Vow Chapter*, Xuzangjing vol. 5, No. 229.
+- *Mahāvaipulya Buddhāvataṃsaka-sūtra*, "Chapter on Entering the Inconceivable Liberation: Samantabhadra's Conduct-Vow," fascicles 39–40, trans. Prajñā (Tang), Taishō vol. 10, No. T0293.
+- Chengguan (Tang), *Commentary on the Conduct-Vow Chapter of the Avataṃsaka-sūtra* (*Separate-Practice Commentary*), Xuzangjing vol. 5, No. X0227.
+- Chengguan's *Separate-Practice Commentary* with Zongmi's accompanying *Sub-commentary*, *Sub-commentary on the Separate-Practice Commentary of the Conduct-Vow Chapter*, Xuzangjing vol. 5, No. X0229.
 
 ### II. Modern Scholarship
 

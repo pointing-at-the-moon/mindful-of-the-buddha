@@ -144,13 +144,13 @@ This section marks three readings into which one easily slides (using ❌ for a 
 
 [^p10]: See the prior paper in this series, *The Unfinishable Vow* (Part IV, P10). That paper treated the general skeleton of the Four Great Vows and closed on "the vow's unfinishability" — its terminating condition designed never to be met, so the vow never runs dry; it laid the ground for the present turn from the general vow to Amitābha's particular vow.
 
-[^1]: *Larger Sukhāvatīvyūha* (*Fo shuo wuliangshou jing*), fascicle 1, trans. Saṃghavarman (Cao-Wei), Taishō vol. 12, No. 360, p. 267c. The first vow, which is also the syntactic paradigm of the self-binding conditional for all forty-eight (the phrase "if I attain buddhahood" occurs forty-eight times across the vows).
+[^1]: *Larger Sukhāvatīvyūha* (*Fo shuo wuliangshou jing*), fascicle 1, trans. Saṃghavarman (Cao-Wei), Taishō vol. 12, No. T0360, p. 267c. The first vow, which is also the syntactic paradigm of the self-binding conditional for all forty-eight (the phrase "if I attain buddhahood" occurs forty-eight times across the vows).
 
 [^2]: Same source, fascicle 1, p. 269b. The opening stanza of the verse restatement. ★ The base text reads "I swear not to become a *fully awakened one*," not "the perfect awakening"; the following stanza ("everywhere relieving the destitute and suffering, I swear not to become a fully awakened one") uses the same form. A citation must not alter it. The two expressions are equivalent in sense (both name full buddhahood); no doctrinal distinction is to be read in.
 
 [^3]: Same source, fascicle 1, p. 270a (the Ānanda exchange; the fulfilment passage). The phrase "ten eons in all have passed since his attaining buddhahood" marks the vow as having been accomplished, from a causal-stage oath into a fruition-stage land.
 
-[^4]: *Wuliangshou jing youpotishe yuansheng ji* (the *Treatise on Rebirth*, *Wangsheng lun*), composed by the bodhisattva Vasubandhu, trans. Bodhiruci (Yuan-Wei), Taishō vol. 26, No. 1524, p. 231a. The "original vow-power" verse, whose active "it can" marks vow-power as the generative cause of land and merit.
+[^4]: *Wuliangshou jing youpotishe yuansheng ji* (the *Treatise on Rebirth*, *Wangsheng lun*), composed by the bodhisattva Vasubandhu, trans. Bodhiruci (Yuan-Wei), Taishō vol. 26, No. T1524, p. 231a. The "original vow-power" verse, whose active "it can" marks vow-power as the generative cause of land and merit.
 
 [^5]: The cross-sectional analysis of the Forty-Eight Vows as a "designed object of splendor" — their distribution across the receptacle-world / beings-world axes, the classification of Vasubandhu's twenty-nine splendors in the *Treatise on Rebirth*, the proportioning of the several kinds, and so on — is treated at length elsewhere in this project, and is not redone here; wherever design-classification is at issue, it is pointed to that dedicated treatment. The present paper runs orthogonal to it, taking only the vertical-generation side.
 
@@ -158,7 +158,7 @@ This section marks three readings into which one easily slides (using ❌ for a 
 
 [^7]: The claim that "down to ten recollections" functions as the entry-threshold for rebirth is handled in dedicated work elsewhere in this project and not redone here.
 
-[^8]: *Wuliangshou jing youpotishe yuansheng ji zhu* (the *Commentary on the Treatise on Rebirth*, *Wangsheng lun zhu*), commentary by Tanluan, Taishō vol. 40, No. 1819, p. 844a. This is the suture-line closing the present paper and opening the next; its "Other-Power / the original vow-power being boarded" face is reserved for detailed treatment in the next paper.
+[^8]: *Wuliangshou jing youpotishe yuansheng ji zhu* (the *Commentary on the Treatise on Rebirth*, *Wangsheng lun zhu*), commentary by Tanluan, Taishō vol. 40, No. T1819, p. 844a. This is the suture-line closing the present paper and opening the next; its "Other-Power / the original vow-power being boarded" face is reserved for detailed treatment in the next paper.
 
 ---
 
@@ -166,9 +166,9 @@ This section marks three readings into which one easily slides (using ❌ for a 
 
 ### I. Primary Buddhist Sources
 
-- *Larger Sukhāvatīvyūha* (*Fo shuo wuliangshou jing*), trans. Saṃghavarman (Cao-Wei), Taishō vol. 12, No. 360.
-- *Treatise on Rebirth* (*Wuliangshou jing youpotishe yuansheng ji* / *Wangsheng lun*), composed by Vasubandhu, trans. Bodhiruci (Yuan-Wei), Taishō vol. 26, No. 1524.
-- *Commentary on the Treatise on Rebirth* (*Wangsheng lun zhu*), commentary by Tanluan, Taishō vol. 40, No. 1819.
+- *Larger Sukhāvatīvyūha* (*Fo shuo wuliangshou jing*), trans. Saṃghavarman (Cao-Wei), Taishō vol. 12, No. T0360.
+- *Treatise on Rebirth* (*Wuliangshou jing youpotishe yuansheng ji* / *Wangsheng lun*), composed by Vasubandhu, trans. Bodhiruci (Yuan-Wei), Taishō vol. 26, No. T1524.
+- *Commentary on the Treatise on Rebirth* (*Wangsheng lun zhu*), commentary by Tanluan, Taishō vol. 40, No. T1819.
 
 ### II. Modern Scholarship
 

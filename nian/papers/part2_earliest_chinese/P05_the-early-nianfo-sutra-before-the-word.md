@@ -78,7 +78,7 @@ The second thesis is equally critical: T0784 does not stand alone. Within roughl
 
 ### 2.1 Primary Source · *Sūtra in Forty-Two Sections*, One Fascicle
 
-The primary source for this paper is T0784, traditionally attributed to the joint translation of Kāśyapa Mātaṅga and Dharmaratna in the tenth year of the Yongping era of the Later Han (67 CE), catalogued in the *Taishō Shinshū Daizōkyō* (大正新脩大藏經) vol. 17, no. 784. The text runs to 3,177 CJK characters and is traditionally divided into forty-two chapters plus a prefatory narrative (Emperor Ming's dream, and the sending of envoys to the Western Regions to obtain the scripture).[^1]
+The primary source for this paper is T0784, traditionally attributed to the joint translation of Kāśyapa Mātaṅga and Dharmaratna in the tenth year of the Yongping era of the Later Han (67 CE), catalogued in the *Taishō Shinshū Daizōkyō* (大正新脩大藏經) vol. 17, no. T0784. The text runs to 3,177 CJK characters and is traditionally divided into forty-two chapters plus a prefatory narrative (Emperor Ming's dream, and the sending of envoys to the Western Regions to obtain the scripture).[^1]
 
 The structure of T0784 is not that of a continuous treatise but of forty-two independent short "Buddha said" (*Fó yán* 佛言) utterances—one instruction per chapter, covering monastic discipline, the ten virtuous acts, giving, patience, recollection-practice, mental defilements, the countering of craving, and gradual cultivation of the path. This format is close to the aphoristic style of the Pāli *Dhammapada* and *Udāna*, and starkly unlike the long-scroll discursive treatises of later Mahāyāna.
 
@@ -104,7 +104,7 @@ The two critical absences—*niànfó* and the entire *jhāna* vocabulary—cons
 
 ### 2.2 Comparative Source · An Shigao, *Fó shuō Dà Ān-bān shǒu-yì Jīng*
 
-The comparative source for this paper is T0602, translated by An Shigao between the second year of the Jianhe era and the third year of the Jianning era of the Later Han (148–170 CE), catalogued in *Taishō* vol. 15, no. 602, divided into upper and lower fascicles and running to approximately 12,000 characters.[^8]
+The comparative source for this paper is T0602, translated by An Shigao between the second year of the Jianhe era and the third year of the Jianning era of the Later Han (148–170 CE), catalogued in *Taishō* vol. 15, no. T0602, divided into upper and lower fascicles and running to approximately 12,000 characters.[^8]
 
 T0602 belongs to the same earliest layer of Chinese translation as T0784, but the register diverges sharply:
 
@@ -274,7 +274,7 @@ T0784's object distribution (path, body, precepts, breath, death, impermanence) 
 
 ## Notes
 
-[^1]: *Sūtra in Forty-Two Sections*, *Taishō* T17 No. 784. The authorship and dating of this sūtra are contested in modern scholarship: the traditional account is the joint translation of Kāśyapa Mātaṅga and Dharmaratna at the White Horse Monastery in Luoyang in the tenth year of the Yongping era of the Later Han (67 CE); modern scholarship (Tang Yongtong, Lü Cheng, Tsukamoto Zenryū, Zürcher, and others) partly supports an Eastern Jin date or a multi-stage compilation. This paper adopts the traditional account as the premise of its argument. Even on the latest estimate, T0784 remains within the earliest stratum of Chinese translation, and its argumentative value as a datapoint of early reception is unaffected.
+[^1]: *Sūtra in Forty-Two Sections*, *Taishō* T17 No. T0784. The authorship and dating of this sūtra are contested in modern scholarship: the traditional account is the joint translation of Kāśyapa Mātaṅga and Dharmaratna at the White Horse Monastery in Luoyang in the tenth year of the Yongping era of the Later Han (67 CE); modern scholarship (Tang Yongtong, Lü Cheng, Tsukamoto Zenryū, Zürcher, and others) partly supports an Eastern Jin date or a multi-stage compilation. This paper adopts the traditional account as the premise of its argument. Even on the latest estimate, T0784 remains within the earliest stratum of Chinese translation, and its argumentative value as a datapoint of early reception is unaffected.
 
 [^2]: The full-text search was performed on the complete CBETA text of T0784 (3,177 CJK characters), with "念佛" as the query string: zero hits.
 
@@ -288,7 +288,7 @@ T0784's object distribution (path, body, precepts, breath, death, impermanence) 
 
 [^7]: T0784 Chapter 36, original: "The Buddha asked several śramaṇas: 'In what span does human life reside?' One replied: 'In a span of several days.' The Buddha said: 'You are not yet capable of the path.' He asked another śramaṇa: 'In what span does human life reside?' The reply: 'In the span of a single meal.' The Buddha said: 'You are not yet capable of the path.' He asked another: 'In what span does human life reside?' The reply: 'In the space of a single breath.' The Buddha said: 'Excellent! You may indeed be called one who cultivates the path.'" "In the space of a single breath" touches simultaneously on *ānāpāna-sati* (breath as object) and *maraṇa-sati* (impermanence / death) as objects of recollection.
 
-[^8]: *Fó shuō Dà Ān-bān shǒu-yì Jīng*, *Taishō* T15 No. 602. An Shigao (Ān Shìgāo; contemporary but not lineage-related to Lokakṣema) was a Parthian prince who became a monk and arrived in Luoyang in the mid-second century CE to translate scriptures. His translation corpus is centered on *chán-shù* 禪數學 (meditation combined with Abhidharma numerical analysis), a path distinct from the slightly later Mahāyāna translation workshop (e.g., the Lokakṣema lineage).
+[^8]: *Fó shuō Dà Ān-bān shǒu-yì Jīng*, *Taishō* T15 No. T0602. An Shigao (Ān Shìgāo; contemporary but not lineage-related to Lokakṣema) was a Parthian prince who became a monk and arrived in Luoyang in the mid-second century CE to translate scriptures. His translation corpus is centered on *chán-shù* 禪數學 (meditation combined with Abhidharma numerical analysis), a path distinct from the slightly later Mahāyāna translation workshop (e.g., the Lokakṣema lineage).
 
 [^9]: This paper does not take direct quotations from T0602; it uses paraphrase to contrast overall registers. Reasons: (i) this paper's argumentative focus is the register-contrast, which does not require line-by-line citation; (ii) T0602's technical details will be unfolded more specifically in NIAN P06 and in the meditation-focused fascicles DĀNA / SAMĀDHI. Full-text search of T0602 in CBETA is available at https://cbetaonline.dila.edu.tw/zh/T0602.
 
@@ -312,9 +312,9 @@ T0784's object distribution (path, body, precepts, breath, death, impermanence) 
 
 **Chinese canonical translations (*Taishō shinshū daizōkyō*)**
 
-- *Sīshí'èr zhāng jīng* (四十二章經, *Sūtra in Forty-Two Sections*). *Taishō* T17 No. 784. Later Han, joint translation of Kāśyapa Mātaṅga and Dharmaratna (traditional attribution).
-- *Fó shuō Dà Ān-bān shǒu-yì Jīng* (佛說大安般守意經). *Taishō* T15 No. 602. Later Han, translated by An Shigao.
-- *Bānzhōu sānmèi jīng* (般舟三昧經, *Pratyutpanna-samādhi Sūtra*). *Taishō* T13 No. 418. Later Han, translated by Lokakṣema (179 CE). Primary source of NIAN P06; cited here only as a cross-reference.
+- *Sīshí'èr zhāng jīng* (四十二章經, *Sūtra in Forty-Two Sections*). *Taishō* T17 No. T0784. Later Han, joint translation of Kāśyapa Mātaṅga and Dharmaratna (traditional attribution).
+- *Fó shuō Dà Ān-bān shǒu-yì Jīng* (佛說大安般守意經). *Taishō* T15 No. T0602. Later Han, translated by An Shigao.
+- *Bānzhōu sānmèi jīng* (般舟三昧經, *Pratyutpanna-samādhi Sūtra*). *Taishō* T13 No. T0418. Later Han, translated by Lokakṣema (179 CE). Primary source of NIAN P06; cited here only as a cross-reference.
 
 **Pāli canonical sources**
 
@@ -324,7 +324,7 @@ T0784's object distribution (path, body, precepts, breath, death, impermanence) 
 ### II. Patriarchal Commentaries
 
 - Buddhaghosa. *Visuddhimagga* VIII.8 (*Upasamānussati-niddesa*). PTS Vism 293–294. Pāli commentarial framework for *anussati* trajectory from access to absorption.
-- *Mahāprajñāpāramitā-śāstra* (《大智度論》), scroll 7 (*niànfó sānmèi* passage). T25 No. 1509. Mahāyāna śāstra framework for *niànfó* as contemplative method.
+- *Mahāprajñāpāramitā-śāstra* (《大智度論》), scroll 7 (*niànfó sānmèi* passage). T25 No. T1509. Mahāyāna śāstra framework for *niànfó* as contemplative method.
 
 ### III. Modern Scholarship
 
@@ -347,9 +347,9 @@ T0784's object distribution (path, body, precepts, breath, death, impermanence) 
 
 | Abbr. | Full title | Catalogue no. | Translator |
 |---|---|---|---|
-| T0784 | *Sūtra in Forty-Two Sections* (四十二章經) | *Taishō* T17 No. 784 | Kāśyapa Mātaṅga and Dharmaratna (traditional attribution) |
-| T0602 | *Fó shuō Dà Ān-bān shǒu-yì Jīng* (佛說大安般守意經) | *Taishō* T15 No. 602 | An Shigao |
-| T0418 | *Pratyutpanna-samādhi Sūtra* (般舟三昧經) | *Taishō* T13 No. 418 | Lokakṣema (primary source of NIAN P06) |
+| T0784 | *Sūtra in Forty-Two Sections* (四十二章經) | *Taishō* T17 No. T0784 | Kāśyapa Mātaṅga and Dharmaratna (traditional attribution) |
+| T0602 | *Fó shuō Dà Ān-bān shǒu-yì Jīng* (佛說大安般守意經) | *Taishō* T15 No. T0602 | An Shigao |
+| T0418 | *Pratyutpanna-samādhi Sūtra* (般舟三昧經) | *Taishō* T13 No. T0418 | Lokakṣema (primary source of NIAN P06) |
 | AN 6.10 | *Mahānāma Sutta* | PTS AN iii 284 | (canonical) |
 | AN 11.11–12 | *Paṭhama-/Dutiya-Mahānāma Sutta* | PTS AN v 328, 332 | (canonical) |
 | Vism VII | *Anussati-niddesa* | PTS Vism 197–230 | Buddhaghosa |

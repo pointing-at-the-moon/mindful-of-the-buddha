@@ -239,9 +239,9 @@ One open question is left for the reader and for subsequent papers: if the stabl
 
 ## Footnotes
 
-[^1]: Yijing, *Nanhai jigui neifa zhuan* (《南海寄歸內法傳》), fascicle 1, *Taishō* T54 No. 2125, T54 p.0205c20–0206a04. The two key phrases of Yijing's critique are 神州持律諸部互牽 ("the various *Vinaya*-holding schools in this divine land were pulling on each other") and 章鈔繁雜 ("[their] commentaries and excerpts had become tangled and disorderly"). Citations verified against the CBETA Electronic Tripiṭaka Collection.
+[^1]: Yijing, *Nanhai jigui neifa zhuan* (《南海寄歸內法傳》), fascicle 1, *Taishō* T54 No. T2125, T54 p.0205c20–0206a04. The two key phrases of Yijing's critique are 神州持律諸部互牽 ("the various *Vinaya*-holding schools in this divine land were pulling on each other") and 章鈔繁雜 ("[their] commentaries and excerpts had become tangled and disorderly"). Citations verified against the CBETA Electronic Tripiṭaka Collection.
 
-[^2]: Daoxuan, *Sifenlü Shanfan Buque Xingshichao* (《四分律刪繁補闕行事鈔》), fascicle 1, *Taishō* T40 No. 1804. The six-recension list at fascicle 1 upper, line 354; the "six kinds of *Vinaya*-holders in the world" typology at fascicle 1 upper, lines 261–264; the "hence the text sets out the four statements, so that gains and losses may be checked; the ink-seal of the *Daśa-bhāṇavāra* has the same sense" passage at fascicle 1 upper, lines 247–253.
+[^2]: Daoxuan, *Sifenlü Shanfan Buque Xingshichao* (《四分律刪繁補闕行事鈔》), fascicle 1, *Taishō* T40 No. T1804. The six-recension list at fascicle 1 upper, line 354; the "six kinds of *Vinaya*-holders in the world" typology at fascicle 1 upper, lines 261–264; the "hence the text sets out the four statements, so that gains and losses may be checked; the ink-seal of the *Daśa-bhāṇavāra* has the same sense" passage at fascicle 1 upper, lines 247–253.
 
 [^3]: Shi Huijing, "Architecture of the *Pāṭimokkha*: A Self-Legislating Casuistic Case Law", *Six Practice Gates* series, SĪLA-P09, 2026, github.com/pointing-at-the-moon/six-practice-gates.
 
@@ -253,30 +253,30 @@ One open question is left for the reader and for subsequent papers: if the stabl
 
 [^7]: Pāli *Cullavagga* X, *Bhikkhunī-khandhaka*: PTS Vin ii 253–258. The passage is cited here from the SuttaCentral CC0 edition (Bhikkhu Brahmali English, Mahāsaṅgīti Pāli ms), SuttaCentral UID `pli-tv-kd20` segments 1.4.1–1.4.21. No separate publication-safe edition was independently checked.
 
-[^8]: *Dharmaguptaka-vinaya* (《四分律》), trans. Buddhayaśas and Zhu Fonian, Later Qin Hongshi 12–15 (410–413 CE), fascicle 1 (序分): CBETA *Taishō* T22 No. 1428. The *dasa atthavase paṭicca* / 十句義 formulation of the rationale for laying down the precepts appears at the opening of fascicle 1.
+[^8]: *Dharmaguptaka-vinaya* (《四分律》), trans. Buddhayaśas and Zhu Fonian, Later Qin Hongshi 12–15 (410–413 CE), fascicle 1 (序分): CBETA *Taishō* T22 No. T1428. The *dasa atthavase paṭicca* / 十句義 formulation of the rationale for laying down the precepts appears at the opening of fascicle 1.
 
-[^9]: *Dharmaguptaka-vinaya* fascicle 54, T22 No. 1428, T22n1428_p0966–p0971. Upāli's First Council recitation in eight categories at lines 1–290; Mahākāśyapa's Second Council ruling on the "lesser and minor" rules at lines 291–560. (Note: an earlier project document mistakenly placed the Second Council material at fascicle 60; in fact both councils sit in fascicle 54, the second immediately following the first.)
+[^9]: *Dharmaguptaka-vinaya* fascicle 54, T22 No. T1428, T22n1428_p0966–p0971. Upāli's First Council recitation in eight categories at lines 1–290; Mahākāśyapa's Second Council ruling on the "lesser and minor" rules at lines 291–560. (Note: an earlier project document mistakenly placed the Second Council material at fascicle 60; in fact both councils sit in fascicle 54, the second immediately following the first.)
 
-[^10]: *Dharmaguptaka-vinaya* fascicle 48, *Bhikṣuṇī-khandhaka* consolidated *garudharma* block: CBETA T22 No. 1428, T22n1428_p0922b–c. Each rule closed by the formula "this rule is to be respected, revered, and praised; it is not to be transgressed for as long as life endures"; block sealed by the five-hundred-year *saddhamma* prediction.
+[^10]: *Dharmaguptaka-vinaya* fascicle 48, *Bhikṣuṇī-khandhaka* consolidated *garudharma* block: CBETA T22 No. T1428, T22n1428_p0922b–c. Each rule closed by the formula "this rule is to be respected, revered, and praised; it is not to be transgressed for as long as life endures"; block sealed by the five-hundred-year *saddhamma* prediction.
 
-[^11]: *Dharmaguptaka-bhikṣu-prātimokṣa* (《四分律比丘戒本》), trans. Buddhayaśas: CBETA T22 No. 1429. The framing-formula 半月半月說、戒經中來 ("fortnight by fortnight to be recited, drawn from the *Bhikṣu-prātimokṣa*") occurs nine times across the text, covering all eight categories. Pāli parallel: *Tatrime cattāro pārājikā dhammā uddesaṁ āgacchanti* ("herein these four *pārājika* rules come up for recitation").
+[^11]: *Dharmaguptaka-bhikṣu-prātimokṣa* (《四分律比丘戒本》), trans. Buddhayaśas: CBETA T22 No. T1429. The framing-formula 半月半月說、戒經中來 ("fortnight by fortnight to be recited, drawn from the *Bhikṣu-prātimokṣa*") occurs nine times across the text, covering all eight categories. Pāli parallel: *Tatrime cattāro pārājikā dhammā uddesaṁ āgacchanti* ("herein these four *pārājika* rules come up for recitation").
 
-[^12]: *Mūlasarvāstivāda-Kṣudrakavastu* (《根本說一切有部毘奈耶雜事》, T1451), trans. Yijing, Tang (710–711), fascicle 29 (end) through fascicle 30 (opening): CBETA T24 No. 1451, T24n1451_p0350b–p0351b. The passage contains Mahāprajāpatī's three requests, the Buddha's three hesitations with the three similes (household with few men / hailstone-struck crop / sugarcane with red joints), Ānanda's intercession, the eight *garudhammas* each addressed with "Ānanda!", and the marriage-garland ordination posture. (Project correction: an earlier note placed this narrative at fascicle 40; fascicle 40 is in fact Second Council material that belongs to P11.)
+[^12]: *Mūlasarvāstivāda-Kṣudrakavastu* (《根本說一切有部毘奈耶雜事》, T1451), trans. Yijing, Tang (710–711), fascicle 29 (end) through fascicle 30 (opening): CBETA T24 No. T1451, T24n1451_p0350b–p0351b. The passage contains Mahāprajāpatī's three requests, the Buddha's three hesitations with the three similes (household with few men / hailstone-struck crop / sugarcane with red joints), Ānanda's intercession, the eight *garudhammas* each addressed with "Ānanda!", and the marriage-garland ordination posture. (Project correction: an earlier note placed this narrative at fascicle 40; fascicle 40 is in fact Second Council material that belongs to P11.)
 
-[^13]: *Kṣudrakavastu* (T1451) fascicle 1 opening: the text names itself as *kṣudraka-vastu* (《雜事》) and announces its organisation by *uddāna*-summary topical clusters rather than by numbered *śikṣāpada*. CBETA T24 No. 1451.
+[^13]: *Kṣudrakavastu* (T1451) fascicle 1 opening: the text names itself as *kṣudraka-vastu* (《雜事》) and announces its organisation by *uddāna*-summary topical clusters rather than by numbered *śikṣāpada*. CBETA T24 No. T1451.
 
-[^14]: *Mūlasarvāstivāda-bhikṣuṇī-vinaya* (《根本說一切有部苾芻尼毘奈耶》, T1443), trans. Yijing, Tang (700–712), fascicle 19: CBETA T23 No. 1443. *Śikṣāpada* 126 "rule on requesting instruction" corresponds to Pāli *garudhamma* 3; *śikṣāpada* 127 "rule on holding the *uposatha* where there are no *bhikṣus*" corresponds to the rule that *uposatha* must be performed in the presence of *bhikṣus*; *śikṣāpada* 128 "rule on entering the rains-retreat where there are no *bhikṣus*" corresponds to Pāli *garudhamma* 2; *śikṣāpada* 129 "rule on not performing the *pravāraṇā* three observances at the joint assembly" corresponds to Pāli *garudhamma* 4. Each is closed with the *pāyantika* (波逸底迦) category-marker and embedded in the continuous *pāyantika* numbering of fascicles 15–20, which cover *śikṣāpada* 38 through 180 and beyond.
+[^14]: *Mūlasarvāstivāda-bhikṣuṇī-vinaya* (《根本說一切有部苾芻尼毘奈耶》, T1443), trans. Yijing, Tang (700–712), fascicle 19: CBETA T23 No. T1443. *Śikṣāpada* 126 "rule on requesting instruction" corresponds to Pāli *garudhamma* 3; *śikṣāpada* 127 "rule on holding the *uposatha* where there are no *bhikṣus*" corresponds to the rule that *uposatha* must be performed in the presence of *bhikṣus*; *śikṣāpada* 128 "rule on entering the rains-retreat where there are no *bhikṣus*" corresponds to Pāli *garudhamma* 2; *śikṣāpada* 129 "rule on not performing the *pravāraṇā* three observances at the joint assembly" corresponds to Pāli *garudhamma* 4. Each is closed with the *pāyantika* (波逸底迦) category-marker and embedded in the continuous *pāyantika* numbering of fascicles 15–20, which cover *śikṣāpada* 38 through 180 and beyond.
 
 [^15]: *Mūlasarvāstivāda-bhikṣuṇī-vinaya* (T1443) fascicle 1, *Vinaya*-preface (毘奈耶序), line 99. The preface, in *uddāna*-summary form, announces the *bhikṣuṇī*-code as "*prātimokṣa-sūtra*" (別解脫經) and identifies the "eight *pārājika* rules" as the opening marker of the *bhikṣuṇī*-code. The *bhikṣuṇī* eight *pārājikas* (against the *bhikṣu* four) is a cross-recension stable feature of the nuns' code.
 
-[^16]: *Mahāsāṅghika-vinaya* (《摩訶僧祇律》, T1425), trans. Buddhabhadra and Faxian, Eastern Jin (416–418), fascicle 32: CBETA T22 No. 1425. Fascicle 32 explicitly establishes a "nine-heading sequence" (九法序), adding the ninth heading *dharma-anudharma* (*dhamma-anudhamma*, 法隨順法) beyond the shared eight-category base. The *bhikṣuṇī*-rules consolidated block sits in fascicle 30 opening (line 359 onward), in the strongest consolidated form of the five recensions: each rule glossed with an "exceeding-of-*gurudharma*" (越敬法) explanation, and sealed with the formula "the Nth *gurudharma* ends".
+[^16]: *Mahāsāṅghika-vinaya* (《摩訶僧祇律》, T1425), trans. Buddhabhadra and Faxian, Eastern Jin (416–418), fascicle 32: CBETA T22 No. T1425. Fascicle 32 explicitly establishes a "nine-heading sequence" (九法序), adding the ninth heading *dharma-anudharma* (*dhamma-anudhamma*, 法隨順法) beyond the shared eight-category base. The *bhikṣuṇī*-rules consolidated block sits in fascicle 30 opening (line 359 onward), in the strongest consolidated form of the five recensions: each rule glossed with an "exceeding-of-*gurudharma*" (越敬法) explanation, and sealed with the formula "the Nth *gurudharma* ends".
 
-[^17]: *Sarvāstivāda-vinaya* (《十誦律》, T1435), trans. Puṇyatara with Kumārajīva, Dharmaruci, and Vimalākṣa, Later Qin (404–409): CBETA T23 No. 1435, fascicles 42–47. The eight *garudhammas* are placed within the *bhikṣuṇī*-section and, additionally, in an independent *garudharma* chapter at fascicle 47 line 523. The framing is the fortnightly-instruction (*ardhamāsa-uddesa*) ritual rather than the ordination narrative — a sub-pattern distinct from the four other consolidated recensions.
+[^17]: *Sarvāstivāda-vinaya* (《十誦律》, T1435), trans. Puṇyatara with Kumārajīva, Dharmaruci, and Vimalākṣa, Later Qin (404–409): CBETA T23 No. T1435, fascicles 42–47. The eight *garudhammas* are placed within the *bhikṣuṇī*-section and, additionally, in an independent *garudharma* chapter at fascicle 47 line 523. The framing is the fortnightly-instruction (*ardhamāsa-uddesa*) ritual rather than the ordination narrative — a sub-pattern distinct from the four other consolidated recensions.
 
 
 [^19]: As n. 2. The *Xingshichao* fascicle 1 upper, line 354, "six authentic recensions" enumeration: Saṃghika / Tánwúdé / Sarvāstivāda / Mīshāsai / Jiāyèyí / Pólúfúluó.
 
-[^20]: Yuanzhao, *Sifenlü xingshichao zichi ji* (《四分律行事鈔資持記》, T1805), a Song sub-commentary on Daoxuan's *Xingshichao*, *Taishō* T40 No. 1805. The "Mahīśāsaka and *Daśa-bhāṇavāra* general agreement" (五分十誦大同) passage at fascicle 1 lines 156–162; the *Mingliao lun* (《明了論》) on time-and-place categories of *Vinaya* at lines 991–1003; the "these two characters refer to the two schools" passage at lines 1007–1016. Note: *Taishō* 40 No. 1805 is by Yuanzhao (Song), NOT Daoxuan; Daoxuan's own *Hanzhu jieben shu* (戒疏) is *Manji Zokuzōkyō* X39n0714–X40n0714. These word-level collation passages are Yuanzhao's, glossing Daoxuan's *Xingshichao* and extending the cross-recension comparison Daoxuan opened.
+[^20]: Yuanzhao, *Sifenlü xingshichao zichi ji* (《四分律行事鈔資持記》, T1805), a Song sub-commentary on Daoxuan's *Xingshichao*, *Taishō* T40 No. T1805. The "Mahīśāsaka and *Daśa-bhāṇavāra* general agreement" (五分十誦大同) passage at fascicle 1 lines 156–162; the *Mingliao lun* (《明了論》) on time-and-place categories of *Vinaya* at lines 991–1003; the "these two characters refer to the two schools" passage at lines 1007–1016. Note: *Taishō* 40 No. T1805 is by Yuanzhao (Song), NOT Daoxuan; Daoxuan's own *Hanzhu jieben shu* (戒疏) is *Manji Zokuzōkyō* X39n0714–X40n0714. These word-level collation passages are Yuanzhao's, glossing Daoxuan's *Xingshichao* and extending the cross-recension comparison Daoxuan opened.
 
 [^21]: As n. 1. *Nanhai jigui* T54 p.0205b26–c04: geographical distribution of the four *Vinaya* recensions in Tang China — northern regions principally Dharmaguptaka, Jiangnan southern regions a mixture.
 
@@ -304,21 +304,21 @@ One open question is left for the reader and for subsequent papers: if the stabl
 
 ### Primary Sources — Chinese (CBETA)
 
-- T1421: *Mahīśāsaka-vinaya* (《彌沙塞部和醯五分律》), trans. Buddhajīva (佛陀什) and Zhu Daosheng (竺道生), Liu-Song (423–424). CBETA T22 No. 1421.
-- T1425: *Mahāsāṅghika-vinaya* (《摩訶僧祇律》), trans. Buddhabhadra (佛陀跋陀羅) and Faxian (法顯), Eastern Jin (416–418). CBETA T22 No. 1425.
-- T1428: *Dharmaguptaka-vinaya* (《四分律》), trans. Buddhayaśas (佛陀耶舍) and Zhu Fonian (竺佛念), Later Qin Hongshi (410–413). CBETA T22 No. 1428.
-- T1429: *Dharmaguptaka-bhikṣu-prātimokṣa* (《四分律比丘戒本》), trans. Buddhayaśas, Later Qin. CBETA T22 No. 1429.
-- T1435: *Sarvāstivāda-vinaya* (《十誦律》, *Daśa-bhāṇavāra*), trans. Puṇyatara (弗若多羅) with Kumārajīva (羅什), Dharmaruci (曇摩流支), and Vimalākṣa (卑摩羅叉), Later Qin (404–409). CBETA T23 No. 1435.
-- T1442: *Mūlasarvāstivāda-bhikṣu-vinaya* (《根本說一切有部毘奈耶》), trans. Yijing (義淨), Tang (700–712). CBETA T23 No. 1442.
-- T1443: *Mūlasarvāstivāda-bhikṣuṇī-vinaya* (《根本說一切有部苾芻尼毘奈耶》), trans. Yijing, Tang (700–712). CBETA T23 No. 1443.
-- T1450: *Mūlasarvāstivāda-saṅghabhedavastu* (《根本說一切有部毘奈耶破僧事》), trans. Yijing, Tang. CBETA T24 No. 1450.
-- T1451: *Mūlasarvāstivāda-kṣudrakavastu* (《根本說一切有部毘奈耶雜事》), trans. Yijing, Tang (710–711). CBETA T24 No. 1451.
-- T1558: *Abhidharmakośa-bhāṣya* (《阿毘達磨俱舍論》), composed by Vasubandhu (世親), trans. Xuanzang (玄奘), Tang. CBETA T29 No. 1558.
-- T1605: *Abhidharma-samuccaya* (《大乘阿毘達磨集論》), composed by Asaṅga (無著), trans. Xuanzang, Tang. CBETA T31 No. 1605.
-- T1606: *Abhidharma-samuccaya-vyākhyā* (《大乘阿毘達磨雜集論》), composed by Sthiramati (安慧), trans. Xuanzang, Tang. CBETA T31 No. 1606.
-- T1804: *Sifenlü Shanfan Buque Xingshichao* (《四分律刪繁補闕行事鈔》) of Daoxuan (道宣), Tang seventh century. CBETA T40 No. 1804.
-- T1805: *Sifenlü xingshichao zichi ji* (《四分律行事鈔資持記》) of Yuanzhao, Song (sub-commentary on Daoxuan's *Xingshichao*). CBETA T40 No. 1805.
-- T2125: *Nanhai jigui neifa zhuan* (《南海寄歸內法傳》) of Yijing, Tang late seventh to early eighth century. CBETA T54 No. 2125.
+- T1421: *Mahīśāsaka-vinaya* (《彌沙塞部和醯五分律》), trans. Buddhajīva (佛陀什) and Zhu Daosheng (竺道生), Liu-Song (423–424). CBETA T22 No. T1421.
+- T1425: *Mahāsāṅghika-vinaya* (《摩訶僧祇律》), trans. Buddhabhadra (佛陀跋陀羅) and Faxian (法顯), Eastern Jin (416–418). CBETA T22 No. T1425.
+- T1428: *Dharmaguptaka-vinaya* (《四分律》), trans. Buddhayaśas (佛陀耶舍) and Zhu Fonian (竺佛念), Later Qin Hongshi (410–413). CBETA T22 No. T1428.
+- T1429: *Dharmaguptaka-bhikṣu-prātimokṣa* (《四分律比丘戒本》), trans. Buddhayaśas, Later Qin. CBETA T22 No. T1429.
+- T1435: *Sarvāstivāda-vinaya* (《十誦律》, *Daśa-bhāṇavāra*), trans. Puṇyatara (弗若多羅) with Kumārajīva (羅什), Dharmaruci (曇摩流支), and Vimalākṣa (卑摩羅叉), Later Qin (404–409). CBETA T23 No. T1435.
+- T1442: *Mūlasarvāstivāda-bhikṣu-vinaya* (《根本說一切有部毘奈耶》), trans. Yijing (義淨), Tang (700–712). CBETA T23 No. T1442.
+- T1443: *Mūlasarvāstivāda-bhikṣuṇī-vinaya* (《根本說一切有部苾芻尼毘奈耶》), trans. Yijing, Tang (700–712). CBETA T23 No. T1443.
+- T1450: *Mūlasarvāstivāda-saṅghabhedavastu* (《根本說一切有部毘奈耶破僧事》), trans. Yijing, Tang. CBETA T24 No. T1450.
+- T1451: *Mūlasarvāstivāda-kṣudrakavastu* (《根本說一切有部毘奈耶雜事》), trans. Yijing, Tang (710–711). CBETA T24 No. T1451.
+- T1558: *Abhidharmakośa-bhāṣya* (《阿毘達磨俱舍論》), composed by Vasubandhu (世親), trans. Xuanzang (玄奘), Tang. CBETA T29 No. T1558.
+- T1605: *Abhidharma-samuccaya* (《大乘阿毘達磨集論》), composed by Asaṅga (無著), trans. Xuanzang, Tang. CBETA T31 No. T1605.
+- T1606: *Abhidharma-samuccaya-vyākhyā* (《大乘阿毘達磨雜集論》), composed by Sthiramati (安慧), trans. Xuanzang, Tang. CBETA T31 No. T1606.
+- T1804: *Sifenlü Shanfan Buque Xingshichao* (《四分律刪繁補闕行事鈔》) of Daoxuan (道宣), Tang seventh century. CBETA T40 No. T1804.
+- T1805: *Sifenlü xingshichao zichi ji* (《四分律行事鈔資持記》) of Yuanzhao, Song (sub-commentary on Daoxuan's *Xingshichao*). CBETA T40 No. T1805.
+- T2125: *Nanhai jigui neifa zhuan* (《南海寄歸內法傳》) of Yijing, Tang late seventh to early eighth century. CBETA T54 No. T2125.
 
 ### Modern Scholarship
 

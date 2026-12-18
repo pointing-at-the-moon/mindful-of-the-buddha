@@ -309,9 +309,9 @@ In the Pāli canon, *Buddhānussati* — the first of the six, and the most deve
 [^4]: AN 11.11 *Mahānāma Sutta*, *Aṅguttara Nikāya* V.328–332 (PTS).
 [^5]: AN 6.25 *Anussati-ṭṭhāna Sutta*, *Aṅguttara Nikāya* III.312–314 (PTS).
 [^6]: Buddhaghosa, *Visuddhimagga* VII *Cha-Anussati-Niddesa*, PTS edition pp. 197–228. See Ñāṇamoli trans., *The Path of Purification*, ch. VII.
-[^7]: *Yogācārabhūmi*, *Śrāvakabhūmi*, fascicles 30–31. Taishō vol. 30, no. 1579.
-[^8]: 《大智度論》卷六十一〈釋隨喜迴向品第三十九〉。龍樹造、鳩摩羅什譯。T25 No. 1509。anussati → *anusmṛti* 之印度論層對照。
-[^9]: 《阿毘達磨俱舍論》卷十（心所品）。世親造、玄奘譯。T29 No. 1558。七十五法中心所法之 *smṛti* 定位。
+[^7]: *Yogācārabhūmi*, *Śrāvakabhūmi*, fascicles 30–31. Taishō vol. 30, no. T1579.
+[^8]: 《大智度論》卷六十一〈釋隨喜迴向品第三十九〉。龍樹造、鳩摩羅什譯。T25 No. T1509。anussati → *anusmṛti* 之印度論層對照。
+[^9]: 《阿毘達磨俱舍論》卷十（心所品）。世親造、玄奘譯。T29 No. T1558。七十五法中心所法之 *smṛti* 定位。
 
 ---
 
@@ -329,18 +329,18 @@ In the Pāli canon, *Buddhānussati* — the first of the six, and the most deve
 
 **Chinese Āgama**
 
-- 《雜阿含經》. Guṇabhadra trans., Taishō vol. 2, no. 99. Part I baseline text.
-- 《中阿含經》. Saṃghadeva trans., Taishō vol. 1, no. 26. Part I baseline text.
-- 《增壹阿含經》. Saṃghadeva trans., Taishō vol. 2, no. 125. Part I baseline text.
+- 《雜阿含經》. Guṇabhadra trans., Taishō vol. 2, no. T0099. Part I baseline text.
+- 《中阿含經》. Saṃghadeva trans., Taishō vol. 1, no. T0026. Part I baseline text.
+- 《增壹阿含經》. Saṃghadeva trans., Taishō vol. 2, no. T0125. Part I baseline text.
 
 ### II. Patriarchal Commentaries
 
 **Indian Śāstra**
 
 - Buddhaghosa, *Visuddhimagga* VII *Cha-Anussati-Niddesa*. PTS edition pp. 197–228. **Main source** (commentarial exposition of six recollections).
-- 《大智度論》卷六十一〈釋隨喜迴向品第三十九〉. Nāgārjuna, Kumārajīva trans. Taishō vol. 25, no. 1509. Indian śāstra-level correspondence anussati → *anusmṛti*.
-- 《瑜伽師地論》卷三十、卷三十一聲聞地. Asaṅga, Xuanzang trans. Taishō vol. 30, no. 1579. Yogācāra systematization of *smṛti* / *anusmṛti*.
-- 《阿毘達磨俱舍論》卷十（心所品）. Vasubandhu, Xuanzang trans. Taishō vol. 29, no. 1558. *smṛti* placement in 75-dharma cetasika taxonomy.
+- 《大智度論》卷六十一〈釋隨喜迴向品第三十九〉. Nāgārjuna, Kumārajīva trans. Taishō vol. 25, no. T1509. Indian śāstra-level correspondence anussati → *anusmṛti*.
+- 《瑜伽師地論》卷三十、卷三十一聲聞地. Asaṅga, Xuanzang trans. Taishō vol. 30, no. T1579. Yogācāra systematization of *smṛti* / *anusmṛti*.
+- 《阿毘達磨俱舍論》卷十（心所品）. Vasubandhu, Xuanzang trans. Taishō vol. 29, no. T1558. *smṛti* placement in 75-dharma cetasika taxonomy.
 
 ### III. Modern Scholarship
 
@@ -376,13 +376,13 @@ In the Pāli canon, *Buddhānussati* — the first of the six, and the most deve
 | **Anussati baseline** | AN 6.10 *Mahānāma Sutta* | AN III.284–288 (PTS) | six recollections framework |
 | **Anussati baseline** | AN 11.11 *Mahānāma Sutta* | AN V.328–332 (PTS) | eleven recollections expanded |
 | **Anussati baseline** | AN 6.25 *Anussati-ṭṭhāna Sutta* | AN III.312–314 (PTS) | attentional sequence |
-| **Chinese Āgama** | 《雜阿含經》 | T2, No. 99 | AN parallel corpus |
-| **Chinese Āgama** | 《中阿含經》 | T1, No. 26 | MN parallel corpus |
-| **Chinese Āgama** | 《增壹阿含經》 | T2, No. 125 | AN parallel corpus |
+| **Chinese Āgama** | 《雜阿含經》 | T2, No. T0099 | AN parallel corpus |
+| **Chinese Āgama** | 《中阿含經》 | T1, No. T0026 | MN parallel corpus |
+| **Chinese Āgama** | 《增壹阿含經》 | T2, No. T0125 | AN parallel corpus |
 | **Indian Śāstra** | Buddhaghosa, *Visuddhimagga* VII | PTS pp. 197–228 | six recollections commentary |
-| **Indian Śāstra** | 《大智度論》卷六十一〈釋隨喜迴向品第三十九〉 | T25, No. 1509 | anussati → *anusmṛti* |
-| **Yogācāra** | 《瑜伽師地論·聲聞地》 | T30, No. 1579 | *smṛti* / *anusmṛti* taxonomy |
-| **Abhidharma** | 《阿毘達磨俱舍論》卷十 | T29, No. 1558 | *smṛti* in 75 dharma list |
+| **Indian Śāstra** | 《大智度論》卷六十一〈釋隨喜迴向品第三十九〉 | T25, No. T1509 | anussati → *anusmṛti* |
+| **Yogācāra** | 《瑜伽師地論·聲聞地》 | T30, No. T1579 | *smṛti* / *anusmṛti* taxonomy |
+| **Abhidharma** | 《阿毘達磨俱舍論》卷十 | T29, No. T1558 | *smṛti* in 75 dharma list |
 | **Modern — Pāli studies** | Karabacz (2016) | Harrassowitz | *sati* / *anussati* role analysis |
 | **Modern — Pāli studies** | Johannsson (1993) | Sotheby / Gombrich trans. | *anu-* + *√smṛ* etymology |
 | **Modern — History** | Bronkhorst (2011) | Routledge | dharmasūtra context |

@@ -140,13 +140,13 @@ This section marks out the four misreadings most easily slipped into—using ❌
 
 [^p15]: The immediately preceding paper of this volume, on transference (*pariṇāmanā*) as the hinge of Samantabhadra's tenth vow. That paper treats transference as the mechanism by which the vow is turned—merit not held as one's own but turned toward beings and toward awakening—and is the direct antecedent of this paper's "setting down even the vowing self."
 
-[^1]: *Vajracchedikā-prajñāpāramitā-sūtra*, Taishō vol. 8, No. 235, p. 751a. The passage is taken for its treatment of arousing bodhicitta and the vow to liberate beings—a different face from the giving and precept faces drawn upon elsewhere in this project.
+[^1]: *Vajracchedikā-prajñāpāramitā-sūtra*, Taishō vol. 8, No. T0235, p. 751a. The passage is taken for its treatment of arousing bodhicitta and the vow to liberate beings—a different face from the giving and precept faces drawn upon elsewhere in this project.
 
 [^2]: Ibid., p. 749c (the passage on adorning Buddha-fields). The line "give rise to the mind without dwelling anywhere" is taken in contrast to "arousing the mind while dwelling on signs," to bring out the sense of a mind aroused yet not moored to its object.
 
 [^3]: The reading "arising without dwelling" is obtained by taking [^1] and [^2] together: the former shows "vowerlessness" (vower, vowed-for, and vow unattainable), the latter shows "giving rise to the mind without dwelling" (vow-power arises, yet does not moor). The two interpret each other, and together form the inner mechanism of "vowing without a vower."
 
-[^4]: *Mahāprajñāpāramitā-śāstra*, fascicle 87, Taishō vol. 25, No. 1509, p. 668c. Nāgārjuna sets his own challenge—"if all dharmas are ultimately empty, how does one arouse the mind to become a Buddha?"—and answers it with "ultimate emptiness, having nothing whatever, obstructs nothing; how should it stand in the way of arousing the mind to become a Buddha?", sealing the inference "empty, therefore abolish the vow" with the single stroke "if it could obstruct, it would be own-being." This is the load-bearing sentence for the present paper's "emptiness does not abolish the vow."
+[^4]: *Mahāprajñāpāramitā-śāstra*, fascicle 87, Taishō vol. 25, No. T1509, p. 668c. Nāgārjuna sets his own challenge—"if all dharmas are ultimately empty, how does one arouse the mind to become a Buddha?"—and answers it with "ultimate emptiness, having nothing whatever, obstructs nothing; how should it stand in the way of arousing the mind to become a Buddha?", sealing the inference "empty, therefore abolish the vow" with the single stroke "if it could obstruct, it would be own-being." This is the load-bearing sentence for the present paper's "emptiness does not abolish the vow."
 
 [^5]: The mirroring of "seeing the emptiness of the vow's nature does not negate its power" with "seeing the emptiness of sin's nature does not negate the workings of karma" is set here as the inverse of this project's repentance-gate treatment of non-arising and the Heart Sūtra's "emptiness." There the key point is "emptiness ≠ annihilation": the own-nature of sin is seen as empty while the dependently arisen working of karmic fruition stands undisturbed; here it is projected as: the own-nature of the vow is seen as empty while the dependently arisen operation of vow-power stands undisturbed.
 
@@ -168,8 +168,8 @@ This section marks out the four misreadings most easily slipped into—using ❌
 
 ### Primary Buddhist Sources
 
-- *Vajracchedikā-prajñāpāramitā-sūtra* (Diamond Sūtra); trans. Kumārajīva (Later Qin), Taishō vol. 8, No. 235.
-- *Mahāprajñāpāramitā-śāstra* (Commentary on the Great Perfection of Wisdom), by Nāgārjuna; trans. Kumārajīva (Later Qin), Taishō vol. 25, No. 1509.
+- *Vajracchedikā-prajñāpāramitā-sūtra* (Diamond Sūtra); trans. Kumārajīva (Later Qin), Taishō vol. 8, No. T0235.
+- *Mahāprajñāpāramitā-śāstra* (Commentary on the Great Perfection of Wisdom), by Nāgārjuna; trans. Kumārajīva (Later Qin), Taishō vol. 25, No. T1509.
 - *Mahāprajñāpāramitā-sūtra* (passage on arousing the mind and non-attainment); trans. Xuanzang (Tang), T07n0220c, fascicle 498, Taishō vol. 7, p. 0533a01–04. (The formula "taking non-attainment as skillful means" for arousing bodhicitta is drawn upon by sense, not embedded verbatim.)
 
 ### Modern Scholarship

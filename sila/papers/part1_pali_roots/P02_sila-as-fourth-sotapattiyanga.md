@@ -389,7 +389,7 @@ The paper points forward in three directions. P03 will take *sīlānussati* as i
 - AN 11.1 *Kimatthiyasutta* · PTS AN V 1 (cited in P01 and echoed here)
 - English translations: Bhikkhu Sujato, *Saṃyutta Nikāya* and *Aṅguttara Nikāya* (SuttaCentral, CC0).
 
-**Chinese Āgama** (CBETA · T02 No. 0099 · Guṇabhadra, Liu-Song dynasty trans.)
+**Chinese Āgama** (CBETA · T02 No. T0099 · Guṇabhadra, Liu-Song dynasty trans.)
 
 - *Saṃyukta-āgama* fascicle 33 sūtra 934 (the *sekha* / *asekha* frame of ethical conduct–concentration–wisdom–liberation) · CBETA T02 p.0238c–0239b
 - *Saṃyukta-āgama* fascicle 33 sūtra 935 (the Sāḷha–Mahānāma three-factor / four-factor dispute and the Buddha's adjudication) · CBETA T02 p.0239b–c

@@ -164,29 +164,29 @@ The bridge now joined, the road ahead is barely opened, not entered: beyond sign
 
 ## Footnotes
 
-[^1]: *Sūtra on the Contemplation of the Practice of the Bodhisattva Samantabhadra* (觀普賢菩薩行法經), trans. Dharmamitra, Liu Song, Taishō vol. 9, no. 277, fascicle 1, 393c11–c16. "Repent all offences, declare one's own faults. Then, in a quiet place, address the Buddhas of the ten directions" and the request that Śākyamuni serve as upādhyāya and Mañjuśrī as ācārya appear in this passage on receiving the precepts.
+[^1]: *Sūtra on the Contemplation of the Practice of the Bodhisattva Samantabhadra* (觀普賢菩薩行法經), trans. Dharmamitra, Liu Song, Taishō vol. 9, no. T0277, fascicle 1, 393c11–c16. "Repent all offences, declare one's own faults. Then, in a quiet place, address the Buddhas of the ten directions" and the request that Śākyamuni serve as upādhyāya and Mañjuśrī as ācārya appear in this passage on receiving the precepts.
 
-[^2]: *Dharmaguptaka Vinaya* (四分律), trans. Buddhayaśas and Zhu Fonian et al., Later Qin, Taishō vol. 22, no. 1428, fascicle 35, 817c18–c26; "with repentance comes ease" appears at 817c09. The passage enumerates what false speech obstructs — the four dhyānas and the four fruits from stream-entry to arhatship — which open only after repentance.
+[^2]: *Dharmaguptaka Vinaya* (四分律), trans. Buddhayaśas and Zhu Fonian et al., Later Qin, Taishō vol. 22, no. T1428, fascicle 35, 817c18–c26; "with repentance comes ease" appears at 817c09. The passage enumerates what false speech obstructs — the four dhyānas and the four fruits from stream-entry to arhatship — which open only after repentance.
 
 [^3]: Ibid., fascicle 22, 716b07. "If, in any matter, one does not disclose and repent, the offence is not removed."
 
 [^4]: Ibid., fascicle 45, 903a05. Note: the institution of the formal act for clearing an offence belongs to the matter of the *Śīla* volume; this paper takes only its closing line, "pure and without transgression, the offence cleared," as a witness to the repent → purify sequence.
 
-[^5]: *Upāsaka-śīla Sūtra* (優婆塞戒經), trans. Dharmakṣema, Northern Liang, Taishō vol. 24, no. 1488, fascicle 6, 1065c06. "Wholeheartedly repent; the repentance once done, the mind gives rise to gladness, and guarding it carefully one dares not offend again — this is called pure precept-keeping."
+[^5]: *Upāsaka-śīla Sūtra* (優婆塞戒經), trans. Dharmakṣema, Northern Liang, Taishō vol. 24, no. T1488, fascicle 6, 1065c06. "Wholeheartedly repent; the repentance once done, the mind gives rise to gladness, and guarding it carefully one dares not offend again — this is called pure precept-keeping."
 
 [^6]: Ibid., fascicle 6, 1065c24. "If I cannot first receive the lesser restraint, how could I receive the greater?"
 
-[^7]: *Brahmā's Net Sūtra* (梵網經), trans. attributed to Kumārajīva, Later Qin, Taishō vol. 24, no. 1484, lower fascicle, 1008c15–c20. The gloss of the auspicious sign ("a Buddha comes and strokes the crown… one sees light, sees flowers"), the verdict "without an auspicious sign, repentance, though made, brings no avail; such a one, in this very body, does not obtain the precept," and the contrast that a light-precept offence "is extinguished by repentance before another" all appear here.
+[^7]: *Brahmā's Net Sūtra* (梵網經), trans. attributed to Kumārajīva, Later Qin, Taishō vol. 24, no. T1484, lower fascicle, 1008c15–c20. The gloss of the auspicious sign ("a Buddha comes and strokes the crown… one sees light, sees flowers"), the verdict "without an auspicious sign, repentance, though made, brings no avail; such a one, in this very body, does not obtain the precept," and the contrast that a light-precept offence "is extinguished by repentance before another" all appear here.
 
 [^8]: Ibid., lower fascicle, 1006c06–c14. Reception by self-vow after the Buddha's parinirvāṇa — repenting for seven days, then two and three weeks up to a year until an auspicious sign is obtained; and, where no master is to be had within a thousand *li*, receiving by self-vow before images, an auspicious sign still required.
 
-[^9]: *Sūtra on Divining the Requital of Good and Evil Actions* (占察善惡業報經), trans. Bodhidīpa, Sui dynasty, Taishō vol. 17, no. 839, upper fascicle, 904b05–b13. The good signs appearing, and the fraud-check that follows: where the three modes of action are not yet purified, what is seen and heard is "false, deluding, and counterfeit — not a true good sign."
+[^9]: *Sūtra on Divining the Requital of Good and Evil Actions* (占察善惡業報經), trans. Bodhidīpa, Sui dynasty, Taishō vol. 17, no. T0839, upper fascicle, 904b05–b13. The good signs appearing, and the fraud-check that follows: where the three modes of action are not yet purified, what is seen and heard is "false, deluding, and counterfeit — not a true good sign."
 
 [^10]: Ibid., upper fascicle, 904c02–c12. One who has committed a grave offence and cannot receive "should likewise cultivate the method of repentance as above… having obtained the good signs of body, speech, and mind, one should then be permitted to receive."
 
-[^11]: Yuanzhao, *Zichi ji* (《四分律行事鈔資持記》), Song dynasty, Taishō vol. 40, no. 1805, 352b07–b09 (phenomenal repentance obtaining an auspicious sign, the grave offence extinguished); 365c08–c09 (the name "sign-based repentance"). Note: this commentary is Yuanzhao's (Song), **not** a work of Daoxuan himself; see footnote 19.
+[^11]: Yuanzhao, *Zichi ji* (《四分律行事鈔資持記》), Song dynasty, Taishō vol. 40, no. T1805, 352b07–b09 (phenomenal repentance obtaining an auspicious sign, the grave offence extinguished); 365c08–c09 (the name "sign-based repentance"). Note: this commentary is Yuanzhao's (Song), **not** a work of Daoxuan himself; see footnote 19.
 
-[^12]: *Sūtra on the Contemplation of the Practice of the Bodhisattva Samantabhadra*, Taishō vol. 9, no. 277, fascicle 1, 394a03–a08; the prior beat, "accomplished spontaneously, without the formal act," appears at 393c07–c10. "Spontaneously accomplishes the fivefold dharma-body: morality, concentration, wisdom, liberation, and the knowledge-and-vision of liberation; all the Buddhas and Tathāgatas are born from this dharma."
+[^12]: *Sūtra on the Contemplation of the Practice of the Bodhisattva Samantabhadra*, Taishō vol. 9, no. T0277, fascicle 1, 394a03–a08; the prior beat, "accomplished spontaneously, without the formal act," appears at 393c07–c10. "Spontaneously accomplishes the fivefold dharma-body: morality, concentration, wisdom, liberation, and the knowledge-and-vision of liberation; all the Buddhas and Tathāgatas are born from this dharma."
 
 [^13]: The threefold doctrinal analysis of the precept-substance's own ontology (the schools of form, mind, and seed, and the transformation of the basis) is reserved for a dedicated treatment in the *Śīla* volume; this paper only names the precept-substance and the fivefold dharma-body as the body that takes birth, and does not enter that debate.
 
@@ -200,7 +200,7 @@ The bridge now joined, the road ahead is barely opened, not entered: beyond sign
 
 [^18]: This synthesis is an articulation the author shoulders, standing by reading together the several passages this paper cites, and is not the verbatim proof of any single sentence.
 
-[^19]: Daoxuan, *Xingshi chao* (《四分律刪繁補闕行事鈔》), Tang dynasty, Taishō vol. 40, no. 1804, upper fascicle, 7c17, 7c21 ("all must be pure"; "taking only the purity of the sign, one is then fit to be counted"). The Vinaya tradition's corroborating words cited above (footnote 11) are from Yuanzhao's *Zichi ji* (Song); the attribution must be distinguished from a commentary by Daoxuan himself.
+[^19]: Daoxuan, *Xingshi chao* (《四分律刪繁補闕行事鈔》), Tang dynasty, Taishō vol. 40, no. T1804, upper fascicle, 7c17, 7c21 ("all must be pure"; "taking only the purity of the sign, one is then fit to be counted"). The Vinaya tradition's corroborating words cited above (footnote 11) are from Yuanzhao's *Zichi ji* (Song); the attribution must be distinguished from a commentary by Daoxuan himself.
 
 ---
 
@@ -208,13 +208,13 @@ The bridge now joined, the road ahead is barely opened, not entered: beyond sign
 
 ### I. Primary Buddhist Sources
 
-- *Sūtra on the Contemplation of the Practice of the Bodhisattva Samantabhadra* (觀普賢菩薩行法經), trans. Dharmamitra, Liu Song, Taishō vol. 9, no. 277.
-- *Dharmaguptaka Vinaya* (四分律), trans. Buddhayaśas and Zhu Fonian et al., Later Qin, Taishō vol. 22, no. 1428.
-- *Upāsaka-śīla Sūtra* (優婆塞戒經), trans. Dharmakṣema, Northern Liang, Taishō vol. 24, no. 1488.
-- *Brahmā's Net Sūtra* (梵網經), trans. attributed to Kumārajīva, Later Qin, Taishō vol. 24, no. 1484.
-- *Sūtra on Divining the Requital of Good and Evil Actions* (占察善惡業報經), trans. Bodhidīpa, Sui dynasty, Taishō vol. 17, no. 839.
-- Yuanzhao, *Zichi ji* (四分律行事鈔資持記), Song dynasty, Taishō vol. 40, no. 1805.
-- Daoxuan, *Xingshi chao* (四分律刪繁補闕行事鈔), Tang dynasty, Taishō vol. 40, no. 1804.
+- *Sūtra on the Contemplation of the Practice of the Bodhisattva Samantabhadra* (觀普賢菩薩行法經), trans. Dharmamitra, Liu Song, Taishō vol. 9, no. T0277.
+- *Dharmaguptaka Vinaya* (四分律), trans. Buddhayaśas and Zhu Fonian et al., Later Qin, Taishō vol. 22, no. T1428.
+- *Upāsaka-śīla Sūtra* (優婆塞戒經), trans. Dharmakṣema, Northern Liang, Taishō vol. 24, no. T1488.
+- *Brahmā's Net Sūtra* (梵網經), trans. attributed to Kumārajīva, Later Qin, Taishō vol. 24, no. T1484.
+- *Sūtra on Divining the Requital of Good and Evil Actions* (占察善惡業報經), trans. Bodhidīpa, Sui dynasty, Taishō vol. 17, no. T0839.
+- Yuanzhao, *Zichi ji* (四分律行事鈔資持記), Song dynasty, Taishō vol. 40, no. T1805.
+- Daoxuan, *Xingshi chao* (四分律刪繁補闕行事鈔), Tang dynasty, Taishō vol. 40, no. T1804.
 
 ### II. Modern Scholarship (the mirror of comparison in §V, not a proof of Buddhist doctrine)
 

@@ -302,15 +302,15 @@ The next chapter starts from the fourth limb of stream-entry, examining why *cā
 [^2]: It 75 *Avuṭṭhikasutta*, *Itivuttaka*, *Khuddaka Nikāya*. PTS edition p. 65.
 [^3]: It 98 *Dānasutta*, *Itivuttaka*, *Khuddaka Nikāya*. PTS edition p. 98.
 [^4]: AN 8.31 *Paṭhamadānasutta*, *Aṅguttara Nikāya*. PTS edition iv.236.
-[^5]: *Ekottarikāgama* (*Zēngyī Āhán*), fascicle 37, "Eight Difficulties" chapter (《八難品》第四十二之一), sūtras 8 and 9, translated by Gautama Saṅghadeva (Eastern Jin), Taishō Tripiṭaka vol. 2, no. 0125.
+[^5]: *Ekottarikāgama* (*Zēngyī Āhán*), fascicle 37, "Eight Difficulties" chapter (《八難品》第四十二之一), sūtras 8 and 9, translated by Gautama Saṅghadeva (Eastern Jin), Taishō Tripiṭaka vol. 2, no. T0125.
 [^6]: AN 6.25 *Anussatiṭṭhānasutta*, *Aṅguttara Nikāya*. PTS edition iii.312.
 [^7]: AN 11.11 *Paṭhamamahānāmasutta*, *Aṅguttara Nikāya*. PTS edition v.328.
 [^8]: SN 55.31 *Paṭhamapuññābhisandasutta*, *Saṃyutta Nikāya*. PTS edition v.391.
 [^9]: SN 55.32 *Dutiyapuññābhisandasutta*, *Saṃyutta Nikāya*. PTS edition v.391.
-[^10]: *Saṃyuktāgama* (*Zá Āhán*), fascicle 30 corresponding sections, translated by Guṇabhadra (Liu Song), Taishō Tripiṭaka vol. 2, no. 0099.
+[^10]: *Saṃyuktāgama* (*Zá Āhán*), fascicle 30 corresponding sections, translated by Guṇabhadra (Liu Song), Taishō Tripiṭaka vol. 2, no. T0099.
 [^11]: It 98 *Dānasutta* closing verse, *Itivuttaka*. PTS edition p. 98. The Pāli reads *Viññū pajānaṁ ko na yajetha kāle*.
 [^12]: Buddhaghosa, *Visuddhimagga* VII.5 *Cāgānussati-niddesa*. PTS edition pp. 223–224. All references to Vism in this paper observe a paraphrase-only discipline, to avoid conflict between the GRETIL CC-BY-SA edition and this volume's CC-BY-NC-SA license (share-alike incompatibility).
-[^13]: *Yogācārabhūmi-śāstra*, *Śrāvakabhūmi*, sections on *dāna* as a mental factor; spoken by Maitreya, translated by Xuanzang (Tang), Taishō Tripiṭaka vol. 30, no. 1579.
+[^13]: *Yogācārabhūmi-śāstra*, *Śrāvakabhūmi*, sections on *dāna* as a mental factor; spoken by Maitreya, translated by Xuanzang (Tang), Taishō Tripiṭaka vol. 30, no. T1579.
 
 ---
 
@@ -327,9 +327,9 @@ The next chapter starts from the fourth limb of stream-entry, examining why *cā
 
 #### Chinese Canonical Translations
 
-- *Ekottarikāgama* (《增壹阿含經》). Translated by Gautama Saṅghadeva, Eastern Jin. Taishō Tripiṭaka vol. 2, no. 0125.
-- *Saṃyuktāgama* (《雜阿含經》). Translated by Guṇabhadra, Liu Song. Taishō Tripiṭaka vol. 2, no. 0099.
-- *Yogācārabhūmi-śāstra* (《瑜伽師地論》). Spoken by Maitreya, translated by Xuanzang, Tang. Taishō Tripiṭaka vol. 30, no. 1579.
+- *Ekottarikāgama* (《增壹阿含經》). Translated by Gautama Saṅghadeva, Eastern Jin. Taishō Tripiṭaka vol. 2, no. T0125.
+- *Saṃyuktāgama* (《雜阿含經》). Translated by Guṇabhadra, Liu Song. Taishō Tripiṭaka vol. 2, no. T0099.
+- *Yogācārabhūmi-śāstra* (《瑜伽師地論》). Spoken by Maitreya, translated by Xuanzang, Tang. Taishō Tripiṭaka vol. 30, no. T1579.
 
 ### II. Modern Scholarship
 
@@ -348,9 +348,9 @@ The next chapter starts from the fourth limb of stream-entry, examining why *cā
 | SN | *Saṃyutta Nikāya* | PTS edition | — |
 | It | *Itivuttaka* | PTS edition | — |
 | Vism | *Visuddhimagga* | PTS edition | Buddhaghosa |
-| Zēngyī Āhán | *Ekottarikāgama* | T 02 No. 0125 | Gautama Saṅghadeva (E. Jin) |
-| Zá Āhán | *Saṃyuktāgama* | T 02 No. 0099 | Guṇabhadra (Liu Song) |
-| YBh | *Yogācārabhūmi-śāstra* | T 30 No. 1579 | Maitreya / Xuanzang (Tang) |
+| Zēngyī Āhán | *Ekottarikāgama* | T 02 No. T0125 | Gautama Saṅghadeva (E. Jin) |
+| Zá Āhán | *Saṃyuktāgama* | T 02 No. T0099 | Guṇabhadra (Liu Song) |
+| YBh | *Yogācārabhūmi-śāstra* | T 30 No. T1579 | Maitreya / Xuanzang (Tang) |
 
 ---
 

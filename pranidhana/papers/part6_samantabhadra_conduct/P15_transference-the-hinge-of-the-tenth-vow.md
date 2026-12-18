@@ -132,13 +132,13 @@ A final signpost, left unopened. The tenth vow, once expounded, comes to rest at
 
 ## Notes
 
-[^1]: *Avataṃsaka-sūtra, Chapter on Entering the Inconceivable Realm of Liberation: The Conduct and Vows of Samantabhadra*, fascicle 40, "as for what is called universal transference … at last accomplish unsurpassed awakening"; trans. Prajñā (Tang), Taishō vol. 10, No. 293, p. 0846a29–b07.
+[^1]: *Avataṃsaka-sūtra, Chapter on Entering the Inconceivable Realm of Liberation: The Conduct and Vows of Samantabhadra*, fascicle 40, "as for what is called universal transference … at last accomplish unsurpassed awakening"; trans. Prajñā (Tang), Taishō vol. 10, No. T0293, p. 0846a29–b07.
 
 [^2]: Ibid., the verse gathering the seven vows, "the merit of all homage, praise, and offering … transferred to sentient beings and to the Buddha-path," p. 0847a24–25. Note: this line in T0293 reads "the merit (*fu*) of offering" (the merit thus transferred), whereas Zongmi's *Sub-commentary* cites it as "offering the Buddha (*fo*)" (X05n0229, p. 0309a08); the verse is quoted here following the T0293 reading "*fu*."
 
 [^3]: Same as [^1], the seal of the tenth vow, "the bodhisattva's transference, so cultivated … fulfill the ocean of Samantabhadra's vows of conduct," p. 0846b07–13.
 
-[^4]: The sense of transference as "a re-direction of a fruit-result's orientation, not the transfer of a thing," together with the refutation of the "merit deposit-account / wire-transfer" folk metaphor, is the subject of this volume's opening paper, resting on the *Mahāprajñāpāramitā-śāstra, Chapter on Rejoicing and Transference* (Taishō vol. 25, No. 1509)—"this merit cannot be given to all beings, but its fruit-result can be given … the substance of good dharmas cannot be given to another"—and the *Avataṃsaka-sūtra, Chapter on the Ten Dedications* (Eighty-fascicle Avataṃsaka, fascicle 23; Taishō vol. 10, No. 279)—"only when beings are taken as the object is it called transference." This paper continues on that basis and does not re-establish the point. Note also: T0279's "Chapter on the Ten Dedications" expounds the ten *stages* of dedication and is a distinct text from this paper's principal locus, the tenth vow of universal transference in T0293; the two are not to be conflated.
+[^4]: The sense of transference as "a re-direction of a fruit-result's orientation, not the transfer of a thing," together with the refutation of the "merit deposit-account / wire-transfer" folk metaphor, is the subject of this volume's opening paper, resting on the *Mahāprajñāpāramitā-śāstra, Chapter on Rejoicing and Transference* (Taishō vol. 25, No. T1509)—"this merit cannot be given to all beings, but its fruit-result can be given … the substance of good dharmas cannot be given to another"—and the *Avataṃsaka-sūtra, Chapter on the Ten Dedications* (Eighty-fascicle Avataṃsaka, fascicle 23; Taishō vol. 10, No. T0279)—"only when beings are taken as the object is it called transference." This paper continues on that basis and does not re-establish the point. Note also: T0279's "Chapter on the Ten Dedications" expounds the ten *stages* of dedication and is a distinct text from this paper's principal locus, the tenth vow of universal transference in T0293; the two are not to be conflated.
 
 [^5]: *Sub-commentary to the Separate-Practice Commentary on the Conduct-and-Vows Chapter of the Avataṃsaka-sūtra*, Chengguan's *Separate-Practice Commentary* with Zongmi's accompanying *Sub-commentary*, "the tenth, universal transference … *hui* means to turn, *xiang* means to orient," Manji Zokuzōkyō vol. 5, X05n0229, p. 0297c11–13. The source writes the graph in its common variant form; the body of this paper standardizes it throughout as 迴向.
 
@@ -154,11 +154,11 @@ A final signpost, left unopened. The tenth vow, once expounded, comes to rest at
 
 ### Primary Buddhist Sources
 
-- *Avataṃsaka-sūtra, Chapter on Entering the Inconceivable Realm of Liberation: The Conduct and Vows of Samantabhadra*, fascicle 40; trans. Prajñā (Tang), Taishō vol. 10, No. 293.
-- *Avataṃsaka-sūtra* (Eighty-fascicle), fascicle 23, *Chapter on the Ten Dedications*; trans. Śikṣānanda (Tang), Taishō vol. 10, No. 279.
-- *Mahāprajñāpāramitā-śāstra, Chapter on Rejoicing and Transference*, by Nāgārjuna; trans. Kumārajīva (Later Qin), Taishō vol. 25, No. 1509.
-- *Verses on the Vows and Conduct of Samantabhadra Bodhisattva*; trans. Amoghavajra (Tang), Taishō vol. 10, No. 297.
-- *Sub-commentary to the Separate-Practice Commentary on the Conduct-and-Vows Chapter of the Avataṃsaka-sūtra*, Chengguan's *Separate-Practice Commentary* with Zongmi's accompanying *Sub-commentary*, Manji Zokuzōkyō vol. 5, No. 229.
+- *Avataṃsaka-sūtra, Chapter on Entering the Inconceivable Realm of Liberation: The Conduct and Vows of Samantabhadra*, fascicle 40; trans. Prajñā (Tang), Taishō vol. 10, No. T0293.
+- *Avataṃsaka-sūtra* (Eighty-fascicle), fascicle 23, *Chapter on the Ten Dedications*; trans. Śikṣānanda (Tang), Taishō vol. 10, No. T0279.
+- *Mahāprajñāpāramitā-śāstra, Chapter on Rejoicing and Transference*, by Nāgārjuna; trans. Kumārajīva (Later Qin), Taishō vol. 25, No. T1509.
+- *Verses on the Vows and Conduct of Samantabhadra Bodhisattva*; trans. Amoghavajra (Tang), Taishō vol. 10, No. T0297.
+- *Sub-commentary to the Separate-Practice Commentary on the Conduct-and-Vows Chapter of the Avataṃsaka-sūtra*, Chengguan's *Separate-Practice Commentary* with Zongmi's accompanying *Sub-commentary*, Manji Zokuzōkyō vol. 5, No. X0229.
 
 ### Modern Scholarship
 

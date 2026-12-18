@@ -157,10 +157,10 @@ The three mirrors set side by side make the particularity of the six-faculty rep
 
 | Short title | Full title | Reference | Translator / Compiler | Use |
 |-------------|-----------|-----------|------------------------|-----|
-| Samantabhadra Contemplation Sūtra | Sūtra on the Contemplation of the Practice of Samantabhadra | Taishō vol. 9, No. 277 | trans. attrib. Dharmamitra (Tanwumiduo), Liu Song (the XML byline reads 宋元嘉年曇無蜜多於楊州譯; the translator and place of composition remain debated in scholarship, and the work is cited here according to that byline) | primary source · the full six-faculty repentance passage |
-| Vimalakīrti Sūtra | Vimalakīrti-nirdeśa | Taishō vol. 14, No. 475 | trans. Kumārajīva, Yao Qin | transgression has no own-being · single-line cross-reference |
-| Commentary on the Vimalakīrti | Commentary on the Vimalakīrti-nirdeśa | Taishō vol. 38, No. 1775 | comp. Sengzhao et al., Later Qin | fixing the mark of transgression makes transgression increase (summary) · cross-reference |
-| Heart Sūtra | Heart of the Prajñāpāramitā Sūtra | Taishō vol. 8, No. 251 | trans. Xuanzang, Tang | all dharmas marked with emptiness · signpost (later paper) |
+| Samantabhadra Contemplation Sūtra | Sūtra on the Contemplation of the Practice of Samantabhadra | Taishō vol. 9, No. T0277 | trans. attrib. Dharmamitra (Tanwumiduo), Liu Song (the XML byline reads 宋元嘉年曇無蜜多於楊州譯; the translator and place of composition remain debated in scholarship, and the work is cited here according to that byline) | primary source · the full six-faculty repentance passage |
+| Vimalakīrti Sūtra | Vimalakīrti-nirdeśa | Taishō vol. 14, No. T0475 | trans. Kumārajīva, Yao Qin | transgression has no own-being · single-line cross-reference |
+| Commentary on the Vimalakīrti | Commentary on the Vimalakīrti-nirdeśa | Taishō vol. 38, No. T1775 | comp. Sengzhao et al., Later Qin | fixing the mark of transgression makes transgression increase (summary) · cross-reference |
+| Heart Sūtra | Heart of the Prajñāpāramitā Sūtra | Taishō vol. 8, No. T0251 | trans. Xuanzang, Tang | all dharmas marked with emptiness · signpost (later paper) |
 
 ## Series Cross-References
 
@@ -175,5 +175,5 @@ The three mirrors set side by side make the particularity of the six-faculty rep
 *Paper:* KSAMA-P17 · *The Repentance of the Six Sense Faculties, Faculty by Faculty* · **KṢAMĀ · Part VII · #3 · the six-faculty repentance · faculty by faculty · six sense-gates and a single sun of wisdom**
 *Author:* 釋慧鏡 (Shi Huijing) · *Project:* Waken · *Series:* The Six Practice Gates (六行門) · KṢAMĀ · Part VII · #3
 *License:* CC BY-NC-SA 4.0
-*CBETA collation:* Citations from the *Sūtra on the Contemplation of the Practice of Samantabhadra* (No. 277), with cross-references to the *Vimalakīrti-nirdeśa* (No. 475), its *Commentary* (No. 1775), and the *Heart Sūtra* (No. 251), verified against the CBETA Electronic Tripiṭaka edition.
+*CBETA collation:* Citations from the *Sūtra on the Contemplation of the Practice of Samantabhadra* (No. T0277), with cross-references to the *Vimalakīrti-nirdeśa* (No. T0475), its *Commentary* (No. T1775), and the *Heart Sūtra* (No. T0251), verified against the CBETA Electronic Tripiṭaka edition.
 *Repository:* https://github.com/pointing-at-the-moon/six-practice-gates

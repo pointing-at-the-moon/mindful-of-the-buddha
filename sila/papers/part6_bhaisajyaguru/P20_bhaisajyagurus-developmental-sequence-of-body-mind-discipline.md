@@ -235,7 +235,7 @@ From here, a look ahead. What this paper has treated is the **precondition** of 
 
 [^3]: The corresponding passages of the eighth vow across the three recensions show no collation variants; their differences are purely matters of translator diction (Dharmagupta's "transforming the woman's body into the marks of a man" → Xuanzang's "transformation from female to male" → Yijing's "transformed into a man," with the added "with utmost sincerity invoke it" and "in this very body"), not variant readings within a single manuscript.
 
-[^4]: Lingyao's *Direct Explanation of the Bhaiṣajyaguru Sūtra*, composed by the Tiantai bhikṣu Lingyao (Qing), *Xuzangjing* vol. 21, No. 0381. The two tiers of depth are at p. 0611a20–23; the debate on the vow-order at p. 0610c23–24, and "a vow that does not rest on the truths is called a deranged vow" earlier on the same fascicle, p. 0610c.
+[^4]: Lingyao's *Direct Explanation of the Bhaiṣajyaguru Sūtra*, composed by the Tiantai bhikṣu Lingyao (Qing), *Xuzangjing* vol. 21, No. X0381. The two tiers of depth are at p. 0611a20–23; the debate on the vow-order at p. 0610c23–24, and "a vow that does not rest on the truths is called a deranged vow" earlier on the same fascicle, p. 0610c.
 
 [^5]: The two Dunhuang *Commentaries on the Bhaiṣajyaguru Sūtra* (T2766, T2767), both Dunhuang manuscripts and unattributed, collected in T85, belong to a recension prior to Xuanzang's translation (and so have no three-encompassing precepts and no sequence-language; their plainness is itself collateral evidence for the history of the recensions). T2767 reads the eighth vow as "transforming indeterminate karma into determinate-for-the-good karma" and connects it to rebirth; T2766 does not gloss the transformation-of-the-female passage at all.
 
@@ -255,17 +255,17 @@ From here, a look ahead. What this paper has treated is the **precondition** of 
 
 ### Primary Sources
 
-- Dharmagupta, trans. *Bhaiṣajyaguru-pūrvapraṇidhāna Sūtra*. T14, no. 449.
-- Xuanzang, trans. *Bhaiṣajyaguru-vaiḍūryaprabhā Sūtra*. T14, no. 450.
-- Yijing, trans. *Sūtra of the Seven Bhaiṣajyaguru Buddhas*. T14, no. 451.
-- Taehyŏn. *Commentarial Traces on the Original-Vow Bhaiṣajyaguru Sūtra*. T38, no. 1770.
-- Lingyao. *Direct Explanation of the Bhaiṣajyaguru Sūtra*. X21, no. 381 (Xuzangjing).
-- Anon. *Commentary on the Bhaiṣajyaguru Sūtra*. T85, no. 2766; T85, no. 2767 (Dunhuang mss).
-- Gautama Saṅghadeva, trans. *Madhyama-āgama, Sūtra on "What Is the Point" (Kimatthiya, MĀ 42)*. T01, no. 26, fasc. 10.
+- Dharmagupta, trans. *Bhaiṣajyaguru-pūrvapraṇidhāna Sūtra*. T14, no. T0449.
+- Xuanzang, trans. *Bhaiṣajyaguru-vaiḍūryaprabhā Sūtra*. T14, no. T0450.
+- Yijing, trans. *Sūtra of the Seven Bhaiṣajyaguru Buddhas*. T14, no. T0451.
+- Taehyŏn. *Commentarial Traces on the Original-Vow Bhaiṣajyaguru Sūtra*. T38, no. T1770.
+- Lingyao. *Direct Explanation of the Bhaiṣajyaguru Sūtra*. X21, no. X0381 (Xuzangjing).
+- Anon. *Commentary on the Bhaiṣajyaguru Sūtra*. T85, no. T2766; T85, no. T2767 (Dunhuang mss).
+- Gautama Saṅghadeva, trans. *Madhyama-āgama, Sūtra on "What Is the Point" (Kimatthiya, MĀ 42)*. T01, no. T0026, fasc. 10.
 - *Aṅguttara-nikāya* 11.1, *Kimatthiyasutta*.
-- Kumārajīva, trans. *Saddharmapuṇḍarīka Sūtra*. T09, no. 262.
-- Kumārajīva, trans. *Vimalakīrti-nirdeśa Sūtra*. T14, no. 475.
-- Saṅghavarman (attrib.), trans. *Larger Sukhāvatīvyūha Sūtra*. T12, no. 360.
+- Kumārajīva, trans. *Saddharmapuṇḍarīka Sūtra*. T09, no. T0262.
+- Kumārajīva, trans. *Vimalakīrti-nirdeśa Sūtra*. T14, no. T0475.
+- Saṅghavarman (attrib.), trans. *Larger Sukhāvatīvyūha Sūtra*. T12, no. T0360.
 
 All scriptural citations above have been collated against the CBETA Electronic Tripiṭaka.
 

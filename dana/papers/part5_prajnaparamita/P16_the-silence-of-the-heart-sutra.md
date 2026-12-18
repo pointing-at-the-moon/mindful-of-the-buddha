@@ -374,17 +374,17 @@ P17's question is: the Great Prajñāpāramitā (T0220), in six hundred volumes,
 
 ### I. Buddhist Primary Sources
 
-1. 《般若波羅蜜多心經》，唐玄奘譯，《大正藏》第8冊，No. 0251.
-2. 《摩訶般若波羅蜜大明呪經》，後秦鳩摩羅什譯，《大正藏》第8冊，No. 0250.
-3. 《普遍智藏般若波羅蜜多心經》， retranslated by Fayue 法月 in the Tang, *Taishō* vol. 8, No. 0252.
-4. 《般若波羅蜜多心經幽贊》，窺基造，《大正藏》第33冊，No. 1710.
-5. 《大智度論》，龍樹菩薩造，鳩摩羅什譯，《大正藏》第25冊，No. 1509.
-6. 《六度集經》，康僧會譯，《大正藏》第3冊，No. 0152.
-7. 《長阿含經》，佛陀摵多等譯，《大正藏》第1冊，No. 0001.
-8. 《中阿含經》，僧伽提婆譯，《大正藏》第1冊，No. 0026.
-9. 《別譯雜阿含經》，失譯，《大正藏》第2冊，No. 0100.
-10. 《般若波羅蜜多心經略疏》，法藏造，《大正藏》第 33 冊，No. 1712.
-11. 《大般若波羅蜜多經》，唐玄奘譯，《大正藏》第5-9冊，No. 0220.
+1. 《般若波羅蜜多心經》，唐玄奘譯，《大正藏》第8冊，No. T0251.
+2. 《摩訶般若波羅蜜大明呪經》，後秦鳩摩羅什譯，《大正藏》第8冊，No. T0250.
+3. 《普遍智藏般若波羅蜜多心經》， retranslated by Fayue 法月 in the Tang, *Taishō* vol. 8, No. T0252.
+4. 《般若波羅蜜多心經幽贊》，窺基造，《大正藏》第33冊，No. T1710.
+5. 《大智度論》，龍樹菩薩造，鳩摩羅什譯，《大正藏》第25冊，No. T1509.
+6. 《六度集經》，康僧會譯，《大正藏》第3冊，No. T0152.
+7. 《長阿含經》，佛陀摵多等譯，《大正藏》第1冊，No. T0001.
+8. 《中阿含經》，僧伽提婆譯，《大正藏》第1冊，No. T0026.
+9. 《別譯雜阿含經》，失譯，《大正藏》第2冊，No. T0100.
+10. 《般若波羅蜜多心經略疏》，法藏造，《大正藏》第 33 冊，No. T1712.
+11. 《大般若波羅蜜多經》，唐玄奘譯，《大正藏》第5-9冊，No. T0220.
 
 ### II. Modern Scholarship
 
@@ -396,17 +396,17 @@ P17's question is: the Great Prajñāpāramitā (T0220), in six hundred volumes,
 
 | Short | Full Name | Taishō | Author/Translator | Use |
 |-------|-----------|---------|-------------------|-----|
-| T0251 | Prajñāpāramitā Hṛdaya Sūtra | T08, No. 0251 | Xuanzang trans. | **P16 primary text** |
-| T0250 | Mahāprajñāpāramitā Mahā-māṇḍa Sūtra | T08, No. 0250 | Kumārajīva trans. | Translation comparison |
-| T0252 | Pǔbiànzhìzàng Heart Sūtra | T08, No. 0252 | Fayue, retranslator | Translation comparison |
-| T33n1710 | Xinjing Youzan | T33, No. 1710 | Kuiji | **Comprehensive expression / ten autonomies** |
-| T1509 | Mahāprajñāpāramitā-śāstra | T25, No. 1509 | Nāgārjuna / Kumārajīva | **Merit group / wisdom group / king-and-retinue** |
-| T0152 | Chiliastikon (六度集經) | T03, No. 0152 | Kang Senghui | **Giving first among six pāramitās** |
-| T0001 | Dīrgha-āgama | T01, No. 0001 | Buddhayaśas and Zhu Fonian, trans. | **Seven sacred riches** |
-| T0026 | Madhya-āgama | T01, No. 0026 | Saṃghadeva trans. | **Seven sacred riches** |
-| T0100 | Saṃyukta-āgama (別譯) | T02, No. 0100 | Anonymous | **Five perfections** |
-| T1712 | *Brief Commentary on the Heart Sūtra* | T33, No. 1712 | Fazang | **Adaptation to context** |
-| T0220 | Mahāprajñāpāramitā-sūtra | T05–07, No. 0220 | Xuanzang trans. | **Giving→concentration→wisdom chain** |
+| T0251 | Prajñāpāramitā Hṛdaya Sūtra | T08, No. T0251 | Xuanzang trans. | **P16 primary text** |
+| T0250 | Mahāprajñāpāramitā Mahā-māṇḍa Sūtra | T08, No. T0250 | Kumārajīva trans. | Translation comparison |
+| T0252 | Pǔbiànzhìzàng Heart Sūtra | T08, No. T0252 | Fayue, retranslator | Translation comparison |
+| T33n1710 | Xinjing Youzan | T33, No. T1710 | Kuiji | **Comprehensive expression / ten autonomies** |
+| T1509 | Mahāprajñāpāramitā-śāstra | T25, No. T1509 | Nāgārjuna / Kumārajīva | **Merit group / wisdom group / king-and-retinue** |
+| T0152 | Chiliastikon (六度集經) | T03, No. T0152 | Kang Senghui | **Giving first among six pāramitās** |
+| T0001 | Dīrgha-āgama | T01, No. T0001 | Buddhayaśas and Zhu Fonian, trans. | **Seven sacred riches** |
+| T0026 | Madhya-āgama | T01, No. T0026 | Saṃghadeva trans. | **Seven sacred riches** |
+| T0100 | Saṃyukta-āgama (別譯) | T02, No. T0100 | Anonymous | **Five perfections** |
+| T1712 | *Brief Commentary on the Heart Sūtra* | T33, No. T1712 | Fazang | **Adaptation to context** |
+| T0220 | Mahāprajñāpāramitā-sūtra | T05–07, No. T0220 | Xuanzang trans. | **Giving→concentration→wisdom chain** |
 
 ## Cross-Reference Index
 

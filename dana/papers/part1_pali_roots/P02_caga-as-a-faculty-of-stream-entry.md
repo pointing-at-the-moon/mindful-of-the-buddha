@@ -367,13 +367,13 @@ The more immediate extension is the next chapter (P03, *Cāga as an Object of Re
 [^6]: SN 55.21 *Paṭhamamahānāmasutta*, *Saṃyutta Nikāya*. PTS edition v.369.
 [^7]: AN 6.25 *Anussatiṭṭhānasutta*, *Aṅguttara Nikāya*. PTS edition iii.312.
 [^8]: AN 11.11 *Paṭhamamahānāmasutta*, *Aṅguttara Nikāya*. PTS edition v.328.
-[^9]: *Saṃyuktāgama* (《雜阿含經》), fascicle 33, sūtra 935, translated by Guṇabhadra (Liu Song), Taishō Tripiṭaka vol. 2, no. 0099. This sūtra is the Chinese canon's definitive ruling on the four limbs of stream-entry, with the Buddha adjudicating that "the four qualities constituting stream-entry are: unshakable faith in the Buddha, in the Dhamma, in the Saṅgha, and accomplishment in noble ethical conduct."
+[^9]: *Saṃyuktāgama* (《雜阿含經》), fascicle 33, sūtra 935, translated by Guṇabhadra (Liu Song), Taishō Tripiṭaka vol. 2, no. T0099. This sūtra is the Chinese canon's definitive ruling on the four limbs of stream-entry, with the Buddha adjudicating that "the four qualities constituting stream-entry are: unshakable faith in the Buddha, in the Dhamma, in the Saṅgha, and accomplishment in noble ethical conduct."
 [^10]: *Saṃyuktāgama* (《雜阿含經》), fascicle 33, sūtra 930. Parallel to SN 55.21. The five-virtue list in Chinese reads "perfumed by ethical conduct, *giving*, learning, wisdom," replacing the Pāli *cāga* with 施.
 [^11]: *Saṃyuktāgama* (《雜阿含經》), fascicle 33, sūtra 931. Parallel to AN 11.11. The fifth recollection's object is replaced from the Pāli *cāga* with "the matter of giving" (施事), though the internal phrase "delighting in the dhamma of letting-go" (樂行捨法) is preserved as sub-register.
 [^12]: *Saṃyuktāgama* (《雜阿含經》), fascicle 33, sūtra 932. The five-virtue foundation reads "taking right faith as foremost, not wrong faith; rooted in the accomplishment of ethical conduct, of learning, *of giving*, and of wisdom."
 [^13]: *Saṃyuktāgama* (《雜阿含經》), fascicle 33, sūtra 927. This sūtra preserves "accomplishment in letting-go" (捨具足) at the classification level of lay five-accomplishments, but the five internal marker-words have been rendered as "liberated giving, diligent giving, constant giving, delight in relinquishing wealth, equal giving" — a four-fold structure (*yācayogo* has no visible counterpart).
 [^14]: Buddhaghosa, *Visuddhimagga* VII.5 *Cāgānussati-niddesa*. PTS edition pp. 223–224. This paper, following P01's paraphrase-only discipline, does not directly quote the GRETIL edition of the *Visuddhimagga* in order to avoid the share-alike conflict between its CC-BY-SA license and this volume's CC-BY-NC-SA license. Buddhaghosa's identification of Mahānāma as a *sotāpanna*, the five-feature description of *cāgānussati* cultivation effects, and the judgment that *cāga* as meditation subject reaches only access concentration are all paraphrased from the text.
-[^15]: *Yogācārabhūmi-śāstra*, Śrāvakabhūmi / Bodhisattvabhūmi relevant sections, spoken by Maitreya, translated by Xuanzang (Tang), Taishō Tripiṭaka vol. 30, no. 1579. Forward reference for P11 and P14.
+[^15]: *Yogācārabhūmi-śāstra*, Śrāvakabhūmi / Bodhisattvabhūmi relevant sections, spoken by Maitreya, translated by Xuanzang (Tang), Taishō Tripiṭaka vol. 30, no. T1579. Forward reference for P11 and P14.
 [^16]: AN 8.36 *Puññakiriyavatthusutta*, *Aṅguttara Nikāya*. PTS edition iv.241.
 
 ---
@@ -390,8 +390,8 @@ The more immediate extension is the next chapter (P03, *Cāga as an Object of Re
 
 #### Chinese Canonical Translations
 
-- *Saṃyuktāgama* （《雜阿含經》）. Translated by Guṇabhadra, Liu Song. Taishō Tripiṭaka vol. 2, no. 0099.
-- *Yogācārabhūmi-śāstra* （《瑜伽師地論》）. Spoken by Maitreya, translated by Xuanzang, Tang. Taishō Tripiṭaka vol. 30, no. 1579.
+- *Saṃyuktāgama* （《雜阿含經》）. Translated by Guṇabhadra, Liu Song. Taishō Tripiṭaka vol. 2, no. T0099.
+- *Yogācārabhūmi-śāstra* （《瑜伽師地論》）. Spoken by Maitreya, translated by Xuanzang, Tang. Taishō Tripiṭaka vol. 30, no. T1579.
 
 ### II. Modern Scholarship
 
@@ -410,8 +410,8 @@ The more immediate extension is the next chapter (P03, *Cāga as an Object of Re
 | SN | *Saṃyutta Nikāya* | PTS edition | — |
 | AN | *Aṅguttara Nikāya* | PTS edition | — |
 | Vism | *Visuddhimagga* | PTS edition | Buddhaghosa |
-| Zá Āhán | *Saṃyuktāgama* | T 02 No. 0099 | Guṇabhadra (Liu Song) |
-| YBh | *Yogācārabhūmi-śāstra* | T 30 No. 1579 | Maitreya / Xuanzang (Tang) |
+| Zá Āhán | *Saṃyuktāgama* | T 02 No. T0099 | Guṇabhadra (Liu Song) |
+| YBh | *Yogācārabhūmi-śāstra* | T 30 No. T1579 | Maitreya / Xuanzang (Tang) |
 
 ---
 

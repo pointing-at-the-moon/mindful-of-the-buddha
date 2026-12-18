@@ -288,7 +288,7 @@ One final cross-volume forward pointer, an anchor for what follows, must be set 
 
 [^16]: *Yongming Yanshou*, *Wanshan tonggui ji*, T2017 p.0962a22–a27; *Yongming* here cites the *Mahāprajñāpāramitā-sūtra* (*Da pin*); CBETA XML verified.
 
-[^17]: *Shandao*, *Guan jing shu*, fascicle four (T37 No. 1753, 0271a02–05); CBETA XML T1753 lines 2418–2426 verified.
+[^17]: *Shandao*, *Guan jing shu*, fascicle four (T37 No. T1753, 0271a02–05); CBETA XML T1753 lines 2418–2426 verified.
 
 [^18]: *Shandao*'s three-mind architecture is set out in detail in the *Commentary on the Sūtra on Visualizing Amitābha* (*Guan jing shu*), fascicle four, "Section on Scattered Goodness," T1753. Its isomorphism with *Zhixu*'s three-axis *xin-yuan-xing* is a standard observation in modern Pure Land studies; see *Mochizuki Shinkō*, *History of Chinese Pure Land Doctrine*, ch. 12.
 

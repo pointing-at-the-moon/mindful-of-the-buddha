@@ -407,14 +407,14 @@ This paper's footnotes are collected at the end (per PAPER_STYLE §3.4). Inline 
 
 ### Primary Buddhist Sources
 
-1. *Saddharma puṇḍarīka Sūtra* (妙法蓮華經) (T0262), Kumārajīva translation, Taishō vol. 9, No. 0262.
-2. *Zhengfa Hua Jing* (正法華經) (T0263), Dharmarakṣa translation, Taishō vol. 9, No. 0263.
-3. *Tianpin Miaofa Lianhua Sūtra* (添品妙法蓮華經) (T0264), Jñānagupta + Dharmagupta translation, Taishō vol. 9, No. 0264.
-4. *Fahua Wenju* (法華文句) (T1718), Zhiyi, Taishō vol. 34, No. 1718.
-5. *Fahua Wenju Ji* (法華文句記) (T1719), Zhanran, Taishō vol. 34, No. 1719.
-6. *Fahua Yishu* (法華義疏) (T1721), Jizang, Taishō vol. 34, No. 1721.
-7. *Mahāprajñāpāramitāupadeśa* (大智度論) (T1509), Nāgārjuna composed, Kumārajīva translation, Taishō vol. 25, No. 1509.
-8. *Buddhāvataṃsaka-nāma-mahāvaipulya-sūtra* (大方廣佛華嚴經) (T0293), Prajñā translation, Taishō vol. 10, No. 0293.
+1. *Saddharma puṇḍarīka Sūtra* (妙法蓮華經) (T0262), Kumārajīva translation, Taishō vol. 9, No. T0262.
+2. *Zhengfa Hua Jing* (正法華經) (T0263), Dharmarakṣa translation, Taishō vol. 9, No. T0263.
+3. *Tianpin Miaofa Lianhua Sūtra* (添品妙法蓮華經) (T0264), Jñānagupta + Dharmagupta translation, Taishō vol. 9, No. T0264.
+4. *Fahua Wenju* (法華文句) (T1718), Zhiyi, Taishō vol. 34, No. T1718.
+5. *Fahua Wenju Ji* (法華文句記) (T1719), Zhanran, Taishō vol. 34, No. T1719.
+6. *Fahua Yishu* (法華義疏) (T1721), Jizang, Taishō vol. 34, No. T1721.
+7. *Mahāprajñāpāramitāupadeśa* (大智度論) (T1509), Nāgārjuna composed, Kumārajīva translation, Taishō vol. 25, No. T1509.
+8. *Buddhāvataṃsaka-nāma-mahāvaipulya-sūtra* (大方廣佛華嚴經) (T0293), Prajñā translation, Taishō vol. 10, No. T0293.
 
 ### Modern Scholarship
 

@@ -418,14 +418,14 @@ Nine words open nine small doors; the six recollections open six larger doors; t
 
 **Chinese Canon (Taishō Tripiṭaka) 漢譯原典**
 
-- *Saṃyukta Āgama* (《雜阿含經》). Taishō T02 No. 99. Translated by Guṇabhadra (Liu-Song dynasty). Principal references: fascicle 33, sūtras 930, 931, 932, 933.
-- *Ekottara Āgama* (《增壹阿含經》). Taishō T02 No. 125. Translated by Gautama Saṅghadeva (Eastern Jin dynasty). Principal reference: fascicle 2, "Wider Exposition" chapter 3 (the ten-recollection set).
-- *Mahāprajñāpāramitā-śāstra* (《大智度論》). Taishō T25 No. 1509. Attributed to Nāgārjuna (traditional attribution); translated by Kumārajīva (Later Qin dynasty). Principal references: fascicles 21, 22, "Exposition of the Eight Recollections, §36."
+- *Saṃyukta Āgama* (《雜阿含經》). Taishō T02 No. T0099. Translated by Guṇabhadra (Liu-Song dynasty). Principal references: fascicle 33, sūtras 930, 931, 932, 933.
+- *Ekottara Āgama* (《增壹阿含經》). Taishō T02 No. T0125. Translated by Gautama Saṅghadeva (Eastern Jin dynasty). Principal reference: fascicle 2, "Wider Exposition" chapter 3 (the ten-recollection set).
+- *Mahāprajñāpāramitā-śāstra* (《大智度論》). Taishō T25 No. T1509. Attributed to Nāgārjuna (traditional attribution); translated by Kumārajīva (Later Qin dynasty). Principal references: fascicles 21, 22, "Exposition of the Eight Recollections, §36."
 
 ### II. Patriarchal Commentaries
 
 - Buddhaghosa. *Visuddhimagga* VII (*Cha-anussati-niddesa*). PTS pp. 197–228. Six *anussati* commentarial exposition — primary source for each recollection's psychological dynamics.
-- *Mahāprajñāpāramitā-śāstra* (《大智度論》), scrolls 21–22. Nāgārjuna (attrib.), Kumārajīva trans. T25 No. 1509. Eight recollections exposition — bridges Pāli six-recollections with Mahāyāna framework.
+- *Mahāprajñāpāramitā-śāstra* (《大智度論》), scrolls 21–22. Nāgārjuna (attrib.), Kumārajīva trans. T25 No. T1509. Eight recollections exposition — bridges Pāli six-recollections with Mahāyāna framework.
 
 ### III. Modern Scholarship
 
@@ -460,19 +460,19 @@ Nine words open nine small doors; the six recollections open six larger doors; t
 | SN 55.22 | *Dutiyamahānāmasutta* (With Mahānāma II) | PTS SN v 371 | (Canonical) |
 | DN 13 | *Tevijjasutta* (The Three Knowledges) | PTS DN i 235 | (Canonical) |
 | MN 99 | *Subhasutta* (To Subha) | PTS MN ii 196 | (Canonical) |
-| Saṃyukta Āgama 930 | 《雜阿含經》卷三十三第 930 經 | Taishō T02 No. 99 | Guṇabhadra |
-| Saṃyukta Āgama 931 | 《雜阿含經》卷三十三第 931 經 | Taishō T02 No. 99 | Guṇabhadra |
-| Saṃyukta Āgama 932 | 《雜阿含經》卷三十三第 932 經 | Taishō T02 No. 99 | Guṇabhadra |
-| Saṃyukta Āgama 933 | 《雜阿含經》卷三十三第 933 經 | Taishō T02 No. 99 | Guṇabhadra |
-| Ekottara Āgama "Wider Exposition" | 《增壹阿含經》卷二〈廣演品〉第三 | Taishō T02 No. 125 | Saṅghadeva |
+| Saṃyukta Āgama 930 | 《雜阿含經》卷三十三第 930 經 | Taishō T02 No. T0099 | Guṇabhadra |
+| Saṃyukta Āgama 931 | 《雜阿含經》卷三十三第 931 經 | Taishō T02 No. T0099 | Guṇabhadra |
+| Saṃyukta Āgama 932 | 《雜阿含經》卷三十三第 932 經 | Taishō T02 No. T0099 | Guṇabhadra |
+| Saṃyukta Āgama 933 | 《雜阿含經》卷三十三第 933 經 | Taishō T02 No. T0099 | Guṇabhadra |
+| Ekottara Āgama "Wider Exposition" | 《增壹阿含經》卷二〈廣演品〉第三 | Taishō T02 No. T0125 | Saṅghadeva |
 | *Visuddhimagga* VII §II | *Dhammānussati-kathā* (Recollection of the Dhamma) | PTS *Vism* 213–218 | Buddhaghosa |
 | *Visuddhimagga* VII §III | *Saṅghānussati-kathā* (Recollection of the Saṅgha) | PTS *Vism* 218–221 | Buddhaghosa |
 | *Visuddhimagga* VII §IV | *Sīlānussati-kathā* (Recollection of Virtue) | PTS *Vism* 221–222 | Buddhaghosa |
 | *Visuddhimagga* VII §V | *Cāgānussati-kathā* (Recollection of Generosity) | PTS *Vism* 223–224 | Buddhaghosa |
 | *Visuddhimagga* VII §VI | *Devatānussati-kathā* (Recollection of the Deities) | PTS *Vism* 225–227 | Buddhaghosa |
 | *Visuddhimagga* VII §VII | *Cha-anussati-niddesa-samāpana* (Conclusion) | PTS *Vism* 227–228 | Buddhaghosa |
-| *Mahāprajñāpāramitā-śāstra* 21 | "Exposition of the Eight Releases, Nine Recognitions, Eight Recollections, §34–36 (1st)" | Taishō T25 No. 1509 | Nāgārjuna (attr.) / Kumārajīva |
-| *Mahāprajñāpāramitā-śāstra* 22 | "Exposition of the Eight Recollections, §36, continued" | Taishō T25 No. 1509 | Nāgārjuna (attr.) / Kumārajīva |
+| *Mahāprajñāpāramitā-śāstra* 21 | "Exposition of the Eight Releases, Nine Recognitions, Eight Recollections, §34–36 (1st)" | Taishō T25 No. T1509 | Nāgārjuna (attr.) / Kumārajīva |
+| *Mahāprajñāpāramitā-śāstra* 22 | "Exposition of the Eight Recollections, §36, continued" | Taishō T25 No. T1509 | Nāgārjuna (attr.) / Kumārajīva |
 
 
 ---

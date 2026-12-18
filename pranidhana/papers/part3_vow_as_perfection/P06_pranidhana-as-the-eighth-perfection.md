@@ -185,21 +185,21 @@ This section marks four readings into which it is easy to slip (❌ for distorti
 
 [^p05]: See the previous paper in this series, *The Directed and the Undirected: Paṇidhi in the Nikāyas* (Part II · P05). That paper argued that vow is the mind's inclining-and-resolving, whose object can climb rung by rung from the wish for a good rebirth up to the orientation toward nirvāṇa, and that the "undirected" (*appaṇihita* / *apraṇihita*) among the three doors of liberation is the no-seeking pole of that spectrum—opposite in tendency to the vow (*praṇidhāna*) treated here, though sharing a Sanskrit root, and to be told apart and not conflated.
 
-[^1]: *Yogācārabhūmi*, fascicle 49, spoken by Maitreya, translated by Xuanzang (Tang), Taishō vol. 30, No. 1579, p. 566a.
+[^1]: *Yogācārabhūmi*, fascicle 49, spoken by Maitreya, translated by Xuanzang (Tang), Taishō vol. 30, No. T1579, p. 566a.
 
-[^2]: *Yogācārabhūmi*, fascicle 49, Taishō vol. 30, No. 1579, p. 565c. "The knowledge that lies further and further ahead" denotes knowledge that mounts higher rung after rung; "longing" is wishing for, leaning toward.
+[^2]: *Yogācārabhūmi*, fascicle 49, Taishō vol. 30, No. T1579, p. 565c. "The knowledge that lies further and further ahead" denotes knowledge that mounts higher rung after rung; "longing" is wishing for, leaning toward.
 
-[^3]: *Yogācārabhūmi*, fascicle 78, Taishō vol. 30, No. 1579, p. 731a. This passage states the auxiliary relation of the perfection of vow to the perfection of vigor.
+[^3]: *Yogācārabhūmi*, fascicle 78, Taishō vol. 30, No. T1579, p. 731a. This passage states the auxiliary relation of the perfection of vow to the perfection of vigor.
 
-[^4]: *Avataṃsaka-sūtra* (eighty-fascicle), fascicle 38, chapter on the Ten Grounds, the eighth Immovable Ground, translated by Śikṣānanda (Tang), Taishō vol. 10, No. 279, p. 201a. "Predominant" denotes preeminence, special manifestness, not exclusive solitary practice; the latter clause, "it is not that the remaining perfections are not practiced, but that they are practiced according to capacity and measure," is a guarding clause and must be read together with the first.
+[^4]: *Avataṃsaka-sūtra* (eighty-fascicle), fascicle 38, chapter on the Ten Grounds, the eighth Immovable Ground, translated by Śikṣānanda (Tang), Taishō vol. 10, No. T0279, p. 201a. "Predominant" denotes preeminence, special manifestness, not exclusive solitary practice; the latter clause, "it is not that the remaining perfections are not practiced, but that they are practiced according to capacity and measure," is a guarding clause and must be read together with the first.
 
-[^5]: *Avataṃsaka-sūtra* (eighty-fascicle), fascicle 38, chapter on the Ten Grounds, the eighth Immovable Ground, Taishō vol. 10, No. 279, p. 199b. This is the passage in which the buddhas, by the power of his original vow, rouse the eighth-ground bodhisattva who has entered effortlessness and a quietude close to nirvāṇa.
+[^5]: *Avataṃsaka-sūtra* (eighty-fascicle), fascicle 38, chapter on the Ten Grounds, the eighth Immovable Ground, Taishō vol. 10, No. T0279, p. 199b. This is the passage in which the buddhas, by the power of his original vow, rouse the eighth-ground bodhisattva who has entered effortlessness and a quietude close to nirvāṇa.
 
-[^6]: *Cheng weishi lun*, fascicle 9, composed by Dharmapāla and others, translated by Xuanzang (Tang), Taishō vol. 31, No. 1585, p. 51b.
+[^6]: *Cheng weishi lun*, fascicle 9, composed by Dharmapāla and others, translated by Xuanzang (Tang), Taishō vol. 31, No. T1585, p. 51b.
 
-[^7]: *Cheng weishi lun*, fascicle 9, Taishō vol. 31, No. 1585, pp. 51b–c. The "seven excellences" are the seven conditions of embrace by which the Yogācāra masters establish a perfection; the closing phrase "does not cross to the far shore" is the native-gloss warrant for the paper's claim that "*pāramitā* = crossing to the far shore."
+[^7]: *Cheng weishi lun*, fascicle 9, Taishō vol. 31, No. T1585, pp. 51b–c. The "seven excellences" are the seven conditions of embrace by which the Yogācāra masters establish a perfection; the closing phrase "does not cross to the far shore" is the native-gloss warrant for the paper's claim that "*pāramitā* = crossing to the far shore."
 
-[^8]: *Mahāyāna-saṃgraha*, fascicle 3 (the final fascicle, 卷下), composed by Asaṅga, translated by Xuanzang (Tang), Taishō vol. 31, No. 1594, p. 146a. "To draw in… the excellent conditions to come" states the office of vow in drawing forward the supporting conditions of future practice.
+[^8]: *Mahāyāna-saṃgraha*, fascicle 3 (the final fascicle, 卷下), composed by Asaṅga, translated by Xuanzang (Tang), Taishō vol. 31, No. T1594, p. 146a. "To draw in… the excellent conditions to come" states the office of vow in drawing forward the supporting conditions of future practice.
 
 ---
 
@@ -207,10 +207,10 @@ This section marks four readings into which it is easy to slip (❌ for distorti
 
 ### I. Primary Buddhist Sources
 
-- *Yogācārabhūmi*, spoken by Maitreya, translated by Xuanzang (Tang), Taishō vol. 30, No. 1579.
-- *Avataṃsaka-sūtra* (eighty-fascicle), translated by Śikṣānanda (Tang), Taishō vol. 10, No. 279.
-- *Cheng weishi lun*, composed by Dharmapāla and others, translated by Xuanzang (Tang), Taishō vol. 31, No. 1585.
-- *Mahāyāna-saṃgraha*, composed by Asaṅga, translated by Xuanzang (Tang), Taishō vol. 31, No. 1594.
+- *Yogācārabhūmi*, spoken by Maitreya, translated by Xuanzang (Tang), Taishō vol. 30, No. T1579.
+- *Avataṃsaka-sūtra* (eighty-fascicle), translated by Śikṣānanda (Tang), Taishō vol. 10, No. T0279.
+- *Cheng weishi lun*, composed by Dharmapāla and others, translated by Xuanzang (Tang), Taishō vol. 31, No. T1585.
+- *Mahāyāna-saṃgraha*, composed by Asaṅga, translated by Xuanzang (Tang), Taishō vol. 31, No. T1594.
 - Pāli parallel (doctrinal contrast only, no text reproduced): the perfection of resolve (*adhiṭṭhāna-pāramī*) among the Theravāda ten perfections (*dasa pāramī*), in the relevant loci of the *Jātaka*, the *Buddhavaṃsa*, and the *Cariyāpiṭaka*, cited at PTS reference-level.
 
 ### II. Modern Scholarship
@@ -224,10 +224,10 @@ This section marks four readings into which it is easy to slip (❌ for distorti
 
 | Short title | Full title | Taishō / PTS no. | Author / Translator |
 |------|------|-----------|----------|
-| Yogācārabhūmi | Yogācārabhūmi | T30 No. 1579 | Maitreya / Xuanzang |
-| Avataṃsaka (80) | Avataṃsaka-sūtra (eighty-fascicle) | T10 No. 279 | Śikṣānanda |
-| Cheng weishi lun | Cheng weishi lun | T31 No. 1585 | Dharmapāla et al. / Xuanzang |
-| Mahāyāna-saṃgraha | Mahāyāna-saṃgraha | T31 No. 1594 | Asaṅga / Xuanzang |
+| Yogācārabhūmi | Yogācārabhūmi | T30 No. T1579 | Maitreya / Xuanzang |
+| Avataṃsaka (80) | Avataṃsaka-sūtra (eighty-fascicle) | T10 No. T0279 | Śikṣānanda |
+| Cheng weishi lun | Cheng weishi lun | T31 No. T1585 | Dharmapāla et al. / Xuanzang |
+| Mahāyāna-saṃgraha | Mahāyāna-saṃgraha | T31 No. T1594 | Asaṅga / Xuanzang |
 | adhiṭṭhāna-pāramī | the perfection of resolve | Jā / Bv / Cp (PTS) | — (Pāli contrast; no text reproduced) |
 
 ---

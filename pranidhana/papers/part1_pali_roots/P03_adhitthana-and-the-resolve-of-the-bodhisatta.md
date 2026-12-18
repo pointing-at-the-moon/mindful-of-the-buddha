@@ -150,15 +150,15 @@ With this, Part I of the volume (the three papers on Pāli roots) comes to a clo
 
 [^2]: At the Āgama layer, the resolve pointing clearly toward buddhahood clusters along the line of "vow" (*paṇidhāna*) rather than the line of "resolve"; its representative is Sumedha's vow before Dīpaṅkara Buddha, treated in the second paper of this volume (P02). The "concentration of desire" (*chanda-samādhi*) among the four bases of spiritual power refers to the stability of meditative absorption, not to the sense of "resolve." The mechanism by which *chanda* (wholesome desire) drives the vow's moment-to-moment continuity is reserved for a later paper in this volume.
 
-[^3]: *Mahāprajñāpāramitā-śāstra*, fascicle 4, exposition section 8. (Attributed to Nāgārjuna; translated by Kumārajīva, Later Qin; Taishō vol. 25, No. 1509.)
+[^3]: *Mahāprajñāpāramitā-śāstra*, fascicle 4, exposition section 8. (Attributed to Nāgārjuna; translated by Kumārajīva, Later Qin; Taishō vol. 25, No. T1509.)
 
 [^4]: *Mahāprajñāpāramitā-śāstra*, fascicle 46. "The resolved vow is called the great adornment"—stating that the resolvedness of the vow is the great armor (adornment) the bodhisattva dons.
 
-[^5]: *Daśabhūmika-vibhāṣā*, fascicle 1. (Attributed to Nāgārjuna; translated by Kumārajīva, Later Qin; Taishō vol. 26, No. 1521.) The "assured company" (*niyata-rāśi*) stands in contrast to the uncertain company and the wrongly-fixed company, and is bound up with *avaivartika* ("non-retrogression").
+[^5]: *Daśabhūmika-vibhāṣā*, fascicle 1. (Attributed to Nāgārjuna; translated by Kumārajīva, Later Qin; Taishō vol. 26, No. T1521.) The "assured company" (*niyata-rāśi*) stands in contrast to the uncertain company and the wrongly-fixed company, and is bound up with *avaivartika* ("non-retrogression").
 
 [^6]: The full typology of "non-retrogression" (non-retreat of station, of practice, and of mindfulness) and its relation to the "patient acceptance of the non-arising of phenomena" belong to a later part of this volume (the dedicated treatment of non-retrogression); here only a signpost is set. The Pure Land "easy path" face of "immediately entering the assured" (as touched in the "Chapter on Easy Practice" of the *Daśabhūmika-vibhāṣā*, where Amitābha's vow leads to immediate entry into the assured) belongs to the volume's later "other-power" section; here the term "assured" is taken only as a witness to "vow → non-retreat," and the easy-practice path of other-power is not unfolded.
 
-[^7]: *Madhyamāgama, Discourse on the Analysis of the Six Elements*, fascicle 42 (corresponding to *Majjhima Nikāya* 140, *Dhātuvibhaṅga-sutta*). (Translated by Gautama Saṅghadeva, Eastern Jin; Taishō vol. 1, No. 26.) Here the *adhiṭṭhāna* of the "four foundations" carries the sense of "foundation / standing-place," distinct from the "resolve" sense of resolve-as-perfection; the discourse itself does not bridge the two senses, and it is cited here only to mark the distinction, not as a warrant for resolve. The definition of Yogācāra "resolved conviction" (*adhimokṣa*) is found in the *Yogācārabhūmi*, fascicle 3 (spoken by Maitreya; translated by Xuanzang, Tang; Taishō vol. 30, No. 1579).
+[^7]: *Madhyamāgama, Discourse on the Analysis of the Six Elements*, fascicle 42 (corresponding to *Majjhima Nikāya* 140, *Dhātuvibhaṅga-sutta*). (Translated by Gautama Saṅghadeva, Eastern Jin; Taishō vol. 1, No. T0026.) Here the *adhiṭṭhāna* of the "four foundations" carries the sense of "foundation / standing-place," distinct from the "resolve" sense of resolve-as-perfection; the discourse itself does not bridge the two senses, and it is cited here only to mark the distinction, not as a warrant for resolve. The definition of Yogācāra "resolved conviction" (*adhimokṣa*) is found in the *Yogācārabhūmi*, fascicle 3 (spoken by Maitreya; translated by Xuanzang, Tang; Taishō vol. 30, No. T1579).
 
 ---
 
@@ -166,10 +166,10 @@ With this, Part I of the volume (the three papers on Pāli roots) comes to a clo
 
 ### I. Primary Buddhist Sources
 
-- *Mahāprajñāpāramitā-śāstra*, attributed to Nāgārjuna, translated by Kumārajīva (Later Qin), Taishō vol. 25, No. 1509.
-- *Daśabhūmika-vibhāṣā*, attributed to Nāgārjuna, translated by Kumārajīva (Later Qin), Taishō vol. 26, No. 1521.
-- *Madhyamāgama, Discourse on the Analysis of the Six Elements*, translated by Gautama Saṅghadeva (Eastern Jin), Taishō vol. 1, No. 26.
-- *Yogācārabhūmi*, spoken by Maitreya, translated by Xuanzang (Tang), Taishō vol. 30, No. 1579.
+- *Mahāprajñāpāramitā-śāstra*, attributed to Nāgārjuna, translated by Kumārajīva (Later Qin), Taishō vol. 25, No. T1509.
+- *Daśabhūmika-vibhāṣā*, attributed to Nāgārjuna, translated by Kumārajīva (Later Qin), Taishō vol. 26, No. T1521.
+- *Madhyamāgama, Discourse on the Analysis of the Six Elements*, translated by Gautama Saṅghadeva (Eastern Jin), Taishō vol. 1, No. T0026.
+- *Yogācārabhūmi*, spoken by Maitreya, translated by Xuanzang (Tang), Taishō vol. 30, No. T1579.
 
 Pāli parallels (PTS reference-level only, not entered in the main text): *Cariyāpiṭaka*; *Buddhavaṃsa* and its commentary (the *adhiṭṭhāna-pāramī*). The modern translation in the Chinese rendering of the Pāli canon (Yuanheng Temple edition), *juéding bōluómì* ("perfection of resolve," N31 / N44), is not entered, per source policy.
 
@@ -185,10 +185,10 @@ Pāli parallels (PTS reference-level only, not entered in the main text): *Cariy
 
 | Short title | Full title | Taishō no. | Author / Translator |
 |------|------|-----------|----------|
-| Mahāprajñāpāramitā-śāstra | Mahāprajñāpāramitā-śāstra | T25 No. 1509 | Nāgārjuna / Kumārajīva |
-| Daśabhūmika-vibhāṣā | Daśabhūmika-vibhāṣā | T26 No. 1521 | Nāgārjuna / Kumārajīva |
-| Madhyamāgama (Six Elements) | Madhyamāgama, Analysis of the Six Elements | T01 No. 26 | Gautama Saṅghadeva |
-| Yogācārabhūmi | Yogācārabhūmi | T30 No. 1579 | Maitreya / Xuanzang |
+| Mahāprajñāpāramitā-śāstra | Mahāprajñāpāramitā-śāstra | T25 No. T1509 | Nāgārjuna / Kumārajīva |
+| Daśabhūmika-vibhāṣā | Daśabhūmika-vibhāṣā | T26 No. T1521 | Nāgārjuna / Kumārajīva |
+| Madhyamāgama (Six Elements) | Madhyamāgama, Analysis of the Six Elements | T01 No. T0026 | Gautama Saṅghadeva |
+| Yogācārabhūmi | Yogācārabhūmi | T30 No. T1579 | Maitreya / Xuanzang |
 
 ---
 

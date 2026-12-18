@@ -331,11 +331,11 @@ If the vinaya's answer to the temporal problem of material giving is the suspens
 
 | Short form | Full name | Taishō / PTS reference | Translator / Author |
 |---|---|---|---|
-| *Ekottarikāgama* | 《增壹阿含經》 | T 02 No. 0125 | Gautama Saṅghadeva (Eastern Jin) |
-| *Wufen lü* | 《彌沙塞部和醯五分律》 | T 22 No. 1421 | Buddhajīva, Zhu Daosheng, et al. (Liu-Song) |
-| *Sifen lü* | 《四分律》 | T 22 No. 1428 | Buddhayaśas, Zhu Fonian, et al. (Later Qin) |
-| *Shisong lü* | 《十誦律》 | T 23 No. 1435 | Puṇyatrāta and Kumārajīva (Later Qin) |
-| *Genben shuoyiqieyoubu lü* | 《根本說一切有部毘奈耶》 | T 23 No. 1442 | Yijing (Tang) |
+| *Ekottarikāgama* | 《增壹阿含經》 | T 02 No. T0125 | Gautama Saṅghadeva (Eastern Jin) |
+| *Wufen lü* | 《彌沙塞部和醯五分律》 | T 22 No. T1421 | Buddhajīva, Zhu Daosheng, et al. (Liu-Song) |
+| *Sifen lü* | 《四分律》 | T 22 No. T1428 | Buddhayaśas, Zhu Fonian, et al. (Later Qin) |
+| *Shisong lü* | 《十誦律》 | T 23 No. T1435 | Puṇyatrāta and Kumārajīva (Later Qin) |
+| *Genben shuoyiqieyoubu lü* | 《根本說一切有部毘奈耶》 | T 23 No. T1442 | Yijing (Tang) |
 
 
 ---

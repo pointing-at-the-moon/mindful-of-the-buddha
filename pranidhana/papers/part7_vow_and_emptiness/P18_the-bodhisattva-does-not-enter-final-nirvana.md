@@ -195,10 +195,10 @@ As for where that road finally leads, and what that perfection is—that is the 
 
 ### Primary Buddhist Sources
 
-- *Mahāprajñāpāramitā-śāstra* (*Treatise on the Great Perfection of Wisdom*), by Nāgārjuna; trans. Kumārajīva (Later Qin), Taishō vol. 25, No. 1509.
-- *Vimalakīrti-nirdeśa-sūtra*, trans. Kumārajīva (Yao Qin), Taishō vol. 14, No. 475.
-- *Cheng weishi lun* (*Demonstration of Consciousness-Only*), by Dharmapāla and others; trans. Xuanzang (Tang), Taishō vol. 31, No. 1585.
-- *Mahāyāna-saṃgraha* (*Compendium of the Great Vehicle*), by Asaṅga; trans. Xuanzang (Tang), Taishō vol. 31, No. 1594.
+- *Mahāprajñāpāramitā-śāstra* (*Treatise on the Great Perfection of Wisdom*), by Nāgārjuna; trans. Kumārajīva (Later Qin), Taishō vol. 25, No. T1509.
+- *Vimalakīrti-nirdeśa-sūtra*, trans. Kumārajīva (Yao Qin), Taishō vol. 14, No. T0475.
+- *Cheng weishi lun* (*Demonstration of Consciousness-Only*), by Dharmapāla and others; trans. Xuanzang (Tang), Taishō vol. 31, No. T1585.
+- *Mahāyāna-saṃgraha* (*Compendium of the Great Vehicle*), by Asaṅga; trans. Xuanzang (Tang), Taishō vol. 31, No. T1594.
 
 ### Modern Scholarship
 

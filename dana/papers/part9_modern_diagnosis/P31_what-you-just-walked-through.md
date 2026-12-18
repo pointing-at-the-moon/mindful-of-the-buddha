@@ -276,39 +276,39 @@ The rest is your hand — and the loosening behind it.
 
 ### I. Primary Buddhist Sources (ordered by T-number)
 
-Buddhayaśas and Zhu Fonian, trans. *Dīrghāgama*. *Taishō Tripiṭaka*, vol. 1, no. 0001. Later Qin, Hongshi 14 (413 CE).
+Buddhayaśas and Zhu Fonian, trans. *Dīrghāgama*. *Taishō Tripiṭaka*, vol. 1, no. T0001. Later Qin, Hongshi 14 (413 CE).
 
-Guṇabhadra, trans. *Saṃyuktāgama*. *Taishō Tripiṭaka*, vol. 2, no. 0099. Liu Song, Yuanjia era (435–443 CE).
+Guṇabhadra, trans. *Saṃyuktāgama*. *Taishō Tripiṭaka*, vol. 2, no. T0099. Liu Song, Yuanjia era (435–443 CE).
 
-Xuanzang, trans. *Mahāprajñāpāramitā Sūtra*. *Taishō Tripiṭaka*, vols. 5–7, no. 0220. Tang, Xianqing 5 to Longshuo 3 (660–663 CE).
+Xuanzang, trans. *Mahāprajñāpāramitā Sūtra*. *Taishō Tripiṭaka*, vols. 5–7, no. T0220. Tang, Xianqing 5 to Longshuo 3 (660–663 CE).
 
-Kumārajīva, trans. *Vajracchedikā Prajñāpāramitā Sūtra*. *Taishō Tripiṭaka*, vol. 8, no. 0235. Later Qin, Hongshi era.
+Kumārajīva, trans. *Vajracchedikā Prajñāpāramitā Sūtra*. *Taishō Tripiṭaka*, vol. 8, no. T0235. Later Qin, Hongshi era.
 
-Kumārajīva, trans. *Saddharmapuṇḍarīka Sūtra*. *Taishō Tripiṭaka*, vol. 9, no. 0262. Later Qin, Hongshi 8 (406 CE).
+Kumārajīva, trans. *Saddharmapuṇḍarīka Sūtra*. *Taishō Tripiṭaka*, vol. 9, no. T0262. Later Qin, Hongshi 8 (406 CE).
 
-Śikṣānanda, trans. *Avataṃsaka Sūtra* (80-fascicle). *Taishō Tripiṭaka*, vol. 10, no. 0279. Tang, Zhengsheng 1 to Shengli 2 (695–699 CE).
+Śikṣānanda, trans. *Avataṃsaka Sūtra* (80-fascicle). *Taishō Tripiṭaka*, vol. 10, no. T0279. Tang, Zhengsheng 1 to Shengli 2 (695–699 CE).
 
-Prajñā, trans. *Avataṃsaka Sūtra* (40-fascicle), Samantabhadra's Conduct-Vows chapter. *Taishō Tripiṭaka*, vol. 10, no. 0293. Tang, Zhenyuan era.
+Prajñā, trans. *Avataṃsaka Sūtra* (40-fascicle), Samantabhadra's Conduct-Vows chapter. *Taishō Tripiṭaka*, vol. 10, no. T0293. Tang, Zhenyuan era.
 
-Xuanzang, trans. *Bhaiṣajyaguru Vaiḍūryaprabha Tathāgata's Original Vow Merit Sūtra*. *Taishō Tripiṭaka*, vol. 14, no. 0450. Tang, Yonghui 1 (650 CE).
+Xuanzang, trans. *Bhaiṣajyaguru Vaiḍūryaprabha Tathāgata's Original Vow Merit Sūtra*. *Taishō Tripiṭaka*, vol. 14, no. T0450. Tang, Yonghui 1 (650 CE).
 
-Kumārajīva, trans. *Vimalakīrti-nirdeśa Sūtra*. *Taishō Tripiṭaka*, vol. 14, no. 0475. Later Qin, Hongshi 8 (406 CE).
+Kumārajīva, trans. *Vimalakīrti-nirdeśa Sūtra*. *Taishō Tripiṭaka*, vol. 14, no. T0475. Later Qin, Hongshi 8 (406 CE).
 
-Pāramiti, trans. *Śūraṅgama Sūtra*. *Taishō Tripiṭaka*, vol. 19, no. 0945. Tang, Shenlong 1 (705 CE).
+Pāramiti, trans. *Śūraṅgama Sūtra*. *Taishō Tripiṭaka*, vol. 19, no. T0945. Tang, Shenlong 1 (705 CE).
 
 ### II. Śāstras and Commentaries
 
-Zhu Fonian, trans. *Bodhisattva-mālā-sūtra*. *Taishō Tripiṭaka*, vol. 24, no. 1485. Later Qin.
+Zhu Fonian, trans. *Bodhisattva-mālā-sūtra*. *Taishō Tripiṭaka*, vol. 24, no. T1485. Later Qin.
 
-Kumārajīva, trans. (attrib. *Nāgārjuna*). *Mahāprajñāpāramitā-śāstra*. *Taishō Tripiṭaka*, vol. 25, no. 1509. Later Qin, Hongshi 4–8 (402–406 CE).
+Kumārajīva, trans. (attrib. *Nāgārjuna*). *Mahāprajñāpāramitā-śāstra*. *Taishō Tripiṭaka*, vol. 25, no. T1509. Later Qin, Hongshi 4–8 (402–406 CE).
 
-Xuanzang, trans. *Yogācārabhūmi-śāstra*. *Taishō Tripiṭaka*, vol. 30, no. 1579. Tang, Zhenguan era.
+Xuanzang, trans. *Yogācārabhūmi-śāstra*. *Taishō Tripiṭaka*, vol. 30, no. T1579. Tang, Zhenguan era.
 
-Kuiji. *Profound Eulogy of the Prajñāpāramitā-hṛdaya*. *Taishō Tripiṭaka*, vol. 33, no. 1710. Tang.
+Kuiji. *Profound Eulogy of the Prajñāpāramitā-hṛdaya*. *Taishō Tripiṭaka*, vol. 33, no. T1710. Tang.
 
-Zhiyi. *Commentary on the Saddharmapuṇḍarīka Sūtra (Fahua Wenju)*. *Taishō Tripiṭaka*, vol. 34, no. 1718. Sui.
+Zhiyi. *Commentary on the Saddharmapuṇḍarīka Sūtra (Fahua Wenju)*. *Taishō Tripiṭaka*, vol. 34, no. T1718. Sui.
 
-Shandao. *Commentary on the Visualization Sūtra (Guanjing Sitie Shu)*. *Taishō Tripiṭaka*, vol. 37, no. 1753. Tang, ca. 660s CE.
+Shandao. *Commentary on the Visualization Sūtra (Guanjing Sitie Shu)*. *Taishō Tripiṭaka*, vol. 37, no. T1753. Tang, ca. 660s CE.
 
 ### III. Pāli Canon (Mahāsaṅgīti CC0 publication-safe)
 

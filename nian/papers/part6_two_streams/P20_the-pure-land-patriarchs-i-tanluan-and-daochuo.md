@@ -228,25 +228,25 @@ The open question that follows from P20 is the question P21 will take up. If the
 
 ### I. Primary Buddhist Sources
 
-*Wuliangshou jing* 無量壽經 (*Larger Sukhāvatīvyūha-sūtra*), trans. Saṅghavarman (康僧鏧) ca. 252 CE. *Taishō* vol. 12, no. 360.
+*Wuliangshou jing* 無量壽經 (*Larger Sukhāvatīvyūha-sūtra*), trans. Saṅghavarman (康僧鏧) ca. 252 CE. *Taishō* vol. 12, no. T0360.
 
-*Guan wuliangshou jing* 觀無量壽經 (*Sutra on the Contemplation of Amitāyus*), trans. Kālayāśas (畕良耶舍) ca. 424–442 CE. *Taishō* vol. 12, no. 365.
+*Guan wuliangshou jing* 觀無量壽經 (*Sutra on the Contemplation of Amitāyus*), trans. Kālayāśas (畕良耶舍) ca. 424–442 CE. *Taishō* vol. 12, no. T0365.
 
-*Amituo jing* 阿彌陀經 (*Smaller Sukhāvatīvyūha-sūtra*), trans. Kumārajīva (Kumārajīva) ca. 402 CE. *Taishō* vol. 12, no. 366.
+*Amituo jing* 阿彌陀經 (*Smaller Sukhāvatīvyūha-sūtra*), trans. Kumārajīva (Kumārajīva) ca. 402 CE. *Taishō* vol. 12, no. T0366.
 
-*Dafangdeng daji jing* 大方等大集經 (*Mahāsaṃnipāta-sūtra*, *Yue-zang fen* / 月藏分), trans. Narendrayaśas (那連提耶舍) 566 CE. *Taishō* vol. 13, no. 397.
+*Dafangdeng daji jing* 大方等大集經 (*Mahāsaṃnipāta-sūtra*, *Yue-zang fen* / 月藏分), trans. Narendrayaśas (那連提耶舍) 566 CE. *Taishō* vol. 13, no. T0397.
 
-*Shizhu piposha lun* 十住毗婆沙論 (*Daśabhūmika-vibhāṣā*), Nāgārjuna (龍樹), trans. Kumārajīva early fifth century. *Taishō* vol. 26, no. 1521. Chapter nine (*Easy Practice*) at T26.040c–041c.
+*Shizhu piposha lun* 十住毗婆沙論 (*Daśabhūmika-vibhāṣā*), Nāgārjuna (龍樹), trans. Kumārajīva early fifth century. *Taishō* vol. 26, no. T1521. Chapter nine (*Easy Practice*) at T26.040c–041c.
 
-*Wuliangshou jing upadeśa yuansheng ji* 無量壽經優婆提舍願生偁 (also *Wangsheng lun* 往生論), Vasubandhu (世親), trans. Bodhiruci (Bodhiruci) 529 CE. *Taishō* vol. 26, no. 1524.
+*Wuliangshou jing upadeśa yuansheng ji* 無量壽經優婆提舍願生偁 (also *Wangsheng lun* 往生論), Vasubandhu (世親), trans. Bodhiruci (Bodhiruci) 529 CE. *Taishō* vol. 26, no. T1524.
 
 ### II. Patriarchal Commentaries
 
-*Wuliangshou jing upadeśa yuansheng ji zhu* 無量壽經優婆提舍願生偁註 (also *Wangsheng lun zhu* 往生論註), Tanluan 曇鸞 (476–542), ca. 530–542 CE. *Taishō* vol. 40, no. 1819.
+*Wuliangshou jing upadeśa yuansheng ji zhu* 無量壽經優婆提舍願生偁註 (also *Wangsheng lun zhu* 往生論註), Tanluan 曇鸞 (476–542), ca. 530–542 CE. *Taishō* vol. 40, no. T1819.
 
-*Anle ji* 安樂集, Daochuo 道綹 (562–645), ca. 609–645 CE. *Taishō* vol. 47, no. 1958.
+*Anle ji* 安樂集, Daochuo 道綹 (562–645), ca. 609–645 CE. *Taishō* vol. 47, no. T1958.
 
-*Xu gaoseng zhuan* 續高僧傳, Daoxuan 道宣 (596–667), 645 CE with later additions. *Taishō* vol. 50, no. 2060, p. 490a23–b05.
+*Xu gaoseng zhuan* 續高僧傳, Daoxuan 道宣 (596–667), 645 CE with later additions. *Taishō* vol. 50, no. T2060, p. 490a23–b05.
 
 ### III. Modern Scholarship
 

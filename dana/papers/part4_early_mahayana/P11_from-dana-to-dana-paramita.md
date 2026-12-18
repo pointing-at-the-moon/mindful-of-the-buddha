@@ -291,13 +291,13 @@ T1509 is not the product of a single author. P11 should not attribute the "with-
 
 ### I. Primary Sources
 
-*Mahāprajñāpāramitā-sūtra* 《大般若波羅蜜多經》， translated by Xuanzang, Tang, ca. 660–663 CE, Taishō vols. 5–7, no. 220.
-*Ekottara-āgama* 《增一阿含經》， translated by Gautama Saṅghadeva, Eastern Jin, ca. 398 CE, Taishō vol. 2, no. 125.
-*Liù dù jí jīng* 《六度集經》， translated by Kāng Sēnghuì, Wu, ca. 251 CE, Taishō vol. 3, no. 152.
-*Dà zhìdù lùn* 《大智度論》， composed by Nāgārjuna, translated by Kumārajīva, Later Qin, ca. 404–406 CE, Taishō vol. 25, no. 1509.
-*Dazhangfu Lun* 《大丈夫論》， by the bodhisattva Devala, translated by Daotai, Northern Liang, Taishō vol. 30, no. 1577.
-*Mahāyāna-saṃgraha* 《攝大乘論》， by Asaṅga, translated by Buddhaśānta, Taishō vol. 31, no. 1592.
-*Mahāyāna-sūtrālaṃkāra* 《大乘莊嚴經論》， by Asaṅga, translated by Prabhākaramitra (and others), Taishō vol. 31, no. 1604.
+*Mahāprajñāpāramitā-sūtra* 《大般若波羅蜜多經》， translated by Xuanzang, Tang, ca. 660–663 CE, Taishō vols. 5–7, no. T0220.
+*Ekottara-āgama* 《增一阿含經》， translated by Gautama Saṅghadeva, Eastern Jin, ca. 398 CE, Taishō vol. 2, no. T0125.
+*Liù dù jí jīng* 《六度集經》， translated by Kāng Sēnghuì, Wu, ca. 251 CE, Taishō vol. 3, no. T0152.
+*Dà zhìdù lùn* 《大智度論》， composed by Nāgārjuna, translated by Kumārajīva, Later Qin, ca. 404–406 CE, Taishō vol. 25, no. T1509.
+*Dazhangfu Lun* 《大丈夫論》， by the bodhisattva Devala, translated by Daotai, Northern Liang, Taishō vol. 30, no. T1577.
+*Mahāyāna-saṃgraha* 《攝大乘論》， by Asaṅga, translated by Buddhaśānta, Taishō vol. 31, no. T1592.
+*Mahāyāna-sūtrālaṃkāra* 《大乘莊嚴經論》， by Asaṅga, translated by Prabhākaramitra (and others), Taishō vol. 31, no. T1604.
 *Majjhima Nikāya* 142, *Dakkhiṇāvibhaṅgasutta*, PTS edition.
 
 ### II. Modern Scholarship
@@ -314,13 +314,13 @@ Nattier, Jan. *A Few Good Men: The Bodhisattva Path according to The Inquiry of 
 
 | Abbrev. | Full Title | Author / Translator | Taishō |
 |---|---|---|---|
-| *Ekottara-āgama* | *Zēngyī āhán jīng* 《增一阿含經》, *juan* 19 | T02 no. 125 | Gautama Saṅghadeva |
-| *Liù dù jí* | *Liù dù jí jīng* 《六度集經》 | T03 no. 152 | Kāng Sēnghuì |
-| *Mahāprajñāpāramitā-sūtra* | 《大般若波羅蜜多經》 *juan* 571 | T05–07 no. 220 | Xuanzang |
-| *Dà zhìdù lùn* | 《大智度論》 *juan* 60 | T25 no. 1509 | Nāgārjuna / Kumārajīva |
-| *Dazhangfu Lun* | 《大丈夫論》 *juan* 1 | T30 no. 1577 | Devala, tr. Daotai |
-| *Mahāyāna-saṃgraha* | 《攝大乘論》 | T31 no. 1592 | Asaṅga / Buddhaśānta |
-| *Mahāyāna-sūtrālaṃkāra* | 《大乘莊嚴經論》 *juan* 8 | T31 no. 1604 | Asaṅga / Prabhākaramitra |
+| *Ekottara-āgama* | *Zēngyī āhán jīng* 《增一阿含經》, *juan* 19 | T02 no. T0125 | Gautama Saṅghadeva |
+| *Liù dù jí* | *Liù dù jí jīng* 《六度集經》 | T03 no. T0152 | Kāng Sēnghuì |
+| *Mahāprajñāpāramitā-sūtra* | 《大般若波羅蜜多經》 *juan* 571 | T05–07 no. T0220 | Xuanzang |
+| *Dà zhìdù lùn* | 《大智度論》 *juan* 60 | T25 no. T1509 | Nāgārjuna / Kumārajīva |
+| *Dazhangfu Lun* | 《大丈夫論》 *juan* 1 | T30 no. T1577 | Devala, tr. Daotai |
+| *Mahāyāna-saṃgraha* | 《攝大乘論》 | T31 no. T1592 | Asaṅga / Buddhaśānta |
+| *Mahāyāna-sūtrālaṃkāra* | 《大乘莊嚴經論》 *juan* 8 | T31 no. T1604 | Asaṅga / Prabhākaramitra |
 
 ---
 
