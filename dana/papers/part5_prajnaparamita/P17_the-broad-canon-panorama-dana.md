@@ -230,7 +230,7 @@ The core here is "廣略隨緣" (broad and abbreviated adapting to context) — 
 
 ### 4.2 Shihui's Further Elaboration
 
-Shihui (*師會*), late Tang, in his *Prajñāpāramitā-hṛdaya-sūtra-nidāna-sphuṭa-vyākhyā-laṅkāra-sambandha* (《般若心經略疏連珠記》), under the section heading 「廣略由機」, first cites the author of the commentary and then elaborates further:
+Shihui (*師會*), of the Song dynasty, in his *Prajñāpāramitā-hṛdaya-sūtra-nidāna-sphuṭa-vyākhyā-laṅkāra-sambandha* (《般若心經略疏連珠記》), under the section heading 「廣略由機」, first cites the author of the commentary and then elaborates further:
 
 > 「機緣感異，聖應所以殊分……如來則以廣說修多羅、略說修多羅以應之，故曰廣略隨緣。」[^17]
 

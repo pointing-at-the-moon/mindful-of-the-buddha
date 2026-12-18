@@ -254,11 +254,11 @@ Daochuo (562–645)'s *Anle Ji* (T1958), fascicle two, contains a passage enumer
 
 The eight are: (1) the *Huashou Jing*'s one-aspect samādhi; (2) **the *Mañjuśrī Prajñā*'s one-practice samādhi**; (3) the *Nirvāṇa*'s "constantly cultivating *buddhānusmṛti-samādhi*"; (4) the *Guan-jing*; (5) the *Pratyutpanna*; (6) three evidences from the *Mahāprajñāpāramitā-śāstra*; (7) the *Avataṃsaka*; (8) the *Sāgara-nāgarāja-sūtra*.
 
-In the second position Daochuo cites T0232 verbatim:
+In the second position Daochuo cites T0232 in abridged form:
 
 > Second, relying on the *Mañjuśrī Prajñā* to clarify one-practice samādhi: "At that time Mañjuśrī addressed the Buddha: 'World-Honored One! What is called one-practice samādhi?' The Buddha said: 'As for one-practice samādhi — a good son or good daughter ought at a place of quietude to discard all distracting intentions, follow the buddha's direction, body upright facing straight, not grasp at marks, bind the mind to a single buddha, solely invoke the name, recollecting without rest — and within such recollection the buddhas of past, present, and future are seen. Why so? Because the merit of recollecting a single buddha is measureless and limitless, equal and non-different from the merit of measureless buddhas. This is the one-practice samādhi of the bodhisattva'" (translation mine).[^30]
 
-This citation is nearly verbatim from T0232; it is philologically the most faithful of the six citations. Daochuo's interpretive gesture is preservation — he accepts T0232's original text but **incorporates** that original into the second-of-eight position in the scriptural-array, as **a pillar** of "*buddhānusmṛti-samādhi* as the cardinal teaching" rather than a **sole authority**.
+This citation abridges T0232, with small differences of wording and order (the sūtra has 「云何名一行三昧」 where Daochuo has 「云何名為一行三昧」; the sūtra places "not grasp at marks, bind the mind to a single buddha, solely invoke the name" before "follow the buddha's direction, body upright facing straight," and Daochuo reverses the two; the sūtra's 「法界一相，繫緣法界」 is left out); among the six citations it remains the closest to the sūtra text. Daochuo's interpretive gesture is preservation — he accepts T0232's text but **incorporates** that original into the second-of-eight position in the scriptural-array, as **a pillar** of "*buddhānusmṛti-samādhi* as the cardinal teaching" rather than a **sole authority**.
 
 The philological meaning of the eightfold structure is this: Daochuo considers that "*buddhānusmṛti-samādhi*" requires **multiple scriptural evidences** to stand. T0232 alone is insufficient; the *Pratyutpanna* alone is insufficient; the *Nirvāṇa* alone is insufficient. Only an eightfold mutual support can establish the position of "*buddhānusmṛti-samādhi* as the cardinal teaching." In this structure, the one-practice samādhi of T0232 is two-of-eight — it holds **canonical status**, but not **main-axis status**. This contrasts with Shandao's "three-sūtra self-sufficiency": Shandao takes the three sūtras as sufficient basis for invocational theology; Daochuo requires an eightfold cross-corroboration to establish *buddhānusmṛti-samādhi*. Both are Pure Land masters, but their commitment-weights toward T0232 differ — Shandao's lower (omissible), Daochuo's higher (must cite, and must list as scriptural evidence); but neither elevates T0232 to main-axis status.
 
@@ -450,7 +450,7 @@ Part V, across its eight papers — P12 (the *Śūraṃgama* on "gathering the s
 
 [^29]: T1958 *Ānlè Jí* 安樂集 (compiled by Daochuo), fascicle two, CBETA vol. 47, No. 1958, 15a. "The first two clarify the one-aspect samādhi. The subsequent six, based on conditioned marks, clarify *buddhānusmṛti-samādhi*."
 
-[^30]: Ibid., 14c21–29. Daochuo's verbatim quotation of the T0232 one-practice samādhi passage as the second pillar.
+[^30]: Ibid., 14c21–29. Daochuo's abridged citation of the T0232 one-practice samādhi passage as the second pillar; wording and order differ slightly from the sūtra.
 
 [^31]: T2017 *Wànshàn Tóngguī Jí* 萬善同歸集 (compiled by Yongming Yanshou, three fascicles), CBETA vol. 48, No. 2017. The compound "one-practice samādhi" occurs only once in the whole work, at 962b25, in the upper fascicle.
 

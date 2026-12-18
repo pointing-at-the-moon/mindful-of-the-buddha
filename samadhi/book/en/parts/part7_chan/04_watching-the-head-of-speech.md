@@ -20,7 +20,7 @@ And this one turn of reflection—by what can it sustain itself, fuse into one p
 
 The sensation of doubt is not an intellectual reservation—not "I doubt whether this sentence is right." It is the whole-bodied urgency of "this that can think, can doubt, can raise the *huatou*—after all, who is it?"—a single pressing force that allows no looking aside. *The Gateless Barrier* paints it most vividly:
 
-> Rouse a ball of doubt through your whole body, investigate this word *wú*, raise it day and night … like swallowing a red-hot iron ball you can neither spit out nor get down … Long and long, ripened through, and of itself inner and outer are beaten into one piece.
+> Rouse a ball of doubt through your whole body, investigate this word *wú*, raise it day and night … like swallowing a red-hot iron ball that you try to spit out but cannot … Long and long, ripened through, and of itself inner and outer are beaten into one piece.
 
 One ball of doubt through the whole body, like a red-hot iron ball swallowed and not to be spat out—walking, it is there; sitting, it is there; eating and dressing, it is there. Dahui says: "A thousand doubts, ten thousand doubts, are only one doubt. When the doubt is broken upon the *huatou*, the thousand and ten thousand doubts break all at once." Doubt upon doubt comes down, at the root, to one doubt—who, after all, is the one that originates thought; and when this one doubt bursts open, all doubts break at once.
 

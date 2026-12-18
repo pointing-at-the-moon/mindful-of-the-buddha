@@ -43,7 +43,7 @@ license: "CC BY-NC-SA 4.0"
 ---
 
 > "The four kinds of *samādhi* differ in method, but their contemplative principle is one."
-> — Zhiyi (智顗, 538–597), *Móhē zhǐguān* (摩訶止觀), fascicle 1B (T46.18c11)
+> — Zhiyi (智顗, 538–597), *Móhē zhǐguān* (摩訶止觀), fascicle 2B (T46.18c11)
 
 ## Abstract
 For the Anglophone reader of Pure Land introductions, the formula is by now familiar: *Tiantai master Zhiyi established four kinds of buddha-recollection (niànfó 念佛) — name-recitation (chēng-míng 稱名), image-contemplation (guān-xiàng 觀像), visualization (guān-xiǎng 觀想), and reality-contemplation (shí-xiàng 實相)*. This paper argues that this formula is, on close philological reading, not Zhiyi's authored typology at all. Zhiyi, lecturing in 594 and recorded by his disciple Guanding (灌頂, 561–632), set out in the *Móhē zhǐguān* (T1911) a *fourfold-by-posture* typology — *constantly seated*, *constantly walking*, *half-walking-half-seated*, *neither-walking-nor-seated* — and the attributed-to-Zhiyi *Wǔ-fāngbiàn niànfó-mén* (T1962) preserves a *fivefold* typology of *niànfó-sānmèi*, not a fourfold one. The popular fourfold scheme of *chēng-míng / guān-xiàng / guān-xiǎng / shí-xiàng* is, this paper contends, a **late-Ming retrospective compression** by Yúnqī Zhūhóng (雲棲祩宏, 1535–1615) in his *Āmítuó-jīng shūchāo* (阿彌陀經疏鈔, 1584+), a doxographic reorganization that collapsed Zhiyi-school's fivefold *niànfó-sānmèi* into a more memorable fourfold for the use of late-Ming and Qing-dynasty Pure Land instruction. The compound expression "four kinds of buddha-recollection" (*sì-zhǒng niànfó* 四種念佛) registers zero hits in the entire Taishō canon and only five hits in the *Wàn xùzàng* — all from Qing-era texts. What Zhiyi actually built in the late sixth century was a *classificatory bridge*: a vocabulary and architecture in which the inward turn later associated with Chan and the name-holding later associated with Pure Land could each find a non-hierarchical seat within a single contemplative matrix. The paper develops this argument in §III through four sub-sections, engages in §IV with three foundational Western readings (Stevenson 1986, Donner & Stevenson 1993, Swanson 1989/2017) in a *concede-and-extend* mode, and reconstructs in §V a three-strata historical correction: Sui Zhiyi (594) → Song Zhili (1021) → Ming Yunqi (1584+). The bridge is not a synthesis; the synthesis comes a millennium later, the subject of the next paper.
@@ -94,7 +94,7 @@ T0232, *Wénshū-shīlì suǒshuō Móhē-bōrě-bōluómì-jīng* (the Mañjuś
 
 ### 3.1 The fourfold-by-posture typology: *methods differ, contemplative principle is one*
 
-Zhiyi opens fascicle 1B of the *Móhē zhǐguān* with the announcement:
+Zhiyi opens fascicle 2A of the *Móhē zhǐguān* with the announcement:
 
 > "Modes of practice are many; in brief, four: first, *constantly seated*; second, *constantly walking*; third, *half-walking-half-seated*; fourth, *neither-walking-nor-seated*. The general name *samādhi* means 'to regulate, to make upright, to settle.'" (T46.11a23–a26) [^6]
 
@@ -125,7 +125,7 @@ The Chan / Pure Land opposition, in other words, is not a doctrinal necessity bu
 
 The same fascicle 2 then supplies the inward gradation that makes the bridge intelligible from the recollective side:
 
-> "The Vibhāṣā shows: the bodhisattva newly arising in mind first recollects the buddha's color-and-form — its body, its action, its result, its function — and gains lower power; next recollects the buddha's forty unshared dharmas, and the mind gains middle power; next recollects the real buddha, gains the buddha's higher power, and is no longer attached to color-and-form-as-bodies." (T46.13a03–a06) [^10]
+> "The Vibhāṣā shows: the bodhisattva newly arising in mind first recollects the buddha's color-and-form — its body, its action, its result, its function — and gains lower power; next recollects the buddha's forty unshared dharmas, and the mind gains middle power; next recollects the real buddha, gains the buddha's higher power, and is not attached to the two bodies, the form-body and the dharma-body." (T46.13a03–a06) [^10]
 
 Three layers of recollective depth: *color-and-form → distinguishing dharmas → reality*; lower → middle → higher *power* (*shìlì* 勢力). Note: this is a *threefold* progression, not a fourfold. The popular *guān-xiàng / guān-xiǎng / shí-xiàng* fourfold has correspondences here — *image* to *color-and-form*, *visualization* to *distinguishing dharmas*, *reality* to *reality* — but Yunqi's later fourfold reorganization (§V) does not preserve the structure of this Vibhāṣā gradation; rather, it interweaves the *Móhē zhǐguān* threefold with the *Wǔ-fāngbiàn niànfó-mén* fivefold, then collapses both into a fourfold for late-Ming pedagogical use. The historical layering, again, is the work of §V.
 
@@ -240,7 +240,7 @@ What Zhiyi gave is *vocabulary and architecture* — fourfold-by-posture (the fo
 
 The second thesis: the popular Tiantai *"four kinds of buddha-recollection"* (*chēng-míng / guān-xiàng / guān-xiǎng / shí-xiàng*) is not Zhiyi's authored language, but a *late-Ming retrospective compression* by Yunqi Zhuhong (1535–1615) in his *Āmítuó-jīng shūchāo* (1584+) — a compression of T1962's fivefold *niànfó-sānmèi* into a more pedagogically memorable fourfold for late-Ming Pure Land use. The three historical strata, distinguished, read: Sui Zhiyi (594) → Song Zhili (1021) → Ming Yunqi (1584+) — three doxographic acts, each made of and for its own moment, none reducible to the others.
 
-*Methods differ, contemplative principle is one* — Zhiyi's hinge sentence in *Móhē zhǐguān* fascicle 1B — is, this paper has argued, the most accommodating classificatory utterance that Chinese Buddhism produced before the post-sixth-century differentiation of Chan and Pure Land. The bridge being established, the two streams could each find their own road from it; the bridge having been mistaken for the synthesis, the long doxographic re-articulation by Zongmi, Zhili, Yongming, Yunqi, and Ouyi is precisely the millennium of work that this mistake-and-correction made necessary.
+*Methods differ, contemplative principle is one* — Zhiyi's hinge sentence in *Móhē zhǐguān* fascicle 2B — is, this paper has argued, the most accommodating classificatory utterance that Chinese Buddhism produced before the post-sixth-century differentiation of Chan and Pure Land. The bridge being established, the two streams could each find their own road from it; the bridge having been mistaken for the synthesis, the long doxographic re-articulation by Zongmi, Zhili, Yongming, Yunqi, and Ouyi is precisely the millennium of work that this mistake-and-correction made necessary.
 
 ### **Cultivation guidance**
 
@@ -278,15 +278,15 @@ This perfect-teaching positioning of *niànfó*, in the late sixth century, is t
 
 [^5]: T0418 *Bānzhōu-sānmèi-jīng* in three fascicles, translated by the Han Yuezhi monk Lokakṣema (Lokakṣema) in 179 CE (Guanghe 2). CBETA Taishō vol. 13, no. 418. The paper invokes the text only as cross-reference; the substantive doctrinal treatment of T0418 (the threefold semantic register of *pratyutpanna*, the seven-day vision threshold, the red-hot iron-ball simile, the *"mind is buddha"* turn) is established in the earlier paper P06 (*Seeing the Buddhas Face to Face*).
 
-[^6]: *Móhē zhǐguān*, fascicle 1B, T46.11a23–a26: *"Modes of practice are many; in brief, four: first, constantly seated; second, constantly walking; third, half-walking-half-seated; fourth, neither-walking-nor-seated. The general name 'samādhi' means 'to regulate, to make upright, to settle.'"*
+[^6]: *Móhē zhǐguān*, fascicle 2A, T46.11a23–a26: *"Modes of practice are many; in brief, four: first, constantly seated; second, constantly walking; third, half-walking-half-seated; fourth, neither-walking-nor-seated. The general name 'samādhi' means 'to regulate, to make upright, to settle.'"*
 
-[^7]: *Móhē zhǐguān*, fascicle 1B, T46.18c11: *"The four kinds of samādhi differ in method, but their contemplative principle is one. As to the methods of the three practices …"* The hinge sentence of the paper, also serving as §I epigraph.
+[^7]: *Móhē zhǐguān*, fascicle 2B, T46.18c11: *"The four kinds of samādhi differ in method, but their contemplative principle is one. As to the methods of the three practices …"* The hinge sentence of the paper, also serving as §I epigraph.
 
 [^8]: *Móhē zhǐguān*, fascicle 2, T46.14b26–b30: *"Fourth, the neither-walking-nor-seated samādhi: the previous categories used walking and sitting in a single direction; this category is different from the previous, established to complete the fourfold scheme, hence named 'neither-walking-nor-seated'; in fact pervading walking, sitting, and all activities. The Master from the Southern Peak [Huisi] called it 'self-arising' (suí-zì-yì): wherever the mind arises, samādhi is cultivated. The Mahāprajñāpāramitā-sūtra calls it jué-yì-sānmèi: the mind's tendencies are all clearly known. Although the name is threefold, in fact it is one dharma."*
 
 [^9]: *Móhē zhǐguān*, fascicle 2, T46.12b18–b25: *"As to mouth — speech and silence: for ninety days, the body is constantly walking, without rest; for ninety days, the mouth constantly chants Amitābha's name, without rest; for ninety days, the mind constantly recollects Amitābha, without rest. Sometimes chanting and recollection move together; sometimes recollection precedes chanting; sometimes chanting precedes recollection; chanting and recollection succeed one another, without a moment of rest. … In summary: step by step, sound by sound, thought by thought — only Amitābha."*
 
-[^10]: *Móhē zhǐguān*, fascicle 2, T46.13a03–a06: *"The Vibhāṣā shows: the bodhisattva newly arising in mind first recollects the buddha's color-and-form — its body, its action, its result, its function — and gains lower power; next recollects the buddha's forty unshared dharmas, and the mind gains middle power; next recollects the real buddha, gains the buddha's higher power, and is no longer attached to color-and-form-as-bodies."*
+[^10]: *Móhē zhǐguān*, fascicle 2, T46.13a03–a06: *"The Vibhāṣā shows: the bodhisattva newly arising in mind first recollects the buddha's color-and-form — its body, its action, its result, its function — and gains lower power; next recollects the buddha's forty unshared dharmas, and the mind gains middle power; next recollects the real buddha, gains the buddha's higher power, and is not attached to the two bodies, the form-body and the dharma-body."*
 
 [^11]: T1962 *Wǔ-fāngbiàn niànfó-mén*, T47.82a09–a12: *"Stating the opening of the five gates of buddha-recollection: first, the gate of name-recitation and rebirth; second, the gate of contemplation-of-image and removal-of-offense; third, the gate of all objects as mind-only; fourth, the gate of mind-and-object both transcended; fifth, the gate of nature-arising perfect-pervasion."*
 
