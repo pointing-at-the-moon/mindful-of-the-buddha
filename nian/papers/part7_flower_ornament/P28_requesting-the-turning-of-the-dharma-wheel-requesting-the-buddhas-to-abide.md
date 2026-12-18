@@ -366,7 +366,7 @@ A further open question is offered to the reader: does the *twin-mirror narrativ
 
 [^19]: X05n0229 line approximately 5418 region. The *sun-as-vessel* simile relocates vow seven's substantive aim into the *cleansing of the vessel*: requesting the buddhas to abide is not the extension of the sun's ever-abidingness (*"already the case"*) but the cleansing of the vessel through which the sun is seen.
 
-[^20]: X05n0229 fascicle 4, X05.289a15–b03 (abridged). The threefold-truth reconciliation is Zongmi's response to the question *"if the buddha is fundamentally ever-abiding, why should one further request him to abide?"*. The line *"still yet ever luminous is abiding in the world; luminous yet ever still is nirvāṇa"* anticipates the *Mahāyāna-saṃgraha*'s *non-abiding nirvāṇa* (*apratiṣṭhita-nirvāṇa*) formulation.
+[^20]: X05n0229 fascicle 4, X05.289a11–b03 (abridged). The threefold-truth reconciliation is Zongmi's response to the question *"the buddha fundamentally abides in the world; why then speak further of requesting the buddha to abide in the world?"*. The line *"still yet ever luminous is abiding in the world; luminous yet ever still is nirvāṇa"* anticipates the *Mahāyāna-saṃgraha*'s *non-abiding nirvāṇa* (*apratiṣṭhita-nirvāṇa*) formulation.
 
 [^21]: T0262 fascicle five *Tathāgata's Lifespan* chapter (translated by Kumārajīva, T09n0262, 0042c20–21). The first textual confirmation of vow seven's doctrinal grounding — the *dharma-kāya*'s ever-abiding as the ground of the present paper's *requesting the buddhas to abide*.
 

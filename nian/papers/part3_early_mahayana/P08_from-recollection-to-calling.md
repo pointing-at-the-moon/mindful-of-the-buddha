@@ -280,7 +280,7 @@ The introduction of a cardinal is particularly decisive. T0418's and T0361's "al
 
 ### 3.3 Step Three (*Guān wúliàng shòu jīng*) — The Emergence of *Chēng* and the Explicit Coupling
 
-T0365's lowest-grade rebirth passages bring two decisive moves. The first: in lowest-grade upper-birth, *chēng* appears for the first time in the Chinese Pure Land canonical tradition as a **stand-alone access-verb**. Prior texts had used *chēng* only with a buddha as subject (e.g., T0360 vow seventeen, "the buddhas praise and call my name"); here, with the dying practitioner as subject, *chēng* becomes the access-verb in its own right.
+T0365's lowest-grade rebirth passages bring two decisive moves. The first: in lowest-grade upper-birth, *chēng* appears for the first time in the Chinese Pure Land canonical tradition as a **stand-alone access-verb**. Prior texts had used *chēng* only with a buddha as subject (e.g., T0360 vow seventeen, "the innumerable buddhas of the worlds of the ten directions … praise and call my name"); here, with the dying practitioner as subject, *chēng* becomes the access-verb in its own right.
 
 The second, and structurally more important: in lowest-grade lower-birth, *chēng* and *niàn* alternate **within a single passage**, and the logic of the alternation is made explicit. The good friend instructs *niàn*; suffering prevents *niàn*; *chēng* is offered as the accessible fallback when *niàn* is blocked; the full unit completed is "ten *niàn*, calling 'Namo Amitābha Buddha'"; and the effect is registered "in *niàn-niàn* unit-of-measurement."
 

@@ -45,7 +45,7 @@ Two findings concerning attribution are also recorded here, and the whole book a
 | Yijing, *Nanhai jigui neifa zhuan* (Record of the Inner Law Sent Home from the Southern Seas) | T2125 | 3.2, 3.3 |
 | Daoxuan, *Sifenlü shanfan buque xingshichao* (Vinaya Compendium for Conducting Affairs; the *Xingshichao*) | T1804 | 2.3, 5.1, 5.2, 8.3 (the two upholdings; offense-by-omission), 5.3 |
 | Yuanzhao, *Sifenlü xingshichao zichiji* (the *Zichiji*; transmitting Daoxuan's *Karman-Commentary*) | T1805 | 3.3, 5.1, 5.2, 5.3 (the three-school judgment; the Perfect-Teaching seed) |
-| Daoxuan's *Hanzhu jieben shu* (the Precept-Commentary), with Yuanzhao's *Xingzongji* | X0714 | 5.2 |
+| Daoxuan's *Hanzhu jieben shu* (the Precept-Commentary), with Yuanzhao's *Xingzongji* | X39n0714 / X40n0714 | 5.2 |
 | Daoxuan's *Karman-Commentary* (the *Yeshu*), with Yuanzhao's *Jiyuanji* | X0728 | 3.3, 5.2, 5.3 |
 | Daoxuan, *Sifenlü biqiu hanzhu jieben* (Annotated Bhikṣu Prātimokṣa) · *Sifenlü shanbu suiji jiemo* (Abridged and Supplemented Karman Manual) | T1806 / T1808 | 5.2 |
 

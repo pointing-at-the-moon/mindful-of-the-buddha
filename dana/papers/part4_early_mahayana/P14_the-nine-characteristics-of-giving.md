@@ -12,6 +12,7 @@ date: "2026-05-09"
 version: "1.0"
 canonical_source:
   - "T07n0220e"
+  - "T08n0235"
   - "T25n1509"
   - "T30n1579"
   - "T31n1604"
@@ -282,7 +283,7 @@ T1579 constructs a complete Yogācāra theory of dāna-pāramitā through the ni
 
 T1579 and T1509 share the core insight — **the qualitative transformation of giving depends on the structure of the mind** — but T1509 cuts through emptiness, T1579 through characteristics. They are symmetric philosophically, complementary in practice.
 
-Transition — next: the deep development of "non-abiding giving" in the prajñāpāramitā tradition. How does the principle of "abide nowhere yet give" in T0220e become the core of giving theory in later prajñāpāramitā sūtra?
+Transition — next: the deep development of "non-abiding giving" in the prajñāpāramitā tradition. How does the *Diamond Sūtra*'s (T0235) principle of "practicing giving while abiding nowhere" become the core of giving theory in the prajñāpāramitā tradition?
 
 ---
 

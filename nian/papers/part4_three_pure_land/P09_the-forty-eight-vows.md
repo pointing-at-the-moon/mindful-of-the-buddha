@@ -126,14 +126,14 @@ A comparison of T0362 with T0360 reveals several representative splits and addit
 
 *T0362's vow one splits into T0360's vows one and two.* T0362 reads: "There shall be no hells, animals, hungry ghosts, or crawling creatures." T0360 splits this into "should there be hells, hungry ghosts, or animals in my land, I will not take complete enlightenment" (vow 1) and "should any who have ended their lives in my land fall again into the three evil destinies, I will not take complete enlightenment" (vow 2). The second clause — protection-after-arrival — is new in T0360. This is not about access but about insurance for those already admitted.
 
-*T0362's vow four splits into T0360's vows seventeen and eighteen.* T0362 combines "name-fame in the eight directions" + "praise of virtue" + "beings who hear the name rejoicing and coming to be born." T0360 separates these into vow 17 ("all buddhas praise my name" — infrastructure for name-circulation) and vow 18 ("beings of the ten directions, with sincere joyful faith … even ten recollections" — explicit access). In T0362 the circulation and the reception are fused in one vow; T0360 separates them and further specifies access through the counting unit of *nài zhì shí niàn* (even ten recollections).
+*T0362's vow four splits into T0360's vows seventeen and eighteen.* T0362 combines "name-fame in the eight directions" + "praise of virtue" + "beings who hear the name rejoicing and coming to be born." T0360 separates these into vow 17 ("the innumerable buddhas of the worlds of the ten directions … praise and call my name" — infrastructure for name-circulation) and vow 18 ("beings of the ten directions, with sincere joyful faith … even ten recollections" — explicit access). In T0362 the circulation and the reception are fused in one vow; T0360 separates them and further specifies access through the counting unit of *nài zhì shí niàn* (even ten recollections).
 
 *T0362's vow fifteen ("burnished purple-gold color + thirty-two marks") splits into T0360's vows three and twenty-one.* T0360 separates body-color (true gold color) from body-marks (the thirty-two great-person marks) into two distinct vows.
 
 Beyond granularization, T0360 adds **whole new categories**:
 
 - **The stage of definite assurance** (vow 11: "in my land, should those among gods and humans not dwell in the stage of definite assurance and reach final cessation, I will not take complete enlightenment"). T0362 has no parallel. This imports the Abhidharmic term *sammatta-niyāma* / *samyaktva-niyata-rāśi* — the stage of stream-entry assurance — into the Amitābha vow-system for the first time, directly linking "rebirth in the land" to "confirmed bodhisattva stage."
-- **The even-ten-recollections clause** (vow 18), whose status as a semantic hinge P08 §2.3 has analyzed in detail. T0362's closest analog is vow 5 ("hearing the name, rejoicing, coming to be born"), which has no explicit counting unit.
+- **The even-ten-recollections clause** (vow 18), whose status as a semantic hinge P08 §2.3 has analyzed in detail. T0362's closest analog is vow 4 ("hearing my name, all who rejoice and leap with a kindly mind I will cause to come and be born in my land"), which has no explicit counting unit.
 - **The all-buddhas'-praise vow** (vow 17). The subject is "all the innumerable buddhas of the ten worlds." T0362 vow 4's subject is ambiguous; T0360 separates this out into a distinct vow, elevating name-circulation from the level of sentient beings to the level of all buddhas.
 - **The hearing-the-name outreach cluster** — vows 34 (forbearance of the unarisen dharma), 36 (constant celibacy), 37 (reverence from gods and humans), 41 (intact faculties), 42 (pure-liberation-*samādhi*), 43 (birth in noble families), 44 (accomplishment of root-virtues), 45 (universally-equal-*samādhi*), 47 (non-retrogression), 48 (three dharma-forbearances). Together these ten vows form a systematic catalog of "benefits received by bodhisattvas of other worlds upon hearing the name." T0362 has only three scattered vows in this semantic neighborhood. This ten-vow outreach cluster is T0360's most distinctive structural innovation relative to T0362 — and §3.2 treats it as the second of the four expansion moves.
 
@@ -269,7 +269,7 @@ Several items of compound vow-content in T0362 are split into multiple vows in T
 - T0362 vow 15 (purple-gold color + thirty-two marks + being-like-the-Buddha) → T0360 vow 3 (true-gold color) + vow 21 (thirty-two great-person marks).
 - T0362 vow 4 (name-fame + praise of virtue + those hearing the name coming to be born) → T0360 vow 17 (all buddhas praise my name) + vow 18 (beings of the ten directions, even ten recollections) + vow 20 (sustained contemplation of the name and vow-power).
 
-The logic of granularization is to **split compound content into atomic conditions**, so that each atomic condition is independently subject to the conditional-vow binding-force "if not so, I will not take complete enlightenment." Granularization is not bloat; it is **precision-raising**. T0362's single-vow compound structure becomes, in T0360, a one-vow-per-atomic-condition structure, which is categorically clearer.
+The logic of granularization is to **split compound content into atomic conditions**, so that each atomic condition is independently subject to the conditional-vow binding-force "I will not take complete enlightenment." Granularization is not bloat; it is **precision-raising**. T0362's single-vow compound structure becomes, in T0360, a one-vow-per-atomic-condition structure, which is categorically clearer.
 
 **Move 2: New-category addition.**
 
@@ -285,7 +285,7 @@ Also notable among the new categories:
 
 **Move 3: Explicit access-mechanics.**
 
-T0362's access-verbs are mostly implicit — "hearing the name and rejoicing and coming to be born"; "hearing the name and arousing the mind to come to be born"; "cultivating the six perfections and being received at death." T0360 makes these implicit access-conditions explicit:
+T0362's access-verbs are mostly implicit — hearing the name, rejoicing, and coming to be born (vow 4); hearing the name, repenting, taking up the Way, and coming to be born (vow 5); practicing the six perfections and being met at death (vow 7). T0360 makes these implicit access-conditions explicit:
 
 - Vow 18: "even-ten-recollections" — a counting-delimited access unit (P08 §2.3 has analyzed this in detail).
 - Vow 19: the conditions for deathbed reception — "arousing the bodhi-mind, cultivating various virtues, with a sincere heart making the vow to be born in my land" — a triple condition (aspiration + cultivation + vow).
@@ -296,9 +296,9 @@ The function of explicit access-mechanics is to shift the vow-system from **aspi
 
 **Move 4: Verbal-circulation infrastructure.**
 
-T0362's fourth vow fused "fame of name in the eight directions" with "praise of virtue" with "those who hear the name coming to be born" in one vow; T0360 separates "fame of name" out as an independent vow: vow 17, "all buddhas praise my name." The subject of this vow is **all buddhas**; the action is **praise**. This is T0360's first introduction of "praising the Buddha's name" as a cosmic-level event into the vow-system (P08 has noted that T0360 vow 17's subject is all buddhas, not sentient beings).
+T0362's fourth vow fused "fame of name in the eight directions" with "praise of virtue" with "those who hear the name coming to be born" in one vow; T0360 separates "fame of name" out as an independent vow: vow 17, "the innumerable buddhas of the worlds of the ten directions … praise and call my name." The subject of this vow is **all buddhas**; the action is **praise**. This is T0360's first introduction of "praising the Buddha's name" as a cosmic-level event into the vow-system (P08 has noted that T0360 vow 17's subject is all buddhas, not sentient beings).
 
-The functional role of this infrastructure: vow 18's premise, "beings of the ten directions who hear my name," requires that the name be circulating and spoken throughout the ten directions. Vow 17's "all buddhas praise my name" supplies this premise — the buddhas serve as a cosmic-level broadcasting network, making the Buddha's name accessible to beings in all directions. Without vow 17 as infrastructure, the "beings of the ten directions" scope of vow 18 would be logically unsupported.
+The functional role of this infrastructure: vow 18's premise, "beings of the ten directions who hear my name," requires that the name be circulating and spoken throughout the ten directions. Vow 17's "the innumerable buddhas of the worlds of the ten directions … praise and call my name" supplies this premise — the buddhas serve as a cosmic-level broadcasting network, making the Buddha's name accessible to beings in all directions. Without vow 17 as infrastructure, the "beings of the ten directions" scope of vow 18 would be logically unsupported.
 
 T0360 thus **supports** the beings-level access-mechanism (even-ten-recollections) with the cosmic-level name-circulation infrastructure (all-buddhas'-praise). This is an elegant architectural move — the premise-conditions of the infrastructure are built into the vow-system itself, not outsourced.
 
@@ -464,7 +464,7 @@ This caution follows the same methodological pattern as P06's Thompson-dialogue,
 
 [^9]: T1957 *Abridged Treatise on the Meaning of the Land of Peace and Bliss*, fascicle 1, opening question-and-answer. Composed by Tanluan of the Northern Wei. This passage establishes the ontological status of the Land of Peace and Bliss as "attained through separate karma," "not contained within the three realms" — the ontological ground for the subsequent twenty-nine-adornment classification.
 
-[^10]: T1957 fascicle 1, the key passage for the classification of the Land of Peace and Bliss's adornments. Tanluan explicitly juxtaposes "Dharmākara Bodhisattva's forty-eight vows" and "Vasubandhu's twenty-nine merit-adornment-accomplishments" as two framings of the same structural reality. Core cited passage of §2.5, and also the authoritative textual basis for the dual-axis analysis of §3.1.
+[^10]: T1957 fascicle 1, the key passage for the classification of the Land of Peace and Bliss's adornments. Tanluan explicitly juxtaposes "Dharmākara Bodhisattva's forty-eight vows" and the *Treatise on the Sūtra of Immeasurable Life*'s "twenty-nine merit-adornment-accomplishments" as two framings of the same structural reality. Core cited passage of §2.5, and also the authoritative textual basis for the dual-axis analysis of §3.1.
 
 [^11]: T1957 fascicle 1, enumeration of the seventeen container-world purity-adornments. The content is consistent with Vasubandhu's T1524 seventeen-item classification but the concrete formulations differ slightly — Tanluan converts Vasubandhu's abstract names ("purity," "magnitude," "nature," "formal characteristics") into more concrete descriptive characteristics ("the aspect of the land," "vast," "the nature of precious jewels," etc.). Detailed in §2.5.
 
