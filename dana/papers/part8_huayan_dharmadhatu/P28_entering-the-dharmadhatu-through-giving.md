@@ -357,7 +357,7 @@ Li Tongxuan. *Xin Huayan jing lun*. *Taishō* vol. 36, No. **T1739**. (Supportin
 
 Zongmi. *Huayan yuanren lun*. *Taishō* vol. 45, No. T1886. (One Vehicle of disclosed-nature teaching = original-awakening true mind, the ontological substratum of giving's mutually-inclusive architecture.)
 
-Zongmi. *Yuanjue jing dashu*. *Manji* extended canon vol. 9, No. X0243. (The two-tier architecture of "one true dharma-realm" versus "threefold dharma-realm," with the four kinds of dharma-realm of Huayan all gathered into the one true dharma-realm.)
+Zongmi. *Yuanjue jing dashu*. *Manji* extended canon vol. 9, No. X0243. (The two-tier architecture of "one true dharma-realm" versus "threefold dharma-realm"; citing the words of the Huayan commentary that Huayan's four kinds of dharma-realm are all gathered into the one true dharma-realm.)
 
 ### III. Modern Scholarship
 
