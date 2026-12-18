@@ -61,7 +61,7 @@ The "Chapter on the Former Deeds of the Bodhisattva Bhaiṣajyarāja" (藥王菩
 
 For Western readers confronting this chapter, the first reaction is of the same type as Nakṣatrarāja-saṃkusumitābhijña's "difficult practices and hardships" question: "Does this count as Buddhism?" The question is sharp precisely because the chapter depicts the Bodhisattva Sarvasattvapriyadarśana, before the Buddha Candrasūryavimalaprabhāsaśrī, consuming six varieties of fragrance (sandalwood, kunduruka, turuṣka, prikkā, aguru, gum-resin) and drinking campaka flower-oil for 1,200 years, igniting his own body through the power of samādhi and vow for 1,200 years, reborn into the family of King Vimaladatta (淨德王 / Pure-Virtue King) upon passing, burning his hundred-merit-adorned arm for 72,000 years, and restoring his body as before — the entire narrative, viewed through a modern lens, presents as an extreme image of self-destruction.
 
-However, this very reaction constitutes the two layers of the "hermeneutic crisis" that P23 names: (i) the **lexical layer** — readers misread "真法供養如來" (true offering of Dharma to the Tathāgata) as "the highest of all offerings," conflating it with the ten-character formula from the *Avataṃsaka Sūtra*'s Samantabhadra chapter (諸供養中法供養為最), thereby positioning auto-immolation as an extraordinary offering rather than an ontological qualifier;[^4] (ii) the **doctrinal layer** — readers misplace the axis of middle-way correction, reading Nāgārjuna's *Mahāprajñāpāramitāupadeśa* firewall (三事不可得 / three-events-unobtainable) as a stage-based gate (未證不退轉位不應妄行 / one who has not attained the *avaivartika* station should not recklessly practice auto-immolation), when Nāgārjuna explicitly defends the right of one who has not attained *avaivartika* to give up his body even for sentient beings.[^5]
+However, this very reaction constitutes the two layers of the "hermeneutic crisis" that P23 names: (i) the **lexical layer** — readers misread "真法供養如來" (true offering of Dharma to the Tathāgata) as "the highest of all offerings," conflating it with the ten-character formula from the *Avataṃsaka Sūtra*'s Samantabhadra chapter (諸供養中法供養為最), thereby positioning auto-immolation as an extraordinary offering rather than an ontological qualifier;[^4] (ii) the **doctrinal layer** — readers misplace the axis of middle-way correction, reading Nāgārjuna's *Mahāprajñāpāramitāupadeśa* firewall (三事不可得 / three-events-unobtainable) as a stage-based gate (未證不退轉位不應妄行 / one who has not attained the *avaivartika* station should not recklessly practice auto-immolation), whereas Volume 96 of the treatise says of Sadāprarudita that, though he had not attained *avaivartika*, he is still called a bodhisattva-mahāsattva because he deeply recollects the Prajñāpāramitā, does not begrudge body and life, and has great merit.[^5]
 
 Chinese commentary was already addressing this hermeneutic crisis in the sixth century. Zhiyi's *Fahua Wenju* redefined "真法供養" as "內運智觀觀煩惱因果，皆用空慧蕩之" — replacing external conduct with inner wisdom-observation.[^6] Zhanran's *Fahua Wenju Ji* issued a double warning: auto-immolation without inner verification becomes "無益苦行" (useless asceticism), yet the *Brahmajāla Sūtra* states that one who does not burn body, arm, or finger is not a monastic bodhisattva.[^7] Jizang's *Fahua Yishu* normalized auto-immolation as one cell within a three-karma offering grid, rather than a cosmological event.[^8]
 
@@ -205,11 +205,11 @@ P23's push-back to Moerman is at the scope level. Moerman's ritual-landscape fra
 
 ### V.1 The Doctrinal Axis of Middle-Way Correction: Three-Events-Unobtainable
 
-Nāgārjuna's firewall for body-giving is not "未證不退轉位不應妄行燃身" — this formulation does not exist in Nāgārjuna, and the opposite is true. Volume 96 explicitly defends the body-giving of one who has not attained *avaivartika*:
+This paper does not read Nāgārjuna's firewall for body-giving as a stage-gate of the type "未證不退轉位不應妄行燃身." Volume 96, discussing Sadāprarudita, does not withhold the name bodhisattva-mahāsattva from one who has not attained *avaivartika*:
 
-> 「薩陀波崙未得阿鞞跋致……以深念般若波羅蜜故……不惜身命、有大功德故，亦名菩薩摩訶薩。」[^55]
+> 「問曰：薩陀波崙未得阿鞞跋致，何以故名菩薩摩訶薩？答曰：以有大菩薩故，小者亦名大。又以其雖未得實智慧，而能深念般若波羅蜜故，不惜身命、有大功德故，亦名菩薩摩訶薩。」[^55]
 
-Nāgārjuna directly addresses the question "can one who has not attained *avaivartika* practice auto-immolation?" — the answer is yes, on the condition of "deep contemplation of the Prajñāpāramitā."[^56] The task of middle-way correction is not to cancel auto-immolation, but to mark its **view-condition**.[^57]
+The question posed there is why Sadāprarudita, not having attained *avaivartika*, is called a bodhisattva-mahāsattva; the answer is twofold: first, 「以有大菩薩故，小者亦名大」 — because there are great bodhisattvas, the lesser ones are also called great; second, 「雖未得實智慧，而能深念般若波羅蜜故，不惜身命、有大功德故」 — though he has not yet gained real wisdom, he deeply recollects the Prajñāpāramitā, does not begrudge body and life, and has great merit — and so he still bears the name. The passage does not mention auto-immolation, nor does it speak of permission; what it supports is that the merit of not begrudging body and life is tied to "deep contemplation of the Prajñāpāramitā," not to stage.[^56] On this basis the paper states the task of middle-way correction: not to set a limit by stage, but to mark the **view-condition**.[^57]
 
 Nāgārjuna's orthodox formula is "三事不可得" (three-events-unobtainable):
 
@@ -219,13 +219,13 @@ Three-wheel emptiness (giver, gift, recipient) is not for a special practice, bu
 
 The axis of middle-way correction is **view-based** (can one observe three-events-unobtainable) rather than **stage-based** (avaivartika gate). If one has this view, the act is the middle-way; without it, it is self-harm.[^61] The firewall is doctrinal-cognitive, not hierarchical-progressive.[^62]
 
-### V.2 Wisdom-Convenience: Defending Body-Giving Without *Avaivartika*
+### V.2 Wisdom-Convenience: The Technical Definition of the View-Condition
 
-Nāgārjuna's positive answer to "can a bodhisattva who has not attained *avaivartika* practice body-giving?" rests on the technical definition of wisdom-convenience (*upāya-prajñā*, 慧方便):
+This paper reads the "deep contemplation of the Prajñāpāramitā" on which Volume 96 turns through the technical definition of wisdom-convenience (*upāya-prajñā*, 慧方便):
 
-> 「慧方便者，所謂三事不可得者。」[^57]
+> 「慧方便，今此中說：所謂三事不可得者是。」[^57]
 
-The technical definition of wisdom-convenience is three-events-unobtainable. This means: the legitimacy of body-giving does not rest on the practitioner's attainment-stage, but on their view (whether one can observe three-events-unobtainable).[^63]
+The technical definition of wisdom-convenience is three-events-unobtainable. On this basis the paper argues: the legitimacy of body-giving does not rest on the practitioner's attainment-stage, but on their view (whether one can observe three-events-unobtainable).[^63]
 
 ---
 
@@ -251,7 +251,7 @@ The forward-anchor to Part VIII, the Avataṃsaka Samantabhadra field, may thus 
 
 [^4]: The ten-character formula 「諸供養中法供養為最」 has its classical source in T0293 *Avataṃsaka Sūtra* volume 40, Samantabhadra chapter, not in T0262 §23. The corresponding formulas in T0262 §23 are 「是真精進，是名真法供養如來」(p0053b11–12, an ontological qualifier: true vs. false) and 「是名第一之施，於諸施中最尊最上」(p0053b15–16, a dāna-ranking: among all gifts). Different lexicon, different source, different doctrinal frame.
 
-[^5]: Nāgārjuna T1509 vol. 96 explicitly defends body-giving by one who has not attained *avaivartika*. The closest firewall (vol. 98, 「諸小菩薩未得諸法實相，魔及惡人能壞」) is a gate on "who needs protection" not "who may attempt."
+[^5]: Nāgārjuna T1509 vol. 96 (T25.0732a07–11): Sadāprarudita, though he had not attained *avaivartika*, is still called a bodhisattva-mahāsattva because he deeply recollects the Prajñāpāramitā, does not begrudge body and life, and has great merit; the passage speaks of not begrudging body and life and does not mention auto-immolation. The closest firewall (vol. 98, 「諸小菩薩未得諸法實相，魔及惡人能壞」) is a gate on "who needs protection" not "who may attempt."
 
 [^6]: T34n1718, vol. 10B, p0143b18–19. Zhiyi's *Fahua Wenju* on "真法供養."
 
@@ -355,9 +355,9 @@ The forward-anchor to Part VIII, the Avataṃsaka Samantabhadra field, may thus 
 
 [^54]: Moerman's ritual-landscape framework applies to historical ritual practice; has limited applicability to classical doctrinal hermeneutics.
 
-[^55]: T25n1509, vol. 96, p0732a06–11. Nāgārjuna explicitly defends body-giving by one who has not attained *avaivartika*.
+[^55]: T25n1509, vol. 96, p0732a07–11. Sadāprarudita, not having attained *avaivartika*, is still called a bodhisattva-mahāsattva because he deeply recollects the Prajñāpāramitā, does not begrudge body and life, and has great merit. The passage speaks of not begrudging body and life; it does not mention auto-immolation.
 
-[^56]: Condition is "deep contemplation of Prajñāpāramitā" — view-based, not stage-based.
+[^56]: What the passage turns on is "deep contemplation of Prajñāpāramitā" — view-based, not stage-based.
 
 [^57]: Nāgārjuna T1509 vol. 32 p0302a17–18. The technical definition of wisdom-convenience (慧方便) is three-events-unobtainable.
 
@@ -371,7 +371,7 @@ The forward-anchor to Part VIII, the Avataṃsaka Samantabhadra field, may thus 
 
 [^62]: Nāgārjuna's firewall is "who needs protection" not "who may attempt." The clearest capability firewall (vol. 98) is about fragility of being harmed, not prohibition of attempting.
 
-[^63]: "Legitimacy" here is at the doctrinal layer: Nāgārjuna's middle-way correction axis is view-based (能否觀三事不可得) not stage-based (是否已證 *avaivartika*). Vol. 96 (Sadāprarudita passage) is the explicit anchor.
+[^63]: "Legitimacy" here is at the doctrinal layer: Nāgārjuna's middle-way correction axis is view-based (能否觀三事不可得) not stage-based (是否已證 *avaivartika*). Vol. 96 (Sadāprarudita passage, T25.0732a07–11) is the textual basis; that passage speaks only of not begrudging body and life, and the extension to auto-immolation is this paper's reading.
 
 [^64]: Part VII typology arc: P21 substitutional → P22 axiomatic → P23 transformative.
 

@@ -527,7 +527,7 @@ Washing mind-filth, reviving the decaying wind -- this is dharma-giving's core: 
 
 [^53]: X12n0279, p0654a21-b08.
 
-[^54]: T19n0945, p0154b14-23 + p0155a13-22.
+[^54]: T19n0945, p0154b14-23 + p0155a13-26.
 
 [^55]: X12n0275, p0474b09.
 
@@ -537,7 +537,7 @@ Washing mind-filth, reviving the decaying wind -- this is dharma-giving's core: 
 
 [^58]: X13n0285, p0362c08-c11.
 
-[^59]: T19n0945, p0154b14-23 + p0155a13-22.
+[^59]: T19n0945, p0154b14-23 + p0155a13-26.
 
 [^60]: X13n0285, p0370c14.
 

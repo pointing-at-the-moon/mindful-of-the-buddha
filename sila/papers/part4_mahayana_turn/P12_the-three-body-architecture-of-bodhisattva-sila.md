@@ -41,8 +41,8 @@ abstract_en: >-
 
 ---
 
-> 「律儀戒，能令心住；攝善法戒，自成佛法；攝眾生戒，成就眾生。是名菩薩一切事。」
-> *(Translator's rendering: "The restraint precept stabilizes the mind; the accumulation-of-virtue precept perfects one's own Buddha-dharma; the sattva-welfare precept accomplishes the liberation of sentient beings. This is called the totality of the bodhisattva's work.")*
+> 「一者律儀戒，能令心住；二者攝善法戒，自成佛法；三者攝眾生戒，成就眾生。是名菩薩一切事。」
+> *(Translator's rendering: "First, the restraint precept stabilizes the mind; second, the accumulation-of-virtue precept perfects one's own Buddha-dharma; third, the sattva-welfare precept brings sentient beings to accomplishment. This is called the totality of the bodhisattva's work.")*
 > — *Pusa dichi jing* (T1581), fascicle 5, translated by Dharmakṣema (Northern Liang, 5th century)[^1]
 
 ---

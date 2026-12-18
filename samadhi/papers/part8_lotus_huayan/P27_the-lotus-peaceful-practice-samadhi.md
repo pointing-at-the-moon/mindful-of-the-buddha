@@ -27,7 +27,7 @@ license: CC BY-NC-SA 4.0
 
 > "The formless practice just is the peaceful practice. Amid all dharmas, the mark of mind is stilled and in the end does not arise; this is why it is called the formless practice. One abides ever in every kind of profound and subtle dhyāna: walking, standing, sitting, lying, eating, speaking — in all four postures, the mind is ever in concentration."
 >
-> — *The Meaning of the Lotus Sūtra's Course of Peaceful Practice*, transmitted as spoken by Nanyue Huisi, T1926, p. 0700a18–a21
+> — *The Meaning of the Lotus Sūtra's Course of Peaceful Practice*, transmitted as spoken by Nanyue Huisi, T1926, p. 0700a19–a22
 
 ---
 
@@ -149,7 +149,7 @@ Concentration is not a Sumeru built by sitting, but that stretch of mind, amid t
 
 [^4]: Ibid., fasc. 5, p. 0039c05.
 
-[^5]: *The Meaning of the Lotus Sūtra's Course of Peaceful Practice*, transmitted as spoken by Nanyue Huisi (the opening ascribing it to "the great meditation master Si of Nanyue of the Chen, as spoken"), T1926, p. 0700a18–a21. The opening ascription being a record of oral teaching, the work is referred to throughout as "transmitted as spoken by Nanyue Huisi," with no assertion of his own authorship.
+[^5]: *The Meaning of the Lotus Sūtra's Course of Peaceful Practice*, transmitted as spoken by Nanyue Huisi (the opening ascribing it to "the great meditation master Si of Nanyue of the Chen, as spoken"), T1926, p. 0700a19–a22. The opening ascription being a record of oral teaching, the work is referred to throughout as "transmitted as spoken by Nanyue Huisi," with no assertion of his own authorship.
 
 [^6]: Ibid., p. 0700b01–b04. The Samantabhadra figuration and the vow-conduct of sūtra-recitation touched on here have their own home ground (the *Dāna* series, Part 8, and the *Mindfulness* volume); this paper takes only the one sense of "scattered, not entering samādhi" as a foil and does not unfold Samantabhadra.
 

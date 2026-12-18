@@ -121,7 +121,7 @@ Each item of the triad has a precise correspondence: room = great compassion, ro
 
 Critically, this triadic structure is found in Kumārajīva's version (and carried over in the *Tianpin* revision) but **not in Dharmarakṣa's**. Dharmarakṣa's *Zhengfa Hua Jing* at the same passage has only a dyad of "robe/seat" — no item for the Tathāgata's room (Kumārajīva: "the Tathāgata's room is the mind of great compassion toward all beings"):
 
-> "Wear the Tathāgata's robe, sit on the World-Honored One's lion-seat, and only then expound this sūtra to the four assemblies. What is 'wearing the Tathāgata's robe'? It is human forbearance, gentleness, peace, and elegance. What is 'the World-Honored One's lion-seat'? It is the understanding that all dharmas are utterly empty and still."[^20]
+> "Wear the Tathāgata's robe, sit on the World-Honored One's lion-seat, and only then expound this sūtra to the four assemblies. What is 'wearing the Tathāgata's robe'? It is human forbearance, gentleness, peace, and elegance. … What is 'the World-Honored One's lion-seat'? It is the understanding that all dharmas are utterly empty and still."[^20]
 
 The "room" semantics is entirely absent from Dharmarakṣa. The triadic structure was expanded at a later stratum of the Sanskrit *Saddharmapuṇḍarīka* text or at Kumārajīva's translation-workshop stratum. The "great compassion as room" item was added at a relatively later stratum.[^21]
 
@@ -167,7 +167,7 @@ Jizang establishes two meanings for "dharma-teacher": "upward, transmitting the 
 
 Jizang explicitly parallels "human-as-teacher" and "dharma-as-teacher" within the two main-prose sections of the Dharma-Teacher Chapter:
 
-> "Having praised persons, now we praise dharma — through praising persons and dharma, the sūtra's propagation-meaning is completed. The prior section praised persons, showing that persons are dharma-teachers; now praising dharma, taking dharma as dharma-teacher, to explain that the Dharma-Teacher Chapter contains two meanings of dharma-teacher."[^33]
+> "First, having praised persons, now we praise dharma — through praising persons and dharma, the sūtra's propagation-meaning is completed. Second, the prior section praised persons, showing that persons are dharma-teachers; now praising dharma, taking dharma as dharma-teacher, to explain that the Dharma-Teacher Chapter contains two meanings of dharma-teacher."[^33]
 
 This is the Sanlun school's most fundamental reading of the chapter: dharma-offering is supreme because dharma itself can independently serve as teacher ("the Buddhas' teacher is precisely dharma"). Dharma and person do not merge; they stand in parallel opposition. Jizang's "taking dharma as teacher" does not negate human status — he explicitly says "only by first taking dharma as teacher can one then become a teacher to others" — but he insists that "teacher-of-dharma" is the *precondition* for "teacher-of-person," not its identity. This forms a sharp contrast with Tiantai's unifying path of "self-practice *is* transforming-others."
 
@@ -301,7 +301,7 @@ The Dharma-Teacher Chapter, the Ever-Disparaging Chapter, and the Bhaiṣajyarā
 
 [^19]: *Lotus Sūtra* vol. 4, "Bhaiṣajyarāja! If there be good men or good women…… entering the Tathāgata's room, wearing the Tathāgata's robe, sitting on the Tathāgata's seat…… The Tathāgata's room is the great compassion-heart toward all sentient beings; the Tathāgata's robe is the gentle and forbearing mind; the Tathāgata's seat is the emptiness of all dharmas," *Taishō* vol. 9, No. T0262.
 
-[^20]: Dharmarakṣa *Zhengfa Hua Jing* (正法華經) vol. 6, "Wearing the Tathāgata's robe, sitting on the World-Honored One's lion-seat…… What is 'wearing the Tathāgata's robe'? It is human forbearance, gentleness, peace, and elegance. What is 'the World-Honored One's lion-seat'? It is the understanding that all dharmas are utterly empty and still," *Taishō* vol. 9, No. T0263.
+[^20]: Dharmarakṣa *Zhengfa Hua Jing* (正法華經) vol. 6, "Wearing the Tathāgata's robe, sitting on the World-Honored One's lion-seat…… What is 'wearing the Tathāgata's robe'? It is human forbearance, gentleness, peace, and elegance. … What is 'the World-Honored One's lion-seat'? It is the understanding that all dharmas are utterly empty and still," *Taishō* vol. 9, No. T0263.
 
 [^21]: The triadic structure (room/robe/seat) appears only as dyad (robe/seat) in T0263; T0264 inherits Kumārajīva's triad.
 

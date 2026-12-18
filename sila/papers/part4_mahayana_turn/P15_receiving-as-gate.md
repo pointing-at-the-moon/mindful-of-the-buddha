@@ -109,7 +109,7 @@ This set of three grades is no late conjecture. Zhiyi, discussing the reception 
 
 Self-ordination has no present teacher to witness it; by what, then, is its validity judged? The *Brahmā's Net Sūtra* (梵網經) inserts here a gate — the auspicious sign (好相):
 
-> 若佛子！佛滅度後，欲以好心受菩薩戒時，於佛菩薩形像前自誓受戒，當七日佛前懺悔，得見好相便得戒。若不得好相，應二七三七乃至一年，要得好相。得好相已，便得佛菩薩形像前受戒。若不得好相，雖佛像前受戒，不得戒。
+> 若佛子！佛滅度後，欲心好心受菩薩戒時，於佛菩薩形像前自誓受戒，當七日佛前懺悔，得見好相便得戒。若不得好相，應二七三七乃至一年，要得好相。得好相已，便得佛菩薩形像前受戒。若不得好相，雖佛像前受戒，不得戒。
 > *(Translator's rendering: "Sons of the Buddha! After the Buddha has passed away, when one wishes with a good heart to receive the bodhisattva precepts, one receives them by self-vow before the images of the buddhas and bodhisattvas. One should repent before the Buddha for seven days; on obtaining the sight of an auspicious sign, one then attains the precepts. If one does not obtain the sign, one should continue for two weeks, three weeks, even up to a year, until it is obtained. Having obtained it, one then attains the precepts received before the images. But if one does not obtain the auspicious sign, then though one receive the precepts before the image, one does not attain them.")*[^9]
 
 "If one does not obtain the auspicious sign, then though one receive the precepts before the image, one does not attain them" — this is a hard validity-gate: self-ordination must repent until the sign is seen before it is accomplished. The *Brahmā's Net* at the same time notes that one receiving before a present preceptor need not see an auspicious sign:
@@ -223,7 +223,7 @@ One thing must finally be set down affirmatively. The *Yingluo* and the *Brahmā
 
 [^8]: Zhiyi, *Pusajie yishu*, the six base-texts for receiving (the *Brahmā's Net* base, the *Dichi* base, the Gaochang base, the *Yingluo* base, the newly-composed base, the Zhizhi base), p. 0568a06; "if, after the Buddha's *parinirvāṇa*, there is no preceptor within a thousand *li*, and one receives by self-vow before the images of the buddhas and bodhisattvas — this is named the lower-grade precept," p. 0569a04. *Taishō* vol. 40, No. 1811. Zhiyi states directly the lower-grade self-ordination of the *Yingluo*'s three grades.
 
-[^9]: *Brahmā's Net Sūtra* (*Fanwang jing*), fascicle [下], "before the images of the buddhas and bodhisattvas one receives by self-vow … repenting before the Buddha for seven days, on obtaining the auspicious sign one then attains the precepts … if one does not obtain the sign, then though one receive before the image, one does not attain [them]." *Taishō* vol. 24, No. 1484, p. 1006c05–10. The auspicious sign is the hard validity-gate of self-ordination.
+[^9]: *Brahmā's Net Sūtra* (*Fanwang jing*), fascicle [下], "before the images of the buddhas and bodhisattvas one receives by self-vow … repenting before the Buddha for seven days, on obtaining the auspicious sign one then attains the precepts … if one does not obtain the sign, then though one receive before the image, one does not attain [them]." *Taishō* vol. 24, No. 1484, p. 1006c05–10. In 「欲心好心」 the first 心 reads 以 in the Song, Yuan, Ming, and Palace editions. The auspicious sign is the hard validity-gate of self-ordination.
 
 [^10]: *Brahmā's Net Sūtra*, fascicle [下], "at the time of receiving before a preceptor one need not see an auspicious sign … because the preceptor stands in a master-to-master transmission, no auspicious sign is required." *Taishō* vol. 24, No. 1484, p. 1006c10–13. The lineage-witness of master-to-master transmission stands opposite the responsive-sign witness of the auspicious sign.
 

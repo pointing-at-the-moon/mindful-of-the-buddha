@@ -243,7 +243,7 @@ Three observations are worth marking out.
 
 **Third, name-invocation is not a sudden "turn" in T0365** — it has been present since T0643's chapter "On the Marks" in the passage where the white-curl light rescues Avīci hell:
 
-> "The sinners, pausing for an instant, arise, join palms with crossed hands, face the mark of the white curl, and in that very moment their minds open. … All at once together they cry: '*Namo Buddha*!'"[^62]
+> "The sinners undergoing torment … pausing for an instant, arise, join palms with crossed hands, face the mark of the white curl, and in that very moment their minds open. … All at once together they cry: '*Namo Buddha*!'"[^62]
 
 This is the **earliest "name-invocation as liberation-mechanism"** narrative within the Chinese-translation buddha-contemplation *samādhi* context — ten to twenty years before T0365. T0365's lower-grade lower-birth does not suddenly cut out "name-invocation" as a new independent entity — the *action* of name-invocation was already latent in T0643's buddha-contemplation tradition; T0365's original act is to **extract this latent action and elevate it to an independent floor-access channel**, encoding its floor-character through textual position at the architecture's sixteenth and final contemplation. This matter underpins §V's misreading three, and sets a buried thread for P11 (T0366's minimal-compression architecture of *holding the name*).
 

@@ -149,7 +149,7 @@ Ouyi's *Wenju* reads the third precept's practice through four lenses as four ty
 | Join palms in reverence before great assembly | Arrogance |
 | Treat blows and curses as praise | Aversion |
 
-"Abandoning theft" is simultaneously practicing "giving" (dāna-pāramitā)—and this is not Ouyi's solo reading. Zhenjian's *Zhengmai Shu* codifies it in his chapter heading: "△1 **Relying on the final meaning of practicing giving**"[^21]—directly naming the positive content of the third precept as "practicing giving." Zhenjian concludes: "All of this is to accomplish **the mind without stealing**."[^22]—mind without stealing = practice of giving, a direct equation.
+"Abandoning theft" is simultaneously practicing "giving" (dāna-pāramitā)—and this is not Ouyi's solo reading. Zhenjian's *Zhengmai Shu* codifies it in his chapter heading: "△1 **Relying on the final meaning of practicing giving**"[^21]—directly naming the positive content of the third precept as "practicing giving." Zhenjian concludes: "All of this is to accomplish **the mind without stealing**."[^22]—Zhenjian states outright that all these acts of relinquishing and giving serve to accomplish the mind without stealing.
 
 Hanshan's *Tongyi* reads this in three layers of climax:[^23]
 
@@ -299,9 +299,9 @@ The thread from precept-body flowing to giving-body is planted in Mañjuśrī's 
 
 [^20]: Ouyi, *Lengyan Jing Wenju*, X13n0285, X13p0325b09–b12.
 
-[^21]: Zhenjian, *Zhengmai Shu*, X0275, L3870–3890.
+[^21]: Zhenjian, *Zhengmai Shu*, X0275, X12.0378c08–c16.
 
-[^22]: Ibid., L3902–3906.
+[^22]: Ibid., 0378c23–c24.
 
 [^23]: Hanshan, *Lengyan Jing Tongyi*, X12p0603a03–a07.
 

@@ -149,7 +149,7 @@ A careful distinction is needed here too. The formula "one IS all," in its full 
 
 These are within the sūtra — but the fascicle-sixteen passage is situated within the bodhisattva's items of cultivation, not yet stated as a metaphysical system. Restated as a metaphysical system, and given the *pratītyasamutpāda* ground that protects against substantialist reading, this becomes Fazang's work:
 
-> Within the dependently-arisen dharma-gates there is no fixed character … through such a gate one attains "one IS all, all IS one" … what is called the "one" is not a self-natured one, but is constituted dependently.[^12]
+> The dependent origination of the dharma-realm is free and inexhaustible; now, by its essential gates, it is briefly gathered into two: first, the meaning of the ultimate fruition-realization, which is the ten buddhas' own realm … As to the first meaning: perfectly interfused and free, one IS all, all IS one; its shape and character cannot be told … what is called the "one" is not a self-natured one, but is constituted dependently.[^12]
 
 Fazang's last clause is the load-bearing safeguard: "what is called the 'one' is not a self-natured one, but is constituted dependently." ❌ This forecloses the substantialist misreading: "one IS all" is not "all are secretly the same single Thing." It is dependent origination — and precisely because it is dependent origination, the "Entry into the Dharma-Realm" *performs* the formula (Sudhana's walking, Samantabhadra's autobiography) rather than *asserting* it: a dependently-constituted architecture is shown by being walked through, not by being declared as an identity-claim. The "Entry into the Dharma-Realm" is the dramatization of what fascicles thirteen through fifty-three and the Fazang-commentary frame articulate; the chapter itself does not articulate the formula. This paper does not classify the formula as belonging to the textual content of the "Entry into the Dharma-Realm."
 
@@ -161,7 +161,7 @@ This section bears the paper's load.
 
 At the close of the "Entry into the Dharma-Realm," Sudhana enters Samantabhadra's body, and Samantabhadra opens to disclose his own original mark. This disclosure is dense and first-person — and here is the finding the present paper would draw out — the content is, overwhelmingly, giving:
 
-> Son of good family! Across past kalpas as numerous as the dust-motes of inexpressibly inexpressible buddha-fields, I practiced the bodhisattva-practice in pursuit of all-wisdom … And further, son of good family, I adorned buddha-lands; with the mind of great compassion I rescued and protected sentient beings, taught and matured them, made offerings to all the Buddhas, served spiritual friends; in pursuit of the true dharma, I propagated and protected it, giving up all that was inner and outer … all I relinquished, with not a single grudge.[^13]
+> Son of good family! Across past kalpas as numerous as the dust-motes of inexpressibly inexpressible buddha-fields, I practiced the bodhisattva-practice in pursuit of all-wisdom … Son of good family, I adorned buddha-lands; with the mind of great compassion I rescued and protected sentient beings, taught and matured them, made offerings to all the Buddhas, served spiritual friends; in pursuit of the true dharma, I propagated and protected it, giving up all that was inner and outer, begrudging not even body and life.[^13]
 
 The disclosure as a whole runs to more than thirty lines, itemizing in turn the giving of wealth, of cities, of kingship, of wives and children, of eyes, ears, nose, tongue, body, and life, of head and marrow and brain — but the point is not in restating that itemized list. The point is structural: when the sūtra at last permits this "person of the destination" to speak, his autobiography is a continuous history of *relinquishing-and-giving*. The paper reads this as showing that giving has not been left behind at the destination. The directly supportable claim is narrower than an identity claim: Samantabhadra traces the Dharma he sought, realized, and expounded to relinquishing as its causal practice.
 
@@ -221,9 +221,9 @@ The dharma-realm's cosmic content — the three times, all worlds — is compres
 
 *Zongmi* (with whom the present series first draws on two further texts — *Huayan yuanren lun* T1886 and *Yuanjue jing dashu* X0243):
 
-> The one true dharma-realm … the threefold dharma-realm … the four kinds of dharma-realm of Huayan are all gathered into the one true dharma-realm.[^20]
+> Although Huayan has four kinds of dharma-realm, that commentary says they are all gathered into the one true dharma-realm … first the one true dharma-realm, then the threefold dharma-realm.[^20]
 
-Zongmi's distinctive contribution is this two-tier architecture: the "one true dharma-realm" as the single true realm, with the "threefold dharma-realm" and the "four kinds of dharma-realm" as its differential openings — Huayan's four kinds are all gathered under the one true dharma-realm (Zongmi's full five-teachings and five-lineages doctrinal classification belongs in the SĪLA volume; here, cross-reference in a single sentence). What this means for P28: Zongmi confirms that the four kinds of dharma-realm are not four separate locations but different *places of entry* into the same dharma-realm — which is why giving, a single "event," can be a complete entry into the whole.
+Zongmi here sets up a two-tier architecture: the "one true dharma-realm" as the single true realm, with the "threefold dharma-realm" and the "four kinds of dharma-realm" as its differential openings — Huayan's four kinds, in the words of the Huayan commentary Zongmi cites, are all gathered into the one true dharma-realm (Zongmi's full five-teachings and five-lineages doctrinal classification belongs in the SĪLA volume; here, cross-reference in a single sentence). What this means for P28: on this basis one may say that the four kinds of dharma-realm are not four separate locations but different *places of entry* into the same dharma-realm — which is why giving, a single "event," can be a complete entry into the whole.
 
 ### 5.2 Dialogue with Western scholarship: three stacks in array
 
@@ -303,9 +303,9 @@ Three correctives run through the paper:
 
 [^11]: *Avataṃsaka-sūtra* (eighty-fascicle), fascicle sixteen, *Taishō* vol. 10, No. T0279, p.0085a27. Note: this passage's "one IS many, many IS one" sits within the framework of the bodhisattva's items of cultivation, not yet as a metaphysical system.
 
-[^12]: Fazang, *Wujiao zhang*, *Taishō* vol. 45, No. T1866, p.0503a20 and p.0503c06–07. Fazang's "what is called the 'one' is not a self-natured one, but is constituted dependently" is the load-bearing safeguard against substantialist misreading.
+[^12]: Fazang, *Wujiao zhang*, *Taishō* vol. 45, No. T1866, p.0503a16–21 and p.0503c06–07. Fazang's "what is called the 'one' is not a self-natured one, but is constituted dependently" is the load-bearing safeguard against substantialist misreading.
 
-[^13]: *Avataṃsaka-sūtra* (eighty-fascicle), fascicle eighty, "Entry into the Dharma-Realm" chapter, the Samantabhadra autobiographical-disclosure segment, *Taishō* vol. 10, No. T0279, p.0441b15–29.
+[^13]: *Avataṃsaka-sūtra* (eighty-fascicle), fascicle eighty, "Entry into the Dharma-Realm" chapter, the Samantabhadra autobiographical-disclosure segment, *Taishō* vol. 10, No. T0279, p.0441b15–17 and p.0441c07–10.
 
 [^14]: *Avataṃsaka-sūtra* (forty-fascicle), fascicle thirty-nine, "Chapter on Entering the Inconceivable Realm of Liberation: Samantabhadra's Practice-and-Vow," *Taishō* vol. 10, No. T0293, p.0841a07–16. This passage and T0279 p.0441c11–19 use the same causal components: "one letter or phrase," "relinquishing," and "sought and acquired." The corresponding close in T0278 does not contain this wording.
 
@@ -319,7 +319,7 @@ Three correctives run through the paper:
 
 [^19]: Li Tongxuan, *Xin Huayan jing lun*, *Taishō* vol. 36, No. T1739, p.0773b09–11. The Maitreya Tower's cosmic-scale content is compressed into "a single thought, universally beheld."
 
-[^20]: Zongmi, *Yuanjue jing dashu*, *Manji* extended canon vol. 9, No. X0243, p.0361b06 and p.0331c16. Zongmi's two-tier architecture of "the one true dharma-realm / the threefold dharma-realm"; his complete five-teachings and five-lineages doctrinal classification falls within the territory of the SĪLA volume.
+[^20]: Zongmi, *Yuanjue jing dashu*, *Manji* extended canon vol. 9, No. X0243, p.0331c16–17 and p.0361b06–07. Zongmi's two-tier architecture of "the one true dharma-realm / the threefold dharma-realm"; his complete five-teachings and five-lineages doctrinal classification falls within the territory of the SĪLA volume.
 
 ---
 

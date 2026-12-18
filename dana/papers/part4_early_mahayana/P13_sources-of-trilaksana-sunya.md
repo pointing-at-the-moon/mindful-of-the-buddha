@@ -60,9 +60,9 @@ This paper's answer: **trilakṣaṇa-śūnya has three *prajñāpāramitā* str
 
 The most striking textual pattern in the T0220e is the "雖說 X，而說 X 竟不可得" — "Although X is spoken of, X ultimately cannot be obtained" — a formula that recurs throughout the sūtra:
 
-> "Although dāna-pāramitā is spoken of, dāna-pāramitā ultimately cannot be obtained; although śīla-pāramitā is spoken of, śīla-pāramitā ultimately cannot be obtained; although kṣānti-pāramitā is spoken of, kṣānti-pāramitā ultimately cannot be obtained; ... although bodhi is spoken of, bodhi ultimately cannot be obtained; although the severing of defilements is spoken of, the severing of defilements ultimately cannot be obtained; although nirvāṇa is spoken of, nirvāṇa ultimately cannot be obtained."[^1]
+> "Although the buddha-dharma is spoken of, the buddha-dharma ultimately cannot be obtained; although all the perfections are spoken of, all the perfections ultimately cannot be obtained; although bodhi is spoken of, bodhi ultimately cannot be obtained; although the severing of defilements is spoken of, defilements ultimately cannot be obtained; although the realization of nirvāṇa is spoken of, nirvāṇa ultimately cannot be obtained."[^1]
 
-The structure of this formula is extremely precise: **affirmation first (雖說 X), negation second (而說 X 竟不可得)**. This is not the dialectical "negation of negation." It is an **epistemological clearing** — the sūtra is not saying "X does not exist" but "X's obtainability as an object of cognition cannot be obtained." In other words, dāna-pāramitā as "something that can be grasped" is unobtainable.
+The structure of this formula is extremely precise: **affirmation first (雖說 X), negation second (而說 X 竟不可得)**. This is not the dialectical "negation of negation." It is an **epistemological clearing** — the sūtra is not saying "X does not exist" but "X's obtainability as an object of cognition cannot be obtained." In other words, all the perfections — dāna-pāramitā among them — as "something that can be grasped" are unobtainable.
 
 This pattern extends to the specific elements of giving:
 
@@ -125,7 +125,7 @@ The cloth has no inherent existence — it is composed of threads, loom, and hum
 
 **Step Two: The Giver and the Gift Both Unobtainable — Contemplative Emptiness**
 
-> "Decomposing further, the cloth becomes unobtainable. The giver is the same: four great elements surrounding emptiness; decomposing, the giver also becomes unobtainable."[^9]
+> "The cloth exists through the coming together of causes and conditions; analyzed part by part, the cloth is unobtainable. The giver is the same: the four great elements enclosing empty space are called a body … and are provisionally named a person; sought part by part, the giver too is unobtainable."[^9]
 
 The same analysis applies to the giver — the body is four elements surrounding void. When the four elements are decomposed, "giver" becomes unobtainable. The receiver is the same. Thus, the trilakṣaṇa-śūnya argument is complete: giver unobtainable, receiver unobtainable, gift unobtainable.
 
@@ -284,7 +284,7 @@ This paper hands off to P14: how does T1604's "three-wheel purification" further
 
 ## Footnotes
 
-[^1]: T0220e, fasc. 567 (6th Division, p0929a16-18). The sūtra's own wording reads 「雖說一切波羅蜜多，而說一切波羅蜜多竟不可得」 (it speaks of "all the perfections" collectively); the per-perfection enumeration below is the author's patterning of this formula onto the six perfections: 「雖說布施波羅蜜多，而說布施波羅蜜多竟不可得；雖說持戒波羅蜜多，而說持戒波羅蜜多竟不可得；……雖說證涅槃，而說涅槃竟不可得。」
+[^1]: T0220e, fasc. 567 (6th Division, p0929a15-19). The sūtra speaks of "all the perfections" collectively (「雖說一切波羅蜜多，而說一切波羅蜜多竟不可得」); it does not enumerate them one by one.
 
 [^2]: T0220e, fasc. 567 (6th Division, p0930c04-11): 「為成熟諸波羅蜜多，而諸波羅蜜多畢竟不可得；……我能分別及所分別皆不可得。」
 
@@ -300,7 +300,7 @@ This paper hands off to P14: how does T1604's "three-wheel purification" further
 
 [^8]: T1509 vol 12: 「疊有長、有短，麁、細、白、黑、黃、赤，有因有緣……是因緣和合故為疊。」
 
-[^9]: T1509 vol 12: 「推之，疊不可得。施者亦如是，四大圍虛空，推之亦不可得。」
+[^9]: T1509 vol 12: 「如疊因緣和合故有，分分推之，疊不可得。施者亦如是，四大圍虛空，名為身……假名為人，分分求之亦不可得。」
 
 [^10]: T1604 vol 8: 「檀離七著故，不著說七種。應知餘五度，障治七皆然。」
 

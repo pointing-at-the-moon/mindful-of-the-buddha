@@ -96,7 +96,7 @@ Here, then, concentration and wisdom are fused into one matter. The single-point
 
 Wumen Huikai puts this ball of doubt and the moment of its bursting most vividly:
 
-> A monk asked Zhaozhou whether a dog has buddha-nature. Zhaozhou said *wú* … Rouse a ball of doubt through your whole body, investigate this word *wú*, raise it day and night … like swallowing a red-hot iron ball you can neither spit out nor get down … Long and long, ripened through, and of itself inner and outer are beaten into one piece.[^13]
+> A monk asked Zhaozhou whether a dog has buddha-nature. Zhaozhou said *wú* … Rouse a ball of doubt through your whole body, investigate this word *wú*, raise it day and night … like swallowing a red-hot iron ball that you try to spit out but cannot … Long and long, ripened through, and of itself inner and outer are beaten into one piece.[^13]
 
 A whole-bodied ball of doubt, a red-hot iron ball swallowed and not to be spat out — this is the portrait of the sensation of doubt as the gathering of concentration; long-ripened, inner and outer beaten into one piece — this is the moment of seeing the source, gathering carried to its limit until the partition of subject and object dissolves. "Inner and outer beaten into one piece" is the crux: the watching mind and the watched source, inner and outer, subject and object, dissolve into non-duality at the bursting of the doubt-mass, and this is the very moment of reflection carried to the bottom, the seeing of the original face. Worth setting one against the other: Silent Illumination settles reflection as co-presence at once (silence and illumination present together in a single seated posture); watching the *huatou* presses reflection into the fusion of doubt (the turned light forcing out a ball of doubt that breaks into a seeing of the source). The two roads differ, but what each reflects is the one source that originates thought.
 
@@ -168,7 +168,7 @@ Watching the *huatou* is not the watching of the word "*wú*," but the turning o
 
 [^12]: *Essentials of Chan of Chan Master Gaofeng Yuanmiao*, Zokuzōkyō vol. 70, no. X1401, p. 0711b14.
 
-[^13]: *The Gateless Barrier*, case one, Taishō vol. 48, no. T2005, p. 0293a02–a06.
+[^13]: *The Gateless Barrier*, case one, Taishō vol. 48, no. T2005, p. 0292c23–0293a06.
 
 [^14]: For Huineng's repudiation of "fixing the mind and contemplating stillness is a disease, not Chan," see this Part's P23. This paper cites it in contrast and does not restate the text.
 

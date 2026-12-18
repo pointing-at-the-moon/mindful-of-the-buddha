@@ -190,8 +190,8 @@ The point at which this paper is most apt to go wrong is in taking "the precondi
 
 The downstream gradual chain is, in the Chinese, most aptly led by the *Kimatthiya* discourse (of the Practice-Related section of the Madhyama-āgama):[^6]
 
-> 阿難！持戒為何義？……持戒者，令不悔義……不悔者，令歡悅義……
-> *"Ānanda, what is the point of keeping the precepts? … Keeping the precepts has the point of producing non-remorse … non-remorse has the point of producing gladness …"*
+> 世尊！持戒為何義？……阿難！持戒者，令不悔義……阿難！不悔者，令歡悅義……
+> *"World-Honored One, what is the point of keeping the precepts? … Ānanda, keeping the precepts has the point of producing non-remorse … Ānanda, non-remorse has the point of producing gladness …"*
 
 Its full chain runs: keeping the precepts → non-remorse → gladness → joy → tranquillity → happiness → concentration → seeing things as they are and knowing them as they truly are → disenchantment → dispassion → liberation; and the discourse marks its principle thus, "dharma benefits dharma, dharma conditions dharma," saying that "this precept-keeping leads on to the highest." Its Pāli parallel is the *Kimatthiyasutta* of the Aṅguttara-nikāya, whose chain of eleven members runs: the precepts → non-remorse → gladness → joy → tranquillity → happiness → concentration → knowledge-and-vision of things as they are → disenchantment → dispassion → knowledge-and-vision of liberation, said to be that which leads "gradually (*anupubbena*) to the highest."
 

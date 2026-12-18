@@ -228,7 +228,7 @@ Applied to the Heart Sūtra: the Heart Sūtra names "prajñā" just as it names 
 
 Nāgārjuna elaborates in the same context:
 
-> "When a bodhisattva practices giving, prajñāpāramitā serves as its guide, **enabling the perfection of dāna-pāramitā**; when practicing morality... patience... effort... meditation... observing dharmas, prajñāpāramitā serves as its guide, enabling the perfection of prajñāpāramitā."[^10]
+> "When a bodhisattva practices giving, prajñāpāramitā serves as its guide, **enabling the perfection of dāna-pāramitā**... when practicing morality... patience... effort... meditation... observing dharmas, prajñāpāramitā serves as its guide, enabling the perfection of prajñāpāramitā."[^10]
 
 The key phrases are "serves as guide" and "enabling"--prajñā is not one among the six pāramitās, but the **guide** of all six pāramitās. Six pāramitās without a guide are a scattered set of practices; six pāramitās with prajñā as guide form a complete system.
 
@@ -248,9 +248,9 @@ The final argument comes from Kuiji's interpretation of "Avalokiteśvara bodhisa
 
 > "Third, wealth autonomy, able to manifest as beings wish, **gained through giving**. Fourth, karma autonomy... Fifth, birth autonomy... gained through morality. Sixth, understanding autonomy... gained through patience. Seventh, aspiration autonomy... gained through effort. Eighth, power autonomy... gained through meditation. Ninth, knowledge autonomy... Tenth, dharma autonomy... gained through wisdom."[^11]
 
-The structure here is: each autonomy has a corresponding pāramitā. Wealth autonomy gained through giving--this means giving is not absent from the Heart Sūtra's realm of accomplishment, but present as **achieved presence**.
+The structure here is: from the third autonomy on, the text marks in order the pāramitās through which the autonomies are gained: giving, morality, patience, effort, meditation, wisdom. Wealth autonomy gained through giving--this means giving is not absent from the Heart Sūtra's realm of accomplishment, but present as **achieved presence**.
 
-Here is an extremely subtle structural correspondence: the Heart Sūtra's speaker is "Avalokiteśvara bodhisattva." Avalokite (observing) is prajñā (wisdom); zizai (autonomy) is the totality of the six pāramitās. But note: among the eight autonomies of "zizai," the third "wealth autonomy" directly stems from giving. In other words, Avalokiteśva's "autonomy"--his capacity for liberated manifestation--has one fundamental source: giving.
+Here is an extremely subtle structural correspondence: the Heart Sūtra's speaker is "Avalokiteśvara bodhisattva." Avalokite (observing) is prajñā (wisdom); zizai (autonomy) is the totality of the six pāramitās. But note: among the ten autonomies of "zizai," the third "wealth autonomy" directly stems from giving. In other words, Avalokiteśva's "autonomy"--his capacity for liberated manifestation--has one fundamental source: giving.
 
 Avalokiteśva's Heart Sūtra role is "practicing deeply prajñāpāramitā and seeing the five skandhas as empty"--he displays prajñā's accomplishment. And wealth autonomy (manifesting goods as beings wish) is one of the fruits of the six pāramitās' accomplishment, this fruit stemming from giving. Avalokiteśva's "observing" displays prajñā; his "autonomy" displays the totality of the six pāramitās--where wealth autonomy directly stems from giving.
 
@@ -364,7 +364,7 @@ P17's question is: the Great Prajñāpāramitā (T0220), in six hundred volumes,
 
 [^10]: *Mahāprajñāpāramitā-śāstra* vol. 59, "菩薩摩訶薩行布施時，般若波羅蜜為作明導，能具足檀波羅蜜..." CBETA T25n1509, p.0479c24-0480a04.
 
-[^11]: *Xinjing Youzan*, T33n1710, vol. 1. CBETA T33, 0524b19. "三、財自在，能隨樂現，由施所得."
+[^11]: *Xinjing Youzan*, T33n1710, vol. 1. CBETA T33, 0524b25–c02. "三、財自在，能隨樂現，由施所得."
 
 [^12]: Jan Nattier, "The Heart of the Perfection of Wisdom: The Sūtra as Chinese Apocrypha," *Journal of the International Association of Buddhist Studies* 15(2), 1992: 153-223.
 
