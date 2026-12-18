@@ -100,7 +100,7 @@ With the spine erected, three places where one most easily slides off must be co
 
 ❌ **First, the ten gates must not be read as ten freestanding vows.** The word "lodged" in "lodged in the round number ten and so spoken as ten" means borrowed, deposited—the ten is the aspect under which one matter of "conduct-vow" is lodged in the round number and spoken apart, not ten parallel items of good conduct. Once the ten gates are read as ten unrelated matters, the spine of "vow and conduct are not two" is hollowed out; how each gate unfolds one by one is a matter of another layer, and falls outside this paper.
 
-⚠️ **Second, the symbolic apportioning of vow to one figure and conduct to another must not be hardened into "vow and conduct are separable."** In the Avataṃsaka symbolic tradition, the vow is sometimes assigned to Mañjuśrī and conduct sometimes to Samantabhadra, which can mislead one into thinking vow and conduct can be split into two camps. Zongmi himself supplies the line "conduct and vow mutually support one another," and notes that "in principle they wholly interpenetrate"—the symbolic apportioning is an expedient, while in principle vow and conduct interpenetrate and are originally inseparable.[^15] Mañjuśrī's line of development has its own proper home; here we take only the line "conduct and vow mutually support, in principle wholly interpenetrating," and do not branch off through it.
+⚠️ **Second, the symbolic apportioning of vow to one figure and conduct to another must not be hardened into "vow and conduct are separable."** In the Avataṃsaka symbolic tradition, the vow is sometimes assigned to Mañjuśrī and conduct sometimes to Samantabhadra, which can mislead one into thinking vow and conduct can be split into two camps. Chengguan's commentary, as carried in Zongmi's sub-commentary, itself notes that "in principle they wholly interpenetrate," and adds that "conduct and vow mutually support one another"—the symbolic apportioning is an expedient, while in principle vow and conduct interpenetrate and are originally inseparable.[^15] Mañjuśrī's line of development has its own proper home; here we take only the two phrases "in principle wholly interpenetrating" and "conduct and vow mutually support," and do not branch off through it.
 
 ⚠️ **Third, the non-duality of vow and conduct is not a behaviourist absorption.** Ryle's gathering of volition into observable competent behaviour does indeed dissolve "the ghost in the machine"; but to follow that road and reduce "vow," too, to a disposition for "doing things skilfully" goes astray. The vow is not the name of a disposition of conduct, but the directedness constitutively oriented toward awakening and beings; its not-two is soteriological, not exhausted by this-worldly descriptive performance of ability.
 
@@ -146,7 +146,7 @@ As for how this "not-two" vow fills itself full without interruption through tim
 
 [^14]: John MacMurray, *The Self as Agent* (London: Faber and Faber, 1957).
 
-[^15]: Zongmi, *Sub-commentary on the Conduct-Vow Chapter of the Avataṃsaka-sūtra*, *Xuzangjing* vol. 5, no. X0229, p. 322a ("conduct and vow mutually support one another"; "in principle they wholly interpenetrate").
+[^15]: Chengguan's commentary as cited in Zongmi, *Sub-commentary on the Conduct-Vow Chapter of the Avataṃsaka-sūtra*, *Xuzangjing* vol. 5, no. X0229, p. 322a (0322a17–18: "in principle they wholly interpenetrate"; "conduct and vow mutually support one another").
 
 ---
 

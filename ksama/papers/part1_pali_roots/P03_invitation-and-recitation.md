@@ -173,7 +173,7 @@ And all of this is still only the *gate* of phenomenal repentance, not its summi
 | Abbrev. | Full title | Fascicle / Locus | Taishō | Used in |
 |---|---|---|---|---|
 | *Dharmaguptaka Vinaya* | 四分律 (full Vinaya) | fasc. 35–36 (recitation *khandhaka*) · fasc. 37–38 (invitation *khandhaka*) · fasc. 58 (Vinaya-uttara) | T1428 (vol. 22) | §II / §III main mechanism of invitation and recitation |
-| *Mahīśāsaka Vinaya* | 彌沙塞部和醯五分律 | fasc. 19 (invitation) | T1421 (vol. 22) | §II seen-heard-suspected formula · §V "invitation is also called *uposatha*" |
+| *Mahīśāsaka Vinaya* | 彌沙塞部和醯五分律 | fasc. 19 (invitation) | T1421 (vol. 22) | §II seen-heard-suspected formula · §V "the formal act of invitation is also called *uposatha*" |
 | *Mahāsāṃghika Vinaya* | 摩訶僧祇律 | fasc. 27 (invitation) | T1425 (vol. 22) | §II the triad seen-heard-suspected |
 | *Sarvāstivāda Vinaya* | 十誦律 | fasc. 23 (invitation · dumb rule) · fasc. 35 (fortnightly recitation) | T1435 (vol. 23) | §II origin of the dumb rule · §III fortnightly recitation |
 | *Saṃyukta-āgama* | 雜阿含經 | fasc. 45, SĀ 1212 (Invitation Sūtra) | T0099 (vol. 2) | §I the Buddha's own invitation |

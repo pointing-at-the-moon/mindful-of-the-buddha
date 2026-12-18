@@ -75,7 +75,7 @@ Note that the non-abiding here is double: he abides neither in saṃsāra nor in
 
 *By great compassion, not abiding in nirvāṇa.* But once the door is open, what then? His wisdom is already enough to walk him out, into cessation. And here compassion acts: beings are still inside the cell. So the one who could have walked out alone, in safety, will not walk out alone. Compassion does not keep him from reaching nirvāṇa; it keeps him from *taking* a nirvāṇa he has fully reached. This face is the compassion that does not abandon.
 
-The two wings together give the full sense of the nirvāṇa of no-abode: it is not some place one can "move into"—on the contrary, it is an activity that abides in no place at all, functioning yet ever still, still yet ever functioning. Within the same Yogācāra system, the *Mahāyāna-saṃgraha* establishes the same name and sketches its two faces in a single phrase, "casting off defilement yet not casting off saṃsāra":[^2] what is cast off is defilement (the work of prajñā), and what is not cast off is the beings within saṃsāra (the work of great compassion).
+The two wings together give the full sense of the nirvāṇa of no-abode: it is not some place one can "move into"—on the contrary, it is an activity that abides in no place at all, functioning yet ever still, still yet ever functioning. Within the same Yogācāra system, the *Mahāyāna-saṃgraha* establishes the same name and sketches its two faces in a single phrase, "casting off defilement, not casting off saṃsāra":[^2] what is cast off is defilement (the work of prajñā), and what is not cast off is the beings within saṃsāra (the work of great compassion).
 
 It is worth pausing on the fact that the four nirvāṇas are not four parallel options but ranked. The first three—nirvāṇa of intrinsic purity, nirvāṇa with remainder, nirvāṇa without remainder—are roughly common to all the noble ones, and even the two-vehicle arhat who enters the nirvāṇa without remainder is held to have reached a kind of nirvāṇa. The fourth, the nirvāṇa of no-abode, is the bodhisattva's alone, and its decisive difference is buried in the words "freed from the cognitive obscuration." The two-vehicle practitioner severs the afflictive obscuration; he resolves the suffering of "my" own round of rebirth, and so can take up cessation in safety and enter repose. The bodhisattva, beyond the afflictive obscuration, must also exit the *cognitive* obscuration (*jñeyāvaraṇa*)—that subtle veil over total knowledge of all dharmas and of the capacities of all beings. Just because he must wholly exit the cognitive obscuration, must exhaust his knowing and his rescuing of beings, the bodhisattva cannot stop at a cessation that merely ends suffering for himself. In other words, "non-abiding" is not the bodhisattva falling short, not yet qualified to enter nirvāṇa—on the contrary, his nirvāṇa is deeper than the two-vehicle's by a whole degree, so deep that no "abode" can hold it.
 
@@ -179,7 +179,7 @@ As for where that road finally leads, and what that perfection is—that is the 
 
 [^1]: *Cheng weishi lun* (*Demonstration of Consciousness-Only*), fascicle 10, composed by Dharmapāla and others, trans. Xuanzang; Taishō vol. 31, No. T1585, p. 0055b. The rendering above adapts the canonical wording for the Western reader and does not reproduce a modern translation.
 
-[^2]: *Mahāyāna-saṃgraha* (*Compendium of the Great Vehicle*), composed by Asaṅga, trans. Xuanzang; Taishō vol. 31, No. T1594. Adduced here as corroboration for the systematic name "nirvāṇa of no-abode" and for its sense, "casting off defilement yet not casting off saṃsāra"; no verbatim citation is established separately.
+[^2]: *Mahāyāna-saṃgraha* (*Compendium of the Great Vehicle*), composed by Asaṅga, trans. Xuanzang; Taishō vol. 31, No. T1594. Adduced here as corroboration for the systematic name "nirvāṇa of no-abode" and for its phrase, "casting off defilement, not casting off saṃsāra" (p. 148c14).
 
 [^3]: *Mahāprajñāpāramitā-śāstra* (*Treatise on the Great Perfection of Wisdom*), attributed to Nāgārjuna, trans. Kumārajīva (Later Qin); Taishō vol. 25, No. T1509, p. 0175a.
 
@@ -214,7 +214,7 @@ As for where that road finally leads, and what that perfection is—that is the 
 | *Cheng weishi lun* | Demonstration of Consciousness-Only | T1585 (vol. 31) | Dharmapāla et al.; trans. Xuanzang | fasc. 10, p. 0055b (nirvāṇa of no-abode; union of compassion and wisdom) |
 | *Mahāprajñāpāramitā-śāstra* | Treatise on the Great Perfection of Wisdom | T1509 (vol. 25) | Nāgārjuna; trans. Kumārajīva | p. 0175a (by the original vow and great compassion, acting within the actionless to liberate all) |
 | *Vimalakīrti* | Vimalakīrti-nirdeśa-sūtra | T0475 (vol. 14) | trans. Kumārajīva | Chapter on Bodhisattva-Conduct, p. 0554b (not exhausting the conditioned, not abiding in the unconditioned) |
-| *Mahāyāna-saṃgraha* | Compendium of the Great Vehicle | T1594 (vol. 31) | Asaṅga; trans. Xuanzang | systematic name; casting off defilement yet not casting off saṃsāra (corroboration) |
+| *Mahāyāna-saṃgraha* | Compendium of the Great Vehicle | T1594 (vol. 31) | Asaṅga; trans. Xuanzang | systematic name; casting off defilement, not casting off saṃsāra (corroboration) |
 
 ## Cross-References
 

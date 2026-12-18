@@ -360,7 +360,7 @@ T1509 consistently uses "檀" rather than "施" throughout. This is Kumārajīva
 
 [^36]: Everything (inner and outer), all times (without exception), all ways (all methods).
 
-[^37]: T1509 vol 12: "「波羅蜜」，是名渡布施河得到彼岸" (p. 0145a16–17); in the same fascicle's poisonous-snakes parable, "栰是八正道" (p. 0145b24) — the raft stands for the noble eightfold path and is not a gloss on the word pāramitā.
+[^37]: T1509 vol 12: "波羅，秦言彼岸；蜜，秦言到。是名渡布施河得到彼岸" (p. 0145a16–17); in the same fascicle's poisonous-snakes parable, "栰是八正道" (p. 0145b24) — the raft stands for the noble eightfold path and is not a gloss on the word pāramitā.
 
 [^38]: Jan Nattier, on the textual stratification of T1509.
 
@@ -376,7 +376,7 @@ T1509 consistently uses "檀" rather than "施" throughout. This is Kumārajīva
 
 [^44]: T1509 vol 12.
 
-[^45]: T1509 vol 12: "「波羅蜜」，是名渡布施河得到彼岸" (p. 0145a16–17); in the same fascicle's poisonous-snakes parable, "栰是八正道" (p. 0145b24).
+[^45]: T1509 vol 12: "波羅，秦言彼岸；蜜，秦言到。是名渡布施河得到彼岸" (p. 0145a16–17); in the same fascicle's poisonous-snakes parable, "栰是八正道" (p. 0145b24).
 
 [^46]: English rendering should use "pāramitā (the condition of infinity)" rather than "perfection."
 

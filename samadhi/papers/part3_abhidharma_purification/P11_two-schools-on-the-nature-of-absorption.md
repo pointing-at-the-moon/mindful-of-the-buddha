@@ -271,7 +271,7 @@ And the scalpel will be whetted once more. Part IV turns to the Mahāyāna: when
 
 [^7]: *Prakaraṇapāda*: "It makes the mind dwell, dwell evenly, dwell settled, dwell close, dwell firm — unscattered, undistracted, gathered, held-in-samādhi, one-pointed; this is called concentration." Taishō vol. 26, No. T1542 (T1542).
 
-[^8]: *Mahāvibhāṣā*, tr. Xuanzang: "One-pointedness of mind is dhyāna, for samādhi is its own-nature." Taishō vol. 27, No. T1545 (T1545). To be precise: the *Mahāvibhāṣā* elsewhere says "the own-nature of dhyāna is the five aggregates," referring to the aggregates co-arising in the whole event of entering absorption; whereas "one-pointedness of mind is dhyāna, samādhi being its own-nature" refers to the one factor within it called "concentration." The Sarvāstivāda ontological claim treated here (concentration as a really-existent separate dharma, a universally-present factor) rests on the latter.
+[^8]: *Mahāvibhāṣā*, tr. Xuanzang: "One-pointedness of mind is dhyāna, for samādhi is its own-nature." Taishō vol. 27, No. T1545 (T1545). To be precise: the *Mahāvibhāṣā* elsewhere says that the four dhyānas "each take the five aggregates of their own stage as own-nature" (p. 411b19–20), referring to the aggregates co-arising in the whole event of entering absorption; whereas "one-pointedness of mind is dhyāna, samādhi being its own-nature" refers to the one factor within it called "concentration." The Sarvāstivāda ontological claim treated here (concentration as a really-existent separate dharma, a universally-present factor) rests on the latter.
 
 [^9]: *Abhidharmakośa-bhāṣya*: "Moreover, samādhi is a universally-present factor; it should be that in every mind there is a turning toward one object." Taishō vol. 29, No. T1558 (T1558).
 

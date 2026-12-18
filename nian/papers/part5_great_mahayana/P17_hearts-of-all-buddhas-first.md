@@ -31,7 +31,6 @@ canonical_source:
   - "T48n2008"
   - "T48n2009"
   - "T48n2015"
-  - "T50n2045"
   - "T50n2060"
   - "T51n2075"
   - "T51n2076"
@@ -226,7 +225,7 @@ The structural effect of this five-link chain is that **buddha-recollection, as 
 **Third, the canonical-composition register.** Daoxin's passage is not a creative new thesis; he declares his sources explicitly as **two sūtras** — "it relies on the *Laṅkā*" and "relies further on the *Mañjuśrī-prajñā-sūtra*." The division of labor between the two is:
 
 - **The *Laṅkāvatāra* supplies the ontology of the object** — hearts of all buddhas first (*hṛdaya*), and its triune identity with the practitioner's own *tathāgatagarbha* and *ālaya* (§2.3).
-- **The *Mañjuśrī-prajñā-sūtra* supplies the method of practice** — the single-practice samādhi (*yī-xíng sānmèi*), a single-object concentration method whose concrete operation is "invoking a single buddha by name."[^26]
+- **The *Mañjuśrī-prajñā-sūtra* supplies the method of practice** — the single-practice samādhi (*yī-xíng sānmèi*), a single-object concentration method whose concrete operation is "fixing the mind on one buddha and single-mindedly invoking his name."[^26]
 
 In combination, the concrete object of the method's operation (the buddha named) is settled on the ontological substance (the *hṛdaya*-of-all-buddhas = own-*tathāgatagarbha*) — **the act of invocation is not an outward act directed at an external other; it is an inward act directed at the ontological substance of one's own *tathāgatagarbha***. The structural significance of this combination is that **outward invocation and inward seeing-the-mind are not two distinct paths but two faces of one path** — once the object is locked onto *hṛdaya*, the outward invocation automatically becomes an inward seeing-the-mind; conversely, once the method is settled on the single-practice samādhi, the inward seeing-the-mind automatically takes outward invocation as one of its shapes.
 
@@ -434,7 +433,7 @@ P17's argument is here concluded. The seventh layer of the verb-axis, seeing-the
 
 [^32]: On the Daoxin → Hongren → Shenxiu continuity of the East Mountain Teaching, see Yanagida, *Shoki no zenshi I*, chapter three; McRae, *The Northern School*, chapters three and four. The core doctrinal structure is continuous across the three generations; it remains unchanged under Shenxiu's disciples, Hui'an (Lao'an, 582–709), Xuanze, and Puji (651–739); it is only in the mid-eighth century, after Shenhui's (684–758) Southern-School northern campaign, that the structural position of the East Mountain Teaching / Northern School is displaced by the Southern School.
 
-[^33]: The opposing narrative "Northern School = gradual cultivation vs. Southern School = sudden awakening," together with the narrative of "the *Vajracchedikā* replacing the *Laṅkā*" as canonical authority, was formed largely in Shenhui's "*Determination of the True and False of the Southern School of Bodhidharma*" (T2045) and in later Southern-School histories (the *Platform Sūtra*, T2008; the *Lidai fabao ji*, T2075). Twentieth-century studies by Hu Shih, Yampolsky, McRae, and others have shown that this narrative is a retrospective construction of the Southern School, not an account of early Chan as it was. See McRae, op. cit.; and Hu Shih, "Ch'an (Zen) Buddhism in China: Its History and Method," *Philosophy East and West* 3, no. 1 (1953): 3-24.
+[^33]: The opposing narrative "Northern School = gradual cultivation vs. Southern School = sudden awakening," together with the narrative of "the *Vajracchedikā* replacing the *Laṅkā*" as canonical authority, was formed largely in Shenhui's "*Determination of the True and False of the Southern School of Bodhidharma*" (a Dunhuang manuscript text, not included in the Taishō) and in later Southern-School histories (the *Platform Sūtra*, T2008; the *Lidai fabao ji*, T2075). Twentieth-century studies by Hu Shih, Yampolsky, McRae, and others have shown that this narrative is a retrospective construction of the Southern School, not an account of early Chan as it was. See McRae, op. cit.; and Hu Shih, "Ch'an (Zen) Buddhism in China: Its History and Method," *Philosophy East and West* 3, no. 1 (1953): 3-24.
 
 [^34]: Guifeng Zongmi (780–841), *Preface to the Collected Essays on the Source of Chan*, fascicle one, upper, T48 no. T2015, p.400a–b and p.404a. Original: "The transmitting of the mind that does not set up words, displaying the source and breaking attachment, is why such utterances arose — not that liberation is spoken of apart from words. Thus the transmitting teachers who attained the meaning frequently praised the *Vajracchedikā* and the *Laṅkā*, saying, 'These two sūtras are my heart-essence'"; and "The *Laṅkā* says, 'What is quiescent is called one mind. One mind is the *tathāgatagarbha*. The *tathāgatagarbha* is also the Dharma-body in bonds.'"
 

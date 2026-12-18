@@ -59,7 +59,7 @@ This paper examines the *Mahāprajñāpāramitā Sūtra*'s (T0220, 600 fascicles
 
 **Core finding:** The broad canon unfolds the complete discourse on dāna and the six pāramitās within emptiness's protection (護持), offering a perspective the *Heart Sūtra* cannot provide — seeing the necessity of giving within emptiness, and seeing the practice of emptiness within giving.
 
-**Keywords:** broad canon (廣本), abbreviated canon (略本), adaptation to context (廣略隨緣), dāna-śīla-dhyāna-prajñā gradual arc, no attainment (無所得), threefold unattainability (三事不可得), prajñā as guiding principle of the six pāramitās, Genuine Pāramitā of Giving Chapter (真正布施波羅蜜多品), Auspicious Marks Chapter (妙相品), *Mahāprajñāpāramitā Sūtra*, *Mahāprajñāpāramitā-śāstra*, *Heart Sūtra* commentary, Fazang, Wŏnch'ŭk (圓測), six pāramitās, merit group, wisdom group
+**Keywords:** broad canon (廣本), abbreviated canon (略本), adaptation to context (廣略隨緣), dāna-śīla-dhyāna-prajñā gradual arc, no attainment (無所得), threefold unattainability (三事不可得), prajñā as guiding principle of the six pāramitās, genuine pāramitā of giving (真正布施波羅蜜多), Auspicious Marks Chapter (妙相品), *Mahāprajñāpāramitā Sūtra*, *Mahāprajñāpāramitā-śāstra*, *Heart Sūtra* commentary, Fazang, Wŏnch'ŭk (圓測), six pāramitās, merit group, wisdom group
 
 ---
 
@@ -176,7 +176,7 @@ T1509 fascicle 12's original text says "三事不可得" (the three things — w
 
 If the broad canon truly deconstructs all dharmas through emptiness, why repeatedly command bodhisattvas to "should practice giving"?
 
-The answer is found in fascicles 162–165, the "真正布施波羅蜜多品" (Genuine Pāramitā of Giving Chapter). This text uses a framework of dialogue between Indra (帝釋天, king of the gods) and the Buddha, where the Buddha repeatedly proclaims through the template "汝善男子應修布施波羅蜜多，不應觀……" (you good person should practice the pāramitā of giving, should not view...), extending from the five aggregates to the twelve āyatanas, eighteen dhātus, six pāramitās, and all-knowledge.[^10]
+The answer is found in fascicles 162–165, the passage of the "Comparing Merits" chapter (初分校量功德品) that teaches the "genuine pāramitā of giving" (真正布施波羅蜜多). This text uses a framework of dialogue between Indra (帝釋天, king of the gods) and the Buddha, where the Buddha repeatedly proclaims through the template "汝善男子應修布施波羅蜜多，不應觀……" (you good person should practice the pāramitā of giving, should not view...), extending from the five aggregates to the twelve āyatanas, eighteen dhātus, six pāramitās, and all-knowledge.[^10]
 
 The 68 exact occurrences of "應修布施波羅蜜多" across fascicles 162–165 are not a casual proclamation but a systematic construction. Each round of command contains two parts: positive command (should practice giving) and negative exclusion (should not view the five aggregates, etc.). It is precisely this dual structure of affirmation and negation that defines "真正的布施波羅蜜多" (genuine pāramitā of giving) — not ordinary giving, but giving practiced under emptiness-view.[^10]
 
@@ -252,7 +252,7 @@ Modern scholars' understanding of the relationship between the broad canon and t
 
 Edward Conze, in his English translation of the broad canon, tends toward a prajñā-centric theory of the six pāramitās — prajñā's position almost overshadows the other five, to the point where "dāna" becomes almost subsidiary in Conze's interpretation of the broad canon.[^35] Conze's position has textual support — CBETA T05n0220a fascicle 49 "修行般若波羅蜜多時" (when practicing the pāramitā of prajñā) as the overarching framework does show prajñā's unifying role.
 
-But Conze underestimates the independent narrative force of dāna discourse in the broad canon. Fascicle 528's dāna→śīla→dhyāna→prajñā gradual arc is structurally a complete arc starting from dāna and ending in all-knowledge, not "subsidiary items under prajñā's command"; fascicles 162–165's "Genuine Pāramitā of Giving Chapter" unfolds pure dāna discourse at extreme density, and Conze's prajñā-centric view cannot explain this independent chapter's existence.
+But Conze underestimates the independent narrative force of dāna discourse in the broad canon. Fascicle 528's dāna→śīla→dhyāna→prajñā gradual arc is structurally a complete arc starting from dāna and ending in all-knowledge, not "subsidiary items under prajñā's command"; the passage on the "genuine pāramitā of giving" in fascicles 162–165 ("Comparing Merits" chapter) unfolds pure dāna discourse at extreme density, and Conze's prajñā-centric view cannot explain the existence of so long a passage.
 
 Étienne Lamotte, through his French translation of the *Mahāprajñāpāramitā-śāstra*, established the framework of dāna's merit within Mahāyāna commentary — "三事因緣生檀" (the three conditions generating dāna: pure faith, wealth, field of merit) — and particularly emphasized the purity of the giver's mind as the primary cause of merit.[^36] Lamotte's framework provides precise Yogācāra-Madhyamaka context for dāna's merit theory, but he did not sufficiently connect T0220's main text (正文) dāna→śīla→dhyāna→prajñā gradual arc (fascicle 528); the broad canon is not only dāna's merit theory but also dāna's complete gradual narrative as the foundation of the bodhisattva path.
 
@@ -352,7 +352,7 @@ This cycle's completion is not an endpoint but a new beginning. The core questio
 
 [^9]: *Mahāprajñāpāramitā-śāstra*, fascicle 12, Nāgārjuna, Kumārajīva trans., *大正藏* vol. 25, No. T1509. Original: "財、施、受者，三事不可得。"
 
-[^10]: *Mahāprajñāpāramitā Sūtra*, fascicles 162–165, 真正布施波羅蜜多品, Xuanzang trans., *大正藏* vol. 5, No. T0220; CBETA T05n0220a, T05p0871a08–T05p0891c01. Counting the exact string "應修布施波羅蜜多" within each `<cb:juan>` boundary in the raw XML gives 16, 18, 23, and 11 occurrences respectively, totaling 68.
+[^10]: *Mahāprajñāpāramitā Sūtra*, fascicles 162–165, 初分校量功德品第三十 (the passage teaching 真正布施波羅蜜多), Xuanzang trans., *大正藏* vol. 5, No. T0220; CBETA T05n0220a, T05p0871a08–T05p0891c01. Counting the exact string "應修布施波羅蜜多" within each `<cb:juan>` boundary in the raw XML gives 16, 18, 23, and 11 occurrences respectively, totaling 68.
 
 [^11]: *Mahāprajñāpāramitā Sūtra*, fascicle 581, Xuanzang trans., *大正藏* vol. 7, No. T0220; CBETA T07n0220j, T07p1004b11–T07p1008a06. The raw XML contains 15 occurrences of the exact string "應如是修行布施"; 13 of these include "皆應".
 
@@ -416,7 +416,7 @@ This cycle's completion is not an endpoint but a new beginning. The core questio
 
 - *Mahāprajñāpāramitā Sūtra* (大般若波羅蜜多經), Xuanzang trans.: CBETA T05n0220a contains the first division, fascicles 1–200; the CBETA T07n0220c–o shard family contains fascicles 401–600. This paper uses T07n0220c's second division, fascicles 401–478, and third division, fascicles 479–537.
 - *Mahāprajñāpāramitā Sūtra*, fascicle 528, 妙相品, Xuanzang trans., *大正藏* vol. 7, No. T0220; CBETA T07n0220c
-- *Mahāprajñāpāramitā Sūtra*, fascicles 162–165, 真正布施波羅蜜多品, Xuanzang trans., *大正藏* vol. 5, No. T0220; CBETA T05n0220a
+- *Mahāprajñāpāramitā Sūtra*, fascicles 162–165, 初分校量功德品第三十 (the passage teaching 真正布施波羅蜜多), Xuanzang trans., *大正藏* vol. 5, No. T0220; CBETA T05n0220a
 - *Mahāprajñāpāramitā-śāstra* (大智度論), Nāgārjuna, Kumārajīva trans., *大正藏* vol. 25, No. T1509
 - *Prajñāpāramitā-hṛdaya-sūtra-nidāna-vyākhyā-bhāṣyālaṅkāra* (般若波羅蜜多心經略疏), Fazang, *大正藏* vol. 33, No. T1712
 - *Prajñāpāramitā-hṛdaya-sūtra-nidāna-sphuṭa-vyākhyā-laṅkāra-sambandha* (般若心經略疏連珠記), Shihui, *大正藏* vol. 33, No. T1713
@@ -439,7 +439,7 @@ This cycle's completion is not an endpoint but a new beginning. The core questio
 |---|---|---|---|---|
 | 大般若 | Mahāprajñāpāramitā Sūtra (600 fascicles) | T0220 | Xuanzang trans. | 659–663 CE |
 | 大般若 fasc. 528 | Mahāprajñāpāramitā fasc. 528 · 妙相品 | CBETA T07n0220c | Xuanzang trans. | 659–663 CE |
-| 大般若 fascs. 162–165 | Mahāprajñāpāramitā fascs. 162–165 · 真正布施波羅蜜多品 | CBETA T05n0220a | Xuanzang trans. | 659–663 CE |
+| 大般若 fascs. 162–165 | Mahāprajñāpāramitā fascs. 162–165 · 初分校量功德品 (teaching 真正布施波羅蜜多) | CBETA T05n0220a | Xuanzang trans. | 659–663 CE |
 | 大智度論 | Mahāprajñāpāramitā-śāstra (100 fascicles) | T1509 | Nāgārjuna · Kumārajīva trans. | 402–405 CE |
 | 心經略疏 | Prajñāpāramitā-hṛdaya-sūtra-nidāna-vyākhyā-bhāṣyālaṅkāra | T1712 | Fazang | 702 CE |
 | 連珠記 | Prajñāpāramitā-hṛdaya-sūtra-nidāna-sphuṭa-vyākhyā-laṅkāra-sambandha | T1713 | Shihui | Song dynasty |

@@ -25,7 +25,7 @@ sys.path.insert(0, HERE)
 import quote_core as Q                                   # noqa: E402
 
 WL = os.path.join(HERE, 'verify_quotes_verbatim.whitelist.tsv')
-WL_MAX = 1403     # 2026-12-18 立表（含同批丁後補 1 條）；此後只許調小
+WL_MAX = 1293     # 2026-12-18 立表 1403；同日批二刪 127、判誤收新入 17，調小至 1293；此後只許調小
 
 
 def qkey(rel, raw):

@@ -226,7 +226,7 @@ But Nāgārjuna simultaneously upholds "field-selection" wisdom (擇田智慧) �
 
 ### (A) Nattier on Textual Stratification
 
-Jan Nattier's textual stratification analysis of T1509 shows that its dāna-pāramitā chapter contains multiple layers from early prajñāpāramitā texts to Mahāyāna treatises.[^15] P13's findings are consistent with Nattier's stratification model: T1509's trilakṣaṇa-śūnya argument preserves sūtra-level formulas (though giving while not-grasping) while reorganizing them through treatise-mode exposition (name-analysis → decomposition emptiness → contemplative emptiness).
+Jan Nattier's textual stratification analysis of T1509 shows that its dāna-pāramitā chapter contains multiple layers from early prajñāpāramitā texts to Mahāyāna treatises.[^15] P13's findings are consistent with Nattier's stratification model: T1509's trilakṣaṇa-śūnya argument takes up the sense of the sūtra-level formula (the *Mahāprajñāpāramitā Sūtra*, fascicle 569, "though giving, there is nothing given up," T07n0220e, 0938b11; the sentence itself does not occur in T1509) while reorganizing the material through treatise-mode exposition (name-analysis → decomposition emptiness → contemplative emptiness).
 
 ### (B) Harrison on the "Anupalabdha" Tradition
 

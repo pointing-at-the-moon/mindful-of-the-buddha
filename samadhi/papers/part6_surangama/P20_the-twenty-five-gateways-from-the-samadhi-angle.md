@@ -113,7 +113,7 @@ The twenty-five gates being all one inward-gathering unfolded at different point
 
 > Once one faculty returns to the source, the six faculties are freed.[^17]
 
-This line is the redemption, upon the ear, of the cloth's "six undone, one gone." The knots of the six faculties issue from one cloth, the essence is one; and so when the knot of a single faculty is undone — when it has returned to its source — the bondage of all six falls away: one loosing is all loosing. Jiaoguang glosses it as "one knot is all knots, one loosing is all loosing": both the knotting and the loosing hang upon that one essence, and not upon the individual marks of the faculties.[^10]
+This line is the redemption, upon the ear, of the cloth's "six undone, one gone." The knots of the six faculties issue from one cloth, the essence is one; and so when the knot of a single faculty is undone — when it has returned to its source — the bondage of all six falls away: one loosing is all loosing. Jiaoguang glosses it as "one knot is all knots … one loosing is all loosing": both the knotting and the loosing hang upon that one essence, and not upon the individual marks of the faculties.[^10]
 
 With this, the relation among the twenty-five gates comes wholly clear. They are not twenty-five roads each arriving at a different terminus, but twenty-five entrances opening onto **one and the same source**: enter by whichever gate, what one returns to is the same nature-source, what one looses is the same bondage. The sūtra seals the matter in a single line that may be called the eye of the whole chapter:
 

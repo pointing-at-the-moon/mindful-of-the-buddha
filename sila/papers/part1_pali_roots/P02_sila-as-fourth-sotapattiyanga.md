@@ -280,7 +280,7 @@ The dialogue with the three interlocutors converges on a question of mechanism: 
 
 (— AN 11.1 §§1–4 · PTS AN V 1)
 
-The Chinese parallel is the *Madhyama-āgama*, fascicle 10, *Heyi-jing* (T0026), quoted in the companion paper P01 §VI and not repeated here: the same chain in the form "what is the meaning of ethical conduct? Non-regret is the meaning of ethical conduct …"
+The Chinese parallel is the *Madhyama-āgama*, fascicle 10, *Heyi-jing* (T0026), quoted in the companion paper P01 §VI and not repeated here: the same chain in the form "what is the meaning of keeping the precepts?" — "keeping the precepts has the meaning of bringing about non-regret" (持戒為何義 / 持戒者，令不悔義)
 
 The Buddha's double-formula *attha* / *ānisaṁsa* — "goal" / "benefit" — in this exchange forecloses two misreadings. First, ethical conduct is not "an external admission-condition for stream-entry": its *attha* (goal) is internal — *avippaṭisāra*, non-regret — not directed toward an external admission. Second, ethical conduct is not "a deposit of merit for future-life karmic accounting": its *ānisaṁsa* (benefit) is a present-moment psychological state — non-regret, then joy — not directed toward a future-life merit-transaction[^11].
 

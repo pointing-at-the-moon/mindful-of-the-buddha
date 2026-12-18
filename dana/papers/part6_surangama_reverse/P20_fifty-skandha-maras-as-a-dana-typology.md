@@ -117,7 +117,7 @@ In the emptiness-māra, the practitioner "turns toward eternal cessation, denyin
 
 > "An emptiness-māra enters their heart, slandering the observance of precepts as the Lesser Vehicle, saying 'a bodhisattva understands emptiness -- what precept or transgression exists!' Such persons regularly drink wine and eat meat in the presence of faithful donors, extensively practicing sexual impurity. Through māra-power, they hold their preceding followers without generating doubt or slander."[^10]
 
-Openly breaking precepts and consuming wine, meat, and sexual impurity before "faithful donors" — turning the dāna-offering-field into an "emptiness = no-transgression" stage. Donors' faith is held by māra-power "without generating doubt" — dāna becomes an entryway into shared evil-karma. Jiehuan's note: "Ultimately, at the root, it is only attachment to emptiness."[^11] — the internal cause of inverted-reception of dāna is "attachment to emptiness."
+Openly breaking precepts and consuming wine, meat, and sexual impurity before "faithful donors" — turning the dāna-offering-field into an "emptiness = no-transgression" stage. Donors' faith is held by māra-power "without generating doubt" — dāna becomes an entryway into shared evil-karma. Zhijian's *Zhengmai Shu*: "Ultimately, at the root, it is only attachment to emptiness."[^11] — the internal cause of inverted-reception of dāna is "attachment to emptiness."
 
 The feeling-aggregate's tenth "desire-māra" is the first stage of "gathering followers:"
 
@@ -441,7 +441,7 @@ Washing mind-filth, reviving the decaying wind -- this is dharma-giving's core: 
 
 [^10]: T19n0945, p0149a11-19.
 
-[^11]: X11n0270, p0873a09. Jiehuan, *Yaojie*, fasc. 17.
+[^11]: X12n0275, p0453c10. Zhijian, *Zhengmai Shu*, fasc. 9.
 
 [^12]: T19n0945, p0149a20-29.
 
