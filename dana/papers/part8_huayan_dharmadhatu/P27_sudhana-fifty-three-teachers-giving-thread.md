@@ -152,7 +152,7 @@ The principal wing of the Sino-Indic commentary falls on Fazang's and Chengguan'
 
 > There is no Sudhana apart from the spiritual friends — hence it shows that one is all, making clear that Sudhana passes through all the stages; there are no spiritual friends apart from Sudhana — hence it shows that all is one, making clear that the many stages are accomplished in Sudhana. Thus there is rolling-up and unrolling at ease, mutually fused without obstruction.[^15]
 
-Chengguan, in the *Huayan jing shu*, takes this up and makes it plainer still:
+Chengguan, in the *Huayan jing shu*, says:
 
 > Second, the dharma-gates of the two sages interfuse ... hence Mañjuśrī's interfusion of the three matters, running subtly throughout, is precisely Samantabhadra's interpenetration of the three matters, layered over and over.[^16]
 
@@ -224,7 +224,7 @@ With this, the four papers of the Samantabhadra arena — the architecture of va
 
 [^14]: Chengguan, *Huayan jing shu* (*Commentary on the Avataṃsaka-sūtra*), fascicles fifty-six–fifty-seven, the Vasumitrā segment: "Ordinary beings are stained by desire; those of the two vehicles see desire as separable; the bodhisattva attains liberation without severing craving, because wisdom understands its essential emptiness — and so desire itself is the path. Thus stained yet unstained — only this is the ultimate boundary of freedom from desire." *Taishō* vol. 35, No. T1735, p.0939b24–27. Translation mine. This is the sole direct doctrinal gloss on the Vasumitrā visit in the pre-modern Sino-Indic tradition; Fazang's *Tanxuan ji* (T1733) and Li Tongxuan's *Xin Huayan jing lun* (T1739) contain, in the extant canon, no direct doctrinal commentary on this teacher. Modern Western readings of Vasumitrā fall outside this paper's scope.
 
-[^15]: Fazang, *Huayan jing tanxuan ji*, fascicle 18: "There is no Sudhana apart from the spiritual friends — hence it shows that one is all ... Thus there is rolling-up and unrolling at ease, mutually fused without obstruction." *Taishō* vol. 35, No. T1733, p. 0455b10–13. Translation mine. Fazang says this of the one-and-many identity of Sudhana and his spiritual friends; applying it to the two sages is this paper's borrowing.
+[^15]: Fazang, *Huayan jing tanxuan ji*, fascicle 18: "There is no Sudhana apart from the spiritual friends — hence it shows that one is all ... Thus there is rolling-up and unrolling at ease, mutually fused without obstruction." *Taishō* vol. 35, No. T1733, p. 0455b10–14. Translation mine. Fazang says this of the one-and-many identity of Sudhana and his spiritual friends; applying it to the two sages is this paper's borrowing.
 
 [^16]: Chengguan, *Huayan jing shu*, fascicle 55: "Second, the dharma-gates of the two sages interfuse ... hence Mañjuśrī's interfusion of the three matters, running subtly throughout, is precisely Samantabhadra's interpenetration of the three matters, layered over and over." *Taishō* vol. 35, No. T1735, p. 0918a26–29. Translation mine. This paper reads it together with Fazang's "rolling-up and unrolling at ease," as a reading attentive to the chiastic structure.
 
@@ -246,21 +246,21 @@ With this, the four papers of the Samantabhadra arena — the architecture of va
 
 ### I. Primary Buddhist Sources
 
-Śikṣānanda, trans. *Avataṃsaka-sūtra* (eighty-fascicle), fascicles 60–80, "Entry into the Dharma-Realm." *Taishō* vol. 10, No. 279. The primary base text of this paper.
+Śikṣānanda, trans. *Avataṃsaka-sūtra* (eighty-fascicle), fascicles 60–80, "Entry into the Dharma-Realm." *Taishō* vol. 10, No. T0279. The primary base text of this paper.
 
-Buddhabhadra, trans. *Avataṃsaka-sūtra* (sixty-fascicle), fascicles 44–60, "Entry into the Dharma-Realm." *Taishō* vol. 9, No. 278. Used for cross-recensional collation.
+Buddhabhadra, trans. *Avataṃsaka-sūtra* (sixty-fascicle), fascicles 44–60, "Entry into the Dharma-Realm." *Taishō* vol. 9, No. T0278. Used for cross-recensional collation.
 
-Prajñā, trans. *Avataṃsaka-sūtra* (forty-fascicle), fascicles 4–40, "Entry into the Inconceivable Realm of Liberation, the Chapter of Samantabhadra's Vows of Practice." *Taishō* vol. 10, No. 293. The segment of Mañjuśrī's introduction (fascicle 4), the cases of the mid-journey teachers (fascicles 5–39), the closing segment of Mañjuśrī, Maitreya, and Samantabhadra as the three foremost (fascicle 40).
+Prajñā, trans. *Avataṃsaka-sūtra* (forty-fascicle), fascicles 4–40, "Entry into the Inconceivable Realm of Liberation, the Chapter of Samantabhadra's Vows of Practice." *Taishō* vol. 10, No. T0293. The segment of Mañjuśrī's introduction (fascicle 4), the cases of the mid-journey teachers (fascicles 5–39), the closing segment of Mañjuśrī, Maitreya, and Samantabhadra as the three foremost (fascicle 40).
 
-Fazang. *Huayan jing tanxuan ji*. *Taishō* vol. 35, No. 1733. The eight intentions in seeking spiritual friends (fascicle 18, p. 0454c24–0455b10).
+Fazang. *Huayan jing tanxuan ji*. *Taishō* vol. 35, No. T1733. The eight intentions in seeking spiritual friends (fascicle 18, p. 0454c24–0455b10).
 
-Chengguan. *Huayan jing shu*. *Taishō* vol. 35, No. 1735. The Vasumitrā segment (fascicles 56–57) and the segment on the interfusion of the dharma-gates of the two sages.
+Chengguan. *Huayan jing shu*. *Taishō* vol. 35, No. T1735. The Vasumitrā segment (fascicles 56–57) and the segment on the interfusion of the dharma-gates of the two sages.
 
-Li Tongxuan. *Xin Huayan jing lun*. *Taishō* vol. 36, No. 1739. The supporting-wing reading, "without departing from a single thought."
+Li Tongxuan. *Xin Huayan jing lun*. *Taishō* vol. 36, No. T1739. The supporting-wing reading, "without departing from a single thought."
 
-Chengguan. *Xingyuanpin shu* (*Commentary on the Chapter of the Vows of Practice*). *Manji* extended canon vol. 5, No. 227. The prefatory-segment seal, "to accord with Mañjuśrī's wondrous wisdom."
+Chengguan. *Xingyuanpin shu* (*Commentary on the Chapter of the Vows of Practice*). *Manji* extended canon vol. 5, No. X0227. The prefatory-segment seal, "to accord with Mañjuśrī's wondrous wisdom."
 
-Chengguan (separate-circulation commentary), Zongmi (subcommentary). *Xingyuanpin shuchao*. *Manji* extended canon vol. 5, No. 229. The subcommentarial gloss, "the substance of wisdom was from the first not separate."
+Chengguan (separate-circulation commentary), Zongmi (subcommentary). *Xingyuanpin shuchao*. *Manji* extended canon vol. 5, No. X0229. The subcommentarial gloss, "the substance of wisdom was from the first not separate."
 
 ### II. Modern Scholarship
 
