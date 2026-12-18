@@ -11,8 +11,11 @@ part_number: 7
 date: "2026-06-02"
 version: "1.0"
 canonical_source:
+  - "T08n0251"
+  - "T09n0277"
   - "T14n0475"
   - "T38n1775"
+  - "T46n1916"
 license: "CC BY-NC-SA 4.0"
 ---
 
@@ -188,6 +191,28 @@ The three mirrors together point to one thing: the singularity of Vimalakīrti's
 [^8]: *Commentary on the Vimalakīrti-nirdeśa*, fasc. 3, Daosheng comments (生曰) — "sealing delusion is the person's own doing — how should that transgression have any being? One who can realize this no longer binds himself with transgression… to one who has left the realm of transgression, can transgression lay hold?" — Taishō vol. 38, No. T1775 (CBETA T38n1775, 0355c12).
 
 [^9]: *Vimalakīrti-nirdeśa Sūtra*, upper fascicle, "Disciples" chapter — the two monks "arouse the mind of *anuttarā-samyak-saṃbodhi*, making this vow: may all beings attain this discernment" — Taishō vol. 14, No. T0475 (CBETA T14n0475, 0541c04).
+
+---
+
+## References
+
+### I. Primary Buddhist Sources
+
+- *Vimalakīrti-nirdeśa Sūtra* (維摩詰所說經), tr. Kumārajīva (Yao Qin), Taishō vol. 14, No. T0475.
+- *Commentary on the Vimalakīrti-nirdeśa* (注維摩詰經; with the comments of Kumārajīva, Sengzhao, and Zhu Daosheng), compiled by Sengzhao, Taishō vol. 38, No. T1775.
+- *Explaining the Stages of the Perfection of Dhyāna* (釋禪波羅蜜次第法門), spoken by Zhiyi (Sui), Taishō vol. 46, No. T1916. (The ranking of the three repentances; cross-reference.)
+- *Sūtra on the Contemplation of the Bodhisattva Samantabhadra* (觀普賢菩薩行法經), tr. Dharmamitra (Liu Song), Taishō vol. 9, No. T0277. (The six-faculty repentance; developed in a later paper.)
+- *Heart Sūtra* (般若波羅蜜多心經), tr. Xuanzang (Tang), Taishō vol. 8, No. T0251. (All dharmas marked with emptiness; brought into concordance in a later paper.)
+
+### II. Sūtra & Śāstra Index
+
+| Short title | Full title | Taishō No. | Author / Translator |
+|------|------|-----------|---------|
+| *Vimalakīrti Sūtra* | 維摩詰所說經 | No. T0475 (vol. 14) | tr. Kumārajīva (Yao Qin) |
+| *Commentary on the Vimalakīrti* | 注維摩詰經 | No. T1775 (vol. 38) | comp. Sengzhao (comments of Kumārajīva / Sengzhao / Daosheng) |
+| *Stages of the Perfection of Dhyāna* | 釋禪波羅蜜次第法門 | No. T1916 (vol. 46) | spoken by Zhiyi (Sui) |
+| *Samantabhadra Contemplation Sūtra* | 觀普賢菩薩行法經 | No. T0277 (vol. 9) | tr. Dharmamitra (Liu Song) |
+| *Heart Sūtra* | 般若波羅蜜多心經 | No. T0251 (vol. 8) | tr. Xuanzang (Tang) |
 
 ---
 
