@@ -14,7 +14,7 @@ Taishō 40 p.0036c09、同上 p0091a28、X70.0718c22、X12n0275, p0459a04 …）
 """
 import re, os, sys, subprocess, csv, collections
 sys.path.insert(0, os.path.dirname(__file__))
-from pin_verify_xml import lookup, find_work, norm_lb, header, index, author_blob, title_map
+from pin_verify_xml import lookup, find_work, norm_lb, header, index, author_blob, title_map, XML_ROOT
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 CN = {'〇': 0, '零': 0, '一': 1, '二': 2, '兩': 2, '三': 3, '四': 4, '五': 5, '六': 6, '七': 7, '八': 8, '九': 9}
@@ -390,7 +390,7 @@ def scan():
                 else:
                     if kind in ('full', 'n,p'):
                         work = f'{canon}{vol}n{no}'
-                        if not os.path.exists(os.path.join(os.path.expanduser('~/Projects/tripitaka/xml-p5-master'), canon, canon + vol, work + '.xml')):
+                        if not os.path.exists(os.path.join(XML_ROOT, canon, canon + vol, work + '.xml')):
                             work, note = find_work(canon, vol=vol, no=no[:4], lb=lb)
                     else:
                         if no and canon == 'T' and re.search(r'續藏|Xuzang|Manji|卍', line[max(0, s - 80):s]) and kind in ('no,p',):

@@ -15,7 +15,7 @@
 跑法：python3 scripts/verify_quotes_verbatim.py            （全倉；綠＝exit 0）
       python3 scripts/verify_quotes_verbatim.py --negtest  （負測；三種錯皆紅＝exit 0）
       python3 scripts/verify_quotes_verbatim.py --dump-fails F.tsv （列今不中者，供立白名單）
-依賴：scripts/quote_core.py、scripts/pin_verify.py、scripts/pin_verify_xml.py；底本 ~/Projects/tripitaka/xml-p5-master/。
+依賴：scripts/quote_core.py、scripts/pin_verify.py、scripts/pin_verify_xml.py；底本 CBETA XML P5（環境變數 CBETA_XML_ROOT，未設則取本倉同層 tripitaka/xml-p5-master）。
 """
 import os, sys, re, csv, hashlib, shutil, tempfile, argparse, collections
 

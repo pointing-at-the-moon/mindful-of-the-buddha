@@ -7,7 +7,8 @@ lookup(work, lb) -> dict(title, author, juan, pin, stack, head, ...)
 """
 import re, os, glob, functools
 
-XML_ROOT = os.path.expanduser('~/Projects/tripitaka/xml-p5-master')
+# 底本位置：環境變數 CBETA_XML_ROOT；未設則取本倉同層之 tripitaka/xml-p5-master
+XML_ROOT = os.environ.get('CBETA_XML_ROOT') or os.path.normpath(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..', 'tripitaka', 'xml-p5-master'))
 TOK = re.compile(
     r'<lb\b(?P<lbattr>[^>]*?)/>'
     r'|<milestone\b[^>]*?unit="juan"[^>]*?/>'

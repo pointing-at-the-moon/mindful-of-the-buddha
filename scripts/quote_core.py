@@ -15,8 +15,8 @@ from multiprocessing import Pool
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
 from pin_verify import anchors, cnum          # 只讀借用（錨式解析）
+from pin_verify_xml import XML_ROOT           # 底本位置一處定
 
-XML_ROOT = os.path.expanduser('~/Projects/tripitaka/xml-p5-master')
 VOLS = ['nian', 'dana', 'ksama', 'sila', 'samadhi', 'pranidhana']
 MINSEG = 3
 MINQ = 6
